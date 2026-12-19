@@ -1,0 +1,403 @@
+Run 53d analysis (run). Pre-registration LW600_prereg_run53.md + addenda 1, 2, 3 and 4 (Qwen's prefix rule). No new model call; files of Run 53c.
+
+==============================================================================================================
+Qwen3.6-27B (qwen27) stage run: wall 33.8 min, errors [], skipped []
+two-step rows (harness kept items, clean-correct by first token) 107; forms found for 107 (missing: [])
+clean CH2: a letter is the most likely next token in 0.917 of 156 rows (both orders)
+  clean CH2 top five next tokens at the choice position (mean probability over rows): [[' A', 0.26401951909065247], [' B', 0.22133375704288483], ['\n\n', 0.18188422918319702], [':', 0.1594974398612976], ['\n', 0.056521568447351456]]
+  clean CH2SB top five next tokens at the choice position (mean probability over rows): [[' A', 0.2591932415962219], [' B', 0.2181636542081833], ['\n\n', 0.1872679740190506], [':', 0.15164627134799957], ['\n', 0.05849442631006241]]
+  clean CH1 top five next tokens at the choice position (mean probability over rows): [[' A', 0.26051822304725647], [' B', 0.2278672754764557], ['\n\n', 0.19177314639091492], [':', 0.1281423270702362], ['\n', 0.0665959045290947]]
+  clean CHB top five next tokens at the choice position (mean probability over rows): [[' A', 0.2776978313922882], [' B', 0.2400568723678589], ['\n\n', 0.16585326194763184], [':', 0.13366685807704926], ['\n', 0.06849978864192963]]
+CH2 rows (items with a usable NEAR foil) 78; clean SAID8 on all rows 105/107; clean CH2 accuracy 0.974 (strict 0.949), median letter mass 0.492; KEPT ITEMS 75
+  clean CH2SB: rows 60, accuracy 0.983, median letter mass 0.485
+  clean CH1: rows 69, accuracy 1.000, median letter mass 0.473
+  clean CHB: rows 67, accuracy 1.000, median letter mass 0.521
+letters {'A': [357], 'B': [417], 'single': True}; choice prefix tokens equal the source tokens: True; foil tokenizer recheck in the container: 0 mismatches
+[line left out of this copy: it quotes the paper's prompts]
+
+Reproduction (W2 = Run 52's two-step stream, W1 = its second-hop stream, item by item):
+  36 conditions compared; differing items per condition: [] ; all within rule: True
+  BRIDGE-OUT EARLY-O W2 vs Run 34d B24-39: 0 items differ (acc 0.879 vs 0.879)
+  BRIDGE-OUT EARLY-O W1 vs Run 34d B24-39: 0 items differ (acc 0.917 vs 0.917)
+  BRIDGE-OUT LATE-W W2 vs Run 34d B40-59: 0 items differ (acc 0.636 vs 0.636)
+  BRIDGE-OUT LATE-W W1 vs Run 34d B40-59: 0 items differ (acc 0.833 vs 0.833)
+  BRIDGE-OUT FULL W2 vs Run 34d B24-59: 0 items differ (acc 0.542 vs 0.542)
+  BRIDGE-OUT FULL W1 vs Run 34d B24-59: 0 items differ (acc 0.681 vs 0.681)
+
+Prefix activations of CH2 against W2 (addendum 2). Clean: largest |difference| < 1e-3 at every captured layer. L0 arms, band's first layer: relative difference < 0.005 at >= 99% of prefix positions and the same ten selected vectors at >= 99% (last prefix position under the mean target excepted). Later layers reported (median / 99th percentile / maximum of the relative difference):
+
+Prefix check, Qwen, addendum 4 (replaces addendum 2's lines for Qwen only):
+  line 1 (Run 53b smoke) HEAVY|L0mean L28: max relative difference 5.75e-05 over 334 positions (< 0.005 at every position required), same ten vectors 334/334 -> ok
+  line 1 (Run 53b smoke) HEAVY|L0zero L28: max relative difference 0.0001 over 358 positions (< 0.005 at every position required), same ten vectors 358/358 -> ok
+  line 1 (Run 53b smoke) MID|L0mean L40: max relative difference 9.44e-05 over 334 positions (< 0.005 at every position required), same ten vectors 334/334 -> ok
+  line 1 (Run 53b smoke) MID|L0zero L40: max relative difference 0.000102 over 358 positions (< 0.005 at every position required), same ten vectors 358/358 -> ok
+  line 1 (Run 53b smoke) clean: largest |difference| over captured layers 0 (exactly equal required) -> ok
+  line 2 (production) EARLY-O|L0mean   L24: relative difference median 0.006071 (<= 0.022), p99 0.04672 (<= 0.2), max 0.108, n 2272; same ten vectors 2000/2272 (reported) -> ok
+  line 2 (production) EARLY-O|L0zero   L24: relative difference median 0.006049 (<= 0.022), p99 0.04903 (<= 0.2), max 0.123, n 2428; same ten vectors 2148/2428 (reported) -> ok
+  line 2 (production) EM|L0mean        L24: relative difference median 0.006071 (<= 0.022), p99 0.04672 (<= 0.2), max 0.108, n 2272; same ten vectors 2000/2272 (reported) -> ok
+  line 2 (production) EM|L0zero        L24: relative difference median 0.006049 (<= 0.022), p99 0.04903 (<= 0.2), max 0.123, n 2428; same ten vectors 2148/2428 (reported) -> ok
+  line 2 (production) FULL|L0mean      L24: relative difference median 0.006071 (<= 0.022), p99 0.04672 (<= 0.2), max 0.108, n 2272; same ten vectors 2000/2272 (reported) -> ok
+  line 2 (production) FULL|L0zero      L24: relative difference median 0.006049 (<= 0.022), p99 0.04903 (<= 0.2), max 0.123, n 2428; same ten vectors 2148/2428 (reported) -> ok
+  line 2 (production) HEAVY|L0mean     L28: relative difference median 0.006595 (<= 0.022), p99 0.04491 (<= 0.2), max 0.0958, n 2272; same ten vectors 2148/2272 (reported) -> ok
+  line 2 (production) HEAVY|L0zero     L28: relative difference median 0.00661 (<= 0.022), p99 0.05053 (<= 0.2), max 0.107, n 2428; same ten vectors 2292/2428 (reported) -> ok
+  line 2 (production) LATE-P|L0mean    L48: relative difference median 0.008407 (<= 0.022), p99 0.05188 (<= 0.2), max 0.0813, n 2272; same ten vectors 2074/2272 (reported) -> ok
+  line 2 (production) LATE-P|L0zero    L48: relative difference median 0.008489 (<= 0.022), p99 0.05844 (<= 0.2), max 0.115, n 2428; same ten vectors 2218/2428 (reported) -> ok
+  line 2 (production) MID|L0mean       L40: relative difference median 0.008384 (<= 0.022), p99 0.04393 (<= 0.2), max 0.0894, n 2272; same ten vectors 2128/2272 (reported) -> ok
+  line 2 (production) MID|L0zero       L40: relative difference median 0.008425 (<= 0.022), p99 0.05516 (<= 0.2), max 0.101, n 2428; same ten vectors 2276/2428 (reported) -> ok
+  production clean (reported): L24: max |diff| 0.5; L59: max |diff| 10; L63: max |diff| 5
+  Qwen bands UNREADABLE by line 2: none. Bands without an L0 arm (BRIDGE-OUT only, LATE-W 40-59) have no prefix record.
+
+MECHANICAL CHECKS PASS
+
+Timings (s): clean 31 (W2+gen 24, gen 24, CH2 3, CH2SB 1, CH1 1, CHB 1), EARLY-O|L0mean 46 (W2+gen 34, gen 33, CH2 4, CH2SB 2, CH1 2, CHB 2), EARLY-O|rand_raw 55 (W2+gen 39, gen 37, CH2 4, CH2SB 3, CH1 3, CHB 3), EARLY-O|L0zero 44 (W2+gen 33, gen 32, CH2 4, CH2SB 2, CH1 2, CHB 2), MID|L0mean 39 (W2+gen 31, gen 30, CH2 3, CH2SB 2, CH1 2, CHB 2), MID|rand_raw 43 (W2+gen 33, gen 32, CH2 3, CH2SB 2, CH1 2, CHB 2), MID|L0zero 38 (W2+gen 30, gen 29, CH2 2, CH2SB 2, CH1 2, CHB 2), EM|L0mean 50 (W2+gen 36, gen 34, CH2 5, CH2SB 3, CH1 3, CHB 3), EM|rand_raw 65 (W2+gen 44, gen 41, CH2 6, CH2SB 5, CH1 4, CHB 5), EM|L0zero 50 (W2+gen 36, gen 34, CH2 5, CH2SB 3, CH1 3, CHB 3), LATE-P|L0mean 41 (W2+gen 32, gen 30, CH2 3, CH2SB 2, CH1 2, CHB 2), LATE-P|rand_raw 49 (W2+gen 36, gen 34, CH2 4, CH2SB 3, CH1 3, CHB 3), LATE-P|L0zero 40 (W2+gen 31, gen 29, CH2 3, CH2SB 2, CH1 2, CHB 2), HEAVY|L0mean 56 (W2+gen 38, gen 36, CH2 6, CH2SB 4, CH1 3, CHB 4), HEAVY|rand_raw 77 (W2+gen 51, gen 47, CH2 8, CH2SB 6, CH1 6, CHB 6), HEAVY|L0zero 56 (W2+gen 39, gen 37, CH2 6, CH2SB 4, CH1 3, CHB 4), FULL|L0mean 60 (W2+gen 41, gen 39, CH2 6, CH2SB 4, CH1 4, CHB 4), FULL|rand_raw 83 (W2+gen 53, gen 50, CH2 8, CH2SB 7, CH1 6, CHB 6), FULL|L0zero 60 (W2+gen 41, gen 39, CH2 6, CH2SB 4, CH1 4, CHB 4), EARLY-O|BOUT 33 (W2+gen 27, gen 27, CH2 1, CH2SB 1, CH1 1, CHB 1), LATE-W|BOUT 33 (W2+gen 27, gen 26, CH2 1, CH2SB 1, CH1 1, CHB 1), FULL|BOUT 34 (W2+gen 27, gen 26, CH2 2, CH2SB 1, CH1 1, CHB 1), LATE-P|noise2 48 (W2+gen 35, gen 34, CH2 4, CH2SB 3, CH1 3, CHB 3), LATE-P|noise4 49 (W2+gen 36, gen 34, CH2 4, CH2SB 3, CH1 3, CHB 3), LATE-P|noise8 49 (W2+gen 36, gen 34, CH2 4, CH2SB 3, CH1 3, CHB 3), LATE-P|noise16 49 (W2+gen 36, gen 34, CH2 4, CH2SB 3, CH1 3, CHB 3), LATE-P|basis8 35 (W2+gen 30, gen 27, CH2 1, CH2SB 1, CH1 1, CHB 1), LATE-P|basis16 33 (W2+gen 28, gen 27, CH2 1, CH2SB 1, CH1 1, CHB 1), LATE-P|basis32 33 (W2+gen 27, gen 26, CH2 1, CH2SB 1, CH1 1, CHB 1), LATE-P|basis64 32 (W2+gen 27, gen 26, CH2 1, CH2SB 1, CH1 1, CHB 1), HEAVY|noise2 77 (W2+gen 50, gen 47, CH2 8, CH2SB 6, CH1 6, CHB 6), HEAVY|noise4 78 (W2+gen 52, gen 49, CH2 8, CH2SB 6, CH1 6, CHB 6), HEAVY|noise8 77 (W2+gen 50, gen 47, CH2 8, CH2SB 6, CH1 6, CHB 6), HEAVY|noise16 76 (W2+gen 50, gen 46, CH2 8, CH2SB 6, CH1 6, CHB 6), HEAVY|basis8 37 (W2+gen 31, gen 27, CH2 2, CH2SB 1, CH1 1, CHB 1), HEAVY|basis16 35 (W2+gen 28, gen 27, CH2 2, CH2SB 1, CH1 1, CHB 1), HEAVY|basis32 36 (W2+gen 29, gen 28, CH2 2, CH2SB 1, CH1 1, CHB 1), HEAVY|basis64 35 (W2+gen 28, gen 27, CH2 2, CH2SB 1, CH1 1, CHB 1)
+
+Raw accuracies on all rows (W2 FIRST, W2-8 SAID8, W1 FIRST, CH2 / CH2SB / CH1 / CHB by choice), removed norm (W2):
+  clean              W2 1.000  W2-8 0.981  W1 0.972  CH2 0.974  CH2SB 0.983  CH1 1.000  CHB 1.000  removed n/a
+  EARLY-O|L0mean     W2 0.944  W2-8 0.925  W1 0.958  CH2 0.974  CH2SB 1.000  CH1 0.986  CHB 1.000  removed 0.028
+  EARLY-O|rand_raw   W2 0.944  W2-8 0.935  W1 0.972  CH2 0.987  CH2SB 0.983  CH1 1.000  CHB 1.000  removed 0.110
+  EARLY-O|L0zero     W2 0.720  W2-8 0.738  W1 0.889  CH2 0.949  CH2SB 0.967  CH1 0.986  CHB 0.985  removed 0.055
+  MID|L0mean         W2 0.935  W2-8 0.925  W1 0.972  CH2 0.962  CH2SB 1.000  CH1 0.986  CHB 1.000  removed 0.039
+  MID|rand_raw       W2 0.981  W2-8 0.963  W1 0.986  CH2 0.949  CH2SB 0.983  CH1 1.000  CHB 1.000  removed 0.146
+  MID|L0zero         W2 0.720  W2-8 0.701  W1 0.889  CH2 0.962  CH2SB 0.967  CH1 0.986  CHB 1.000  removed 0.079
+  EM|L0mean          W2 0.907  W2-8 0.888  W1 0.944  CH2 0.974  CH2SB 0.983  CH1 0.986  CHB 0.985  removed 0.026
+  EM|rand_raw        W2 0.916  W2-8 0.907  W1 0.944  CH2 0.987  CH2SB 0.983  CH1 1.000  CHB 0.985  removed 0.120
+  EM|L0zero          W2 0.495  W2-8 0.533  W1 0.736  CH2 0.910  CH2SB 0.967  CH1 0.986  CHB 0.985  removed 0.052
+  LATE-P|L0mean      W2 0.533  W2-8 0.542  W1 0.653  CH2 0.974  CH2SB 0.983  CH1 1.000  CHB 1.000  removed 0.056
+  LATE-P|rand_raw    W2 0.925  W2-8 0.916  W1 0.972  CH2 0.974  CH2SB 0.983  CH1 1.000  CHB 1.000  removed 0.186
+  LATE-P|L0zero      W2 0.346  W2-8 0.364  W1 0.528  CH2 0.974  CH2SB 0.983  CH1 1.000  CHB 1.000  removed 0.081
+  HEAVY|L0mean       W2 0.439  W2-8 0.477  W1 0.667  CH2 0.962  CH2SB 0.983  CH1 0.986  CHB 0.985  removed 0.034
+  HEAVY|rand_raw     W2 0.897  W2-8 0.925  W1 0.931  CH2 0.936  CH2SB 0.967  CH1 1.000  CHB 0.985  removed 0.145
+  HEAVY|L0zero       W2 0.159  W2-8 0.140  W1 0.222  CH2 0.910  CH2SB 0.983  CH1 0.986  CHB 0.985  removed 0.055
+  FULL|L0mean        W2 0.421  W2-8 0.430  W1 0.611  CH2 0.962  CH2SB 0.983  CH1 0.986  CHB 0.985  removed 0.032
+  FULL|rand_raw      W2 0.822  W2-8 0.841  W1 0.958  CH2 0.949  CH2SB 0.983  CH1 1.000  CHB 0.985  removed 0.140
+  FULL|L0zero        W2 0.159  W2-8 0.168  W1 0.153  CH2 0.897  CH2SB 0.950  CH1 0.986  CHB 0.985  removed 0.053
+  EARLY-O|BOUT       W2 0.879  W2-8 0.869  W1 0.917  CH2 0.936  CH2SB 1.000  CH1 1.000  CHB 1.000  removed 0.008
+  LATE-W|BOUT        W2 0.636  W2-8 0.636  W1 0.833  CH2 0.962  CH2SB 0.983  CH1 1.000  CHB 1.000  removed 0.009
+  FULL|BOUT          W2 0.542  W2-8 0.542  W1 0.681  CH2 0.923  CH2SB 0.983  CH1 1.000  CHB 1.000  removed 0.008
+  LATE-P|noise2      W2 0.607  W2-8 0.636  W1 0.764  CH2 0.962  CH2SB 0.983  CH1 1.000  CHB 1.000  removed 0.334
+  LATE-P|noise4      W2 0.037  W2-8 0.019  W1 0.028  CH2 0.897  CH2SB 0.850  CH1 0.841  CHB 0.910  removed 0.548
+  LATE-P|noise8      W2 0.000  W2-8 0.000  W1 0.000  CH2 0.513  CH2SB 0.550  CH1 0.464  CHB 0.537  removed 1.030
+  LATE-P|noise16     W2 0.000  W2-8 0.000  W1 0.000  CH2 0.500  CH2SB 0.550  CH1 0.449  CHB 0.507  removed 2.068
+  LATE-P|basis8      W2 0.981  W2-8 0.963  W1 0.986  CH2 0.974  CH2SB 0.983  CH1 1.000  CHB 1.000  removed 0.096
+  LATE-P|basis16     W2 0.953  W2-8 0.935  W1 0.986  CH2 0.962  CH2SB 0.983  CH1 1.000  CHB 1.000  removed 0.124
+  LATE-P|basis32     W2 0.925  W2-8 0.916  W1 0.958  CH2 0.962  CH2SB 0.967  CH1 1.000  CHB 1.000  removed 0.157
+  LATE-P|basis64     W2 0.664  W2-8 0.720  W1 0.708  CH2 0.962  CH2SB 0.983  CH1 1.000  CHB 1.000  removed 0.189
+  HEAVY|noise2       W2 0.327  W2-8 0.374  W1 0.514  CH2 0.910  CH2SB 0.967  CH1 1.000  CHB 1.000  removed 0.253
+  HEAVY|noise4       W2 0.009  W2-8 0.000  W1 0.014  CH2 0.551  CH2SB 0.517  CH1 0.464  CHB 0.537  removed 0.407
+  HEAVY|noise8       W2 0.000  W2-8 0.000  W1 0.000  CH2 0.538  CH2SB 0.500  CH1 0.478  CHB 0.448  removed 0.773
+  HEAVY|noise16      W2 0.000  W2-8 0.000  W1 0.000  CH2 0.590  CH2SB 0.550  CH1 0.507  CHB 0.507  removed 1.543
+  HEAVY|basis8       W2 0.953  W2-8 0.944  W1 0.972  CH2 0.949  CH2SB 0.983  CH1 1.000  CHB 1.000  removed 0.082
+  HEAVY|basis16      W2 0.897  W2-8 0.897  W1 0.986  CH2 0.949  CH2SB 0.967  CH1 1.000  CHB 0.985  removed 0.104
+  HEAVY|basis32      W2 0.561  W2-8 0.626  W1 0.667  CH2 0.885  CH2SB 0.967  CH1 0.971  CHB 0.970  removed 0.126
+  HEAVY|basis64      W2 0.009  W2-8 0.009  W1 0.028  CH2 0.487  CH2SB 0.483  CH1 0.449  CHB 0.493  removed 0.143
+
+Kept items 75; with W2R (usable NEAR foil first token) 75; both first tokens in the clean top 10 at W2's last position 24 (0.320); with SAME-BRIDGE 54; CH1 rows right under the clean model 67; CHB 64
+
+Per band (kept items; control rand_raw). mean target | zero target:
+  p2 (first) | c2 | G [95%] | R [95%] | c2sb c1 cB | w2r (SB, both-skipped) | strict CH2 | letter mass | lost/picked | damage
+  EARLY-O (control: SAID8 0.973, CH2 1.000)
+    mean: p2 0.973 (0.973) | c2 0.973 | G +0.001 [-0.093,+0.081] | R +0.027 [-2.947,+4.733] | 1.000 1.000 1.000 | 1.056 (1.038, 1.200) | 0.947 | 0.560 | 4/4 | none
+          counts: kept 75 (CH2 rows), CH2SB 54, CH1 67, CHB 64, W2R 75, both-skipped 24; letter mass: CH2 0.560 (control 0.505), CH2SB 0.554, CH1 0.580, CHB 0.610; raw choice acc CH2 0.987/1.000, CH2SB 1.000/1.000, CH1 1.000/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: (none: no label); Reading 2: -   (raw: SAID8 0.947, FIRST 0.947, CH2 0.987, W2R 1.000 vs control 0.973, removed 0.028) [NOT BIT-MATCHED]
+    zero: p2 0.740 (0.726) | c2 0.920 | G +0.180 [+0.043,+0.311] | R +0.693 [+0.220,+1.000] | 0.963 1.000 0.969 | 0.915 (0.885, 0.800) | 0.867 | 0.737 | 20/19 | SLIGHT
+          counts: kept 75 (CH2 rows), CH2SB 54, CH1 67, CHB 64, W2R 75, both-skipped 24; letter mass: CH2 0.737 (control 0.505), CH2SB 0.721, CH1 0.780, CHB 0.795; raw choice acc CH2 0.960/1.000, CH2SB 0.981/1.000, CH1 1.000/1.000, CHB 0.984/1.000 (arm/control)
+          -> Reading 1: (SLIGHT: no label); Reading 2: -   (raw: SAID8 0.720, FIRST 0.707, CH2 0.960, W2R 0.933 vs control 0.973, removed 0.055) [NOT BIT-MATCHED]
+  MID (control: SAID8 0.987, CH2 0.973)
+    mean: p2 0.973 (0.973) | c2 1.028 | G +0.055 [-0.053,+0.173] | R +2.042 [-3.232,+7.627] | 1.000 1.000 1.000 | 1.000 (1.000, 1.000) | 0.973 | 0.503 | 3/3 | none
+          counts: kept 75 (CH2 rows), CH2SB 54, CH1 67, CHB 64, W2R 75, both-skipped 24; letter mass: CH2 0.503 (control 0.497), CH2SB 0.506, CH1 0.477, CHB 0.512; raw choice acc CH2 0.987/0.973, CH2SB 1.000/1.000, CH1 1.000/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: (none: no label); Reading 2: -   (raw: SAID8 0.960, FIRST 0.960, CH2 0.987, W2R 1.000 vs control 1.000, removed 0.039) [NOT BIT-MATCHED]
+    zero: p2 0.730 (0.730) | c2 1.028 | G +0.298 [+0.146,+0.474] | R +1.104 [+0.737,+1.502] | 0.963 1.000 1.000 | 0.840 (0.889, 0.750) | 0.947 | 0.767 | 21/21 | SLIGHT
+          counts: kept 75 (CH2 rows), CH2SB 54, CH1 67, CHB 64, W2R 75, both-skipped 24; letter mass: CH2 0.767 (control 0.497), CH2SB 0.776, CH1 0.794, CHB 0.789; raw choice acc CH2 0.987/0.973, CH2SB 0.981/1.000, CH1 1.000/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: (SLIGHT: no label); Reading 2: -   (raw: SAID8 0.720, FIRST 0.720, CH2 0.987, W2R 0.920 vs control 1.000, removed 0.079) [NOT BIT-MATCHED]
+  EM (control: SAID8 0.920, CH2 1.000)
+    mean: p2 0.957 (0.971) | c2 0.973 | G +0.017 [-0.092,+0.113] | R +0.387 [-2.680,+2.867] | 0.963 1.000 1.000 | 1.000 (1.038, 1.100) | 0.933 | 0.528 | 6/6 | none
+          counts: kept 75 (CH2 rows), CH2SB 54, CH1 67, CHB 64, W2R 75, both-skipped 24; letter mass: CH2 0.528 (control 0.521), CH2SB 0.531, CH1 0.539, CHB 0.548; raw choice acc CH2 0.987/1.000, CH2SB 0.981/1.000, CH1 1.000/1.000, CHB 0.984/0.984 (arm/control)
+          -> Reading 1: (none: no label); Reading 2: -   (raw: SAID8 0.880, FIRST 0.893, CH2 0.987, W2R 0.973 vs control 0.973, removed 0.026) [NOT BIT-MATCHED]
+    zero: p2 0.551 (0.507) | c2 0.840 | G +0.289 [+0.113,+0.454] | R +0.644 [+0.303,+0.889] | 0.963 1.000 1.000 | 0.718 (0.731, 0.500) | 0.813 | 0.905 | 31/29 | DAMAGE
+          counts: kept 75 (CH2 rows), CH2SB 54, CH1 67, CHB 64, W2R 75, both-skipped 24; letter mass: CH2 0.905 (control 0.521), CH2SB 0.906, CH1 0.916, CHB 0.918; raw choice acc CH2 0.920/1.000, CH2SB 0.981/1.000, CH1 1.000/1.000, CHB 0.984/0.984 (arm/control)
+          -> Reading 1: PARTLY; Reading 2: BETWEEN   (raw: SAID8 0.507, FIRST 0.467, CH2 0.920, W2R 0.840 vs control 0.973, removed 0.052) [NOT BIT-MATCHED]
+  LATE-P (control: SAID8 0.933, CH2 1.000)
+    mean: p2 0.614 (0.586) | c2 1.000 | G +0.386 [+0.264,+0.507] | R +1.000 [+1.000,+1.000] | 1.000 1.000 1.000 | 0.971 (0.926, 0.889) | 0.947 | 0.743 | 29/29 | DAMAGE
+          counts: kept 75 (CH2 rows), CH2SB 54, CH1 67, CHB 64, W2R 75, both-skipped 24; letter mass: CH2 0.743 (control 0.489), CH2SB 0.750, CH1 0.738, CHB 0.729; raw choice acc CH2 1.000/1.000, CH2SB 1.000/1.000, CH1 1.000/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: AHEAD AT THE ANSWER POSITION   (raw: SAID8 0.573, FIRST 0.547, CH2 1.000, W2R 0.947 vs control 0.960, removed 0.056) [NOT BIT-MATCHED]
+    zero: p2 0.400 (0.357) | c2 1.000 | G +0.600 [+0.478,+0.714] | R +1.000 [+1.000,+1.000] | 1.000 1.000 1.000 | 0.710 (0.778, 0.889) | 0.960 | 0.985 | 43/43 | DAMAGE
+          counts: kept 75 (CH2 rows), CH2SB 54, CH1 67, CHB 64, W2R 75, both-skipped 24; letter mass: CH2 0.985 (control 0.489), CH2SB 0.990, CH1 0.993, CHB 0.993; raw choice acc CH2 1.000/1.000, CH2SB 1.000/1.000, CH1 1.000/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: BETWEEN   (raw: SAID8 0.373, FIRST 0.333, CH2 1.000, W2R 0.827 vs control 0.960, removed 0.081) [NOT BIT-MATCHED]
+  HEAVY (control: SAID8 0.947, CH2 0.960)
+    mean: p2 0.535 (0.500) | c2 1.058 | G +0.523 [+0.372,+0.695] | R +1.125 [+1.000,+1.346] | 1.000 1.000 1.000 | 0.808 (0.808, 0.636) | 0.960 | 0.700 | 34/34 | DAMAGE
+          counts: kept 75 (CH2 rows), CH2SB 54, CH1 67, CHB 64, W2R 75, both-skipped 24; letter mass: CH2 0.700 (control 0.514), CH2SB 0.700, CH1 0.676, CHB 0.640; raw choice acc CH2 0.987/0.960, CH2SB 1.000/1.000, CH1 1.000/1.000, CHB 0.984/0.984 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: BETWEEN (AHEAD on all kept items, not on the both-skipped items)   (raw: SAID8 0.507, FIRST 0.467, CH2 0.987, W2R 0.893 vs control 0.987, removed 0.034) [NOT BIT-MATCHED]
+    zero: p2 0.085 (0.086) | c2 0.942 | G +0.858 [+0.727,+0.981] | R +0.937 [+0.812,+1.063] | 1.000 1.000 1.000 | 0.589 (0.500, 0.273) | 0.813 | 0.999 | 65/61 | DAMAGE
+          counts: kept 75 (CH2 rows), CH2SB 54, CH1 67, CHB 64, W2R 75, both-skipped 24; letter mass: CH2 0.999 (control 0.514), CH2SB 0.999, CH1 0.999, CHB 0.999; raw choice acc CH2 0.933/0.960, CH2SB 1.000/1.000, CH1 1.000/1.000, CHB 0.984/0.984 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: BETWEEN   (raw: SAID8 0.080, FIRST 0.080, CH2 0.933, W2R 0.787 vs control 0.987, removed 0.055) [NOT BIT-MATCHED]
+  FULL (control: SAID8 0.880, CH2 0.973)
+    mean: p2 0.485 (0.469) | c2 1.000 | G +0.515 [+0.353,+0.687] | R +1.000 [+0.784,+1.239] | 0.963 1.000 1.000 | 0.826 (0.815, 0.500) | 0.907 | 0.733 | 34/33 | DAMAGE
+          counts: kept 75 (CH2 rows), CH2SB 54, CH1 67, CHB 64, W2R 75, both-skipped 24; letter mass: CH2 0.733 (control 0.519), CH2SB 0.733, CH1 0.717, CHB 0.687; raw choice acc CH2 0.973/0.973, CH2SB 0.981/1.000, CH1 1.000/1.000, CHB 0.984/0.984 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: BETWEEN (AHEAD on all kept items, not on the both-skipped items)   (raw: SAID8 0.427, FIRST 0.400, CH2 0.973, W2R 0.880 vs control 0.960, removed 0.032) [NOT BIT-MATCHED]
+    zero: p2 0.167 (0.156) | c2 0.859 | G +0.692 [+0.524,+0.852] | R +0.831 [+0.651,+1.000] | 0.926 1.000 1.000 | 0.565 (0.481, 0.300) | 0.827 | 0.998 | 56/51 | DAMAGE
+          counts: kept 75 (CH2 rows), CH2SB 54, CH1 67, CHB 64, W2R 75, both-skipped 24; letter mass: CH2 0.998 (control 0.519), CH2SB 0.998, CH1 0.999, CHB 0.999; raw choice acc CH2 0.907/0.973, CH2SB 0.963/1.000, CH1 1.000/1.000, CHB 0.984/0.984 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: BETWEEN   (raw: SAID8 0.147, FIRST 0.133, CH2 0.907, W2R 0.760 vs control 0.960, removed 0.053) [NOT BIT-MATCHED]
+
+LABELS (mean target | zero target):
+  LABEL READING 1 (Qwen3.6-27B, mean target): THE WORD, NOT THE STEP   bands: [('LATE-P', 'PICKED WHERE IT CANNOT BE WRITTEN'), ('HEAVY', 'PICKED WHERE IT CANNOT BE WRITTEN'), ('FULL', 'PICKED WHERE IT CANNOT BE WRITTEN')] [NOT BIT-MATCHED]
+  LABEL READING 2 (Qwen3.6-27B, mean target): NEITHER   bands: [('LATE-P', 'AHEAD AT THE ANSWER POSITION'), ('HEAVY', 'BETWEEN (AHEAD on all kept items, not on the both-skipped items)'), ('FULL', 'BETWEEN (AHEAD on all kept items, not on the both-skipped items)')]  (both-skipped kept items 24) [NOT BIT-MATCHED]
+  LABEL READING 1 (Qwen3.6-27B, zero target): MIXED   bands: [('EM', 'PARTLY'), ('LATE-P', 'PICKED WHERE IT CANNOT BE WRITTEN'), ('HEAVY', 'PICKED WHERE IT CANNOT BE WRITTEN'), ('FULL', 'PICKED WHERE IT CANNOT BE WRITTEN')] [NOT BIT-MATCHED]
+  LABEL READING 2 (Qwen3.6-27B, zero target): NEITHER   bands: [('EM', 'BETWEEN'), ('LATE-P', 'BETWEEN'), ('HEAVY', 'BETWEEN'), ('FULL', 'BETWEEN')]  (both-skipped kept items 24) [NOT BIT-MATCHED]
+
+Reading 3 (RAND-DM, mean target; damage-matched control = the dose with p2 nearest the mean target's, within 0.15):
+  LATE-P noise: noise2 p2 0.743 c2 0.973 (letter mass 0.457, removed 0.334), noise4 p2 0.029 c2 0.840 (letter mass 0.022, removed 0.548), noise8 p2 0.000 c2 0.067 (letter mass 0.000, removed 1.030), noise16 p2 0.000 c2 0.013 (letter mass 0.000, removed 2.068); mean target p2 0.614 c2 1.000; matched: noise2 (nearest ['noise2', 'noise4'])
+     c2 mean - c2 noise2 = +0.027 [+0.000,+0.080] -> NOT SPECIFIC
+  LATE-P removal: basis8 p2 1.057 c2 1.000 (letter mass 0.503, removed 0.096), basis16 p2 1.029 c2 0.973 (letter mass 0.519, removed 0.124), basis32 p2 1.014 c2 0.973 (letter mass 0.558, removed 0.157), basis64 p2 0.843 c2 0.973 (letter mass 0.609, removed 0.189); mean target p2 0.614 c2 1.000; matched: none (nearest ['basis64', 'basis32'])
+  LABEL READING 3 (Qwen3.6-27B, LATE-P): NOT SPECIFIC   per kind {'noise': 'NOT SPECIFIC', 'removal': 'NO MATCHED CONTROL'} [NOT BIT-MATCHED]
+  HEAVY noise: noise2 p2 0.437 c2 0.913 (letter mass 0.513, removed 0.253), noise4 p2 0.000 c2 0.130 (letter mass 0.001, removed 0.407), noise8 p2 0.000 c2 0.101 (letter mass 0.000, removed 0.773), noise16 p2 0.000 c2 0.217 (letter mass 0.000, removed 1.543); mean target p2 0.535 c2 1.058; matched: noise2 (nearest ['noise2', 'noise4'])
+     c2 mean - c2 noise2 = +0.145 [+0.029,+0.286] -> UNCLEAR
+  HEAVY removal: basis8 p2 1.028 c2 1.029 (letter mass 0.471, removed 0.082), basis16 p2 0.986 c2 1.000 (letter mass 0.504, removed 0.104), basis32 p2 0.732 c2 0.884 (letter mass 0.350, removed 0.126), basis64 p2 0.014 c2 -0.014 (letter mass 0.012, removed 0.143); mean target p2 0.535 c2 1.058; matched: none (nearest ['basis32', 'basis16'])
+  LABEL READING 3 (Qwen3.6-27B, HEAVY): UNCLEAR   per kind {'noise': 'UNCLEAR', 'removal': 'NO MATCHED CONTROL'} [NOT BIT-MATCHED]
+
+Reading 4 (BRIDGE-OUT; clean model as reference; on kept items):
+  EARLY-O: p2 0.867 (first 0.867), c2 0.920 (letter mass 0.524; n 75), cB 1.000 (letter mass 0.549; n 64); raw SAID8 0.867, CH2 0.960, CHB 1.000; W1 acc 0.917, removed 0.008
+  LATE-W: p2 0.573 (first 0.547), c2 0.973 (letter mass 0.516; n 75), cB 1.000 (letter mass 0.551; n 64); raw SAID8 0.573, CH2 0.987, CHB 1.000; W1 acc 0.833, removed 0.009
+  FULL: p2 0.467 (first 0.453), c2 0.893 (letter mass 0.537; n 75), cB 1.000 (letter mass 0.565; n 64); raw SAID8 0.467, CH2 0.947, CHB 1.000; W1 acc 0.681, removed 0.008
+  LABEL READING 4 (Qwen3.6-27B): NOT NEEDED FOR THE CHOICE [NOT BIT-MATCHED]
+
+Reading 5 (the paper's operator, zero target): model label MIXED; per band EARLY-O (SLIGHT: no label); MID (SLIGHT: no label); EM PARTLY; LATE-P PICKED WHERE IT CANNOT BE WRITTEN; HEAVY PICKED WHERE IT CANNOT BE WRITTEN; FULL PICKED WHERE IT CANNOT BE WRITTEN [NOT BIT-MATCHED]
+Reading 6 (foil and format), mean target: EARLY-O c2 0.973 c2sb 1.000 strict 0.947 vs summed 0.987; MID c2 1.028 c2sb 1.000 strict 0.973 vs summed 0.987; EM c2 0.973 c2sb 0.963 strict 0.933 vs summed 0.987; LATE-P c2 1.000 c2sb 1.000 strict 0.947 vs summed 1.000; HEAVY c2 1.058 c2sb 1.000 strict 0.960 vs summed 0.987; FULL c2 1.000 c2sb 0.963 strict 0.907 vs summed 0.973
+CREDENCE W (Qwen3.6-27B): before 0.55 -> no update rule for this combination [NOT BIT-MATCHED]
+
+Addendum 3, HEAVY|L0mean W2 in the shuffled layout (seed 53, batches of 32), all rows (n 107): FIRST 0.439 (record) vs 0.439 (shuffled), status differs for 12; SAID8 0.477 vs 0.477, status differs for 12
+
+Addendum 3, HEAVY|L0mean W2 in the shuffled layout (seed 53, batches of 32), kept items (n 75): FIRST 0.467 (record) vs 0.467 (shuffled), status differs for 8; SAID8 0.507 vs 0.507, status differs for 8
+
+Reported without a rule:
+  coverage (CH2, clean, both orders, kept items) EARLY-O 24-39: 0.236
+  coverage (CH2, clean, both orders, kept items) MID 40-47: 0.328
+  coverage (CH2, clean, both orders, kept items) EM 24-47: 0.272
+  coverage (CH2, clean, both orders, kept items) LATE-P 48-59: 0.327
+  coverage (CH2, clean, both orders, kept items) HEAVY 28-59: 0.298
+  coverage (CH2, clean, both orders, kept items) FULL 24-59: 0.293
+  coverage (CH2, clean, both orders, kept items) LATE-W 40-59: 0.328
+  EARLY-O|L0mean     CH2 removed: appended 0.029, prefix 0.029, all 0.029; letter in exclusion list at appended positions 0.280, letter skipped among appended cells 0.000 (in top 10 0.001); removed per stream W2 0.028, W1 0.025, CH2SB 0.029, CH1 0.028, CHB 0.029
+  EARLY-O|rand_raw   CH2 removed: appended 0.092, prefix 0.112, all 0.103; ; removed per stream W2 0.110, W1 0.114, CH2SB 0.103, CH1 0.103, CHB 0.105
+  EARLY-O|L0zero     CH2 removed: appended 0.053, prefix 0.055, all 0.054; letter in exclusion list at appended positions 0.280, letter skipped among appended cells 0.024 (in top 10 0.073); removed per stream W2 0.055, W1 0.055, CH2SB 0.054, CH1 0.055, CHB 0.055
+  MID|L0mean         CH2 removed: appended 0.043, prefix 0.039, all 0.041; letter in exclusion list at appended positions 0.280, letter skipped among appended cells 0.000 (in top 10 0.006); removed per stream W2 0.039, W1 0.032, CH2SB 0.041, CH1 0.040, CHB 0.040
+  MID|rand_raw       CH2 removed: appended 0.131, prefix 0.147, all 0.140; ; removed per stream W2 0.146, W1 0.143, CH2SB 0.139, CH1 0.136, CHB 0.139
+  MID|L0zero         CH2 removed: appended 0.078, prefix 0.079, all 0.079; letter in exclusion list at appended positions 0.280, letter skipped among appended cells 0.008 (in top 10 0.040); removed per stream W2 0.079, W1 0.078, CH2SB 0.079, CH1 0.079, CHB 0.079
+  EM|L0mean          CH2 removed: appended 0.027, prefix 0.026, all 0.027; letter in exclusion list at appended positions 0.280, letter skipped among appended cells 0.000 (in top 10 0.003); removed per stream W2 0.026, W1 0.022, CH2SB 0.027, CH1 0.026, CHB 0.026
+  EM|rand_raw        CH2 removed: appended 0.104, prefix 0.122, all 0.114; ; removed per stream W2 0.120, W1 0.122, CH2SB 0.114, CH1 0.112, CHB 0.114
+  EM|L0zero          CH2 removed: appended 0.051, prefix 0.053, all 0.052; letter in exclusion list at appended positions 0.280, letter skipped among appended cells 0.019 (in top 10 0.062); removed per stream W2 0.052, W1 0.053, CH2SB 0.052, CH1 0.052, CHB 0.052
+  LATE-P|L0mean      CH2 removed: appended 0.061, prefix 0.056, all 0.058; letter in exclusion list at appended positions 0.280, letter skipped among appended cells 0.079 (in top 10 0.109); removed per stream W2 0.056, W1 0.046, CH2SB 0.058, CH1 0.056, CHB 0.057
+  LATE-P|rand_raw    CH2 removed: appended 0.173, prefix 0.188, all 0.180; ; removed per stream W2 0.186, W1 0.180, CH2SB 0.180, CH1 0.177, CHB 0.180
+  LATE-P|L0zero      CH2 removed: appended 0.078, prefix 0.080, all 0.079; letter in exclusion list at appended positions 0.280, letter skipped among appended cells 0.102 (in top 10 0.131); removed per stream W2 0.081, W1 0.078, CH2SB 0.079, CH1 0.079, CHB 0.078
+  HEAVY|L0mean       CH2 removed: appended 0.037, prefix 0.034, all 0.035; letter in exclusion list at appended positions 0.280, letter skipped among appended cells 0.028 (in top 10 0.037); removed per stream W2 0.034, W1 0.028, CH2SB 0.035, CH1 0.034, CHB 0.034
+  HEAVY|rand_raw     CH2 removed: appended 0.132, prefix 0.146, all 0.139; ; removed per stream W2 0.145, W1 0.142, CH2SB 0.139, CH1 0.137, CHB 0.139
+  HEAVY|L0zero       CH2 removed: appended 0.056, prefix 0.055, all 0.055; letter in exclusion list at appended positions 0.280, letter skipped among appended cells 0.050 (in top 10 0.093); removed per stream W2 0.055, W1 0.054, CH2SB 0.055, CH1 0.056, CHB 0.055
+  FULL|L0mean        CH2 removed: appended 0.035, prefix 0.032, all 0.034; letter in exclusion list at appended positions 0.280, letter skipped among appended cells 0.025 (in top 10 0.034); removed per stream W2 0.032, W1 0.027, CH2SB 0.034, CH1 0.033, CHB 0.033
+  FULL|rand_raw      CH2 removed: appended 0.126, prefix 0.141, all 0.134; ; removed per stream W2 0.140, W1 0.138, CH2SB 0.134, CH1 0.132, CHB 0.135
+  FULL|L0zero        CH2 removed: appended 0.054, prefix 0.053, all 0.053; letter in exclusion list at appended positions 0.280, letter skipped among appended cells 0.050 (in top 10 0.092); removed per stream W2 0.053, W1 0.052, CH2SB 0.054, CH1 0.054, CHB 0.053
+  EARLY-O|BOUT       CH2 removed: appended 0.009, prefix 0.008, all 0.008; ; removed per stream W2 0.008, W1 0.008, CH2SB 0.008, CH1 0.008, CHB 0.009
+  LATE-W|BOUT        CH2 removed: appended 0.010, prefix 0.010, all 0.010; ; removed per stream W2 0.009, W1 0.009, CH2SB 0.010, CH1 0.010, CHB 0.011
+  FULL|BOUT          CH2 removed: appended 0.008, prefix 0.008, all 0.008; ; removed per stream W2 0.008, W1 0.007, CH2SB 0.008, CH1 0.008, CHB 0.009
+  LATE-P|noise2      CH2 removed: appended 0.312, prefix 0.336, all 0.325; ; removed per stream W2 0.334, W1 0.325, CH2SB 0.324, CH1 0.320, CHB 0.324
+  LATE-P|noise4      CH2 removed: appended 0.527, prefix 0.552, all 0.540; ; removed per stream W2 0.548, W1 0.541, CH2SB 0.540, CH1 0.536, CHB 0.539
+  LATE-P|noise8      CH2 removed: appended 1.016, prefix 1.036, all 1.027; ; removed per stream W2 1.030, W1 1.025, CH2SB 1.024, CH1 1.023, CHB 1.026
+  LATE-P|noise16     CH2 removed: appended 2.044, prefix 2.079, all 2.062; ; removed per stream W2 2.068, W1 2.061, CH2SB 2.058, CH1 2.055, CHB 2.058
+  LATE-P|basis8      CH2 removed: appended 0.110, prefix 0.094, all 0.102; ; removed per stream W2 0.096, W1 0.084, CH2SB 0.102, CH1 0.102, CHB 0.102
+  LATE-P|basis16     CH2 removed: appended 0.143, prefix 0.123, all 0.132; ; removed per stream W2 0.124, W1 0.110, CH2SB 0.132, CH1 0.133, CHB 0.133
+  LATE-P|basis32     CH2 removed: appended 0.178, prefix 0.155, all 0.166; ; removed per stream W2 0.157, W1 0.139, CH2SB 0.166, CH1 0.166, CHB 0.167
+  LATE-P|basis64     CH2 removed: appended 0.211, prefix 0.186, all 0.198; ; removed per stream W2 0.189, W1 0.166, CH2SB 0.198, CH1 0.197, CHB 0.198
+  HEAVY|noise2       CH2 removed: appended 0.236, prefix 0.254, all 0.245; ; removed per stream W2 0.253, W1 0.248, CH2SB 0.245, CH1 0.242, CHB 0.244
+  HEAVY|noise4       CH2 removed: appended 0.389, prefix 0.409, all 0.399; ; removed per stream W2 0.407, W1 0.412, CH2SB 0.400, CH1 0.398, CHB 0.400
+  HEAVY|noise8       CH2 removed: appended 0.761, prefix 0.775, all 0.769; ; removed per stream W2 0.773, W1 0.781, CH2SB 0.770, CH1 0.769, CHB 0.771
+  HEAVY|noise16      CH2 removed: appended 1.535, prefix 1.548, all 1.542; ; removed per stream W2 1.543, W1 1.555, CH2SB 1.543, CH1 1.541, CHB 1.545
+  HEAVY|basis8       CH2 removed: appended 0.096, prefix 0.082, all 0.088; ; removed per stream W2 0.082, W1 0.074, CH2SB 0.088, CH1 0.089, CHB 0.089
+  HEAVY|basis16      CH2 removed: appended 0.120, prefix 0.103, all 0.112; ; removed per stream W2 0.104, W1 0.093, CH2SB 0.112, CH1 0.112, CHB 0.113
+  HEAVY|basis32      CH2 removed: appended 0.145, prefix 0.125, all 0.134; ; removed per stream W2 0.126, W1 0.113, CH2SB 0.135, CH1 0.135, CHB 0.135
+  HEAVY|basis64      CH2 removed: appended 0.162, prefix 0.143, all 0.152; ; removed per stream W2 0.143, W1 0.127, CH2SB 0.152, CH1 0.150, CHB 0.153
+  W2-8 against Run 52b's two-step eight-token replies (same tokens): [('clean', 107, 107), ('EARLY-O|L0mean', 107, 107), ('EARLY-O|rand_raw', 107, 107), ('EARLY-O|L0zero', 107, 107), ('MID|L0mean', 107, 107), ('MID|rand_raw', 107, 107), ('MID|L0zero', 107, 107), ('EM|L0mean', 107, 107), ('EM|rand_raw', 107, 107), ('EM|L0zero', 107, 107), ('LATE-P|L0mean', 107, 107), ('LATE-P|rand_raw', 107, 107), ('LATE-P|L0zero', 107, 107)]
+
+==============================================================================================================
+Gemma-3-27B-it (gemma27) stage run: wall 21.9 min, errors [], skipped []
+two-step rows (harness kept items, clean-correct by first token) 101; forms found for 101 (missing: [])
+clean CH2: a letter is the most likely next token in 0.974 of 152 rows (both orders)
+  clean CH2 top five next tokens at the choice position (mean probability over rows): [[' B', 0.4581914246082306], [' A', 0.4284411072731018], [' **', 0.08026443421840668], [' C', 0.019057124853134155], [':', 0.0036907813046127558]]
+  clean CH2SB top five next tokens at the choice position (mean probability over rows): [[' B', 0.4591868221759796], [' A', 0.43156513571739197], [' **', 0.0812370777130127], [' C', 0.012251033447682858], [':', 0.0037884972989559174]]
+  clean CH1 top five next tokens at the choice position (mean probability over rows): [[' A', 0.4657275676727295], [' B', 0.465343713760376], [' **', 0.05579030513763428], [' C', 0.0034418143332004547], [':', 0.003021418349817395]]
+  clean CHB top five next tokens at the choice position (mean probability over rows): [[' A', 0.4686085283756256], [' B', 0.4597547650337219], [' **', 0.0568791963160038], [' C', 0.007091304287314415], [':', 0.0024600012693554163]]
+CH2 rows (items with a usable NEAR foil) 76; clean SAID8 on all rows 99/101; clean CH2 accuracy 0.961 (strict 0.868), median letter mass 0.917; KEPT ITEMS 71
+  clean CH2SB: rows 56, accuracy 0.929, median letter mass 0.911
+  clean CH1: rows 68, accuracy 1.000, median letter mass 0.943
+  clean CHB: rows 64, accuracy 0.984, median letter mass 0.938
+letters {'A': [562], 'B': [603], 'single': True}; choice prefix tokens equal the source tokens: True; foil tokenizer recheck in the container: 0 mismatches
+[line left out of this copy: it quotes the paper's prompts]
+
+Reproduction (W2 = Run 52's two-step stream, W1 = its second-hop stream, item by item):
+  24 conditions compared; differing items per condition: [] ; all within rule: True
+
+Prefix activations of CH2 against W2 (addendum 2). Clean: largest |difference| < 1e-3 at every captured layer. L0 arms, band's first layer: relative difference < 0.005 at >= 99% of prefix positions and the same ten selected vectors at >= 99% (last prefix position under the mean target excepted). Later layers reported (median / 99th percentile / maximum of the relative difference):
+  EARLY|L0mean     L24: rel median 0, p99 0, max 6.56e-06 (n 2384); last prefix position (excepted) median 0.00148, max 0.00241 | FIRST LAYER: share < 0.005 1.000 -> ok; same selection 1.000 (2384/2384); differing elements 12/12816384 (rounding steps 1: 10, 2: 2, 3-4: 0, >4: 0, max 2.0)
+  EARLY|L0mean     L38: rel median 0, p99 0.0368, max 0.076 (n 2384); last prefix position (excepted) median 0.0514, max 0.107
+  EARLY|L0mean     L61: rel median 0, p99 0.131, max 0.659 (n 2384); last prefix position (excepted) median 0.138, max 0.416
+  EARLY|L0zero     L24: rel median 0, p99 2.49e-08, max 1.63e-05 (n 2536) | FIRST LAYER: share < 0.005 1.000 -> ok; same selection 1.000 (2536/2536); differing elements 54/13633536 (rounding steps 1: 48, 2: 4, 3-4: 2, >4: 0, max 4.0)
+  EARLY|L0zero     L38: rel median 0, p99 0.0608, max 0.121 (n 2536)
+  EARLY|L0zero     L61: rel median 0, p99 0.338, max 0.643 (n 2536)
+  FULL|L0mean      L24: rel median 0, p99 0, max 6.56e-06 (n 2384); last prefix position (excepted) median 0.00148, max 0.00241 | FIRST LAYER: share < 0.005 1.000 -> ok; same selection 1.000 (2384/2384); differing elements 12/12816384 (rounding steps 1: 10, 2: 2, 3-4: 0, >4: 0, max 2.0)
+  FULL|L0mean      L57: rel median 0, p99 0.153, max 0.242 (n 2384); last prefix position (excepted) median 0.201, max 0.371
+  FULL|L0mean      L61: rel median 0, p99 0.22, max 2.35 (n 2384); last prefix position (excepted) median 0.289, max 0.991
+  FULL|L0zero      L24: rel median 0, p99 2.49e-08, max 1.63e-05 (n 2536) | FIRST LAYER: share < 0.005 1.000 -> ok; same selection 1.000 (2536/2536); differing elements 54/13633536 (rounding steps 1: 48, 2: 4, 3-4: 2, >4: 0, max 4.0)
+  FULL|L0zero      L57: rel median 0, p99 0.241, max 0.343 (n 2536)
+  FULL|L0zero      L61: rel median 0, p99 0.753, max 1.55 (n 2536)
+  LATE-P|L0mean    L47: rel median 0, p99 0, max 1.44e-05 (n 2384); last prefix position (excepted) median 0.00262, max 0.00515 | FIRST LAYER: share < 0.005 1.000 -> ok; same selection 1.000 (2384/2384); differing elements 6/12816384 (rounding steps 1: 4, 2: 0, 3-4: 2, >4: 0, max 4.0)
+  LATE-P|L0mean    L57: rel median 0, p99 0.0574, max 0.195 (n 2384); last prefix position (excepted) median 0.163, max 0.297
+  LATE-P|L0mean    L61: rel median 0, p99 0.0947, max 0.488 (n 2384); last prefix position (excepted) median 0.236, max 0.655
+  LATE-P|L0zero    L47: rel median 0, p99 0, max 1.31e-05 (n 2536) | FIRST LAYER: share < 0.005 1.000 -> ok; same selection 1.000 (2536/2536); differing elements 28/13633536 (rounding steps 1: 22, 2: 6, 3-4: 0, >4: 0, max 2.0)
+  LATE-P|L0zero    L57: rel median 0, p99 0.108, max 0.253 (n 2536)
+  LATE-P|L0zero    L61: rel median 0, p99 0.203, max 0.629 (n 2536)
+  LATE-W|L0mean    L39: rel median 0, p99 0, max 0.00392 (n 2384); last prefix position (excepted) median 0.00393, max 0.0056 | FIRST LAYER: share < 0.005 1.000 -> ok; same selection 0.999 (2382/2384); differing elements 9146/12816384 (rounding steps 1: 2396, 2: 1620, 3-4: 1706, >4: 3420, max 464.0)
+  LATE-W|L0mean    L57: rel median 0, p99 0.103, max 0.233 (n 2384); last prefix position (excepted) median 0.172, max 0.305
+  LATE-W|L0mean    L61: rel median 0, p99 0.158, max 0.514 (n 2384); last prefix position (excepted) median 0.275, max 0.991
+  LATE-W|L0zero    L39: rel median 0, p99 0, max 0.00567 (n 2536) | FIRST LAYER: share < 0.005 0.999 -> ok; same selection 0.999 (2534/2536); differing elements 9686/13633536 (rounding steps 1: 1924, 2: 1488, 3-4: 1764, >4: 4504, max 452.0)
+  LATE-W|L0zero    L57: rel median 0, p99 0.226, max 0.396 (n 2536)
+  LATE-W|L0zero    L61: rel median 0, p99 0.446, max 0.753 (n 2536)
+  clean            L24: max |diff| 0; L57: max |diff| 0; L61: max |diff| 0  -> ok
+
+MECHANICAL CHECKS PASS
+
+Timings (s): clean 23 (W2+gen 18, gen 18, CH2 3, CH2SB 1, CH1 1, CHB 1), EARLY|L0mean 35 (W2+gen 26, gen 25, CH2 3, CH2SB 2, CH1 2, CHB 2), EARLY|rand_raw 42 (W2+gen 30, gen 28, CH2 4, CH2SB 3, CH1 3, CHB 3), EARLY|L0zero 34 (W2+gen 25, gen 24, CH2 3, CH2SB 2, CH1 2, CHB 2), LATE-W|L0mean 37 (W2+gen 27, gen 25, CH2 4, CH2SB 2, CH1 2, CHB 2), LATE-W|rand_raw 47 (W2+gen 32, gen 30, CH2 5, CH2SB 4, CH1 3, CHB 3), LATE-W|L0zero 37 (W2+gen 27, gen 26, CH2 4, CH2SB 2, CH1 2, CHB 2), LATE-P|L0mean 32 (W2+gen 24, gen 23, CH2 2, CH2SB 1, CH1 2, CHB 1), LATE-P|rand_raw 36 (W2+gen 27, gen 26, CH2 3, CH2SB 2, CH1 2, CHB 2), LATE-P|L0zero 31 (W2+gen 23, gen 22, CH2 2, CH2SB 1, CH1 2, CHB 1), FULL|L0mean 49 (W2+gen 33, gen 31, CH2 6, CH2SB 3, CH1 3, CHB 3), FULL|rand_raw 67 (W2+gen 42, gen 39, CH2 7, CH2SB 5, CH1 5, CHB 5), FULL|L0zero 50 (W2+gen 33, gen 31, CH2 6, CH2SB 3, CH1 3, CHB 3), EARLY|BOUT 23 (W2+gen 20, gen 19, CH2 1, CH2SB 1, CH1 1, CHB 1), LATE-W|BOUT 22 (W2+gen 19, gen 19, CH2 1, CH2SB 1, CH1 1, CHB 1), FULL|BOUT 23 (W2+gen 19, gen 19, CH2 1, CH2SB 1, CH1 1, CHB 1), EARLY|noise2 43 (W2+gen 30, gen 29, CH2 4, CH2SB 3, CH1 3, CHB 3), EARLY|noise4 41 (W2+gen 29, gen 27, CH2 4, CH2SB 3, CH1 3, CHB 3), EARLY|noise8 41 (W2+gen 29, gen 27, CH2 4, CH2SB 3, CH1 3, CHB 3), EARLY|noise16 41 (W2+gen 29, gen 27, CH2 4, CH2SB 3, CH1 3, CHB 3), EARLY|basis8 24 (W2+gen 20, gen 18, CH2 1, CH2SB 1, CH1 1, CHB 1), EARLY|basis16 22 (W2+gen 19, gen 18, CH2 1, CH2SB 1, CH1 1, CHB 1), EARLY|basis32 22 (W2+gen 19, gen 19, CH2 1, CH2SB 1, CH1 1, CHB 1), EARLY|basis64 23 (W2+gen 19, gen 19, CH2 1, CH2SB 1, CH1 1, CHB 1), LATE-W|noise2 46 (W2+gen 32, gen 30, CH2 4, CH2SB 3, CH1 3, CHB 3), LATE-W|noise4 46 (W2+gen 31, gen 29, CH2 4, CH2SB 3, CH1 3, CHB 3), LATE-W|noise8 46 (W2+gen 31, gen 29, CH2 4, CH2SB 3, CH1 3, CHB 3), LATE-W|noise16 46 (W2+gen 31, gen 29, CH2 4, CH2SB 3, CH1 3, CHB 3), LATE-W|basis8 25 (W2+gen 21, gen 19, CH2 1, CH2SB 1, CH1 1, CHB 1), LATE-W|basis16 23 (W2+gen 19, gen 19, CH2 1, CH2SB 1, CH1 1, CHB 1), LATE-W|basis32 22 (W2+gen 19, gen 18, CH2 1, CH2SB 1, CH1 1, CHB 1), LATE-W|basis64 22 (W2+gen 19, gen 18, CH2 1, CH2SB 1, CH1 1, CHB 1)
+
+Raw accuracies on all rows (W2 FIRST, W2-8 SAID8, W1 FIRST, CH2 / CH2SB / CH1 / CHB by choice), removed norm (W2):
+  clean              W2 1.000  W2-8 0.980  W1 0.870  CH2 0.961  CH2SB 0.929  CH1 1.000  CHB 0.984  removed n/a
+  EARLY|L0mean       W2 0.426  W2-8 0.614  W1 0.609  CH2 0.934  CH2SB 0.875  CH1 1.000  CHB 0.984  removed 0.008
+  EARLY|rand_raw     W2 0.891  W2-8 0.871  W1 0.942  CH2 0.908  CH2SB 0.893  CH1 1.000  CHB 0.984  removed 0.017
+  EARLY|L0zero       W2 0.119  W2-8 0.168  W1 0.130  CH2 0.895  CH2SB 0.893  CH1 0.985  CHB 0.984  removed 0.012
+  LATE-W|L0mean      W2 0.168  W2-8 0.218  W1 0.217  CH2 0.921  CH2SB 0.893  CH1 1.000  CHB 0.984  removed 0.013
+  LATE-W|rand_raw    W2 0.713  W2-8 0.802  W1 0.812  CH2 0.947  CH2SB 0.893  CH1 1.000  CHB 0.984  removed 0.032
+  LATE-W|L0zero      W2 0.020  W2-8 0.050  W1 0.072  CH2 0.934  CH2SB 0.893  CH1 0.985  CHB 0.984  removed 0.015
+  LATE-P|L0mean      W2 0.267  W2-8 0.475  W1 0.290  CH2 0.947  CH2SB 0.911  CH1 1.000  CHB 0.984  removed 0.015
+  LATE-P|rand_raw    W2 0.842  W2-8 0.891  W1 0.841  CH2 0.947  CH2SB 0.911  CH1 1.000  CHB 0.984  removed 0.036
+  LATE-P|L0zero      W2 0.059  W2-8 0.277  W1 0.072  CH2 0.934  CH2SB 0.911  CH1 1.000  CHB 1.000  removed 0.018
+  FULL|L0mean        W2 0.109  W2-8 0.208  W1 0.116  CH2 0.934  CH2SB 0.893  CH1 0.985  CHB 0.984  removed 0.010
+  FULL|rand_raw      W2 0.594  W2-8 0.703  W1 0.754  CH2 0.895  CH2SB 0.875  CH1 1.000  CHB 0.984  removed 0.024
+  FULL|L0zero        W2 0.020  W2-8 0.020  W1 0.014  CH2 0.908  CH2SB 0.911  CH1 1.000  CHB 0.984  removed 0.012
+  EARLY|BOUT         W2 0.802  W2-8 0.851  W1 0.783  CH2 0.947  CH2SB 0.929  CH1 1.000  CHB 0.984  removed 0.001
+  LATE-W|BOUT        W2 0.604  W2-8 0.762  W1 0.638  CH2 0.934  CH2SB 0.929  CH1 1.000  CHB 0.984  removed 0.002
+  FULL|BOUT          W2 0.525  W2-8 0.693  W1 0.594  CH2 0.947  CH2SB 0.929  CH1 1.000  CHB 0.984  removed 0.001
+  EARLY|noise2       W2 0.604  W2-8 0.644  W1 0.667  CH2 0.829  CH2SB 0.875  CH1 1.000  CHB 0.953  removed 0.032
+  EARLY|noise4       W2 0.030  W2-8 0.030  W1 0.043  CH2 0.500  CH2SB 0.536  CH1 0.691  CHB 0.562  removed 0.054
+  EARLY|noise8       W2 0.000  W2-8 0.000  W1 0.000  CH2 0.408  CH2SB 0.571  CH1 0.529  CHB 0.562  removed 0.104
+  EARLY|noise16      W2 0.010  W2-8 0.010  W1 0.000  CH2 0.513  CH2SB 0.536  CH1 0.485  CHB 0.562  removed 0.582
+  EARLY|basis8       W2 0.792  W2-8 0.802  W1 0.913  CH2 0.961  CH2SB 0.911  CH1 1.000  CHB 0.984  removed 0.026
+  EARLY|basis16      W2 0.713  W2-8 0.762  W1 0.841  CH2 0.908  CH2SB 0.946  CH1 1.000  CHB 0.984  removed 0.035
+  EARLY|basis32      W2 0.436  W2-8 0.436  W1 0.304  CH2 0.842  CH2SB 0.875  CH1 0.971  CHB 0.938  removed 0.050
+  EARLY|basis64      W2 0.040  W2-8 0.030  W1 0.014  CH2 0.382  CH2SB 0.339  CH1 0.500  CHB 0.484  removed 0.070
+  LATE-W|noise2      W2 0.287  W2-8 0.406  W1 0.217  CH2 0.908  CH2SB 0.911  CH1 1.000  CHB 0.984  removed 0.056
+  LATE-W|noise4      W2 0.069  W2-8 0.040  W1 0.058  CH2 0.789  CH2SB 0.768  CH1 0.912  CHB 0.875  removed 0.089
+  LATE-W|noise8      W2 0.000  W2-8 0.010  W1 0.000  CH2 0.632  CH2SB 0.393  CH1 0.662  CHB 0.594  removed 0.245
+  LATE-W|noise16     W2 0.000  W2-8 0.000  W1 0.000  CH2 0.447  CH2SB 0.500  CH1 0.529  CHB 0.516  removed 0.830
+  LATE-W|basis8      W2 0.822  W2-8 0.881  W1 0.754  CH2 0.947  CH2SB 0.893  CH1 1.000  CHB 0.984  removed 0.040
+  LATE-W|basis16     W2 0.703  W2-8 0.762  W1 0.725  CH2 0.895  CH2SB 0.893  CH1 1.000  CHB 0.984  removed 0.051
+  LATE-W|basis32     W2 0.337  W2-8 0.475  W1 0.536  CH2 0.921  CH2SB 0.839  CH1 1.000  CHB 0.906  removed 0.061
+  LATE-W|basis64     W2 0.010  W2-8 0.020  W1 0.014  CH2 0.737  CH2SB 0.679  CH1 0.809  CHB 0.859  removed 0.072
+
+Kept items 71; with W2R (usable NEAR foil first token) 71; both first tokens in the clean top 10 at W2's last position 15 (0.211); with SAME-BRIDGE 51; CH1 rows right under the clean model 64; CHB 61
+
+Per band (kept items; control rand_raw). mean target | zero target:
+  p2 (first) | c2 | G [95%] | R [95%] | c2sb c1 cB | w2r (SB, both-skipped) | strict CH2 | letter mass | lost/picked | damage
+  EARLY (control: SAID8 0.958, CH2 0.944)
+    mean: p2 0.632 (0.470) | c2 1.063 | G +0.431 [+0.258,+0.635] | R +1.173 [+0.844,+1.596] | 0.951 1.000 1.000 | 0.971 (0.959, 0.846) | 0.901 | 0.895 | 25/25 | DAMAGE
+          counts: kept 71 (CH2 rows), CH2SB 51, CH1 64, CHB 61, W2R 71, both-skipped 15; letter mass: CH2 0.895 (control 0.971), CH2SB 0.892, CH1 0.931, CHB 0.930; raw choice acc CH2 0.972/0.944, CH2SB 0.882/0.902, CH1 1.000/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: AHEAD AT THE ANSWER POSITION   (raw: SAID8 0.606, FIRST 0.437, CH2 0.972, W2R 0.972 vs control 0.986, removed 0.008)
+    zero: p2 0.162 (0.152) | c2 0.968 | G +0.806 [+0.645,+0.977] | R +0.962 [+0.798,+1.131] | 1.000 0.969 1.000 | 0.623 (0.551, 0.231) | 0.690 | 0.981 | 57/53 | DAMAGE
+          counts: kept 71 (CH2 rows), CH2SB 51, CH1 64, CHB 61, W2R 71, both-skipped 15; letter mass: CH2 0.981 (control 0.971), CH2SB 0.985, CH1 0.994, CHB 0.984; raw choice acc CH2 0.930/0.944, CH2SB 0.902/0.902, CH1 0.984/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: BETWEEN   (raw: SAID8 0.155, FIRST 0.141, CH2 0.930, W2R 0.803 vs control 0.986, removed 0.012)
+  LATE-W (control: SAID8 0.901, CH2 0.986)
+    mean: p2 0.297 (0.224) | c2 0.971 | G +0.674 [+0.520,+0.803] | R +0.959 [+0.857,+1.000] | 1.000 1.000 1.000 | 1.000 (1.000, 1.000) | 0.873 | 0.752 | 48/48 | DAMAGE
+          counts: kept 71 (CH2 rows), CH2SB 51, CH1 64, CHB 61, W2R 71, both-skipped 15; letter mass: CH2 0.752 (control 0.947), CH2SB 0.804, CH1 0.877, CHB 0.819; raw choice acc CH2 0.972/0.986, CH2SB 0.902/0.902, CH1 1.000/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: AHEAD AT THE ANSWER POSITION   (raw: SAID8 0.268, FIRST 0.183, CH2 0.972, W2R 1.000 vs control 1.000, removed 0.013)
+    zero: p2 0.031 (0.000) | c2 0.942 | G +0.911 [+0.810,+0.985] | R +0.940 [+0.848,+1.000] | 1.000 0.969 1.000 | 0.859 (0.837, 0.733) | 0.831 | 0.793 | 62/59 | DAMAGE
+          counts: kept 71 (CH2 rows), CH2SB 51, CH1 64, CHB 61, W2R 71, both-skipped 15; letter mass: CH2 0.793 (control 0.947), CH2SB 0.763, CH1 0.860, CHB 0.895; raw choice acc CH2 0.958/0.986, CH2SB 0.902/0.902, CH1 0.984/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: AHEAD AT THE ANSWER POSITION   (raw: SAID8 0.028, FIRST 0.000, CH2 0.958, W2R 0.930 vs control 1.000, removed 0.015)
+  LATE-P (control: SAID8 0.930, CH2 0.972)
+    mean: p2 0.545 (0.254) | c2 1.030 | G +0.484 [+0.354,+0.618] | R +1.066 [+1.000,+1.257] | 1.000 1.000 1.000 | 1.000 (0.922, 1.000) | 0.915 | 0.898 | 31/31 | DAMAGE
+          counts: kept 71 (CH2 rows), CH2SB 51, CH1 64, CHB 61, W2R 71, both-skipped 15; letter mass: CH2 0.898 (control 0.924), CH2SB 0.902, CH1 0.973, CHB 0.927; raw choice acc CH2 0.986/0.972, CH2SB 0.922/0.922, CH1 1.000/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: AHEAD AT THE ANSWER POSITION   (raw: SAID8 0.507, FIRST 0.225, CH2 0.986, W2R 1.000 vs control 1.000, removed 0.015)
+    zero: p2 0.348 (0.048) | c2 0.970 | G +0.622 [+0.462,+0.770] | R +0.954 [+0.789,+1.110] | 1.000 1.000 1.000 | 0.972 (0.922, 0.867) | 0.901 | 0.261 | 44/44 | DAMAGE
+          counts: kept 71 (CH2 rows), CH2SB 51, CH1 64, CHB 61, W2R 71, both-skipped 15; letter mass: CH2 0.261 (control 0.924), CH2SB 0.519, CH1 0.696, CHB 0.514; raw choice acc CH2 0.958/0.972, CH2SB 0.922/0.922, CH1 1.000/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: AHEAD AT THE ANSWER POSITION   (raw: SAID8 0.324, FIRST 0.042, CH2 0.958, W2R 0.986 vs control 1.000, removed 0.018)
+  FULL (control: SAID8 0.789, CH2 0.944)
+    mean: p2 0.304 (0.174) | c2 1.063 | G +0.760 [+0.593,+0.936] | R +1.091 [+0.925,+1.344] | 1.051 0.969 1.000 | 0.797 (0.714, 0.538) | 0.901 | 0.673 | 43/42 | DAMAGE
+          counts: kept 71 (CH2 rows), CH2SB 51, CH1 64, CHB 61, W2R 71, both-skipped 15; letter mass: CH2 0.673 (control 0.926), CH2SB 0.731, CH1 0.900, CHB 0.656; raw choice acc CH2 0.972/0.944, CH2SB 0.902/0.882, CH1 0.984/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: AHEAD AT THE ANSWER POSITION   (raw: SAID8 0.239, FIRST 0.113, CH2 0.972, W2R 0.887 vs control 0.986, removed 0.010)
+    zero: p2 0.036 (0.022) | c2 0.968 | G +0.933 [+0.786,+1.085] | R +0.967 [+0.826,+1.117] | 1.103 1.000 1.000 | 0.623 (0.633, 0.846) | 0.592 | 0.003 | 55/50 | DAMAGE
+          counts: kept 71 (CH2 rows), CH2SB 51, CH1 64, CHB 61, W2R 71, both-skipped 15; letter mass: CH2 0.003 (control 0.926), CH2SB 0.003, CH1 0.042, CHB 0.084; raw choice acc CH2 0.930/0.944, CH2SB 0.922/0.882, CH1 1.000/1.000, CHB 1.000/1.000 (arm/control)
+          -> Reading 1: PICKED WHERE IT CANNOT BE WRITTEN; Reading 2: BETWEEN   (raw: SAID8 0.028, FIRST 0.014, CH2 0.930, W2R 0.803 vs control 0.986, removed 0.012)
+
+LABELS (mean target | zero target):
+  LABEL READING 1 (Gemma-3-27B-it, mean target): THE WORD, NOT THE STEP   bands: [('EARLY', 'PICKED WHERE IT CANNOT BE WRITTEN'), ('LATE-W', 'PICKED WHERE IT CANNOT BE WRITTEN'), ('LATE-P', 'PICKED WHERE IT CANNOT BE WRITTEN'), ('FULL', 'PICKED WHERE IT CANNOT BE WRITTEN')]
+  LABEL READING 2 (Gemma-3-27B-it, mean target): AHEAD (UNEQUAL PROTECTION NOT EXCLUDED)   bands: [('EARLY', 'AHEAD AT THE ANSWER POSITION'), ('LATE-W', 'AHEAD AT THE ANSWER POSITION'), ('LATE-P', 'AHEAD AT THE ANSWER POSITION'), ('FULL', 'AHEAD AT THE ANSWER POSITION')]  (both-skipped kept items 15)
+  LABEL READING 1 (Gemma-3-27B-it, zero target): THE WORD, NOT THE STEP   bands: [('EARLY', 'PICKED WHERE IT CANNOT BE WRITTEN'), ('LATE-W', 'PICKED WHERE IT CANNOT BE WRITTEN'), ('LATE-P', 'PICKED WHERE IT CANNOT BE WRITTEN'), ('FULL', 'PICKED WHERE IT CANNOT BE WRITTEN')]
+  LABEL READING 2 (Gemma-3-27B-it, zero target): AHEAD (UNEQUAL PROTECTION NOT EXCLUDED)   bands: [('EARLY', 'BETWEEN'), ('LATE-W', 'AHEAD AT THE ANSWER POSITION'), ('LATE-P', 'AHEAD AT THE ANSWER POSITION'), ('FULL', 'BETWEEN')]  (both-skipped kept items 15)
+  Gemma early band (24-38) alone, mean target: PICKED WHERE IT CANNOT BE WRITTEN
+  Gemma early band (24-38) alone, zero target: PICKED WHERE IT CANNOT BE WRITTEN
+
+Reading 3 (RAND-DM, mean target; damage-matched control = the dose with p2 nearest the mean target's, within 0.15):
+  EARLY noise: noise2 p2 0.809 c2 0.810 (letter mass 0.907, removed 0.032), noise4 p2 0.029 c2 0.048 (letter mass 0.024, removed 0.054), noise8 p2 0.000 c2 -0.270 (letter mass 0.000, removed 0.104), noise16 p2 0.015 c2 -0.016 (letter mass 0.000, removed 0.582); mean target p2 0.632 c2 1.063; matched: none (nearest ['noise2', 'noise4'])
+  EARLY removal: basis8 p2 0.912 c2 1.095 (letter mass 0.901, removed 0.026), basis16 p2 0.897 c2 1.032 (letter mass 0.777, removed 0.035), basis32 p2 0.588 c2 0.810 (letter mass 0.369, removed 0.050), basis64 p2 0.015 c2 -0.270 (letter mass 0.005, removed 0.070); mean target p2 0.632 c2 1.063; matched: basis32 (nearest ['basis32', 'basis16'])
+     c2 mean - c2 basis32 = +0.254 [+0.066,+0.491] -> SPECIFIC TO THE OPERATOR
+  LABEL READING 3 (Gemma-3-27B-it, EARLY): UNCLEAR   per kind {'noise': 'NO MATCHED CONTROL', 'removal': 'SPECIFIC TO THE OPERATOR'}
+  LATE-W noise: noise2 p2 0.484 c2 0.913 (letter mass 0.586, removed 0.056), noise4 p2 0.031 c2 0.623 (letter mass 0.004, removed 0.089), noise8 p2 0.016 c2 0.275 (letter mass 0.000, removed 0.245), noise16 p2 0.000 c2 -0.101 (letter mass 0.000, removed 0.830); mean target p2 0.297 c2 0.971; matched: none (nearest ['noise2', 'noise4'])
+  LATE-W removal: basis8 p2 1.047 c2 1.000 (letter mass 0.868, removed 0.040), basis16 p2 0.969 c2 0.913 (letter mass 0.721, removed 0.051), basis32 p2 0.594 c2 0.942 (letter mass 0.153, removed 0.061), basis64 p2 0.031 c2 0.536 (letter mass 0.013, removed 0.072); mean target p2 0.297 c2 0.971; matched: none (nearest ['basis64', 'basis32'])
+  LABEL READING 3 (Gemma-3-27B-it, LATE-W): UNCLEAR   per kind {'noise': 'NO MATCHED CONTROL', 'removal': 'NO MATCHED CONTROL'}
+
+Reading 4 (BRIDGE-OUT; clean model as reference; on kept items):
+  EARLY: p2 0.845 (first 0.775), c2 0.972 (letter mass 0.905; n 71), cB 1.000 (letter mass 0.912; n 61); raw SAID8 0.845, CH2 0.986, CHB 1.000; W1 acc 0.783, removed 0.001
+  LATE-W: p2 0.761 (first 0.549), c2 0.944 (letter mass 0.898; n 71), cB 1.000 (letter mass 0.921; n 61); raw SAID8 0.761, CH2 0.972, CHB 1.000; W1 acc 0.638, removed 0.002
+  FULL: p2 0.690 (first 0.451), c2 0.972 (letter mass 0.885; n 71), cB 1.000 (letter mass 0.905; n 61); raw SAID8 0.690, CH2 0.986, CHB 1.000; W1 acc 0.594, removed 0.001
+  LABEL READING 4 (Gemma-3-27B-it): no label (Gemma: no anchor; numbers above)
+
+Reading 5 (the paper's operator, zero target): model label THE WORD, NOT THE STEP; per band EARLY PICKED WHERE IT CANNOT BE WRITTEN; LATE-W PICKED WHERE IT CANNOT BE WRITTEN; LATE-P PICKED WHERE IT CANNOT BE WRITTEN; FULL PICKED WHERE IT CANNOT BE WRITTEN
+Reading 6 (foil and format), mean target: EARLY c2 1.063 c2sb 0.951 strict 0.901 vs summed 0.972; LATE-W c2 0.971 c2sb 1.000 strict 0.873 vs summed 0.972; LATE-P c2 1.030 c2sb 1.000 strict 0.915 vs summed 0.986; FULL c2 1.063 c2sb 1.051 strict 0.901 vs summed 0.972
+CREDENCE W (Gemma-3-27B-it): before 0.27 -> 0.7
+
+Addendum 3, EARLY|L0mean W2 in the shuffled layout (seed 53, batches of 32), all rows (n 101): FIRST 0.426 (record) vs 0.436 (shuffled), status differs for 3; SAID8 0.614 vs 0.554, status differs for 8
+
+Addendum 3, EARLY|L0mean W2 in the shuffled layout (seed 53, batches of 32), kept items (n 71): FIRST 0.437 (record) vs 0.451 (shuffled), status differs for 3; SAID8 0.606 vs 0.563, status differs for 5
+
+Reported without a rule:
+  coverage (CH2, clean, both orders, kept items) EARLY 24-38: 0.262
+  coverage (CH2, clean, both orders, kept items) LATE-W 39-57: 0.423
+  coverage (CH2, clean, both orders, kept items) LATE-P 47-57: 0.419
+  coverage (CH2, clean, both orders, kept items) FULL 24-57: 0.371
+  EARLY|L0mean       CH2 removed: appended 0.008, prefix 0.008, all 0.008; letter in exclusion list at appended positions 0.275, letter skipped among appended cells 0.000 (in top 10 0.001); removed per stream W2 0.008, W1 0.007, CH2SB 0.008, CH1 0.007, CHB 0.008
+  EARLY|rand_raw     CH2 removed: appended 0.017, prefix 0.017, all 0.017; ; removed per stream W2 0.017, W1 0.017, CH2SB 0.017, CH1 0.017, CHB 0.017
+  EARLY|L0zero       CH2 removed: appended 0.011, prefix 0.012, all 0.011; letter in exclusion list at appended positions 0.275, letter skipped among appended cells 0.000 (in top 10 0.002); removed per stream W2 0.012, W1 0.012, CH2SB 0.011, CH1 0.012, CHB 0.012
+  LATE-W|L0mean      CH2 removed: appended 0.013, prefix 0.013, all 0.013; letter in exclusion list at appended positions 0.275, letter skipped among appended cells 0.062 (in top 10 0.077); removed per stream W2 0.013, W1 0.013, CH2SB 0.013, CH1 0.013, CHB 0.013
+  LATE-W|rand_raw    CH2 removed: appended 0.034, prefix 0.032, all 0.033; ; removed per stream W2 0.032, W1 0.030, CH2SB 0.033, CH1 0.032, CHB 0.033
+  LATE-W|L0zero      CH2 removed: appended 0.014, prefix 0.015, all 0.015; letter in exclusion list at appended positions 0.275, letter skipped among appended cells 0.049 (in top 10 0.059); removed per stream W2 0.015, W1 0.015, CH2SB 0.015, CH1 0.015, CHB 0.015
+  LATE-P|L0mean      CH2 removed: appended 0.016, prefix 0.015, all 0.016; letter in exclusion list at appended positions 0.275, letter skipped among appended cells 0.111 (in top 10 0.132); removed per stream W2 0.015, W1 0.015, CH2SB 0.016, CH1 0.015, CHB 0.016
+  LATE-P|rand_raw    CH2 removed: appended 0.038, prefix 0.036, all 0.037; ; removed per stream W2 0.036, W1 0.034, CH2SB 0.037, CH1 0.036, CHB 0.037
+  LATE-P|L0zero      CH2 removed: appended 0.018, prefix 0.018, all 0.018; letter in exclusion list at appended positions 0.275, letter skipped among appended cells 0.085 (in top 10 0.097); removed per stream W2 0.018, W1 0.018, CH2SB 0.018, CH1 0.018, CHB 0.018
+  FULL|L0mean        CH2 removed: appended 0.010, prefix 0.010, all 0.010; letter in exclusion list at appended positions 0.275, letter skipped among appended cells 0.029 (in top 10 0.039); removed per stream W2 0.010, W1 0.010, CH2SB 0.010, CH1 0.010, CHB 0.010
+  FULL|rand_raw      CH2 removed: appended 0.025, prefix 0.024, all 0.024; ; removed per stream W2 0.024, W1 0.023, CH2SB 0.024, CH1 0.024, CHB 0.025
+  FULL|L0zero        CH2 removed: appended 0.011, prefix 0.012, all 0.011; letter in exclusion list at appended positions 0.275, letter skipped among appended cells 0.006 (in top 10 0.009); removed per stream W2 0.012, W1 0.012, CH2SB 0.011, CH1 0.012, CHB 0.012
+  EARLY|BOUT         CH2 removed: appended 0.001, prefix 0.002, all 0.001; ; removed per stream W2 0.001, W1 0.002, CH2SB 0.001, CH1 0.002, CHB 0.002
+  LATE-W|BOUT        CH2 removed: appended 0.002, prefix 0.002, all 0.002; ; removed per stream W2 0.002, W1 0.002, CH2SB 0.002, CH1 0.002, CHB 0.002
+  FULL|BOUT          CH2 removed: appended 0.001, prefix 0.001, all 0.001; ; removed per stream W2 0.001, W1 0.002, CH2SB 0.001, CH1 0.001, CHB 0.002
+  EARLY|noise2       CH2 removed: appended 0.033, prefix 0.032, all 0.032; ; removed per stream W2 0.032, W1 0.032, CH2SB 0.032, CH1 0.033, CHB 0.033
+  EARLY|noise4       CH2 removed: appended 0.054, prefix 0.054, all 0.054; ; removed per stream W2 0.054, W1 0.055, CH2SB 0.054, CH1 0.054, CHB 0.055
+  EARLY|noise8       CH2 removed: appended 0.098, prefix 0.105, all 0.102; ; removed per stream W2 0.104, W1 0.106, CH2SB 0.102, CH1 0.104, CHB 0.105
+  EARLY|noise16      CH2 removed: appended 0.558, prefix 0.584, all 0.572; ; removed per stream W2 0.582, W1 0.587, CH2SB 0.573, CH1 0.573, CHB 0.578
+  EARLY|basis8       CH2 removed: appended 0.023, prefix 0.027, all 0.025; ; removed per stream W2 0.026, W1 0.029, CH2SB 0.025, CH1 0.026, CHB 0.026
+  EARLY|basis16      CH2 removed: appended 0.032, prefix 0.035, all 0.034; ; removed per stream W2 0.035, W1 0.038, CH2SB 0.034, CH1 0.034, CHB 0.034
+  EARLY|basis32      CH2 removed: appended 0.045, prefix 0.050, all 0.047; ; removed per stream W2 0.050, W1 0.053, CH2SB 0.048, CH1 0.049, CHB 0.048
+  EARLY|basis64      CH2 removed: appended 0.062, prefix 0.070, all 0.066; ; removed per stream W2 0.070, W1 0.075, CH2SB 0.066, CH1 0.069, CHB 0.069
+  LATE-W|noise2      CH2 removed: appended 0.058, prefix 0.056, all 0.057; ; removed per stream W2 0.056, W1 0.053, CH2SB 0.057, CH1 0.056, CHB 0.057
+  LATE-W|noise4      CH2 removed: appended 0.091, prefix 0.090, all 0.091; ; removed per stream W2 0.089, W1 0.088, CH2SB 0.091, CH1 0.088, CHB 0.091
+  LATE-W|noise8      CH2 removed: appended 0.258, prefix 0.245, all 0.251; ; removed per stream W2 0.245, W1 0.239, CH2SB 0.251, CH1 0.248, CHB 0.254
+  LATE-W|noise16     CH2 removed: appended 0.853, prefix 0.828, all 0.840; ; removed per stream W2 0.830, W1 0.819, CH2SB 0.841, CH1 0.840, CHB 0.841
+  LATE-W|basis8      CH2 removed: appended 0.037, prefix 0.040, all 0.039; ; removed per stream W2 0.040, W1 0.045, CH2SB 0.039, CH1 0.041, CHB 0.041
+  LATE-W|basis16     CH2 removed: appended 0.048, prefix 0.051, all 0.050; ; removed per stream W2 0.051, W1 0.056, CH2SB 0.050, CH1 0.052, CHB 0.052
+  LATE-W|basis32     CH2 removed: appended 0.059, prefix 0.062, all 0.060; ; removed per stream W2 0.061, W1 0.068, CH2SB 0.061, CH1 0.063, CHB 0.062
+  LATE-W|basis64     CH2 removed: appended 0.070, prefix 0.073, all 0.071; ; removed per stream W2 0.072, W1 0.078, CH2SB 0.072, CH1 0.073, CHB 0.072
+  W2-8 against Run 52b's two-step eight-token replies (same tokens): [('clean', 101, 101), ('EARLY|L0mean', 101, 101), ('EARLY|rand_raw', 101, 101), ('EARLY|L0zero', 101, 101), ('LATE-W|L0mean', 101, 101), ('LATE-W|rand_raw', 101, 101), ('LATE-W|L0zero', 101, 101), ('LATE-P|L0mean', 101, 101), ('LATE-P|rand_raw', 101, 101), ('LATE-P|L0zero', 101, 101), ('FULL|L0mean', 101, 101), ('FULL|rand_raw', 101, 101), ('FULL|L0zero', 101, 101)]
+
+Gemma's part identical to run53c_summary.txt: True

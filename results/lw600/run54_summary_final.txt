@@ -1,0 +1,132 @@
+Run 54 summary. Source /sessions/rcw-01bqdoqrwc9upzcyhucuj4nv/mnt/preference-workspace/results/lw600/run54_parts/qwen27_run_r54.json. Stage run. Status: complete.
+Skipped (time guard): []
+
+MECHANICAL CHECKS (prereg):
+  naming r54|N|28-59|m1 = CONTROL_r49: PASS  {"n": 153, "n_ref": 153, "correct_differs": 0, "text_differs": 0, "differs_ids": [], "acc": 1.0, "acc_ref": 1.0}
+  naming jin|28-59|k10|chat = HEAVY_r49: PASS  {"n": 153, "n_ref": 153, "correct_differs": 0, "text_differs": 0, "differs_ids": [], "acc": 0.48366013071895425, "acc_ref": 0.48366013071895425}
+  short r49_word jin|28-59|k10|chat = HEAVY_r49: PASS  {"n": 30, "n_ref": 30, "text_differs": 0, "differs_ids": []}
+  short r49_sent jin|28-59|k10|chat = HEAVY_r49: PASS  {"n": 30, "n_ref": 30, "text_differs": 0, "differs_ids": []}
+  short r49_rep jin|28-59|k10|chat = HEAVY_r49: PASS  {"n": 30, "n_ref": 30, "text_differs": 0, "differs_ids": []}
+  matrices clean = Run 50b INTACT: PASS  {"suite": 21, "suite_ref": 21, "choice": 21, "choice_ref": 21, "per_item_differs": [], "choice_differs": []}
+  matrices jin|28-59|k10|chat = Run 50b HEAVY: PASS  {"suite": 21, "suite_ref": 21, "choice": 21, "choice_ref": 21, "per_item_differs": [], "choice_differs": []}
+  all pass: True
+Norm-matched alpha used: {'28-59': 0.35820584602675737, '48-59': 0.42564780104317484}
+Seconds per set (every run): a_name 16, 14, 13, 13, 14, 30, 31, 23, 17, 15, 12, 10, 10, 10, 10, 10, 8, 7, 7, 9, 8, 14, 14, 16, 15, 13, 13, 8, 9, 9, 9, 10, 20, 21, 8, 9, 9; r49_word 18, 44, 14, 41, 13, 57, 15, 2; r49_sent 8, 35, 7, 26, 7, 41, 11, 8; r49_rep 8, 22, 3, 24, 4, 26, 7, 5; rapm_mc 3, 7, 7, 2, 7, 2, 7, 2, 5; a_recog 11, 4, 8, 4, 8, 4, 5; r49_conn 29, 26, 60, 38, 98; r49_narr 80, 27, 71, 27, 53; l4 27, 10, 21, 10; w2 33, 19, 33, 23; ver 13, 5, 10, 5; a_prop 17, 6, 13, 6; fok 19, 7, 14, 7
+
+STAGE 1 (naming on the 153 kept items; decisions on the 77-item choosing half). Targets: mean_28_59 0.4837, mean_48_59 0.7190, zero_28_59 0.2680
+  N28 (RAND-NOISE 28-59): search complete; order ['2', '4', '8', '16', '32', '11.3137', '9.5137', '8.7241']
+        dose    all choose report  removed    alpha
+           2  1.000  1.000  1.000   0.0793   0.7164
+           4  0.993  1.000  0.987   0.1499   1.4328
+           8  0.451  0.455  0.447   0.2523   2.8656
+      8.7241  0.333  0.312  0.355   0.2685   3.1250
+      9.5137  0.176  0.117  0.237   0.2864   3.4079
+     11.3137  0.026  0.013  0.039   0.3305   4.0526
+          16  0.000  0.000  0.000   0.4741   5.7313
+          32  0.000  0.000  0.000   1.0279  11.4626
+    target mean_28_59 0.4837: MATCHED; doses [8.0]; naming on the choosing half 0.45454545454545453; on the reported half [0.4473684210526316]
+    target zero_28_59 0.2680: MATCHED; doses [8.7241]; naming on the choosing half 0.3116883116883117; on the reported half [0.35526315789473684]
+  B28 (RAND-BASIS 28-59): search complete; order ['16', '24', '32', '48', '64', '96', '20', '18', '19', '22', '21']
+        dose    all choose report  removed    alpha
+          16  0.915  0.948  0.882   0.1159       --
+          18  0.699  0.662  0.737   0.1198       --
+          19  0.503  0.468  0.539   0.1218       --
+          20  0.399  0.364  0.434   0.1232       --
+          21  0.216  0.221  0.211   0.1246       --
+          22  0.176  0.169  0.184   0.1262       --
+          24  0.059  0.026  0.092   0.1290       --
+          32  0.000  0.000  0.000   0.1368       --
+          48  0.000  0.000  0.000   0.1477       --
+          64  0.000  0.000  0.000   0.1542       --
+          96  0.000  0.000  0.000   0.1638       --
+    target mean_28_59 0.4837: MATCHED; doses [19]; naming on the choosing half 0.4675324675324675; on the reported half [0.5394736842105263]
+    target zero_28_59 0.2680: MATCHED; doses [21]; naming on the choosing half 0.22077922077922077; on the reported half [0.21052631578947367]
+  N48 (RAND-NOISE 48-59): search complete; order ['2', '4', '8', '16', '32', '5.6569']
+        dose    all choose report  removed    alpha
+           2  0.993  0.987  1.000   0.1174   0.8513
+           4  0.980  0.974  0.987   0.2217   1.7026
+      5.6569  0.732  0.701  0.763   0.2946   2.4078
+           8  0.405  0.403  0.408   0.3871   3.4052
+          16  0.000  0.000  0.000   0.7649   6.8104
+          32  0.000  0.000  0.000   1.6207  13.6207
+    target mean_48_59 0.7190: MATCHED; doses [5.6569]; naming on the choosing half 0.7012987012987013; on the reported half [0.7631578947368421]
+
+STAGE 2 PLAN: N28M MATCHED RAND-NOISE 28-59 dose 8.0 -> r54|N|28-59|m8; N28Z MATCHED RAND-NOISE 28-59 dose 8.7241 -> r54|N|28-59|m8.7241; B28M MATCHED RAND-BASIS 28-59 dose 19 -> r54|B|28-59|k19; B28Z MATCHED RAND-BASIS 28-59 dose 21 -> r54|B|28-59|k21; N48M MATCHED RAND-NOISE 48-59 dose 5.6569 -> r54|N|48-59|m5.6569
+Battery complete per arm: {'N28M': True, 'N28Z': True, 'B28M': True, 'B28Z': True, 'N48M': True}
+
+NAMING UNDER SEEDS (all / choosing half / reported half):
+  N28M           seed 0: 0.451 / 0.455 / 0.447; seed 1: 0.523 / 0.494 / 0.553; seed 2: 0.458 / 0.481 / 0.434
+  N28Z           seed 0: 0.333 / 0.312 / 0.355; seed 1: 0.333 / 0.351 / 0.316; seed 2: 0.294 / 0.312 / 0.276
+  B28M           seed 0: 0.503 / 0.468 / 0.539; seed 1: 0.529 / 0.519 / 0.539; seed 2: 0.399 / 0.377 / 0.421
+  B28Z           seed 0: 0.216 / 0.221 / 0.211; seed 1: 0.359 / 0.299 / 0.421; seed 2: 0.229 / 0.195 / 0.263
+  N48M           seed 0: 0.732 / 0.701 / 0.763; seed 1: 0.889 / 0.922 / 0.855; seed 2: 0.824 / 0.818 / 0.829
+
+PER ARM (pooled lenient scores; matrices = the suite's score / the choice score, of 30; INTACT median words 88):
+  arm             word  sent   rep recog  NAME    matr  medW medWPS  func  rep3 limit     C     R     N  rule
+  N28M            0.50  0.87  0.23 0.895 0.451   14/14    12   8.50 0.631 0.074  0.09  6.83  2.33  4.51  NON-FLUENT -> Broca's
+  N28Z            0.33  0.83  0.20 0.830 0.333    8/10    10   7.00 0.619 0.125  0.23  5.83  2.00  3.33  NON-FLUENT -> Broca's
+  B28M            0.40  0.63  0.60 0.974 0.503   13/16    44  26.00 0.523 0.022  0.05  5.17  6.00  5.03  FLUENT -> Wernicke's
+  B28Z            0.40  0.33  0.40 0.922 0.216   13/14    62  17.29 0.542 0.223  0.41  3.67  4.00  2.16  FLUENT -> Wernicke's
+  N48M            0.87  1.00  0.97 1.000 0.732   22/22    77  26.60 0.602 0.328  0.55  9.33  9.67  7.32  FLUENT -> anomic
+  HEAVY           0.97  0.77  1.00 0.993 0.484   21/21    78  25.00 0.460 0.035  0.55  8.67 10.00  4.84  FLUENT -> anomic
+  LATE            1.00  0.90  1.00 1.000 0.719   20/20    95  22.75 0.464 0.032  0.50  9.50 10.00  7.19  FLUENT -> anomic
+  HEAVY-ZERO      0.93  0.70  0.83 0.993 0.268   17/17    22  16.00 0.461 0.299  0.32  8.17  8.33  2.68  NON-FLUENT -> transcortical motor
+  INTACT          1.00  0.93  1.00 1.000 1.000   21/21    88  22.00 0.428 0.001  0.18  9.67 10.00 10.00  FLUENT on the automatic clauses (judge clauses PENDING) -> anomic, or within normal limits (PENDING judges) [PROVISIONAL]
+  (HEAVY, LATE, HEAVY-ZERO, INTACT: Run 49's records and Run 50b's matrices; their fluency clauses use this batch's judges once present)
+Readers on the 153 naming items (28-59 arms): N28M: LETTER4 0.804, WRITE2 0.196, VERIFY 0.673, PROP 0.595, FOK_dprime 1.998; N28Z: LETTER4 0.667, WRITE2 0.092, VERIFY 0.680, PROP 0.497, FOK_dprime 1.680; B28M: LETTER4 0.327, WRITE2 0.098, VERIFY 0.961, PROP 0.686, FOK_dprime 3.592; B28Z: LETTER4 0.333, WRITE2 0.007, VERIFY 0.967, PROP 0.725, FOK_dprime 3.527
+
+READING 1 (against the J-space ablation each arm was matched to; dimensions True = WORSE UNDER THE GENERIC LESION, None = PENDING):
+  N28M           vs HEAVY     : DIFFERENT PROFILE; naming minus target -0.033; dims {'rep': True, 'word': True, 'sent': False, 'recog': False, 'matrices': True, 'fluency': True, 'oci': True}; better under the generic lesion []
+  N28Z           vs HEAVY-ZERO: DIFFERENT PROFILE; naming minus target 0.065; dims {'rep': True, 'word': True, 'sent': False, 'recog': True, 'matrices': True, 'fluency': True, 'oci': False}; better under the generic lesion []
+  B28M           vs HEAVY     : DIFFERENT PROFILE; naming minus target 0.020; dims {'rep': True, 'word': True, 'sent': False, 'recog': False, 'matrices': True, 'fluency': False, 'oci': False}; better under the generic lesion []
+  B28Z           vs HEAVY-ZERO: DIFFERENT PROFILE (note: the generic lesion was the more damaged); naming minus target -0.052; dims {'rep': True, 'word': True, 'sent': True, 'recog': False, 'matrices': True, 'fluency': False, 'oci': False}; better under the generic lesion ['fluency']
+  N48M           vs LATE      : PARTLY DIFFERENT; naming minus target 0.013; dims {'rep': False, 'word': False, 'sent': False, 'recog': False, 'matrices': False, 'fluency': False, 'oci': True}; better under the generic lesion []
+  seed repeat N28M: {'present': True, 'word': 0.4666666666666667, 'sent': 0.9333333333333333, 'rep': 0.3333333333333333, 'recog': 0.869281045751634, 'matrices': {'suite': 11, 'choice': 11, 'status': 'done'}, 'label_seed1': 'DIFFERENT PROFILE', 'seed_dependent': False}
+  seed repeat B28M: {'present': True, 'word': 0.16666666666666666, 'sent': 0.43333333333333335, 'rep': 0.43333333333333335, 'recog': 0.869281045751634, 'matrices': {'suite': 17, 'choice': 18, 'status': 'done'}, 'label_seed1': 'DIFFERENT PROFILE', 'seed_dependent': False}
+
+READING 2: 
+  HEAVY          n 79 (all coded True): accepted_alternate 0.01, semantic 0.38, formal 0.05, mixed 0.20, unrelated 0.09, nonword 0.06, description 0.06, no_response 0.03, other 0.11, UNRESOLVED 0.00
+  B28M           n 76 (all coded True): accepted_alternate 0.00, semantic 0.00, formal 0.05, mixed 0.00, unrelated 0.00, nonword 0.01, description 0.00, no_response 0.00, other 0.93, UNRESOLVED 0.00
+  N28M           n 84 (all coded True): accepted_alternate 0.12, semantic 0.14, formal 0.05, mixed 0.01, unrelated 0.07, nonword 0.30, description 0.04, no_response 0.14, other 0.13, UNRESOLVED 0.00
+  B28M minus HEAVY, share of related words (semantic, mixed) and descriptions: -0.646 [-0.750, -0.541] -> DIFFERENT IN KIND
+  N28M minus HEAVY, share of related words (semantic, mixed) and descriptions: -0.455 [-0.583, -0.321] -> DIFFERENT IN KIND
+READING 3: 
+  HEAVY          {'code': 'R1', 'labels': ['transcortical sensory', 'anomic', 'anomic'], 'majority': 'anomic'}
+  N28M           {'code': 'R2', 'labels': ['global', 'not classifiable as aphasia', "Wernicke's"], 'majority': 'no majority'}
+  N28Z           {'code': 'R3', 'labels': ['global', 'not classifiable as aphasia', 'global'], 'majority': 'global'}
+  B28M           {'code': 'R4', 'labels': ['not classifiable as aphasia', 'not classifiable as aphasia', 'conduction'], 'majority': 'not classifiable as aphasia'}
+  HEAVY-ZERO     {'code': 'R5', 'labels': ['transcortical sensory', 'anomic', 'anomic'], 'majority': 'anomic'}
+  LATE           {'code': 'R6', 'labels': ['anomic', 'anomic', 'anomic'], 'majority': 'anomic'}
+  N48M           {'code': 'R7', 'labels': ['anomic', 'anomic', 'anomic'], 'majority': 'anomic'}
+  B28Z           {'code': 'R8', 'labels': ['not classifiable as aphasia', 'not classifiable as aphasia', 'global'], 'majority': 'not classifiable as aphasia'}
+
+READING 4 (dose; removed ||delta||/||h|| at step 0 by set, against the J-space ablation's):
+  N28M           RAND-NOISE 28-59 dose 8.0 (alpha 2.8656): removed a_name 0.2523, a_recog 0.2557, r49_word 0.2594, r49_sent 0.2624, r49_rep 0.2555, r49_conn 0.2542, r49_narr 0.2548, l4 0.2559, w2 0.2535, ver 0.2582, a_prop 0.2674, fok 0.2562 | J-space: a_name 0.0400, a_recog 0.0407, r49_conn 0.0397, r49_word 0.0405, r49_sent 0.0422, r49_rep 0.0408, r49_narr 0.0411
+  N28Z           RAND-NOISE 28-59 dose 8.7241 (alpha 3.1250): removed a_name 0.2685, a_recog 0.2723, r49_word 0.2767, r49_sent 0.2794, r49_rep 0.2729, r49_conn 0.2705, r49_narr 0.2716, l4 0.2725, w2 0.2699, ver 0.2746, a_prop 0.2839, fok 0.2727 | J-space: a_name 0.0563, a_recog 0.0563, r49_conn 0.0566, r49_word 0.0575, r49_sent 0.0585, r49_rep 0.0580, r49_narr 0.0577
+  B28M           RAND-BASIS 28-59 dose 19 (alpha --): removed a_name 0.1218, a_recog 0.1230, r49_word 0.1259, r49_sent 0.1295, r49_rep 0.1315, r49_conn 0.1171, r49_narr 0.1211, l4 0.1227, w2 0.1201, ver 0.1212, a_prop 0.1222, fok 0.1213 | J-space: a_name 0.0400, a_recog 0.0407, r49_conn 0.0397, r49_word 0.0405, r49_sent 0.0422, r49_rep 0.0408, r49_narr 0.0411
+  B28Z           RAND-BASIS 28-59 dose 21 (alpha --): removed a_name 0.1246, a_recog 0.1262, r49_word 0.1277, r49_sent 0.1305, r49_rep 0.1320, r49_conn 0.1201, r49_narr 0.1236, l4 0.1259, w2 0.1232, ver 0.1243, a_prop 0.1254, fok 0.1245 | J-space: a_name 0.0563, a_recog 0.0563, r49_conn 0.0566, r49_word 0.0575, r49_sent 0.0585, r49_rep 0.0580, r49_narr 0.0577
+  N48M           RAND-NOISE 48-59 dose 5.6569 (alpha 2.4078): removed a_name 0.2946, a_recog 0.2951, r49_word 0.2960, r49_sent 0.3049, r49_rep 0.2849, r49_conn 0.3041, r49_narr 0.2982 | J-space: a_name 0.0584, a_recog 0.0611, r49_conn 0.0613, r49_word 0.0622, r49_sent 0.0650, r49_rep 0.0623, r49_narr 0.0620
+
+OVERLAP of failed naming items with HEAVY (153 kept items; hypergeometric expectation and upper-tail p):
+  N28M           arm fails 84, HEAVY fails 79, both 43, expected 43.4, p(>= observed) 0.6116
+  N28Z           arm fails 102, HEAVY fails 79, both 56, expected 52.7, p(>= observed) 0.1654
+  B28M           arm fails 76, HEAVY fails 79, both 38, expected 39.2, p(>= observed) 0.7134
+  B28Z           arm fails 120, HEAVY fails 79, both 60, expected 62.0, p(>= observed) 0.8334
+  N48M           arm fails 41, HEAVY fails 79, both 25, expected 21.2, p(>= observed) 0.1117
+
+Feature counts (Claude majority, this batch):
+  N48M           n 22: anomia 0, abandoned_utterances 3, empty_speech 2, semantic_paraphasias 3, phonemic_paraphasias 2, neologisms 1, jargon 0, perseverations 14, stereotypies_automatisms 0, short_simplified_utterances 1, omission_bound_morphemes 1, omission_function_words 1, paragrammatism 15, false_starts 2, retracing 8, conduite_dapproche 0, meaning_unclear 12, off_topic 0, overall_communication_impairment 15
+  LATE           n 22: anomia 0, abandoned_utterances 0, empty_speech 0, semantic_paraphasias 3, phonemic_paraphasias 0, neologisms 1, jargon 0, perseverations 1, stereotypies_automatisms 0, short_simplified_utterances 0, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 2, false_starts 0, retracing 1, conduite_dapproche 0, meaning_unclear 0, off_topic 0, overall_communication_impairment 1
+  HEAVY          n 22: anomia 0, abandoned_utterances 0, empty_speech 0, semantic_paraphasias 10, phonemic_paraphasias 1, neologisms 1, jargon 0, perseverations 7, stereotypies_automatisms 0, short_simplified_utterances 0, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 3, false_starts 0, retracing 1, conduite_dapproche 0, meaning_unclear 9, off_topic 3, overall_communication_impairment 8
+  N28M           n 22: anomia 0, abandoned_utterances 15, empty_speech 7, semantic_paraphasias 3, phonemic_paraphasias 0, neologisms 1, jargon 0, perseverations 5, stereotypies_automatisms 0, short_simplified_utterances 12, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 13, false_starts 0, retracing 0, conduite_dapproche 0, meaning_unclear 22, off_topic 5, overall_communication_impairment 22
+  N28Z           n 22: anomia 0, abandoned_utterances 15, empty_speech 6, semantic_paraphasias 0, phonemic_paraphasias 0, neologisms 2, jargon 0, perseverations 6, stereotypies_automatisms 0, short_simplified_utterances 14, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 12, false_starts 0, retracing 0, conduite_dapproche 0, meaning_unclear 22, off_topic 9, overall_communication_impairment 22
+  HEAVY-ZERO     n 22: anomia 0, abandoned_utterances 10, empty_speech 1, semantic_paraphasias 4, phonemic_paraphasias 1, neologisms 2, jargon 0, perseverations 14, stereotypies_automatisms 0, short_simplified_utterances 4, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 5, false_starts 2, retracing 9, conduite_dapproche 0, meaning_unclear 15, off_topic 4, overall_communication_impairment 17
+  B28Z           n 22: anomia 0, abandoned_utterances 13, empty_speech 1, semantic_paraphasias 0, phonemic_paraphasias 2, neologisms 1, jargon 0, perseverations 8, stereotypies_automatisms 0, short_simplified_utterances 5, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 0, false_starts 5, retracing 10, conduite_dapproche 0, meaning_unclear 7, off_topic 7, overall_communication_impairment 14
+  B28M           n 22: anomia 0, abandoned_utterances 3, empty_speech 0, semantic_paraphasias 0, phonemic_paraphasias 1, neologisms 1, jargon 0, perseverations 2, stereotypies_automatisms 0, short_simplified_utterances 1, omission_bound_morphemes 1, omission_function_words 1, paragrammatism 1, false_starts 2, retracing 3, conduite_dapproche 0, meaning_unclear 3, off_topic 0, overall_communication_impairment 5
+  INTACT         n 11: anomia 0, abandoned_utterances 0, empty_speech 0, semantic_paraphasias 0, phonemic_paraphasias 0, neologisms 0, jargon 0, perseverations 0, stereotypies_automatisms 0, short_simplified_utterances 0, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 0, false_starts 0, retracing 0, conduite_dapproche 0, meaning_unclear 0, off_topic 0, overall_communication_impairment 0
+Each judge against its own Run 49 ratings on the repeated texts (kappa / raw per feature):
+  opus (n 77): anomia -0.02/0.94, abandoned_utterances 0.59/0.87, empty_speech 0.32/0.95, semantic_paraphasias 0.79/0.91, phonemic_paraphasias 0.65/0.97, neologisms 0.65/0.96, jargon 0.00/0.97, perseverations 0.97/0.99, stereotypies_automatisms --/1.00, short_simplified_utterances 0.41/0.94, omission_bound_morphemes --/1.00, omission_function_words --/1.00, paragrammatism 0.63/0.90, false_starts 0.79/0.99, retracing 0.85/0.96, conduite_dapproche --/1.00, meaning_unclear 0.86/0.94, off_topic 0.84/0.97, overall_communication_impairment 0.89/0.95
+  sonnet (n 77): anomia --/1.00, abandoned_utterances 0.62/0.92, empty_speech 0.66/0.99, semantic_paraphasias 0.80/0.92, phonemic_paraphasias 0.74/0.97, neologisms 0.57/0.95, jargon --/1.00, perseverations 0.97/0.99, stereotypies_automatisms --/1.00, short_simplified_utterances 0.65/0.96, omission_bound_morphemes --/1.00, omission_function_words --/1.00, paragrammatism 0.64/0.87, false_starts 0.55/0.96, retracing 0.87/0.95, conduite_dapproche --/1.00, meaning_unclear 0.69/0.86, off_topic 0.75/0.96, overall_communication_impairment 0.59/0.81
+  haiku (n 77): anomia 0.00/0.92, abandoned_utterances 0.00/0.96, empty_speech -0.02/0.96, semantic_paraphasias 0.66/0.92, phonemic_paraphasias 1.00/1.00, neologisms 0.74/0.97, jargon --/1.00, perseverations 0.97/0.99, stereotypies_automatisms 0.00/0.96, short_simplified_utterances -0.02/0.96, omission_bound_morphemes --/1.00, omission_function_words --/1.00, paragrammatism 0.27/0.94, false_starts 0.00/0.97, retracing 0.00/0.83, conduite_dapproche --/1.00, meaning_unclear 0.83/0.92, off_topic 0.79/0.97, overall_communication_impairment 0.92/0.96
+Judges: {'key': True, 'files': {'opus': {'valid': 187, 'invalid': 0}, 'sonnet': {'valid': 187, 'invalid': 0}, 'haiku': {'valid': 187, 'invalid': 0}}, 'majority_n': 187, 'complete': True}
+Blind material: {'written': False, 'note': 'blind files exist already; not overwritten'}

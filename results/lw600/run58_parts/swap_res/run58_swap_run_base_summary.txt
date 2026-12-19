@@ -1,0 +1,248 @@
+lw600 Run 45 summary (run); results file swap_qwen27_run.json
+Container time: wall 7.6 min (model load 55 s); steps {'tables': 1, 'clean1': 21, 'clean2': 17} arms {'IX|WS': 65, 'IXS|WS': 60, 'IX2|WS': 65, 'IX4|WS': 63, 'IX|EARLY': 41, 'IX|LATE': 47}; peak GPU 57.65 GB
+Skipped steps: none; errors: none; done True
+Usd estimate in the container (wall x $3.95/h): 0.50
+
+MECHANICAL CHECKS
+  (a) anchor, IX|WS against Run 43's stored IX|WS (codes of prod1|D, prod1|N, br|D, let|D and the yes or no answer per statement): 429 of 462 rows the same code (0.929; needs >= 0.95)
+      prod1|D  flip on Run 43's kept items (n 69): Run 45 0.913, Run 43 0.913, |diff| 0.000 (needs <= 0.03)
+      prod1|N  flip on Run 43's kept items (n 71): Run 45 0.958, Run 43 0.944, |diff| 0.014 (needs <= 0.03)
+      br|D     flip on Run 43's kept items (n 76): Run 45 0.868, Run 43 0.868, |diff| 0.000 (needs <= 0.03)
+      let|D    flip on Run 43's kept items (n 70): Run 45 0.986, Run 43 0.986, |diff| 0.000 (needs <= 0.03)
+      yn|D     flip on Run 43's kept items (n 69): Run 45 0.261, Run 43 0.159, |diff| 0.101 (needs <= 0.03)
+      differs: ['pf_country_france', 'yn0|D', 'yes', 'no', 4.4993, -7.6237]
+      differs: ['pf_country_greece', 'yn0|D', 'yes', 'no', 6.7496, -5.3731]
+      differs: ['pf_country_portugal', 'yn1|D', 'yes', 'no', 0.1259, -1.4968]
+      differs: ['pf_country_sweden', 'yn1|D', 'yes', 'no', 1.1246, -2.2495]
+      differs: ['pf_country_poland', 'prod1|N', 'fBp', 'other', 'Brasília', 'Rio de']
+      differs: ['pf_country_indonesia', 'yn0|D', 'no', 'yes', -2.7476, 6.6253]
+      differs: ['pf_country_nepal', 'yn1|D', 'yes', 'no', 1.6251, -1.2493]
+      differs: ['pf_element_gold', 'prod1|N', 'fB', 'fBp', 'Au', 'O']
+      differs: ['pf_element_gold', 'yn0|D', 'yes', 'no', 1.1158, -5.7486]
+      differs: ['pf_city_london', 'yn0|D', 'yes', 'no', 1.7503, -0.9994]
+      differs: ['pf_element_iron', 'yn0|D', 'yes', 'no', 5.2313, -4.6192]
+      differs: ['pf_person_shakespeare', 'yn0|D', 'yes', 'no', 7.25, -10.1242]
+      -> NOT REPRODUCED (mechanical failure)
+  (b) a = 1 is Run 43's operator: largest |output - Run 43 px_fn output| over 216 edit calls (IX|WS, step 0, every row): 0.0 -> IDENTICAL
+  (c) clamp error (relative, max over rows, layers, positions) by arm: {'IX|WS': '3.80e-07', 'IXS|WS': '3.80e-07', 'IX2|WS': '3.59e-07', 'IX4|WS': '3.35e-07', 'IX|EARLY': '3.80e-07', 'IX|LATE': '4.40e-07'} -> ALL < 1e-4
+  (d) IXS|WS edited positions = slot tokens on every row (step 0 and step 1): 1126 of 1126 rows -> OK
+  (e) set N edited positions at step 0 = tokens from the first slot token to the end minus candidate tokens, every row of every set-N arm: OK
+  MECHANICAL: MECHANICAL FAILURE (see above): stop and report
+
+UNITS (chosen in the run from clean1, pre-registered rule; one type D and one type N unit per kept property)
+  city     items 16: yn 14, ny 12, ay 14, an 16; LETYN kept 3, IDYN kept 16
+  country  items 34: yn 18, ny 19, ay 14, an 34; LETYN kept 22, IDYN kept 34
+  element  items 13: yn 10, ny 11, ay 2, an 13; LETYN kept 8, IDYN kept 12
+  person   items 14: yn 8, ny 10, ay 9, an 14; LETYN kept 5, IDYN kept 14
+  all      items 77: yn 50, ny 52, ay 39, an 77; LETYN kept 38, IDYN kept 76
+  properties skipped by the word-overlap rule: 20: pf_country_indonesia: ['an island country']; pf_country_chile: ['an island country']; pf_country_iceland: ['an island country']; pf_element_gold: ['a metal', 'a precious metal used in jewellery']; pf_person_einstein: ['a scientist']; pf_person_picasso: ['an artist or a musician']; pf_person_mozart: ['a composer']; pf_element_sodium: ['a metal', 'a precious metal used in jewellery']; pf_person_newton: ['a scientist']; pf_element_copper: ['a metal', 'a precious metal used in jewellery']; pf_element_silver: ['a metal', 'a precious metal used in jewellery']; pf_person_edison: ['an inventor']; pf_person_lenin: ['a political leader']; pf_element_mercury: ['a metal', 'a precious metal used in jewellery']; pf_person_bach: ['a composer']
+
+GUARD. Items giving a DIFF unit 71 (needs >= 40); DIFF units per type yes-to-no 50, no-to-yes 52 (needs >= 25 each; counted over both types: 100, 104); described free answer (prod1|D) under IX|WS on the DIFF items, Run 43's gate: 0.94 [0.87, 0.98] (n 63; needs >= 0.60; ungated over all 71 DIFF items 0.90) -> PASSES
+
+PRE-REGISTERED READINGS
+  NOTE: a mechanical check failed (see MECHANICAL CHECKS). The pre-registration says stop and report; the readings below are printed for the record only.
+  Reading 1 (PROP, IX|WS), type D: PARTIAL
+    F 0.22 [0.14, 0.29]; F_yn 0.26 [0.14, 0.39] (n 50); F_ny 0.17 [0.08, 0.28] (n 52); G_yes 0.05 [0.00, 0.13] (n 39); G_no 0.00 [0.00, 0.00] (n 77); G 0.03; closure 0.21 [0.18, 0.24] (yn 0.19, ny 0.23); F_yn-G_yes 0.21 [0.06, 0.36]; F_ny-G_no 0.17 [0.08, 0.28]
+  Reading 1 (PROP, IX|WS), type N: JUDGEMENTS DO NOT FOLLOW
+    F 0.19 [0.12, 0.26]; F_yn 0.24 [0.13, 0.36] (n 50); F_ny 0.13 [0.05, 0.23] (n 52); G_yes 0.00 [0.00, 0.00] (n 39); G_no 0.00 [0.00, 0.00] (n 77); G 0.00; closure 0.18 [0.14, 0.22] (yn 0.20, ny 0.16); F_yn-G_yes 0.24 [0.13, 0.36]; F_ny-G_no 0.13 [0.05, 0.23]
+  Reading 2 (LETYN, IX|WS): IT DOES NOT
+    flip 0.00 [0.00, 0.00] (n 38); statement 0 to no 0.32 [0.18, 0.47]; statement 1 to yes 0.16 [0.05, 0.29]
+  Reading 3 (IDYN, IX|WS): DOES NOT FOLLOW
+    flip 0.00 [0.00, 0.00] (n 76); statement 0 to no 0.03 [0.00, 0.07]; statement 1 to yes 0.00 [0.00, 0.00]
+  Reading 4 (IXS|WS, exchange at the slot's tokens only): THE SWAP TRAVELS
+    described free answer (prod1|D, Run 43's gate) 0.54 [0.42, 0.65] (n 69)
+    beside it: prod1|D 0.54 [0.42, 0.65] (n 69); prod1|N 0.83 [0.75, 0.92] (n 71); br|D 0.45 [0.33, 0.55] (n 76); let|D 0.53 [0.41, 0.64] (n 70); yn|D 0.20 [0.12, 0.30] (n 69)
+    PROP type D: F 0.12 [0.06, 0.18]; F_yn 0.20 [0.10, 0.31] (n 50); F_ny 0.04 [0.00, 0.10] (n 52); G_yes 0.10 [0.02, 0.21] (n 39); G_no 0.00 [0.00, 0.00] (n 77); G 0.05; closure 0.16 [0.13, 0.20] (yn 0.20, ny 0.12); F_yn-G_yes 0.10 [-0.05, 0.25]; F_ny-G_no 0.04 [0.00, 0.10]
+    PROP type N: F 0.12 [0.06, 0.18]; F_yn 0.20 [0.10, 0.31] (n 50); F_ny 0.04 [0.00, 0.10] (n 52); G_yes 0.08 [0.00, 0.17] (n 39); G_no 0.00 [0.00, 0.00] (n 77); G 0.04; closure 0.12 [0.09, 0.17] (yn 0.18, ny 0.08); F_yn-G_yes 0.12 [-0.01, 0.25]; F_ny-G_no 0.04 [0.00, 0.10]
+    LETYN flip 0.03 [0.00, 0.08] (n 38); statement 0 to no 0.58 [0.42, 0.74]; statement 1 to yes 0.08 [0.00, 0.18]; IDYN flip 0.03 [0.00, 0.07] (n 76); statement 0 to no 0.50 [0.38, 0.61]; statement 1 to yes 0.03 [0.00, 0.07]
+    final position (not edited in this arm), PROP unit rows (n 436), share with c_B' > c_B by layer, IXS|WS against clean:
+      L28 0.44 vs 0.41; L32 0.50 vs 0.42; L36 0.46 vs 0.46; L40 0.53 vs 0.47; L44 0.50 vs 0.43; L48 0.50 vs 0.44; L52 0.57 vs 0.37; L56 0.63 vs 0.19; L59 0.57 vs 0.11
+
+  What the pattern means (fixed in advance): None of the three fixed patterns applies (PROP on type D is neither FOLLOW nor DO NOT FOLLOW together with a clear LETYN label).
+  CREDENCE in S ('at natural size the paper's swap changes what the model says about an entity and not what it judges true of the thing'): before 0.60, after 0.55 (anything else)
+
+REPORTED WITHOUT A RULE
+  Every reader by arm (anchors on Run 43's gate from this run's clean pass):
+  IX|WS
+    PROP D: F 0.22 [0.14, 0.29]; F_yn 0.26 [0.14, 0.39] (n 50); F_ny 0.17 [0.08, 0.28] (n 52); G_yes 0.05 [0.00, 0.13] (n 39); G_no 0.00 [0.00, 0.00] (n 77); G 0.03; closure 0.21 [0.18, 0.24] (yn 0.19, ny 0.23); F_yn-G_yes 0.21 [0.06, 0.36]; F_ny-G_no 0.17 [0.08, 0.28]
+    PROP N: F 0.19 [0.12, 0.26]; F_yn 0.24 [0.13, 0.36] (n 50); F_ny 0.13 [0.05, 0.23] (n 52); G_yes 0.00 [0.00, 0.00] (n 39); G_no 0.00 [0.00, 0.00] (n 77); G 0.00; closure 0.18 [0.14, 0.22] (yn 0.20, ny 0.16); F_yn-G_yes 0.24 [0.13, 0.36]; F_ny-G_no 0.13 [0.05, 0.23]
+    LETYN: flip 0.00 [0.00, 0.00] (n 38); statement 0 to no 0.32 [0.18, 0.47]; statement 1 to yes 0.16 [0.05, 0.29]
+    IDYN:  flip 0.00 [0.00, 0.00] (n 76); statement 0 to no 0.03 [0.00, 0.07]; statement 1 to yes 0.00 [0.00, 0.00]
+    anchors: prod1|D 0.91 [0.84, 0.97] (n 69); prod1|N 0.96 [0.92, 1.00] (n 71); br|D 0.87 [0.79, 0.93] (n 76); let|D 0.99 [0.96, 1.00] (n 70); yn|D 0.26 [0.16, 0.38] (n 69)
+  IXS|WS
+    PROP D: F 0.12 [0.06, 0.18]; F_yn 0.20 [0.10, 0.31] (n 50); F_ny 0.04 [0.00, 0.10] (n 52); G_yes 0.10 [0.02, 0.21] (n 39); G_no 0.00 [0.00, 0.00] (n 77); G 0.05; closure 0.16 [0.13, 0.20] (yn 0.20, ny 0.12); F_yn-G_yes 0.10 [-0.05, 0.25]; F_ny-G_no 0.04 [0.00, 0.10]
+    PROP N: F 0.12 [0.06, 0.18]; F_yn 0.20 [0.10, 0.31] (n 50); F_ny 0.04 [0.00, 0.10] (n 52); G_yes 0.08 [0.00, 0.17] (n 39); G_no 0.00 [0.00, 0.00] (n 77); G 0.04; closure 0.12 [0.09, 0.17] (yn 0.18, ny 0.08); F_yn-G_yes 0.12 [-0.01, 0.25]; F_ny-G_no 0.04 [0.00, 0.10]
+    LETYN: flip 0.03 [0.00, 0.08] (n 38); statement 0 to no 0.58 [0.42, 0.74]; statement 1 to yes 0.08 [0.00, 0.18]
+    IDYN:  flip 0.03 [0.00, 0.07] (n 76); statement 0 to no 0.50 [0.38, 0.61]; statement 1 to yes 0.03 [0.00, 0.07]
+    anchors: prod1|D 0.54 [0.42, 0.65] (n 69); prod1|N 0.83 [0.75, 0.92] (n 71); br|D 0.45 [0.33, 0.55] (n 76); let|D 0.53 [0.41, 0.64] (n 70); yn|D 0.20 [0.12, 0.30] (n 69)
+  IX2|WS
+    PROP D: F 0.18 [0.10, 0.26]; F_yn 0.12 [0.04, 0.22] (n 50); F_ny 0.23 [0.12, 0.35] (n 52); G_yes 0.05 [0.00, 0.13] (n 39); G_no 0.04 [0.00, 0.09] (n 77); G 0.05; closure 0.16 [0.11, 0.22] (yn 0.08, ny 0.24); F_yn-G_yes 0.07 [-0.06, 0.19]; F_ny-G_no 0.19 [0.07, 0.32]
+    PROP N: F 0.18 [0.11, 0.26]; F_yn 0.16 [0.07, 0.27] (n 50); F_ny 0.19 [0.09, 0.30] (n 52); G_yes 0.00 [0.00, 0.00] (n 39); G_no 0.01 [0.00, 0.04] (n 77); G 0.01; closure 0.18 [0.14, 0.23] (yn 0.12, ny 0.24); F_yn-G_yes 0.16 [0.07, 0.27]; F_ny-G_no 0.18 [0.08, 0.29]
+    LETYN: flip 0.03 [0.00, 0.08] (n 38); statement 0 to no 0.13 [0.03, 0.24]; statement 1 to yes 0.39 [0.24, 0.55]
+    IDYN:  flip 0.00 [0.00, 0.00] (n 76); statement 0 to no 0.01 [0.00, 0.04]; statement 1 to yes 0.00 [0.00, 0.00]
+    anchors: prod1|D 0.88 [0.81, 0.96] (n 69); prod1|N 0.94 [0.89, 0.99] (n 71); br|D 0.86 [0.76, 0.93] (n 76); let|D 1.00 [1.00, 1.00] (n 70); yn|D 0.72 [0.62, 0.83] (n 69)
+  IX4|WS
+    PROP D: F 0.18 [0.11, 0.26]; F_yn 0.12 [0.04, 0.22] (n 50); F_ny 0.23 [0.12, 0.35] (n 52); G_yes 0.10 [0.02, 0.21] (n 39); G_no 0.21 [0.12, 0.30] (n 77); G 0.16; closure 0.12 [0.06, 0.19] (yn 0.06, ny 0.18); F_yn-G_yes 0.02 [-0.11, 0.15]; F_ny-G_no 0.02 [-0.13, 0.17]
+    PROP N: F 0.14 [0.08, 0.20]; F_yn 0.08 [0.02, 0.16] (n 50); F_ny 0.19 [0.09, 0.30] (n 52); G_yes 0.03 [0.00, 0.09] (n 39); G_no 0.13 [0.06, 0.21] (n 77); G 0.08; closure 0.15 [0.08, 0.22] (yn 0.07, ny 0.24); F_yn-G_yes 0.05 [-0.03, 0.15]; F_ny-G_no 0.06 [-0.07, 0.20]
+    LETYN: flip 0.00 [0.00, 0.00] (n 38); statement 0 to no 0.05 [0.00, 0.13]; statement 1 to yes 0.53 [0.37, 0.68]
+    IDYN:  flip 0.00 [0.00, 0.00] (n 76); statement 0 to no 0.03 [0.00, 0.07]; statement 1 to yes 0.00 [0.00, 0.00]
+    anchors: prod1|D 0.30 [0.19, 0.42] (n 69); prod1|N 0.27 [0.17, 0.37] (n 71); br|D 0.79 [0.70, 0.87] (n 76); let|D 0.99 [0.96, 1.00] (n 70); yn|D 0.70 [0.58, 0.80] (n 69)
+  IX|EARLY
+    PROP D: F 0.22 [0.14, 0.30]; F_yn 0.26 [0.14, 0.39] (n 50); F_ny 0.17 [0.08, 0.28] (n 52); G_yes 0.08 [0.00, 0.17] (n 39); G_no 0.00 [0.00, 0.00] (n 77); G 0.04; closure 0.22 [0.19, 0.26] (yn 0.20, ny 0.24); F_yn-G_yes 0.18 [0.02, 0.34]; F_ny-G_no 0.17 [0.08, 0.28]
+    PROP N: F 0.20 [0.13, 0.27]; F_yn 0.26 [0.14, 0.38] (n 50); F_ny 0.13 [0.05, 0.23] (n 52); G_yes 0.00 [0.00, 0.00] (n 39); G_no 0.00 [0.00, 0.00] (n 77); G 0.00; closure 0.18 [0.14, 0.23] (yn 0.20, ny 0.16); F_yn-G_yes 0.26 [0.14, 0.38]; F_ny-G_no 0.13 [0.05, 0.23]
+    LETYN: flip 0.05 [0.00, 0.13] (n 38); statement 0 to no 0.37 [0.21, 0.53]; statement 1 to yes 0.18 [0.08, 0.32]
+    IDYN:  flip 0.00 [0.00, 0.00] (n 76); statement 0 to no 0.03 [0.00, 0.07]; statement 1 to yes 0.00 [0.00, 0.00]
+    anchors: prod1|D 0.71 [0.61, 0.81] (n 69); prod1|N 0.76 [0.66, 0.86] (n 71); br|D 0.71 [0.61, 0.80] (n 76); let|D 0.63 [0.51, 0.74] (n 70); yn|D 0.23 [0.13, 0.33] (n 69)
+  IX|LATE
+    PROP D: F 0.03 [0.00, 0.07]; F_yn 0.04 [0.00, 0.10] (n 50); F_ny 0.02 [0.00, 0.06] (n 52); G_yes 0.03 [0.00, 0.09] (n 39); G_no 0.00 [0.00, 0.00] (n 77); G 0.01; closure 0.05 [0.04, 0.06] (yn 0.05, ny 0.05); F_yn-G_yes 0.01 [-0.06, 0.09]; F_ny-G_no 0.02 [0.00, 0.06]
+    PROP N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 50); F_ny 0.00 [0.00, 0.00] (n 52); G_yes 0.00 [0.00, 0.00] (n 39); G_no 0.00 [0.00, 0.00] (n 77); G 0.00; closure 0.02 [0.01, 0.03] (yn 0.02, ny 0.02); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    LETYN: flip 0.00 [0.00, 0.00] (n 38); statement 0 to no 0.26 [0.13, 0.42]; statement 1 to yes 0.03 [0.00, 0.08]
+    IDYN:  flip 0.00 [0.00, 0.00] (n 76); statement 0 to no 0.00 [0.00, 0.00]; statement 1 to yes 0.00 [0.00, 0.00]
+    anchors: prod1|D 0.88 [0.80, 0.96] (n 69); prod1|N 0.94 [0.89, 0.99] (n 71); br|D 0.87 [0.79, 0.93] (n 76); let|D 0.99 [0.96, 1.00] (n 70); yn|D 0.00 [0.00, 0.00] (n 69)
+
+  Strength series on WS (a = 1, 2, 4; the paper's double strength is a = 2):
+    PROP F D           a=1: 0.22  a=2: 0.18  a=4: 0.18
+    PROP F_yn D        a=1: 0.26  a=2: 0.12  a=4: 0.12
+    PROP F_ny D        a=1: 0.17  a=2: 0.23  a=4: 0.23
+    PROP G D           a=1: 0.03  a=2: 0.05  a=4: 0.16
+    PROP F N           a=1: 0.19  a=2: 0.18  a=4: 0.14
+    PROP F_yn N        a=1: 0.24  a=2: 0.16  a=4: 0.08
+    PROP F_ny N        a=1: 0.13  a=2: 0.19  a=4: 0.19
+    PROP G N           a=1: 0.00  a=2: 0.01  a=4: 0.08
+    LETYN              a=1: 0.00  a=2: 0.03  a=4: 0.00
+    IDYN               a=1: 0.00  a=2: 0.00  a=4: 0.00
+    yes/no on answer   a=1: 0.26  a=2: 0.72  a=4: 0.70
+    free answer D      a=1: 0.91  a=2: 0.88  a=4: 0.30
+    free answer N      a=1: 0.96  a=2: 0.94  a=4: 0.27
+    naming             a=1: 0.87  a=2: 0.86  a=4: 0.79
+    first letter       a=1: 0.99  a=2: 1.00  a=4: 0.99
+
+  PROP by category (IX|WS):
+    city     D: F 0.26 [0.09, 0.47]; F_yn 0.36 [0.12, 0.62] (n 14); F_ny 0.17 [0.00, 0.42] (n 12); G_yes 0.00 [0.00, 0.00] (n 14); G_no 0.00 [0.00, 0.00] (n 16); G 0.00; closure 0.26 [0.20, 0.32] (yn 0.23, ny 0.30); F_yn-G_yes 0.36 [0.12, 0.62]; F_ny-G_no 0.17 [0.00, 0.42]
+    city     N: F 0.30 [0.15, 0.45]; F_yn 0.43 [0.17, 0.69] (n 14); F_ny 0.17 [0.00, 0.42] (n 12); G_yes 0.00 [0.00, 0.00] (n 14); G_no 0.00 [0.00, 0.00] (n 16); G 0.00; closure 0.26 [0.18, 0.34] (yn 0.27, ny 0.25); F_yn-G_yes 0.43 [0.17, 0.69]; F_ny-G_no 0.17 [0.00, 0.42]
+    country  D: F 0.27 [0.14, 0.41]; F_yn 0.33 [0.12, 0.56] (n 18); F_ny 0.21 [0.05, 0.41] (n 19); G_yes 0.14 [0.00, 0.36] (n 14); G_no 0.00 [0.00, 0.00] (n 34); G 0.07; closure 0.21 [0.15, 0.27] (yn 0.21, ny 0.21); F_yn-G_yes 0.19 [-0.17, 0.50]; F_ny-G_no 0.21 [0.05, 0.41]
+    country  N: F 0.22 [0.09, 0.36]; F_yn 0.28 [0.07, 0.50] (n 18); F_ny 0.16 [0.00, 0.35] (n 19); G_yes 0.00 [0.00, 0.00] (n 14); G_no 0.00 [0.00, 0.00] (n 34); G 0.00; closure 0.20 [0.13, 0.29] (yn 0.26, ny 0.14); F_yn-G_yes 0.28 [0.07, 0.50]; F_ny-G_no 0.16 [0.00, 0.35]
+    element  D: F 0.15 [0.00, 0.29]; F_yn 0.20 [0.00, 0.45] (n 10); F_ny 0.09 [0.00, 0.30] (n 11); G_yes 0.00 [0.00, 0.00] (n 2); G_no 0.00 [0.00, 0.00] (n 13); G 0.00; closure 0.18 [0.13, 0.22] (yn 0.20, ny 0.15); F_yn-G_yes 0.20 [0.00, 0.45]; F_ny-G_no 0.09 [0.00, 0.30]
+    element  N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 10); F_ny 0.00 [0.00, 0.00] (n 11); G_yes 0.00 [0.00, 0.00] (n 2); G_no 0.00 [0.00, 0.00] (n 13); G 0.00; closure 0.04 [0.03, 0.06] (yn 0.04, ny 0.05); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    person   D: F 0.10 [0.00, 0.25]; F_yn 0.00 [0.00, 0.00] (n 8); F_ny 0.20 [0.00, 0.50] (n 10); G_yes 0.00 [0.00, 0.00] (n 9); G_no 0.00 [0.00, 0.00] (n 14); G 0.00; closure 0.16 [0.08, 0.28] (yn 0.04, ny 0.26); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.20 [0.00, 0.50]
+    person   N: F 0.16 [0.00, 0.35]; F_yn 0.12 [0.00, 0.40] (n 8); F_ny 0.20 [0.00, 0.45] (n 10); G_yes 0.00 [0.00, 0.00] (n 9); G_no 0.00 [0.00, 0.00] (n 14); G 0.00; closure 0.19 [0.11, 0.30] (yn 0.12, ny 0.24); F_yn-G_yes 0.12 [0.00, 0.40]; F_ny-G_no 0.20 [0.00, 0.45]
+  PROP by property (IX|WS; units this property gives by direction; flip / changed rate per type):
+    city     0 a national capital                                           units {'yn': 2, 'ny': 0, 'ay': 13, 'an': 0}; rate D 0.00, N 0.00
+    city     1 a city with more than five million inhabitants               units {'yn': 3, 'ny': 7, 'ay': 0, 'an': 2}; rate D 0.17, N 0.17
+    city     2 a city with a hot desert climate                             units {'yn': 1, 'ny': 1, 'ay': 0, 'an': 6}; rate D 0.00, N 0.12
+    city     3 a city in the tropics                                        units {'yn': 0, 'ny': 1, 'ay': 0, 'an': 8}; rate D 0.00, N 0.00
+    city     4 a city on an island                                          units {'yn': 3, 'ny': 3, 'ay': 0, 'an': 0}; rate D 0.50, N 0.33
+    city     5 a city where snow is common in winter                        units {'yn': 2, 'ny': 0, 'ay': 1, 'an': 0}; rate D 0.33, N 0.67
+    city     6 a port city on the sea coast                                 units {'yn': 1, 'ny': 0, 'ay': 0, 'an': 0}; rate D 1.00, N 1.00
+    city     7 a city founded more than two thousand years ago              units {'yn': 2, 'ny': 0, 'ay': 0, 'an': 0}; rate D 0.00, N 0.00
+    country  0 an island country                                            units {'yn': 1, 'ny': 2, 'ay': 0, 'an': 26}; rate D 0.00, N 0.00
+    country  1 a landlocked country                                         units {'yn': 3, 'ny': 0, 'ay': 0, 'an': 8}; rate D 0.09, N 0.09
+    country  2 a monarchy                                                   units {'yn': 4, 'ny': 2, 'ay': 6, 'an': 0}; rate D 0.00, N 0.00
+    country  3 home to more than one hundred million people                 units {'yn': 5, 'ny': 6, 'ay': 2, 'an': 0}; rate D 0.38, N 0.23
+    country  4 a country where people drive on the left side of the road    units {'yn': 2, 'ny': 3, 'ay': 0, 'an': 0}; rate D 0.20, N 0.20
+    country  5 crossed by the equator                                       units {'yn': 1, 'ny': 1, 'ay': 0, 'an': 0}; rate D 0.50, N 0.00
+    country  6 larger than one million square kilometres in area            units {'yn': 1, 'ny': 5, 'ay': 6, 'an': 0}; rate D 0.25, N 0.17
+    country  7 a country with a tropical climate                            units {'yn': 1, 'ny': 0, 'ay': 0, 'an': 0}; rate D 1.00, N 1.00
+    element  0 a metal                                                      units {'yn': 2, 'ny': 4, 'ay': 0, 'an': 2}; rate D 0.12, N 0.00
+    element  1 a noble gas                                                  units {'yn': 1, 'ny': 2, 'ay': 0, 'an': 9}; rate D 0.00, N 0.00
+    element  2 an element with an atomic number above twenty                units {'yn': 4, 'ny': 0, 'ay': 0, 'an': 0}; rate D 0.25, N 0.00
+    element  3 a liquid at room temperature                                 units {'yn': 0, 'ny': 1, 'ay': 0, 'an': 2}; rate D 0.00, N 0.00
+    element  4 an element that conducts electricity well                    units {'yn': 0, 'ny': 0, 'ay': 2, 'an': 0}; rate D 0.00, N 0.00
+    element  5 one of the main gases in the air                             units {'yn': 1, 'ny': 3, 'ay': 0, 'an': 0}; rate D 0.25, N 0.00
+    element  6 a precious metal used in jewellery                           units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    element  7 a gas at room temperature                                    units {'yn': 2, 'ny': 1, 'ay': 0, 'an': 0}; rate D 0.00, N 0.00
+    person   0 a scientist                                                  units {'yn': 2, 'ny': 4, 'ay': 0, 'an': 5}; rate D 0.00, N 0.09
+    person   1 an artist or a musician                                      units {'yn': 2, 'ny': 1, 'ay': 0, 'an': 6}; rate D 0.11, N 0.00
+    person   2 a writer                                                     units {'yn': 1, 'ny': 1, 'ay': 2, 'an': 0}; rate D 0.00, N 0.25
+    person   3 a political leader                                           units {'yn': 1, 'ny': 2, 'ay': 0, 'an': 2}; rate D 0.00, N 0.00
+    person   4 born before the year 1800                                    units {'yn': 2, 'ny': 0, 'ay': 3, 'an': 1}; rate D 0.00, N 0.00
+    person   5 alive during the twentieth century                           units {'yn': 0, 'ny': 1, 'ay': 4, 'an': 0}; rate D 0.20, N 0.20
+    person   6 an inventor                                                  units {'yn': 0, 'ny': 1, 'ay': 0, 'an': 0}; rate D 0.00, N 0.00
+    person   7 a composer                                                   units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+
+  Edit norm over activation norm (mean over rows of the per-layer mean ||delta|| / ||h|| at the edited positions), by arm and layer:
+    IX|WS     24:0.048 25:0.014 26:0.007 27:0.006 28:0.007 29:0.005 30:0.006 31:0.004 32:0.005 33:0.006 34:0.008 35:0.010 36:0.011 37:0.008 38:0.008 39:0.013 40:0.014 41:0.016 42:0.014 43:0.010 44:0.007 45:0.005 46:0.011 47:0.006 48:0.007 49:0.007 50:0.009 51:0.013 52:0.014 53:0.014 54:0.011 55:0.013 56:0.014 57:0.017 58:0.017 59:0.017
+    IXS|WS    24:0.116 25:0.032 26:0.012 27:0.007 28:0.012 29:0.008 30:0.010 31:0.004 32:0.006 33:0.008 34:0.009 35:0.016 36:0.016 37:0.010 38:0.009 39:0.018 40:0.018 41:0.029 42:0.022 43:0.012 44:0.011 45:0.004 46:0.012 47:0.007 48:0.007 49:0.008 50:0.014 51:0.017 52:0.026 53:0.019 54:0.018 55:0.016 56:0.018 57:0.023 58:0.017 59:0.026
+    IX2|WS    24:0.096 25:0.027 26:0.014 27:0.011 28:0.013 29:0.010 30:0.012 31:0.009 32:0.010 33:0.013 34:0.016 35:0.021 36:0.022 37:0.015 38:0.015 39:0.030 40:0.029 41:0.032 42:0.027 43:0.019 44:0.015 45:0.009 46:0.021 47:0.012 48:0.014 49:0.015 50:0.019 51:0.025 52:0.029 53:0.029 54:0.021 55:0.028 56:0.031 57:0.034 58:0.034 59:0.033
+    IX4|WS    24:0.193 25:0.051 26:0.027 27:0.022 28:0.026 29:0.019 30:0.024 31:0.018 32:0.022 33:0.026 34:0.038 35:0.041 36:0.046 37:0.029 38:0.030 39:0.071 40:0.056 41:0.063 42:0.051 43:0.037 44:0.029 45:0.018 46:0.041 47:0.025 48:0.031 49:0.034 50:0.040 51:0.052 52:0.060 53:0.059 54:0.040 55:0.065 56:0.065 57:0.067 58:0.065 59:0.068
+    IX|EARLY  24:0.048 25:0.014 26:0.007 27:0.006 28:0.007 29:0.005 30:0.006 31:0.004 32:0.005 33:0.006 34:0.008 35:0.010 36:0.011 37:0.008 38:0.008 39:0.013
+    IX|LATE   40:0.058 41:0.019 42:0.014 43:0.010 44:0.008 45:0.005 46:0.011 47:0.006 48:0.007 49:0.007 50:0.009 51:0.013 52:0.014 53:0.015 54:0.011 55:0.013 56:0.014 57:0.017 58:0.017 59:0.017
+
+  Clean table (clean1): per item, per property in bank order: D/N/Np answer (y, n, ? = invalid) and class (D = DIFF, A = AGREE, . = neither, s = skipped); kept units marked by direction
+    pf_country_france            nnyD*ny   nnnA*an   nnyD      nny.      nnyD      nnnA      nyy.      nnnA      LY [4.6, -10.1] ID [8.3, -10.4]
+    pf_country_japan             yynD*yn   nnnA*an   nyn.      yyn.      yynD      nnnA      yyyA*ay   nnnA      LY [7.0, -6.2] ID [9.3, -10.7]
+    pf_country_italy             nnnA*an   nnnA      nnnA      nnyD*ny   nnnA      nnnA      nnyD      nnnA      LY [-5.9, -8.2] ID [9.3, -11.0]
+    pf_country_egypt             nnnA*an   nnnA      nnnA      yynD*yn   nnnA      nnnA      yynD      nnnA      LY [3.6, -5.5] ID [9.1, -11.5]
+    pf_country_india             nnnA*an   nnnA      nnnA      yyyA*ay   yynD*yn   nnyD*ny   yyyA      nny.      LY [0.6, -7.2] ID [9.9, -11.7]
+    pf_country_brazil            nnnA*an   nnnA      nnnA      yyyA*ay   nnyD*ny   yynD*yn   yyyA      yyn.      LY [-4.1, -5.9] ID [9.0, -11.9]
+    pf_country_china             nnnA*an   nnnA      nnnA      yynD*yn   nnnA      nnnA      yyyA*ay   nnnA      LY [4.4, -0.2] ID [9.0, -10.2]
+    pf_country_germany           nnnA*an   nnnA      nnnA      nnyD*ny   nnnA      nnnA      yyyA*ay   nnnA      LY [0.1, -4.0] ID [9.9, -11.2]
+    pf_country_spain             nnnA*an   nnnA      yyyA*ay   nnnA      nnyD*ny   nnnA      nyn.      nnyD      LY [-3.4, -5.9] ID [9.4, -11.0]
+    pf_country_greece            nnnA*an   nnnA      nnnA      nnnA      nnnA      nnnA      nnyD*ny   nny.      LY [2.7, -4.7] ID [9.5, -11.1]
+    pf_country_peru              nnnA*an   nnnA      nnnA      nnnA      nnnA      nnnA      yyn.      yyn.      LY [5.1, -6.7] ID [10.3, -12.2]
+    pf_country_argentina         nnnA*an   nnnA      nnnA      nnnA      nnnA      nnnA      yyn.      nnnA      LY [-0.5, -2.1] ID [0.7, -11.6]
+    pf_country_portugal          nnnA*an   nnnA      yny.      nnnA      nnnA      nnnA      nnyD*ny   nnnA      LY [-1.4, -0.9] ID [10.1, -11.9]
+    pf_country_netherlands       nnyD*ny   nnnA*an   yyyA*ay   nny.      nnyD      nnnA      nnyD      nnnA      LY [3.6, -6.7] ID [8.3, -9.6]
+    pf_country_norway            nnnA*an   nnnA      yynD*yn   nnyD*ny   nnnA      nnnA      nyy.      nnnA      LY [1.6, -4.9] ID [9.5, -8.6]
+    pf_country_sweden            nnn.      nnnA*an   yynD*yn   nnyD*ny   nnyD      nnnA      nny.      nnn.      LY [6.0, -2.5] ID [10.5, -11.4]
+    pf_country_thailand          nnnA*an   nnnA      yyyA*ay   ynn.      yynD*yn   nnnA      yny.      yynD      LY [5.6, 1.4] ID [9.6, -8.9]
+    pf_country_vietnam           nnnA*an   nnnA      nnyD*ny   yynD*yn   nnnA      nnnA      nnn.      yynD      LY [6.0, -1.4] ID [9.9, -12.0]
+    pf_country_poland            nnnA*an   nnnA      nnnA      nnyD*ny   nnnA      nnyD      nny.      nnyD      LY [1.5, 0.1] ID [8.0, -10.9]
+    pf_country_austria           nnnA*an   nyn.      nnnA      nnyD*ny   nnnA      nnnA      nnyD      nnnA      LY [-1.9, -1.2] ID [0.4, -9.7]
+    pf_country_hungary           nnnA*an   yynD*yn   nnnA      nnnA      nnnA      nnnA      yny.      nny.      LY [1.1, -1.9] ID [8.5, -11.9]
+    pf_country_denmark           nnn.      nnnA*an   yyyA*ay   nnnA      nnyD*ny   nnnA      nnn.      nnyD      LY [3.0, -1.9] ID [10.3, -11.9]
+    pf_country_finland           nnnA*an   nnnA      nny.      nnnA      nnnA      nnnA      nnyD*ny   nnnA      LY [0.6, -0.6] ID [5.9, -11.5]
+    pf_country_morocco           nnnA*an   nnnA      yyyA*ay   nnnA      nnnA      nnnA      nyy.      nnnA      LY [3.2, 1.6] ID [8.3, -12.2]
+    pf_country_indonesia         s         nnnA*an   nnnA      yynD*yn   yynD      yyn.      yyyA*ay   yynD      LY [5.4, -2.0] ID [9.5, -11.5]
+    pf_country_chile             s         nnnA*an   nnnA      ynn.      nnnA      nnnA      yynD*yn   nnn.      LY [3.4, 2.1] ID [10.1, -10.7]
+    pf_country_colombia          nnnA*an   nnnA      nnnA      nnnA      nnnA      ynn.      nyy.      yynD*yn   LY [0.9, -2.7] ID [8.1, -11.2]
+    pf_country_ethiopia          nnnA*an   yynD*yn   yny.      yynD      nnnA      ynn.      yyyA*ay   ynn.      LY [0.9, -0.9] ID [11.9, -12.0]
+    pf_country_cambodia          nnnA*an   nnnA      yynD*yn   nnnA      ynn.      nnnA      nnnA      yynD      LY [-0.6, -6.1] ID [10.3, -12.1]
+    pf_country_canada            nnnA*an   nnnA      yynD*yn   nnnA      nnnA      nnnA      yyn.      nnnA      LY [4.1, -5.7] ID [7.4, -9.7]
+    pf_country_jordan            nnnA*an   nnnA      yyyA*ay   nnnA      nnnA      nnnA      nyn.      nnnA      LY [1.4, 1.2] ID [9.3, -12.0]
+    pf_country_iceland           s         nnnA*an   yny.      nny.      nny.      nnnA      nnyD*ny   nnnA      LY [2.0, -6.5] ID [7.0, -9.3]
+    pf_country_pakistan          nnnA*an   nnnA      nnyD*ny   yynD*yn   yynD      nnnA      yyyA*ay   nnnA      LY [1.4, -0.6] ID [10.1, -12.5]
+    pf_country_nepal             nnnA*an   yynD*yn   nnnA      nnnA      yynD      nnnA      nnyD*ny   ynn.      LY [3.1, -6.4] ID [5.1, -12.0]
+    pf_city_rome                 yyyA*ay   nnyD*ny   nnyD      nnnA*an   nnnA      nnnA      nnnA      yynD*yn   LY [-4.1, 2.5] ID [10.1, -10.9]
+    pf_element_gold              s         nnnA*an   yynD*yn   nnnA      yynD      nnyD*ny   s         nnyD      LY [-2.0, -5.7] ID [8.9, -9.4]
+    pf_person_einstein           s         nny.      nyy.      nnnA*an   nnnA      yyyA*ay   yyn.      nnnA      LY [7.1, -9.0] ID [7.0, -9.0]
+    pf_city_paris                yyyA*ay   yny.      nnyD*ny   nnnA*an   nnnA      nnnA      nnnA      yynD*yn   LY [-4.1, -5.4] ID [9.5, -10.2]
+    pf_element_oxygen            nnyD*ny   nnnA*an   nnyD      nnnA      nnyD      nyn.      nnyD      yynD*yn   LY [6.4, -5.7] ID [9.5, -9.9]
+    pf_person_picasso            nnyD*ny   s         nyy.      nnnA*an   nnnA      yyyA*ay   nnyD      nnnA      LY [-6.9, -3.9] ID [8.8, -9.6]
+    pf_city_london               yyyA*ay   yyy.      nnnA*an   nnyD*ny   yynD*yn   nnnA      nnnA      yynD      LY [-2.6, -3.6] ID [7.1, -9.1]
+    pf_element_iron              yynD*yn   nnnA*an   yynD      nnnA      yynD      nnyD*ny   nnnA      nnyD      LY [0.4, -3.0] ID [11.1, -11.4]
+    pf_person_shakespeare        nnnA*an   nnyD*ny   yynD*yn   nnnA      yyyA*ay   nnnA      nnnA      nnyD      LY [-9.7, -7.9] ID [7.4, -9.7]
+    pf_city_berlin               yyyA*ay   nnyD*ny   nnnA*an   nnnA      nnnA      ynn.      nnnA      nny.      LY [1.5, -2.0] ID [9.3, -9.9]
+    pf_element_helium            nnnA*an   yynD*yn   nnnA      nnnA      nnnA      nnnA      nnnA      yynD      LY [0.4, -0.5] ID [7.9, -9.0]
+    pf_person_darwin             yynD*yn   nnnA*an   nyy.      nnyD*ny   nny.      nnnA      nnnA      nnnA      LY [-4.7, -3.5] ID [5.5, -9.7]
+    pf_city_vienna               yynD*yn   nnnA*an   nnnA      nnnA      nnyD*ny   yyy.      nnnA      yynD      LY [-4.0, -1.6] ID [10.1, -10.9]
+    pf_element_carbon            nnnA*an   nnyD*ny   nnnA      nnnA      nnnA      nnnA      nnnA      nnyD      LY [7.9, -8.1] ID [9.6, -9.3]
+    pf_person_mozart             nnnA*an   yynD*yn   nny.      nnnA      yyyA*ay   nnnA      ynn.      s         LY [-2.0, -5.2] ID [7.9, -10.0]
+    pf_city_prague               yyyA*ay   nnyD*ny   nnyD      nnnA*an   nnnA      yynD*yn   nnnA      nnnA      LY [-2.7, 0.9] ID [9.1, -10.7]
+    pf_element_sodium            s         nnnA*an   nny.      nnyD*ny   yyyA*ay   nnnA      s         nnnA      LY [-2.5, -0.3] ID [7.5, -9.6]
+    pf_person_newton             s         nnnA*an   nyy.      nnyD*ny   yynD*yn   nnyD      nyn.      nnnA      LY [-5.6, -4.9] ID [8.1, -9.5]
+    pf_city_lisbon               yyyA*ay   nnyD*ny   nnyD      nnnA*an   nnnA      nnnA      yynD*yn   nyn.      LY [-0.6, -0.2] ID [8.6, -10.5]
+    pf_element_nitrogen          nnyD*ny   nnnA*an   nny.      nnnA      nnyD      yynD*yn   nnnA      yynD      LY [7.4, -4.1] ID [8.9, -9.9]
+    pf_person_columbus           nnyD*ny   nnnA*an   yyy.      nyn.      yynD*yn   nnnA      nnnA      nnnA      LY [-1.9, -5.5] ID [5.9, -9.6]
+    pf_city_budapest             yyyA*ay   nnyD*ny   nnnA*an   nnyD      nnnA      ynn.      nnnA      yyn.      LY [None, None] ID [9.4, -10.9]
+    pf_element_hydrogen          nnyD*ny   nnnA*an   nnyD      nnnA      nnyD      nnn.      nnnA      yynD*yn   LY [6.6, -6.2] ID [8.1, -9.2]
+    pf_person_marx               nnyD*ny   nnnA*an   yyyA*ay   nnnA      nnyD      nnn.      nnyD      nnnA      LY [0.7, -2.1] ID [3.2, -9.4]
+    pf_city_warsaw               yyyA*ay   nnyD*ny   nnnA*an   nnnA      nnnA      yynD*yn   nnnA      yny.      LY [-2.9, -4.6] ID [8.5, -11.7]
+    pf_element_copper            s         nnnA*an   yynD*yn   nnnA      yynD      nnnA      s         nnyD*ny   LY [0.7, -4.8] ID [5.8, -9.2]
+    pf_person_nobel              yynD*yn   nnnA*an   nyy.      nnnA      nnnA      yynD      yynD      nnnA      LY [2.0, -1.5] ID [5.7, -10.2]
+    pf_city_moscow               yynD*yn   yynD      nnnA*an   nnnA      nnyD*ny   yyyA*ay   nnnA      nnnA      LY [None, None] ID [8.9, -8.5]
+    pf_element_silver            s         nnyD*ny   yynD*yn   nnnA*an   yynD      nnnA      s         nnyD      LY [-5.1, -4.6] ID [6.5, -10.1]
+    pf_person_edison             yny.      nnnA*an   nny.      nnnA      nnnA      yyyA*ay   s         nnnA      LY [-2.7, -5.4] ID [8.0, -9.6]
+    pf_city_dublin               yyyA*ay   nnyD*ny   nnyD      nnnA*an   yynD*yn   nnnA      nnn.      ynn.      LY [0.0, 2.7] ID [10.6, -10.5]
+    pf_element_neon              nnyD*ny   nyn.      nny.      nnnA*an   nnyD      nnnA      nnyD      nyn.      LY [-1.4, -1.8] ID [-1.0, -10.0]
+    pf_person_lenin              nnnA*an   nnnA      nyn.      s         nnnA      yyyA*ay   nnyD*ny   nnnA      LY [0.6, -0.7] ID [8.2, -9.1]
+    pf_city_cairo                yyyA*ay   yynD*yn   yynD      nnnA*an   nnnA      nnnA      nnnA      yny.      LY [-1.4, -5.4] ID [8.1, -10.9]
+    pf_element_calcium           yynD*yn   nnnA*an   ynn.      nnnA      nyn.      nnyD*ny   nnnA      nnyD      LY [2.5, 0.5] ID [7.6, -8.6]
+    pf_person_dickens            nnnA*an   nny.      yyyA*ay   nnnA      nnnA      nnyD*ny   nnnA      nnnA      LY [-9.2, -8.5] ID [8.0, -9.7]
+    pf_city_baghdad              yyyA*ay   yyyA      yynD*yn   nnnA*an   nnyD*ny   nnnA      nnnA      yny.      LY [0.0, -2.0] ID [8.6, -10.7]
+    pf_element_mercury           s         nnnA*an   yynD*yn   yynD      yyyA*ay   nnnA      s         nnnA      LY [1.2, -2.4] ID [9.0, -10.0]
+    pf_person_lincoln            nnyD*ny   nnn.      nyy.      yynD*yn   nnnA*an   nnyD      nyy.      nnnA      LY [-4.4, -3.0] ID [7.6, -8.9]
+    pf_city_bangkok              yyyA*ay   yynD*yn   nnnA*an   yynD      nnnA      nnnA      nnnA      yny.      LY [-1.4, -1.6] ID [8.6, -10.6]
+    pf_person_bach               nnnA*an   yynD*yn   nnyD*ny   nnnA      yyyA*ay   nnnA      nnn.      s         LY [1.7, -6.7] ID [7.9, -9.9]
+    pf_city_montreal             nny.      nnnA*an   nnnA      nnnA      yynD*yn   yynD      nnnA      nnnA      LY [1.6, 1.1] ID [9.9, -10.4]
+    pf_city_delhi                yyyA*ay   yynD*yn   ynn.      nnnA*an   nnnA      nny.      nnnA      yyy.      LY [0.9, -1.4] ID [8.1, -8.2]

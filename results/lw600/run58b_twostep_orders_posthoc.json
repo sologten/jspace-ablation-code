@@ -1,0 +1,85 @@
+{
+ "note": "post hoc detail, computed 2026-12-12 after the production results were read: picks by order and with the orders' margins added, on the kept items K, by run58b_analyze.view",
+ "rows": {
+  "J++|intact": {
+   "K": 75,
+   "lost": 0,
+   "strict_all": 73,
+   "added_all": 75,
+   "strict_lost": 0,
+   "added_lost": 0,
+   "right_order0_A_correct": 75,
+   "right_order1_B_correct": 73
+  },
+  "J++|random control": {
+   "K": 75,
+   "lost": 8,
+   "strict_all": 70,
+   "added_all": 72,
+   "strict_lost": 8,
+   "added_lost": 8,
+   "right_order0_A_correct": 74,
+   "right_order1_B_correct": 71
+  },
+  "J++|mean reset": {
+   "K": 75,
+   "lost": 63,
+   "strict_all": 63,
+   "added_all": 73,
+   "strict_lost": 53,
+   "added_lost": 62,
+   "right_order0_A_correct": 73,
+   "right_order1_B_correct": 65
+  },
+  "J++|zero reset": {
+   "K": 75,
+   "lost": 74,
+   "strict_all": 58,
+   "added_all": 66,
+   "strict_lost": 57,
+   "added_lost": 65,
+   "right_order0_A_correct": 74,
+   "right_order1_B_correct": 58
+  },
+  "J-lens|intact": {
+   "K": 75,
+   "lost": 0,
+   "strict_all": 73,
+   "added_all": 75,
+   "strict_lost": 0,
+   "added_lost": 0,
+   "right_order0_A_correct": 75,
+   "right_order1_B_correct": 73
+  },
+  "J-lens|random control": {
+   "K": 75,
+   "lost": 4,
+   "strict_all": 71,
+   "added_all": 72,
+   "strict_lost": 3,
+   "added_lost": 4,
+   "right_order0_A_correct": 74,
+   "right_order1_B_correct": 71
+  },
+  "J-lens|mean reset": {
+   "K": 75,
+   "lost": 37,
+   "strict_all": 72,
+   "added_all": 74,
+   "strict_lost": 35,
+   "added_lost": 37,
+   "right_order0_A_correct": 74,
+   "right_order1_B_correct": 72
+  },
+  "J-lens|zero reset": {
+   "K": 75,
+   "lost": 69,
+   "strict_all": 61,
+   "added_all": 70,
+   "strict_lost": 56,
+   "added_lost": 65,
+   "right_order0_A_correct": 75,
+   "right_order1_B_correct": 61
+  }
+ }
+}

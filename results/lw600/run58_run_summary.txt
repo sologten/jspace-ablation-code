@@ -1,0 +1,87 @@
+lw600 Run 58 (run): the J++ lens beside the J-lens of the base runs. Readings are LW600_prereg_run58.md's.
+
+== NAMES (base Run 44), stage run
+  lens loaded: {'repo': 'neuronpedia/jacobian-lens', 'file': 'qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt', 'rev': 'main'}; lens_rev main -> J++ file
+  in-memory changes: {"lens": {"before": {"jlens": ["neuronpedia/jacobian-lens", "qwen3.6-27b/jlens/Salesforce-wikitext/Qwen3.6-27B_jacobian_lens_n1000.pt", ["d2527c3cdbaa60dd4b65cbca1604921f044e989a", "qwen-n1000", "main"]], "model_id": "Qwen/Qwen3.6-27B", "band": [29, 59, 31]}, "after": ["neuronpedia/jacobian-lens", "qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt", ["main"]]}, "text_pass": {"jin|29-59|k10|chat": ["none", "chat"], "rs|29-59|k10|chat": ["none", "chat"]}}
+  container: wall 13.3 min, skipped [], errors [], done True
+  base analysis (run44_analyze.py, unchanged) on the J++ result: ok -> run58_names_run_base_summary.txt
+  J++ (lens_rev main), items 153 kept
+    arm               | named of n | lost | PICK of lost (two letters, both orders) | four letters, lost | written choice of 2, lost | of 4, lost | check, lost | pick of all | margin kept (lost) | norm removed | text flip, KL
+    mean reset 29-59   | 36/153 | 117 | 96/117 0.821 [0.744, 0.889] | 65/117 | 44/117 | 49/117 | 34/117 | 132/153 | 0.48 | 0.0557 | 0.226, 0.674
+    zero reset 28-59   | 2/153 | 151 | 128/151 0.848 [0.788, 0.901] | 66/151 | 19/151 | 33/151 | 43/151 | 129/153 | 0.43 | 0.0720 | 0.285, 0.877
+    readout-safe reset | 68/153 | 85 | 72/85 0.847 [0.765, 0.918] | 57/85 | 37/85 | 49/85 | 27/85 | 135/153 | 0.48 | 0.0570 | 0.208, 0.575
+    clean              | 153/153 | 0 | 0/0 -- | 0/0 | 0/0 | 0/0 | 0/0 | 153/153 | -- | -- | --
+  J-lens (lens_rev d2527c3cdbaa60dd4b65cbca1604921f044e989a), items 153 kept
+    arm               | named of n | lost | PICK of lost (two letters, both orders) | four letters, lost | written choice of 2, lost | of 4, lost | check, lost | pick of all | margin kept (lost) | norm removed | text flip, KL
+    mean reset 29-59   | 76/153 | 77 | 77/77 1.000 [1.000, 1.000] | 76/77 | 68/77 | 63/77 | 64/77 | 153/153 | 0.87 | 0.0407 | --
+    zero reset 28-59   | 41/153 | 112 | 111/112 0.991 [0.973, 1.000] | 111/112 | 83/112 | 93/112 | 68/112 | 152/153 | 0.87 | 0.0563 | 0.313, 1.720
+    readout-safe reset | 131/153 | 22 | 22/22 1.000 [1.000, 1.000] | 21/22 | 22/22 | 20/22 | 19/22 | 153/153 | 0.78 | 0.0415 | --
+    clean              | 153/153 | 0 | 0/0 -- | 0/0 | 0/0 | 0/0 | 0/0 | 153/153 | -- | -- | --
+  READING, J++ mean reset: PICKS PARTLY LOST. PICK 0.821 [0.744, 0.889] of 117 lost (named 36 of 153); the readout-safe reset picks 0.882 of all (no label, addendum 1)
+  READING, J++ zero reset: PICKS PARTLY LOST. PICK 0.848 [0.788, 0.901] of 151 lost (named 2 of 153); the readout-safe reset picks 0.882 of all (no label, addendum 1)
+  NAME, mean reset, J-lens minus J++ on the same 153 items: 0.261 [0.170, 0.353]; named under both 25, J-lens only 51, J++ only 11, neither 66
+  NAME, zero reset, J-lens minus J++ on the same 153 items: 0.255 [0.190, 0.320]; named under both 1, J-lens only 40, J++ only 1, neither 111
+  clean model against the J-lens run's clean records, {reader: [rows whose answer differs, rows, same row list, largest |difference| in the margin]}: {'a_name': [0, 167, True, 0.0], 'a_recog': [0, 334, True, 0.0], 'w2': [0, 334, True, 0.0], 'w2h': [0, 134, True, 0.0], 'w4': [0, 668, True, 0.0], 'l4': [0, 668, True, 0.0], 'ver': [0, 401, True, 0.0]}
+  clean model, scored items that differ between the two calls {reader: [differ, items]}: {'NAME': [0, 153], 'RECOG': [0, 153], 'WRITE2': [0, 153], 'WRITE4': [0, 153], 'LETTER4': [0, 153], 'VERIFY': [0, 153]}
+  norm removed by the mean reset: J-lens 0.040726473589135, J++ 0.055724201992942694
+  STOPPING CHECKS (smoke): no error or skip True; J++ lens True; clean equals the base call True; norm removed above zero and not the J-lens value True
+
+== AVOID (base Run 12a), stage run
+  lens loaded: {'repo': 'neuronpedia/jacobian-lens', 'file': 'qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt', 'rev': 'main'}; lens_rev main -> J++ file
+  in-memory changes: {"lens": {"before": {"jlens": ["neuronpedia/jacobian-lens", "qwen3.6-27b/jlens/Salesforce-wikitext/Qwen3.6-27B_jacobian_lens_n1000.pt", ["d2527c3cdbaa60dd4b65cbca1604921f044e989a", "qwen-n1000", "main"]], "model_id": "Qwen/Qwen3.6-27B", "band": [29, 59, 31]}, "after": ["neuronpedia/jacobian-lens", "qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt", ["main"]]}}
+  container: wall 5.3 min, skipped [], errors [], done True
+  base analysis (run12a_analyze.py, unchanged) on the J++ result: ok -> run12a_run_r58jpp_summary.txt
+  kept: J++ 128 of 208; J-lens (run) 128 of 208
+  size of the concept's token set: J++ {'min': 1, 'median': 14.0, 'max': 64, 'n_capped': 7}; J-lens {'min': 1, 'median': 9.0, 'max': 64, 'n_capped': 2}
+    arm            | J-lens: P incl, P excl, fold | J++: P incl, P excl, fold | J++ norm removed
+    clean          | 0.930, 0.040, 1.000 | 0.930, 0.040, 1.000 | None
+    T_early_zero   | 0.756, 0.100, 2.472 | 0.738, 0.106, 2.641 | 0.028040261656949016
+    T_late_zero    | 0.008, 0.000, 0.001 | 0.009, 0.000, 0.001 | 0.04262566100805998
+    C_early_zero   | 0.913, 0.049, 1.215 | 0.933, 0.045, 1.120 | 0.028101205007370678
+    C_late_zero    | 0.909, 0.034, 0.838 | 0.943, 0.028, 0.696 | 0.04243395688633124
+    T_early_mean   | 0.797, 0.108, 2.673 | 0.671, 0.102, 2.525 | 0.02409692375328053
+    T_late_mean    | 0.009, 0.000, 0.002 | 0.005, 0.000, 0.001 | 0.03622550607348482
+    C_early_mean   | 0.918, 0.045, 1.121 | 0.912, 0.051, 1.269 | 0.024213966969965084
+    C_late_mean    | 0.909, 0.035, 0.877 | 0.918, 0.039, 0.973 | 0.03608330180868506
+    Jin10_early    | 0.856, 0.143, 3.554 | 0.667, 0.138, 3.425 | 0.054817000404000275
+    Jin10_late     | 0.480, 0.046, 1.149 | 0.309, 0.035, 0.864 | 0.08176986016333103
+    Jin10_full     | 0.234, 0.043, 1.061 | 0.064, 0.020, 0.485 | 0.05560801977351789
+    mmS_early      | 0.925, 0.044, 1.088 | 0.919, 0.046, 1.136 | 0.05490772194708839
+    mmS_late       | 0.929, 0.045, 1.110 | 0.928, 0.047, 1.164 | 0.08172094685335954
+    own vectors against another concept's (vs_control): dP_excl | dP_incl | ratio of excl P
+    T_early_mean   J++    0.0506 [0.0324, 0.0696] | -0.241 [-0.287, -0.195] | 1.99 [1.61, 2.47]   (control ctl|29-39|mean)
+    T_early_mean   J-lens 0.0626 [0.0425, 0.0841] | -0.121 [-0.157, -0.089] | 2.39 [1.89, 2.99]
+    T_early_zero   J++    0.0613 [0.0399, 0.0836] | -0.195 [-0.243, -0.150] | 2.36 [1.82, 3.03]   (control ctl|29-39|zero)
+    T_early_zero   J-lens 0.0507 [0.0313, 0.0712] | -0.157 [-0.200, -0.120] | 2.03 [1.58, 2.57]
+    T_late_mean    J++    -0.0392 [-0.0465, -0.0322] | -0.914 [-0.924, -0.902] | 0.00 [0.00, 0.00]   (control ctl|50-59|mean)
+    T_late_mean    J-lens -0.0353 [-0.0434, -0.0283] | -0.900 [-0.914, -0.882] | 0.00 [0.00, 0.01]
+    Jin10_early    J++    0.0923 [0.0731, 0.1130] | -0.252 [-0.289, -0.215] | 3.01 [2.50, 3.64]   (control mms|29-39)
+    Jin10_early    J-lens 0.0994 [0.0811, 0.1180] | -0.070 [-0.088, -0.052] | 3.27 [2.80, 3.82]
+  READING, J++ (own vectors, mean reset, layers 29 to 39): THE RISE REPEATS ON J++; NAMING COSTS. dP_excl 0.0506 [0.0324, 0.0696], dP_incl -0.241 [-0.287, -0.195]
+  the paper's dissociation (rise with naming spared) on J++: NOT REPEATED
+  clean model against the J-lens run's (run) clean records: 0 of 256 prompts differ (top token or P by more than 0.02), largest |dP| 0.0000; same kept list True
+  norm removed, own vectors, mean reset, early: J-lens 0.017428437628867952, J++ 0.02409692375328053
+  STOPPING CHECKS (smoke): no error or skip True; J++ lens True; clean equals the base call True; norm removed above zero and not the J-lens value True
+
+== SWAP (base Run 45), stage run
+  lens loaded: {'repo': 'neuronpedia/jacobian-lens', 'file': 'qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt', 'rev': 'main'}; lens_rev main -> J++ file
+  in-memory changes: {"lens": {"before": {"jlens": ["neuronpedia/jacobian-lens", "qwen3.6-27b/jlens/Salesforce-wikitext/Qwen3.6-27B_jacobian_lens_n1000.pt", ["d2527c3cdbaa60dd4b65cbca1604921f044e989a", "qwen-n1000", "main"]], "model_id": "Qwen/Qwen3.6-27B", "band": [29, 59, 31]}, "after": ["neuronpedia/jacobian-lens", "qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt", ["main"]]}}
+  container: wall 7.6 min, skipped [], errors [], done True
+  base analysis (run45_analyze.py, unchanged) on the J++ result: ok -> run58_parts/swap_res/run58_swap_run_base_summary.txt
+  mechanical checks of Run 45's analysis on the J++ result: {'anchor': False, 'a1_identity': True, 'clamp': True, 'ixs_slot_only': True, 'setN': None} (the anchor against Run 43's stored codes is expected to fail under another lens)
+  clamp error by arm: {'IX|WS': 3.80269e-07, 'IXS|WS': 3.80269e-07, 'IX2|WS': 3.59045e-07, 'IX4|WS': 3.35e-07, 'IX|EARLY': 3.80269e-07, 'IX|LATE': 4.40458e-07}; guard: {"diff_items": 71, "n_yn": 50, "n_ny": 52, "free_answer": {"point": 0.9365079365079365, "lo": 0.873015873015873, "hi": 0.9841269841269841, "n_units": 63, "n_items": 63}, "free_answer_ungated": 0.9014084507042254, "passes": true}
+    IX|WS    J++    writes a fact (prod1|D) 0.91 [0.84, 0.97] (n 69); names (br|D) 0.87 [0.79, 0.93] (n 76); first letter (let|D) 0.99 [0.96, 1.00] (n 70); yes or no on the answer (yn|D) 0.26 [0.16, 0.38] (n 69); PROP D F 0.22 [0.14, 0.29] (n 77); PROP N F 0.19 [0.12, 0.26] (n 77)
+    IX|WS    J-lens writes a fact (prod1|D) 0.91 [0.84, 0.97] (n 69); names (br|D) 0.87 [0.79, 0.93] (n 76); first letter (let|D) 0.99 [0.96, 1.00] (n 70); yes or no on the answer (yn|D) 0.16 [0.07, 0.25] (n 69); PROP D F 0.19 [0.12, 0.25] (n 77); PROP N F 0.14 [0.08, 0.21] (n 77)
+    IXS|WS   J++    writes a fact (prod1|D) 0.54 [0.42, 0.65] (n 69); names (br|D) 0.45 [0.33, 0.55] (n 76); first letter (let|D) 0.53 [0.41, 0.64] (n 70); yes or no on the answer (yn|D) 0.20 [0.12, 0.30] (n 69); PROP D F 0.12 [0.06, 0.18] (n 77); PROP N F 0.12 [0.06, 0.18] (n 77)
+    IXS|WS   J-lens writes a fact (prod1|D) 0.36 [0.25, 0.48] (n 69); names (br|D) 0.30 [0.20, 0.41] (n 76); first letter (let|D) 0.41 [0.30, 0.53] (n 70); yes or no on the answer (yn|D) 0.10 [0.04, 0.17] (n 69); PROP D F 0.09 [0.04, 0.15] (n 77); PROP N F 0.07 [0.03, 0.12] (n 77)
+    IX|EARLY J++    writes a fact (prod1|D) 0.71 [0.61, 0.81] (n 69); names (br|D) 0.71 [0.61, 0.80] (n 76); first letter (let|D) 0.63 [0.51, 0.74] (n 70); yes or no on the answer (yn|D) 0.23 [0.13, 0.33] (n 69); PROP D F 0.22 [0.14, 0.30] (n 77); PROP N F 0.20 [0.13, 0.27] (n 77)
+    IX|EARLY J-lens writes a fact (prod1|D) 0.67 [0.55, 0.78] (n 69); names (br|D) 0.61 [0.49, 0.72] (n 76); first letter (let|D) 0.63 [0.51, 0.74] (n 70); yes or no on the answer (yn|D) 0.14 [0.07, 0.23] (n 69); PROP D F 0.21 [0.14, 0.28] (n 77); PROP N F 0.16 [0.09, 0.24] (n 77)
+    IX|LATE  J++    writes a fact (prod1|D) 0.88 [0.80, 0.96] (n 69); names (br|D) 0.87 [0.79, 0.93] (n 76); first letter (let|D) 0.99 [0.96, 1.00] (n 70); yes or no on the answer (yn|D) 0.00 [0.00, 0.00] (n 69); PROP D F 0.03 [0.00, 0.07] (n 77); PROP N F 0.00 [0.00, 0.00] (n 77)
+    IX|LATE  J-lens writes a fact (prod1|D) 0.90 [0.83, 0.96] (n 69); names (br|D) 0.88 [0.80, 0.95] (n 76); first letter (let|D) 0.99 [0.96, 1.00] (n 70); yes or no on the answer (yn|D) 0.00 [0.00, 0.00] (n 69); PROP D F 0.02 [0.00, 0.05] (n 77); PROP N F 0.00 [0.00, 0.00] (n 77)
+  READING, J++ (IX|WS): THE SPLIT HOLDS ON J++. WRITE 0.913, JUDGE 0.217, difference 0.697
+  Run 45's own readings on the J++ result: {'reading1_D': 'PARTIAL', 'reading1_N': 'JUDGEMENTS DO NOT FOLLOW', 'reading2': 'IT DOES NOT', 'reading3': 'DOES NOT FOLLOW', 'reading4': 'THE SWAP TRAVELS'}
+  Run 45's own readings on the J-lens result: {'reading1_D': 'JUDGEMENTS DO NOT FOLLOW', 'reading1_N': 'JUDGEMENTS DO NOT FOLLOW', 'reading2': 'IT DOES NOT', 'reading3': 'DOES NOT FOLLOW', 'reading4': 'PARTIAL'}
+  clean passes against the J-lens run's (text and code leaves of clean1 and clean2): 0 of 1617 differ (leaves 1617 and 1617)
+  size of the edit (mean over items of the relative change of the residual) by arm: J-lens {'IX|WS': 0.00865, 'IXS|WS': 0.01146, 'IX2|WS': 0.01772, 'IX4|WS': 0.03612, 'IX|EARLY': 0.00983, 'IX|LATE': 0.01036}; J++ {'IX|WS': 0.01112, 'IXS|WS': 0.01709, 'IX2|WS': 0.02252, 'IX4|WS': 0.0459, 'IX|EARLY': 0.01036, 'IX|LATE': 0.01422}
+  STOPPING CHECKS (smoke): no error or skip True; J++ lens True; clean equals the base call True; edit size differs from the J-lens call True; clamp error under 1e-4 True; position checks True; identity check True
+

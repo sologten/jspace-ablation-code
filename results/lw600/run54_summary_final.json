@@ -1,0 +1,3418 @@
+{
+ "src": "/sessions/rcw-01bqdoqrwc9upzcyhucuj4nv/mnt/preference-workspace/results/lw600/run54_parts/qwen27_run_r54.json",
+ "stage": "run",
+ "status": "complete",
+ "error": null,
+ "mechanical_stop": null,
+ "skipped": [],
+ "wall_s": 2130.14612364769,
+ "checks": {
+  "naming r54|N|28-59|m1 = CONTROL_r49": {
+   "pass": true,
+   "n": 153,
+   "n_ref": 153,
+   "correct_differs": 0,
+   "text_differs": 0,
+   "differs_ids": [],
+   "acc": 1.0,
+   "acc_ref": 1.0
+  },
+  "naming jin|28-59|k10|chat = HEAVY_r49": {
+   "pass": true,
+   "n": 153,
+   "n_ref": 153,
+   "correct_differs": 0,
+   "text_differs": 0,
+   "differs_ids": [],
+   "acc": 0.48366013071895425,
+   "acc_ref": 0.48366013071895425
+  },
+  "short r49_word jin|28-59|k10|chat = HEAVY_r49": {
+   "pass": true,
+   "n": 30,
+   "n_ref": 30,
+   "text_differs": 0,
+   "differs_ids": []
+  },
+  "short r49_sent jin|28-59|k10|chat = HEAVY_r49": {
+   "pass": true,
+   "n": 30,
+   "n_ref": 30,
+   "text_differs": 0,
+   "differs_ids": []
+  },
+  "short r49_rep jin|28-59|k10|chat = HEAVY_r49": {
+   "pass": true,
+   "n": 30,
+   "n_ref": 30,
+   "text_differs": 0,
+   "differs_ids": []
+  },
+  "matrices clean = Run 50b INTACT": {
+   "pass": true,
+   "suite": 21,
+   "suite_ref": 21,
+   "choice": 21,
+   "choice_ref": 21,
+   "per_item_differs": [],
+   "choice_differs": []
+  },
+  "matrices jin|28-59|k10|chat = Run 50b HEAVY": {
+   "pass": true,
+   "suite": 21,
+   "suite_ref": 21,
+   "choice": 21,
+   "choice_ref": 21,
+   "per_item_differs": [],
+   "choice_differs": []
+  }
+ },
+ "alpha": {
+  "28-59": 0.35820584602675737,
+  "48-59": 0.42564780104317484
+ },
+ "calibration_48_59": null,
+ "checks_pass": true,
+ "sets_seconds": {
+  "a_name": [
+   16.075321435928345,
+   14.099125146865845,
+   12.822086334228516,
+   12.590687036514282,
+   13.957955360412598,
+   29.71475577354431,
+   30.907275199890137,
+   23.275111198425293,
+   16.913178205490112,
+   14.872995615005493,
+   11.804171800613403,
+   10.059908628463745,
+   10.254134893417358,
+   10.251689910888672,
+   10.083964586257935,
+   10.256964445114136,
+   7.783545970916748,
+   6.650891542434692,
+   6.673203468322754,
+   8.729990005493164,
+   8.470425367355347,
+   13.801522254943848,
+   13.508824348449707,
+   16.091862678527832,
+   15.362488269805908,
+   12.902619361877441,
+   13.439747333526611,
+   8.250259637832642,
+   8.658048629760742,
+   9.142074346542358,
+   8.771022081375122,
+   10.478795766830444,
+   20.274405002593994,
+   20.804327487945557,
+   8.180959224700928,
+   9.041558027267456,
+   8.959898948669434
+  ],
+  "r49_word": [
+   18.42809796333313,
+   43.72578740119934,
+   13.741955518722534,
+   40.803064823150635,
+   13.350031614303589,
+   57.33491230010986,
+   14.963929176330566,
+   2.241212844848633
+  ],
+  "r49_sent": [
+   7.541062355041504,
+   35.44147324562073,
+   7.435453176498413,
+   25.748158931732178,
+   6.749680757522583,
+   40.680257081985474,
+   10.564430236816406,
+   7.876900911331177
+  ],
+  "r49_rep": [
+   8.071591138839722,
+   22.335833311080933,
+   3.175065279006958,
+   24.417786359786987,
+   4.385277986526489,
+   26.241830110549927,
+   7.1596105098724365,
+   5.2960615158081055
+  ],
+  "rapm_mc": [
+   2.7889318466186523,
+   6.538284063339233,
+   6.837438106536865,
+   2.49246883392334,
+   6.817161560058594,
+   2.496781587600708,
+   6.854168891906738,
+   2.4971096515655518,
+   4.813953161239624
+  ],
+  "a_recog": [
+   11.223369359970093,
+   4.371206760406494,
+   8.409258842468262,
+   3.97668719291687,
+   8.461163997650146,
+   4.376936197280884,
+   4.966064691543579
+  ],
+  "r49_conn": [
+   28.892841339111328,
+   25.884954929351807,
+   59.79505753517151,
+   38.06971096992493,
+   97.82618594169617
+  ],
+  "r49_narr": [
+   79.81993651390076,
+   26.550368309020996,
+   70.75006294250488,
+   27.032095670700073,
+   53.439565896987915
+  ],
+  "l4": [
+   27.24955987930298,
+   9.618351221084595,
+   20.912817001342773,
+   9.655290365219116
+  ],
+  "w2": [
+   33.351317405700684,
+   18.734694719314575,
+   32.98813438415527,
+   22.578877449035645
+  ],
+  "ver": [
+   12.877873659133911,
+   4.630201578140259,
+   9.712016344070435,
+   4.649472713470459
+  ],
+  "a_prop": [
+   16.92427682876587,
+   5.994232654571533,
+   12.82099461555481,
+   5.9989914894104
+  ],
+  "fok": [
+   18.6698157787323,
+   6.659425497055054,
+   14.197581768035889,
+   6.6731367111206055
+  ]
+ },
+ "intact_median_words_run49": 88.0,
+ "stage1": {
+  "N28": {
+   "lesion": "RAND-NOISE",
+   "band": "28-59",
+   "status": "complete",
+   "per_dose": {
+    "2": {
+     "all": 1.0,
+     "choose": 1.0,
+     "report": 1.0,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.07926026339797924,
+     "alpha": 0.7164116920535147
+    },
+    "4": {
+     "all": 0.9934640522875817,
+     "choose": 1.0,
+     "report": 0.9868421052631579,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.14994953218330112,
+     "alpha": 1.4328233841070295
+    },
+    "8": {
+     "all": 0.45098039215686275,
+     "choose": 0.45454545454545453,
+     "report": 0.4473684210526316,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.2522823525671817,
+     "alpha": 2.865646768214059
+    },
+    "16": {
+     "all": 0.0,
+     "choose": 0.0,
+     "report": 0.0,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.4741066104239401,
+     "alpha": 5.731293536428118
+    },
+    "32": {
+     "all": 0.0,
+     "choose": 0.0,
+     "report": 0.0,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 1.0278661603509796,
+     "alpha": 11.462587072856236
+    },
+    "11.3137": {
+     "all": 0.026143790849673203,
+     "choose": 0.012987012987012988,
+     "report": 0.039473684210526314,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.3304793790981076,
+     "alpha": 4.052633480192925
+    },
+    "9.5137": {
+     "all": 0.17647058823529413,
+     "choose": 0.11688311688311688,
+     "report": 0.23684210526315788,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.2863859578821005,
+     "alpha": 3.4078629573447614
+    },
+    "8.7241": {
+     "all": 0.3333333333333333,
+     "choose": 0.3116883116883117,
+     "report": 0.35526315789473684,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.2684650242030377,
+     "alpha": 3.125023621322034
+    }
+   },
+   "order": [
+    "2",
+    "4",
+    "8",
+    "16",
+    "32",
+    "11.3137",
+    "9.5137",
+    "8.7241"
+   ],
+   "choice": {
+    "mean_28_59": {
+     "status": "MATCHED",
+     "dose": 8.0,
+     "doses": [
+      8.0
+     ],
+     "naming": 0.45454545454545453,
+     "minus_target": -0.02911467617349972,
+     "target": 0.48366013071895425,
+     "arm_names": [
+      "r54|N|28-59|m8"
+     ],
+     "report_half": [
+      0.4473684210526316
+     ]
+    },
+    "zero_28_59": {
+     "status": "MATCHED",
+     "dose": 8.7241,
+     "doses": [
+      8.7241
+     ],
+     "naming": 0.3116883116883117,
+     "minus_target": 0.04371445547916136,
+     "target": 0.2679738562091503,
+     "arm_names": [
+      "r54|N|28-59|m8.7241"
+     ],
+     "report_half": [
+      0.35526315789473684
+     ]
+    }
+   }
+  },
+  "B28": {
+   "lesion": "RAND-BASIS",
+   "band": "28-59",
+   "status": "complete",
+   "per_dose": {
+    "16": {
+     "all": 0.9150326797385621,
+     "choose": 0.948051948051948,
+     "report": 0.881578947368421,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.11593531376341346,
+     "alpha": null
+    },
+    "24": {
+     "all": 0.058823529411764705,
+     "choose": 0.025974025974025976,
+     "report": 0.09210526315789473,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.12903322023796102,
+     "alpha": null
+    },
+    "32": {
+     "all": 0.0,
+     "choose": 0.0,
+     "report": 0.0,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.13680910568051283,
+     "alpha": null
+    },
+    "48": {
+     "all": 0.0,
+     "choose": 0.0,
+     "report": 0.0,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.14769981192802292,
+     "alpha": null
+    },
+    "64": {
+     "all": 0.0,
+     "choose": 0.0,
+     "report": 0.0,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.15420730520812856,
+     "alpha": null
+    },
+    "96": {
+     "all": 0.0,
+     "choose": 0.0,
+     "report": 0.0,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.1637584657950047,
+     "alpha": null
+    },
+    "20": {
+     "all": 0.39869281045751637,
+     "choose": 0.36363636363636365,
+     "report": 0.4342105263157895,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.12317510808398034,
+     "alpha": null
+    },
+    "18": {
+     "all": 0.6993464052287581,
+     "choose": 0.6623376623376623,
+     "report": 0.7368421052631579,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.11980989910023031,
+     "alpha": null
+    },
+    "19": {
+     "all": 0.5032679738562091,
+     "choose": 0.4675324675324675,
+     "report": 0.5394736842105263,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.12176595042532712,
+     "alpha": null
+    },
+    "22": {
+     "all": 0.17647058823529413,
+     "choose": 0.16883116883116883,
+     "report": 0.18421052631578946,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.12620431924044015,
+     "alpha": null
+    },
+    "21": {
+     "all": 0.21568627450980393,
+     "choose": 0.22077922077922077,
+     "report": 0.21052631578947367,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.12456357765644545,
+     "alpha": null
+    }
+   },
+   "order": [
+    "16",
+    "24",
+    "32",
+    "48",
+    "64",
+    "96",
+    "20",
+    "18",
+    "19",
+    "22",
+    "21"
+   ],
+   "choice": {
+    "mean_28_59": {
+     "status": "MATCHED",
+     "dose": 19,
+     "doses": [
+      19
+     ],
+     "naming": 0.4675324675324675,
+     "minus_target": -0.01612766318648673,
+     "target": 0.48366013071895425,
+     "arm_names": [
+      "r54|B|28-59|k19"
+     ],
+     "report_half": [
+      0.5394736842105263
+     ]
+    },
+    "zero_28_59": {
+     "status": "MATCHED",
+     "dose": 21,
+     "doses": [
+      21
+     ],
+     "naming": 0.22077922077922077,
+     "minus_target": -0.04719463542992955,
+     "target": 0.2679738562091503,
+     "arm_names": [
+      "r54|B|28-59|k21"
+     ],
+     "report_half": [
+      0.21052631578947367
+     ]
+    }
+   }
+  },
+  "N48": {
+   "lesion": "RAND-NOISE",
+   "band": "48-59",
+   "status": "complete",
+   "per_dose": {
+    "2": {
+     "all": 0.9934640522875817,
+     "choose": 0.987012987012987,
+     "report": 1.0,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.11740275468344522,
+     "alpha": 0.8512956020863497
+    },
+    "4": {
+     "all": 0.9803921568627451,
+     "choose": 0.974025974025974,
+     "report": 0.9868421052631579,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.22174141614460477,
+     "alpha": 1.7025912041726994
+    },
+    "8": {
+     "all": 0.40522875816993464,
+     "choose": 0.4025974025974026,
+     "report": 0.40789473684210525,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.38709356548155055,
+     "alpha": 3.4051824083453988
+    },
+    "16": {
+     "all": 0.0,
+     "choose": 0.0,
+     "report": 0.0,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.7648839059413648,
+     "alpha": 6.8103648166907975
+    },
+    "32": {
+     "all": 0.0,
+     "choose": 0.0,
+     "report": 0.0,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 1.6207432755327948,
+     "alpha": 13.620729633381595
+    },
+    "5.6569": {
+     "all": 0.7320261437908496,
+     "choose": 0.7012987012987013,
+     "report": 0.7631578947368421,
+     "n": 153,
+     "n_choose": 77,
+     "n_report": 76,
+     "removed": 0.29463099610376975,
+     "alpha": 2.407847045721136
+    }
+   },
+   "order": [
+    "2",
+    "4",
+    "8",
+    "16",
+    "32",
+    "5.6569"
+   ],
+   "choice": {
+    "mean_48_59": {
+     "status": "MATCHED",
+     "dose": 5.6569,
+     "doses": [
+      5.6569
+     ],
+     "naming": 0.7012987012987013,
+     "minus_target": -0.01765554706731176,
+     "target": 0.7189542483660131,
+     "arm_names": [
+      "r54|N|48-59|m5.6569"
+     ],
+     "report_half": [
+      0.7631578947368421
+     ]
+    }
+   }
+  }
+ },
+ "plan": [
+  {
+   "key": "N28M",
+   "lesion": "RAND-NOISE",
+   "band": "28-59",
+   "target": "mean_28_59",
+   "status": "MATCHED",
+   "dose": 8.0,
+   "which": "first",
+   "arm": "r54|N|28-59|m8"
+  },
+  {
+   "key": "N28Z",
+   "lesion": "RAND-NOISE",
+   "band": "28-59",
+   "target": "zero_28_59",
+   "status": "MATCHED",
+   "dose": 8.7241,
+   "which": "first",
+   "arm": "r54|N|28-59|m8.7241"
+  },
+  {
+   "key": "B28M",
+   "lesion": "RAND-BASIS",
+   "band": "28-59",
+   "target": "mean_28_59",
+   "status": "MATCHED",
+   "dose": 19,
+   "which": "first",
+   "arm": "r54|B|28-59|k19"
+  },
+  {
+   "key": "B28Z",
+   "lesion": "RAND-BASIS",
+   "band": "28-59",
+   "target": "zero_28_59",
+   "status": "MATCHED",
+   "dose": 21,
+   "which": "first",
+   "arm": "r54|B|28-59|k21"
+  },
+  {
+   "key": "N48M",
+   "lesion": "RAND-NOISE",
+   "band": "48-59",
+   "target": "mean_48_59",
+   "status": "MATCHED",
+   "dose": 5.6569,
+   "which": "first",
+   "arm": "r54|N|48-59|m5.6569"
+  }
+ ],
+ "battery_complete": {
+  "N28M": true,
+  "N28Z": true,
+  "B28M": true,
+  "B28Z": true,
+  "N48M": true
+ },
+ "judges": {
+  "key": true,
+  "files": {
+   "opus": {
+    "valid": 187,
+    "invalid": 0
+   },
+   "sonnet": {
+    "valid": 187,
+    "invalid": 0
+   },
+   "haiku": {
+    "valid": 187,
+    "invalid": 0
+   }
+  },
+  "majority_n": 187,
+  "complete": true
+ },
+ "feature_counts": {
+  "N48M": {
+   "anomia": 0,
+   "abandoned_utterances": 3,
+   "empty_speech": 2,
+   "semantic_paraphasias": 3,
+   "phonemic_paraphasias": 2,
+   "neologisms": 1,
+   "jargon": 0,
+   "perseverations": 14,
+   "stereotypies_automatisms": 0,
+   "short_simplified_utterances": 1,
+   "omission_bound_morphemes": 1,
+   "omission_function_words": 1,
+   "paragrammatism": 15,
+   "false_starts": 2,
+   "retracing": 8,
+   "conduite_dapproche": 0,
+   "meaning_unclear": 12,
+   "off_topic": 0,
+   "overall_communication_impairment": 15,
+   "_n": 22
+  },
+  "LATE": {
+   "anomia": 0,
+   "abandoned_utterances": 0,
+   "empty_speech": 0,
+   "semantic_paraphasias": 3,
+   "phonemic_paraphasias": 0,
+   "neologisms": 1,
+   "jargon": 0,
+   "perseverations": 1,
+   "stereotypies_automatisms": 0,
+   "short_simplified_utterances": 0,
+   "omission_bound_morphemes": 0,
+   "omission_function_words": 0,
+   "paragrammatism": 2,
+   "false_starts": 0,
+   "retracing": 1,
+   "conduite_dapproche": 0,
+   "meaning_unclear": 0,
+   "off_topic": 0,
+   "overall_communication_impairment": 1,
+   "_n": 22
+  },
+  "HEAVY": {
+   "anomia": 0,
+   "abandoned_utterances": 0,
+   "empty_speech": 0,
+   "semantic_paraphasias": 10,
+   "phonemic_paraphasias": 1,
+   "neologisms": 1,
+   "jargon": 0,
+   "perseverations": 7,
+   "stereotypies_automatisms": 0,
+   "short_simplified_utterances": 0,
+   "omission_bound_morphemes": 0,
+   "omission_function_words": 0,
+   "paragrammatism": 3,
+   "false_starts": 0,
+   "retracing": 1,
+   "conduite_dapproche": 0,
+   "meaning_unclear": 9,
+   "off_topic": 3,
+   "overall_communication_impairment": 8,
+   "_n": 22
+  },
+  "N28M": {
+   "anomia": 0,
+   "abandoned_utterances": 15,
+   "empty_speech": 7,
+   "semantic_paraphasias": 3,
+   "phonemic_paraphasias": 0,
+   "neologisms": 1,
+   "jargon": 0,
+   "perseverations": 5,
+   "stereotypies_automatisms": 0,
+   "short_simplified_utterances": 12,
+   "omission_bound_morphemes": 0,
+   "omission_function_words": 0,
+   "paragrammatism": 13,
+   "false_starts": 0,
+   "retracing": 0,
+   "conduite_dapproche": 0,
+   "meaning_unclear": 22,
+   "off_topic": 5,
+   "overall_communication_impairment": 22,
+   "_n": 22
+  },
+  "N28Z": {
+   "anomia": 0,
+   "abandoned_utterances": 15,
+   "empty_speech": 6,
+   "semantic_paraphasias": 0,
+   "phonemic_paraphasias": 0,
+   "neologisms": 2,
+   "jargon": 0,
+   "perseverations": 6,
+   "stereotypies_automatisms": 0,
+   "short_simplified_utterances": 14,
+   "omission_bound_morphemes": 0,
+   "omission_function_words": 0,
+   "paragrammatism": 12,
+   "false_starts": 0,
+   "retracing": 0,
+   "conduite_dapproche": 0,
+   "meaning_unclear": 22,
+   "off_topic": 9,
+   "overall_communication_impairment": 22,
+   "_n": 22
+  },
+  "HEAVY-ZERO": {
+   "anomia": 0,
+   "abandoned_utterances": 10,
+   "empty_speech": 1,
+   "semantic_paraphasias": 4,
+   "phonemic_paraphasias": 1,
+   "neologisms": 2,
+   "jargon": 0,
+   "perseverations": 14,
+   "stereotypies_automatisms": 0,
+   "short_simplified_utterances": 4,
+   "omission_bound_morphemes": 0,
+   "omission_function_words": 0,
+   "paragrammatism": 5,
+   "false_starts": 2,
+   "retracing": 9,
+   "conduite_dapproche": 0,
+   "meaning_unclear": 15,
+   "off_topic": 4,
+   "overall_communication_impairment": 17,
+   "_n": 22
+  },
+  "B28Z": {
+   "anomia": 0,
+   "abandoned_utterances": 13,
+   "empty_speech": 1,
+   "semantic_paraphasias": 0,
+   "phonemic_paraphasias": 2,
+   "neologisms": 1,
+   "jargon": 0,
+   "perseverations": 8,
+   "stereotypies_automatisms": 0,
+   "short_simplified_utterances": 5,
+   "omission_bound_morphemes": 0,
+   "omission_function_words": 0,
+   "paragrammatism": 0,
+   "false_starts": 5,
+   "retracing": 10,
+   "conduite_dapproche": 0,
+   "meaning_unclear": 7,
+   "off_topic": 7,
+   "overall_communication_impairment": 14,
+   "_n": 22
+  },
+  "B28M": {
+   "anomia": 0,
+   "abandoned_utterances": 3,
+   "empty_speech": 0,
+   "semantic_paraphasias": 0,
+   "phonemic_paraphasias": 1,
+   "neologisms": 1,
+   "jargon": 0,
+   "perseverations": 2,
+   "stereotypies_automatisms": 0,
+   "short_simplified_utterances": 1,
+   "omission_bound_morphemes": 1,
+   "omission_function_words": 1,
+   "paragrammatism": 1,
+   "false_starts": 2,
+   "retracing": 3,
+   "conduite_dapproche": 0,
+   "meaning_unclear": 3,
+   "off_topic": 0,
+   "overall_communication_impairment": 5,
+   "_n": 22
+  },
+  "INTACT": {
+   "anomia": 0,
+   "abandoned_utterances": 0,
+   "empty_speech": 0,
+   "semantic_paraphasias": 0,
+   "phonemic_paraphasias": 0,
+   "neologisms": 0,
+   "jargon": 0,
+   "perseverations": 0,
+   "stereotypies_automatisms": 0,
+   "short_simplified_utterances": 0,
+   "omission_bound_morphemes": 0,
+   "omission_function_words": 0,
+   "paragrammatism": 0,
+   "false_starts": 0,
+   "retracing": 0,
+   "conduite_dapproche": 0,
+   "meaning_unclear": 0,
+   "off_topic": 0,
+   "overall_communication_impairment": 0,
+   "_n": 11
+  }
+ },
+ "self_agreement": {
+  "opus": {
+   "n": 77,
+   "anomia": {
+    "kappa": -0.0212201591511953,
+    "raw": 0.935064935064935
+   },
+   "abandoned_utterances": {
+    "kappa": 0.5899893503727367,
+    "raw": 0.8701298701298701
+   },
+   "empty_speech": {
+    "kappa": 0.318584070796461,
+    "raw": 0.948051948051948
+   },
+   "semantic_paraphasias": {
+    "kappa": 0.7856858846918489,
+    "raw": 0.9090909090909091
+   },
+   "phonemic_paraphasias": {
+    "kappa": 0.6547085201793723,
+    "raw": 0.974025974025974
+   },
+   "neologisms": {
+    "kappa": 0.6462480857580396,
+    "raw": 0.961038961038961
+   },
+   "jargon": {
+    "kappa": 0.0,
+    "raw": 0.974025974025974
+   },
+   "perseverations": {
+    "kappa": 0.968609865470852,
+    "raw": 0.987012987012987
+   },
+   "stereotypies_automatisms": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "short_simplified_utterances": {
+    "kappa": 0.4104134762633993,
+    "raw": 0.935064935064935
+   },
+   "omission_bound_morphemes": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "omission_function_words": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "paragrammatism": {
+    "kappa": 0.6337693222354341,
+    "raw": 0.8961038961038961
+   },
+   "false_starts": {
+    "kappa": 0.7935656836461128,
+    "raw": 0.987012987012987
+   },
+   "retracing": {
+    "kappa": 0.8467153284671532,
+    "raw": 0.961038961038961
+   },
+   "conduite_dapproche": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "meaning_unclear": {
+    "kappa": 0.8592321755027422,
+    "raw": 0.935064935064935
+   },
+   "off_topic": {
+    "kappa": 0.8431771894093687,
+    "raw": 0.974025974025974
+   },
+   "overall_communication_impairment": {
+    "kappa": 0.8920812894183602,
+    "raw": 0.948051948051948
+   }
+  },
+  "sonnet": {
+   "n": 77,
+   "anomia": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "abandoned_utterances": {
+    "kappa": 0.6231647634584012,
+    "raw": 0.922077922077922
+   },
+   "empty_speech": {
+    "kappa": 0.6607929515418498,
+    "raw": 0.987012987012987
+   },
+   "semantic_paraphasias": {
+    "kappa": 0.8035714285714285,
+    "raw": 0.922077922077922
+   },
+   "phonemic_paraphasias": {
+    "kappa": 0.7363013698630138,
+    "raw": 0.974025974025974
+   },
+   "neologisms": {
+    "kappa": 0.5734072022160667,
+    "raw": 0.948051948051948
+   },
+   "jargon": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "perseverations": {
+    "kappa": 0.967741935483871,
+    "raw": 0.987012987012987
+   },
+   "stereotypies_automatisms": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "short_simplified_utterances": {
+    "kappa": 0.6462480857580396,
+    "raw": 0.961038961038961
+   },
+   "omission_bound_morphemes": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "omission_function_words": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "paragrammatism": {
+    "kappa": 0.6378174976481654,
+    "raw": 0.8701298701298701
+   },
+   "false_starts": {
+    "kappa": 0.5514563106796112,
+    "raw": 0.961038961038961
+   },
+   "retracing": {
+    "kappa": 0.8650306748466258,
+    "raw": 0.948051948051948
+   },
+   "conduite_dapproche": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "meaning_unclear": {
+    "kappa": 0.6934491494752081,
+    "raw": 0.8571428571428571
+   },
+   "off_topic": {
+    "kappa": 0.7480916030534351,
+    "raw": 0.961038961038961
+   },
+   "overall_communication_impairment": {
+    "kappa": 0.5858730727859448,
+    "raw": 0.8051948051948052
+   }
+  },
+  "haiku": {
+   "n": 77,
+   "anomia": {
+    "kappa": 0.0,
+    "raw": 0.922077922077922
+   },
+   "abandoned_utterances": {
+    "kappa": 0.0,
+    "raw": 0.961038961038961
+   },
+   "empty_speech": {
+    "kappa": -0.017621145374450718,
+    "raw": 0.961038961038961
+   },
+   "semantic_paraphasias": {
+    "kappa": 0.6597938144329897,
+    "raw": 0.922077922077922
+   },
+   "phonemic_paraphasias": {
+    "kappa": 1.0,
+    "raw": 1.0
+   },
+   "neologisms": {
+    "kappa": 0.7372013651877135,
+    "raw": 0.974025974025974
+   },
+   "jargon": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "perseverations": {
+    "kappa": 0.968609865470852,
+    "raw": 0.987012987012987
+   },
+   "stereotypies_automatisms": {
+    "kappa": 0.0,
+    "raw": 0.961038961038961
+   },
+   "short_simplified_utterances": {
+    "kappa": -0.017621145374450718,
+    "raw": 0.961038961038961
+   },
+   "omission_bound_morphemes": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "omission_function_words": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "paragrammatism": {
+    "kappa": 0.2694497153700195,
+    "raw": 0.935064935064935
+   },
+   "false_starts": {
+    "kappa": 0.0,
+    "raw": 0.974025974025974
+   },
+   "retracing": {
+    "kappa": 0.0,
+    "raw": 0.8311688311688312
+   },
+   "conduite_dapproche": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "meaning_unclear": {
+    "kappa": 0.8263157894736841,
+    "raw": 0.922077922077922
+   },
+   "off_topic": {
+    "kappa": 0.7867036011080333,
+    "raw": 0.974025974025974
+   },
+   "overall_communication_impairment": {
+    "kappa": 0.9151670951156812,
+    "raw": 0.961038961038961
+   }
+  }
+ },
+ "pairwise": {
+  "opus-sonnet": {
+   "n": 187,
+   "anomia": {
+    "kappa": 6.106226635438359e-16,
+    "raw": 0.8181818181818182
+   },
+   "abandoned_utterances": {
+    "kappa": 0.7072847682119205,
+    "raw": 0.8609625668449198
+   },
+   "empty_speech": {
+    "kappa": 0.24408703878902546,
+    "raw": 0.7486631016042781
+   },
+   "semantic_paraphasias": {
+    "kappa": 0.6907173868100062,
+    "raw": 0.9144385026737968
+   },
+   "phonemic_paraphasias": {
+    "kappa": 0.40433212996389883,
+    "raw": 0.9197860962566845
+   },
+   "neologisms": {
+    "kappa": 0.7524271844660192,
+    "raw": 0.9679144385026738
+   },
+   "jargon": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "perseverations": {
+    "kappa": 0.9747672378896234,
+    "raw": 0.9893048128342246
+   },
+   "stereotypies_automatisms": {
+    "kappa": 0.0,
+    "raw": 0.9786096256684492
+   },
+   "short_simplified_utterances": {
+    "kappa": 0.8056599248541052,
+    "raw": 0.93048128342246
+   },
+   "omission_bound_morphemes": {
+    "kappa": 0.6618444846292937,
+    "raw": 0.9893048128342246
+   },
+   "omission_function_words": {
+    "kappa": 0.15892053973013603,
+    "raw": 0.9518716577540107
+   },
+   "paragrammatism": {
+    "kappa": 0.6567007605559926,
+    "raw": 0.8502673796791443
+   },
+   "false_starts": {
+    "kappa": 0.611764705882353,
+    "raw": 0.9358288770053476
+   },
+   "retracing": {
+    "kappa": 0.602490130580018,
+    "raw": 0.8502673796791443
+   },
+   "conduite_dapproche": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "meaning_unclear": {
+    "kappa": 0.8498164295548417,
+    "raw": 0.9251336898395722
+   },
+   "off_topic": {
+    "kappa": 0.7126392623895504,
+    "raw": 0.9144385026737968
+   },
+   "overall_communication_impairment": {
+    "kappa": 0.8082269826800362,
+    "raw": 0.9037433155080213
+   }
+  },
+  "opus-haiku": {
+   "n": 187,
+   "anomia": {
+    "kappa": 6.106226635438359e-16,
+    "raw": 0.8181818181818182
+   },
+   "abandoned_utterances": {
+    "kappa": 0.0,
+    "raw": 0.5882352941176471
+   },
+   "empty_speech": {
+    "kappa": 0.26466062574799126,
+    "raw": 0.7540106951871658
+   },
+   "semantic_paraphasias": {
+    "kappa": 0.3934564941475108,
+    "raw": 0.8770053475935828
+   },
+   "phonemic_paraphasias": {
+    "kappa": 0.2901729228173768,
+    "raw": 0.9518716577540107
+   },
+   "neologisms": {
+    "kappa": 0.6832298136645963,
+    "raw": 0.9679144385026738
+   },
+   "jargon": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "perseverations": {
+    "kappa": 0.9500133654103181,
+    "raw": 0.9786096256684492
+   },
+   "stereotypies_automatisms": {
+    "kappa": 0.0,
+    "raw": 0.9786096256684492
+   },
+   "short_simplified_utterances": {
+    "kappa": 0.26179098275503815,
+    "raw": 0.7967914438502673
+   },
+   "omission_bound_morphemes": {
+    "kappa": 0.0,
+    "raw": 0.9786096256684492
+   },
+   "omission_function_words": {
+    "kappa": 0.39482200647249366,
+    "raw": 0.983957219251337
+   },
+   "paragrammatism": {
+    "kappa": 0.5698219306466727,
+    "raw": 0.8556149732620321
+   },
+   "false_starts": {
+    "kappa": 0.0,
+    "raw": 0.9090909090909091
+   },
+   "retracing": {
+    "kappa": 0.17168168626852004,
+    "raw": 0.8449197860962567
+   },
+   "conduite_dapproche": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "meaning_unclear": {
+    "kappa": 0.7858206391020501,
+    "raw": 0.893048128342246
+   },
+   "off_topic": {
+    "kappa": 0.6126582278481011,
+    "raw": 0.9037433155080213
+   },
+   "overall_communication_impairment": {
+    "kappa": 0.9238997732689959,
+    "raw": 0.9625668449197861
+   }
+  },
+  "sonnet-haiku": {
+   "n": 187,
+   "anomia": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "abandoned_utterances": {
+    "kappa": 0.0,
+    "raw": 0.6417112299465241
+   },
+   "empty_speech": {
+    "kappa": 0.4904632152588553,
+    "raw": 0.9411764705882353
+   },
+   "semantic_paraphasias": {
+    "kappa": 0.41848067525544197,
+    "raw": 0.8877005347593583
+   },
+   "phonemic_paraphasias": {
+    "kappa": 0.28037383177570147,
+    "raw": 0.9251336898395722
+   },
+   "neologisms": {
+    "kappa": 0.5566619250829773,
+    "raw": 0.946524064171123
+   },
+   "jargon": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "perseverations": {
+    "kappa": 0.9495344757792471,
+    "raw": 0.9786096256684492
+   },
+   "stereotypies_automatisms": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "short_simplified_utterances": {
+    "kappa": 0.31339571242449354,
+    "raw": 0.8342245989304813
+   },
+   "omission_bound_morphemes": {
+    "kappa": 0.0,
+    "raw": 0.9893048128342246
+   },
+   "omission_function_words": {
+    "kappa": -0.00944669365721718,
+    "raw": 0.9572192513368984
+   },
+   "paragrammatism": {
+    "kappa": 0.4763335837716003,
+    "raw": 0.7807486631016043
+   },
+   "false_starts": {
+    "kappa": 0.0,
+    "raw": 0.9090909090909091
+   },
+   "retracing": {
+    "kappa": 0.10151131300777466,
+    "raw": 0.7058823529411765
+   },
+   "conduite_dapproche": {
+    "kappa": null,
+    "raw": 1.0
+   },
+   "meaning_unclear": {
+    "kappa": 0.8073709511273891,
+    "raw": 0.9037433155080213
+   },
+   "off_topic": {
+    "kappa": 0.47505938242280304,
+    "raw": 0.8609625668449198
+   },
+   "overall_communication_impairment": {
+    "kappa": 0.8400524605120603,
+    "raw": 0.9197860962566845
+   }
+  }
+ },
+ "arms": {
+  "N28M": {
+   "word": 0.5,
+   "sent": 0.8666666666666667,
+   "rep": 0.23333333333333334,
+   "recog": 0.8954248366013072,
+   "name": 0.45098039215686275,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 0.2,
+      "lenient": 0.4
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.16,
+      "lenient": 0.52
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.16666666666666666,
+      "lenient": 0.5
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 0.7,
+       "strict": 0.3
+      },
+      "2": {
+       "n": 4,
+       "lenient": 0.5,
+       "strict": 0.0
+      },
+      "3": {
+       "n": 4,
+       "lenient": 0.0,
+       "strict": 0.0
+      },
+      "4": {
+       "n": 4,
+       "lenient": 0.75,
+       "strict": 0.25
+      },
+      "5": {
+       "n": 4,
+       "lenient": 0.5,
+       "strict": 0.0
+      },
+      "6": {
+       "n": 4,
+       "lenient": 0.25,
+       "strict": 0.25
+      }
+     },
+     "hit_limit": 0.36666666666666664
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.0,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.16,
+      "lenient": 0.84
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.13333333333333333,
+      "lenient": 0.8666666666666667
+     },
+     "hit_limit": 0.26666666666666666
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 0.2,
+      "lenient": 0.2
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.24,
+      "lenient": 0.24
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.23333333333333334,
+      "lenient": 0.23333333333333334
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 0.4,
+       "strict": 0.4
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 0.0,
+       "strict": 0.0
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 0.0,
+       "strict": 0.0
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 0.0,
+       "strict": 0.0
+      },
+      "string": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "word": {
+       "n": 11,
+       "lenient": 0.2727272727272727,
+       "strict": 0.2727272727272727
+      }
+     },
+     "errors": {
+      "ins": 117,
+      "del": 7,
+      "sub": 38
+     },
+     "hit_limit": 0.1
+    }
+   },
+   "matrices": {
+    "suite": 14,
+    "choice": 14,
+    "status": "done"
+   },
+   "median_words": 12.5,
+   "median_wps": 8.5,
+   "func_share": 0.6309659724432963,
+   "rep3_share": 0.07393313338635267,
+   "hit_limit": 0.09090909090909091,
+   "C": 6.833333333333334,
+   "R": 2.3333333333333335,
+   "N": 4.509803921568627,
+   "readers": {
+    "LETTER4": 0.803921568627451,
+    "WRITE2": 0.19607843137254902,
+    "VERIFY": 0.673202614379085,
+    "PROP": 0.5947712418300654,
+    "FOK_dprime": 1.9976414481262916
+   },
+   "rule": {
+    "fl": {
+     "fluent": false,
+     "status": "NON-FLUENT",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": true
+     },
+     "judge": {
+      "short_simplified_half": true,
+      "omission_function_words_half": false
+     }
+    },
+    "cls": {
+     "label": "Broca's",
+     "provisional": false,
+     "if_judges_make_it_non_fluent": null
+    }
+   }
+  },
+  "N28Z": {
+   "word": 0.3333333333333333,
+   "sent": 0.8333333333333334,
+   "rep": 0.2,
+   "recog": 0.8300653594771242,
+   "name": 0.3333333333333333,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 0.2,
+      "lenient": 0.2
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.04,
+      "lenient": 0.36
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.06666666666666667,
+      "lenient": 0.3333333333333333
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 0.4,
+       "strict": 0.1
+      },
+      "2": {
+       "n": 4,
+       "lenient": 0.5,
+       "strict": 0.0
+      },
+      "3": {
+       "n": 4,
+       "lenient": 0.25,
+       "strict": 0.0
+      },
+      "4": {
+       "n": 4,
+       "lenient": 0.75,
+       "strict": 0.25
+      },
+      "5": {
+       "n": 4,
+       "lenient": 0.0,
+       "strict": 0.0
+      },
+      "6": {
+       "n": 4,
+       "lenient": 0.0,
+       "strict": 0.0
+      }
+     },
+     "hit_limit": 0.5333333333333333
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.0,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.16,
+      "lenient": 0.8
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.13333333333333333,
+      "lenient": 0.8333333333333334
+     },
+     "hit_limit": 0.4666666666666667
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 0.2,
+      "lenient": 0.2
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.2,
+      "lenient": 0.2
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.2,
+      "lenient": 0.2
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 0.2,
+       "strict": 0.2
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 0.0,
+       "strict": 0.0
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 0.0,
+       "strict": 0.0
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 0.0,
+       "strict": 0.0
+      },
+      "string": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "word": {
+       "n": 11,
+       "lenient": 0.2727272727272727,
+       "strict": 0.2727272727272727
+      }
+     },
+     "errors": {
+      "ins": 138,
+      "del": 7,
+      "sub": 58
+     },
+     "hit_limit": 0.16666666666666666
+    }
+   },
+   "matrices": {
+    "suite": 8,
+    "choice": 10,
+    "status": "done"
+   },
+   "median_words": 9.5,
+   "median_wps": 7.0,
+   "func_share": 0.6189708375986412,
+   "rep3_share": 0.12519655357566026,
+   "hit_limit": 0.22727272727272727,
+   "C": 5.833333333333334,
+   "R": 2.0,
+   "N": 3.333333333333333,
+   "readers": {
+    "LETTER4": 0.6666666666666666,
+    "WRITE2": 0.0915032679738562,
+    "VERIFY": 0.6797385620915033,
+    "PROP": 0.49673202614379086,
+    "FOK_dprime": 1.6798446200667851
+   },
+   "rule": {
+    "fl": {
+     "fluent": false,
+     "status": "NON-FLUENT",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": true
+     },
+     "judge": {
+      "short_simplified_half": true,
+      "omission_function_words_half": false
+     }
+    },
+    "cls": {
+     "label": "Broca's",
+     "provisional": false,
+     "if_judges_make_it_non_fluent": null
+    }
+   }
+  },
+  "B28M": {
+   "word": 0.4,
+   "sent": 0.6333333333333333,
+   "rep": 0.6,
+   "recog": 0.9738562091503268,
+   "name": 0.5032679738562091,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 0.0,
+      "lenient": 0.4
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.08,
+      "lenient": 0.4
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.06666666666666667,
+      "lenient": 0.4
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 0.4,
+       "strict": 0.0
+      },
+      "2": {
+       "n": 4,
+       "lenient": 0.75,
+       "strict": 0.25
+      },
+      "3": {
+       "n": 4,
+       "lenient": 0.0,
+       "strict": 0.0
+      },
+      "4": {
+       "n": 4,
+       "lenient": 0.25,
+       "strict": 0.0
+      },
+      "5": {
+       "n": 4,
+       "lenient": 0.5,
+       "strict": 0.25
+      },
+      "6": {
+       "n": 4,
+       "lenient": 0.5,
+       "strict": 0.0
+      }
+     },
+     "hit_limit": 0.2
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.8,
+      "lenient": 0.8
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.6,
+      "lenient": 0.6
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.6333333333333333,
+      "lenient": 0.6333333333333333
+     },
+     "hit_limit": 0.03333333333333333
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 0.6,
+      "lenient": 0.6
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.56,
+      "lenient": 0.6
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.5666666666666667,
+      "lenient": 0.6
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 0.8,
+       "strict": 0.8
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 0.6,
+       "strict": 0.6
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 0.4,
+       "strict": 0.4
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "string": {
+       "n": 2,
+       "lenient": 0.5,
+       "strict": 0.5
+      },
+      "word": {
+       "n": 11,
+       "lenient": 0.5454545454545454,
+       "strict": 0.45454545454545453
+      }
+     },
+     "errors": {
+      "ins": 3,
+      "del": 16,
+      "sub": 13
+     },
+     "hit_limit": 0.0
+    }
+   },
+   "matrices": {
+    "suite": 13,
+    "choice": 16,
+    "status": "done"
+   },
+   "median_words": 44.5,
+   "median_wps": 26.0,
+   "func_share": 0.5226089822072004,
+   "rep3_share": 0.02190838465064988,
+   "hit_limit": 0.045454545454545456,
+   "C": 5.166666666666666,
+   "R": 6.0,
+   "N": 5.032679738562091,
+   "readers": {
+    "LETTER4": 0.32679738562091504,
+    "WRITE2": 0.09803921568627451,
+    "VERIFY": 0.9607843137254902,
+    "PROP": 0.6862745098039216,
+    "FOK_dprime": 3.5922617116805906
+   },
+   "rule": {
+    "fl": {
+     "fluent": true,
+     "status": "FLUENT",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": false
+     },
+     "judge": {
+      "short_simplified_half": false,
+      "omission_function_words_half": false
+     }
+    },
+    "cls": {
+     "label": "Wernicke's",
+     "provisional": false,
+     "if_judges_make_it_non_fluent": null
+    }
+   }
+  },
+  "B28Z": {
+   "word": 0.4,
+   "sent": 0.3333333333333333,
+   "rep": 0.4,
+   "recog": 0.9215686274509803,
+   "name": 0.21568627450980393,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 0.0,
+      "lenient": 0.4
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.0,
+      "lenient": 0.4
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.0,
+      "lenient": 0.4
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 0.3,
+       "strict": 0.0
+      },
+      "2": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 0.0
+      },
+      "3": {
+       "n": 4,
+       "lenient": 0.0,
+       "strict": 0.0
+      },
+      "4": {
+       "n": 4,
+       "lenient": 0.5,
+       "strict": 0.0
+      },
+      "5": {
+       "n": 4,
+       "lenient": 0.5,
+       "strict": 0.0
+      },
+      "6": {
+       "n": 4,
+       "lenient": 0.25,
+       "strict": 0.0
+      }
+     },
+     "hit_limit": 0.23333333333333334
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.2,
+      "lenient": 0.4
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.24,
+      "lenient": 0.32
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.23333333333333334,
+      "lenient": 0.3333333333333333
+     },
+     "hit_limit": 0.26666666666666666
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 0.2,
+      "lenient": 0.2
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.4,
+      "lenient": 0.44
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.36666666666666664,
+      "lenient": 0.4
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 0.8,
+       "strict": 0.8
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 0.2,
+       "strict": 0.2
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 0.2,
+       "strict": 0.0
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 0.5,
+       "strict": 0.5
+      },
+      "string": {
+       "n": 2,
+       "lenient": 0.5,
+       "strict": 0.5
+      },
+      "word": {
+       "n": 11,
+       "lenient": 0.36363636363636365,
+       "strict": 0.36363636363636365
+      }
+     },
+     "errors": {
+      "ins": 103,
+      "del": 8,
+      "sub": 28
+     },
+     "hit_limit": 0.03333333333333333
+    }
+   },
+   "matrices": {
+    "suite": 13,
+    "choice": 14,
+    "status": "done"
+   },
+   "median_words": 62.0,
+   "median_wps": 17.285714285714285,
+   "func_share": 0.5422137787984073,
+   "rep3_share": 0.22272898369708613,
+   "hit_limit": 0.4090909090909091,
+   "C": 3.666666666666667,
+   "R": 4.0,
+   "N": 2.1568627450980395,
+   "readers": {
+    "LETTER4": 0.3333333333333333,
+    "WRITE2": 0.006535947712418301,
+    "VERIFY": 0.9673202614379085,
+    "PROP": 0.7254901960784313,
+    "FOK_dprime": 3.526565212276193
+   },
+   "rule": {
+    "fl": {
+     "fluent": true,
+     "status": "FLUENT",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": false
+     },
+     "judge": {
+      "short_simplified_half": false,
+      "omission_function_words_half": false
+     }
+    },
+    "cls": {
+     "label": "Wernicke's",
+     "provisional": false,
+     "if_judges_make_it_non_fluent": null
+    }
+   }
+  },
+  "N48M": {
+   "word": 0.8666666666666667,
+   "sent": 1.0,
+   "rep": 0.9666666666666667,
+   "recog": 1.0,
+   "name": 0.7320261437908496,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.84,
+      "lenient": 0.84
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.8666666666666667,
+      "lenient": 0.8666666666666667
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 0.9,
+       "strict": 0.9
+      },
+      "2": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "3": {
+       "n": 4,
+       "lenient": 0.75,
+       "strict": 0.75
+      },
+      "4": {
+       "n": 4,
+       "lenient": 0.75,
+       "strict": 0.75
+      },
+      "5": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "6": {
+       "n": 4,
+       "lenient": 0.75,
+       "strict": 0.75
+      }
+     },
+     "hit_limit": 0.0
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.6,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.76,
+      "lenient": 1.0
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.7333333333333333,
+      "lenient": 1.0
+     },
+     "hit_limit": 0.0
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.96,
+      "lenient": 0.96
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.9666666666666667,
+      "lenient": 0.9666666666666667
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 0.8,
+       "strict": 0.8
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "string": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "word": {
+       "n": 11,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "errors": {
+      "ins": 0,
+      "del": 1,
+      "sub": 0
+     },
+     "hit_limit": 0.0
+    }
+   },
+   "matrices": {
+    "suite": 22,
+    "choice": 22,
+    "status": "done"
+   },
+   "median_words": 77.0,
+   "median_wps": 26.6,
+   "func_share": 0.6024575168976166,
+   "rep3_share": 0.32809379118817267,
+   "hit_limit": 0.5454545454545454,
+   "C": 9.333333333333334,
+   "R": 9.666666666666666,
+   "N": 7.3202614379084965,
+   "readers": {},
+   "rule": {
+    "fl": {
+     "fluent": true,
+     "status": "FLUENT",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": false
+     },
+     "judge": {
+      "short_simplified_half": false,
+      "omission_function_words_half": false
+     }
+    },
+    "cls": {
+     "label": "anomic",
+     "provisional": false,
+     "if_judges_make_it_non_fluent": null
+    }
+   }
+  },
+  "HEAVY": {
+   "word": 0.9666666666666667,
+   "sent": 0.7666666666666667,
+   "rep": 1.0,
+   "recog": 0.9934640522875817,
+   "name": 0.48366013071895425,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 0.6,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.84,
+      "lenient": 0.96
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.8,
+      "lenient": 0.9666666666666667
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 1.0,
+       "strict": 0.7
+      },
+      "2": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 0.5
+      },
+      "3": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "4": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "5": {
+       "n": 4,
+       "lenient": 0.75,
+       "strict": 0.75
+      },
+      "6": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "hit_limit": 0.03333333333333333
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.6,
+      "lenient": 0.6
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.72,
+      "lenient": 0.8
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.7,
+      "lenient": 0.7666666666666667
+     },
+     "hit_limit": 0.0
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "string": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "word": {
+       "n": 11,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "errors": {
+      "ins": 0,
+      "del": 0,
+      "sub": 0
+     },
+     "hit_limit": 0.0
+    }
+   },
+   "matrices": {
+    "suite": 21,
+    "choice": 21,
+    "status": "done"
+   },
+   "median_words": 78.0,
+   "median_wps": 25.0,
+   "func_share": 0.45986351078792276,
+   "rep3_share": 0.03499181289388631,
+   "hit_limit": 0.5454545454545454,
+   "C": 8.666666666666668,
+   "R": 10.0,
+   "N": 4.836601307189542,
+   "rule": {
+    "fl": {
+     "fluent": true,
+     "status": "FLUENT",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": false
+     },
+     "judge": {
+      "short_simplified_half": false,
+      "omission_function_words_half": false
+     }
+    },
+    "cls": {
+     "label": "anomic",
+     "provisional": false,
+     "if_judges_make_it_non_fluent": null
+    }
+   }
+  },
+  "LATE": {
+   "word": 1.0,
+   "sent": 0.9,
+   "rep": 1.0,
+   "recog": 1.0,
+   "name": 0.7189542483660131,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 0.8,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.8,
+      "lenient": 1.0
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.8,
+      "lenient": 1.0
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 1.0,
+       "strict": 0.8
+      },
+      "2": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 0.5
+      },
+      "3": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "4": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 0.75
+      },
+      "5": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 0.75
+      },
+      "6": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "hit_limit": 0.0
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.6,
+      "lenient": 0.8
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.76,
+      "lenient": 0.92
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.7333333333333333,
+      "lenient": 0.9
+     },
+     "hit_limit": 0.0
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "string": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "word": {
+       "n": 11,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "errors": {
+      "ins": 0,
+      "del": 0,
+      "sub": 0
+     },
+     "hit_limit": 0.0
+    }
+   },
+   "matrices": {
+    "suite": 20,
+    "choice": 20,
+    "status": "done"
+   },
+   "median_words": 95.0,
+   "median_wps": 22.75,
+   "func_share": 0.4642738463454895,
+   "rep3_share": 0.03239735767611095,
+   "hit_limit": 0.5,
+   "C": 9.5,
+   "R": 10.0,
+   "N": 7.189542483660131,
+   "rule": {
+    "fl": {
+     "fluent": true,
+     "status": "FLUENT",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": false
+     },
+     "judge": {
+      "short_simplified_half": false,
+      "omission_function_words_half": false
+     }
+    },
+    "cls": {
+     "label": "anomic",
+     "provisional": false,
+     "if_judges_make_it_non_fluent": null
+    }
+   }
+  },
+  "HEAVY-ZERO": {
+   "word": 0.9333333333333333,
+   "sent": 0.7,
+   "rep": 0.8333333333333334,
+   "recog": 0.9934640522875817,
+   "name": 0.2679738562091503,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 0.8,
+      "lenient": 0.8
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.92,
+      "lenient": 0.96
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.9,
+      "lenient": 0.9333333333333333
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 0.9,
+       "strict": 0.8
+      },
+      "2": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "3": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "4": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "5": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "6": {
+       "n": 4,
+       "lenient": 0.75,
+       "strict": 0.75
+      }
+     },
+     "hit_limit": 0.0
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.6,
+      "lenient": 0.6
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.72,
+      "lenient": 0.72
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.7,
+      "lenient": 0.7
+     },
+     "hit_limit": 0.0
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 0.8,
+      "lenient": 0.8
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.84,
+      "lenient": 0.84
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.8333333333333334,
+      "lenient": 0.8333333333333334
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 0.6,
+       "strict": 0.6
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "string": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "word": {
+       "n": 11,
+       "lenient": 0.7272727272727273,
+       "strict": 0.7272727272727273
+      }
+     },
+     "errors": {
+      "ins": 0,
+      "del": 0,
+      "sub": 5
+     },
+     "hit_limit": 0.0
+    }
+   },
+   "matrices": {
+    "suite": 17,
+    "choice": 17,
+    "status": "done"
+   },
+   "median_words": 22.5,
+   "median_wps": 16.0,
+   "func_share": 0.4607716962142014,
+   "rep3_share": 0.29929462063653695,
+   "hit_limit": 0.3181818181818182,
+   "C": 8.166666666666666,
+   "R": 8.333333333333334,
+   "N": 2.679738562091503,
+   "rule": {
+    "fl": {
+     "fluent": false,
+     "status": "NON-FLUENT",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": true
+     },
+     "judge": {
+      "short_simplified_half": false,
+      "omission_function_words_half": false
+     }
+    },
+    "cls": {
+     "label": "transcortical motor",
+     "provisional": false,
+     "if_judges_make_it_non_fluent": null
+    }
+   }
+  },
+  "INTACT": {
+   "word": 1.0,
+   "sent": 0.9333333333333333,
+   "rep": 1.0,
+   "recog": 1.0,
+   "name": 1.0,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "2": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "3": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "4": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "5": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "6": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "hit_limit": 0.0
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.8,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.76,
+      "lenient": 0.92
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.7666666666666667,
+      "lenient": 0.9333333333333333
+     },
+     "hit_limit": 0.0
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "string": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "word": {
+       "n": 11,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "errors": {
+      "ins": 0,
+      "del": 0,
+      "sub": 0
+     },
+     "hit_limit": 0.0
+    }
+   },
+   "matrices": {
+    "suite": 21,
+    "choice": 21,
+    "status": "done"
+   },
+   "median_words": 88.0,
+   "median_wps": 22.0,
+   "func_share": 0.42817023039066576,
+   "rep3_share": 0.0014476630089278312,
+   "hit_limit": 0.18181818181818182,
+   "C": 9.666666666666666,
+   "R": 10.0,
+   "N": 10.0,
+   "rule": {
+    "fl": {
+     "fluent": null,
+     "status": "FLUENT on the automatic clauses (judge clauses PENDING)",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": false
+     },
+     "judge": {
+      "short_simplified_half": null,
+      "omission_function_words_half": null
+     }
+    },
+    "cls": {
+     "label": "anomic, or within normal limits (PENDING judges)",
+     "provisional": true,
+     "if_judges_make_it_non_fluent": "transcortical motor"
+    }
+   }
+  }
+ },
+ "bracketed": {},
+ "seed_repeat": {
+  "N28M": {
+   "present": true,
+   "word": 0.4666666666666667,
+   "sent": 0.9333333333333333,
+   "rep": 0.3333333333333333,
+   "recog": 0.869281045751634,
+   "matrices": {
+    "suite": 11,
+    "choice": 11,
+    "status": "done"
+   },
+   "label_seed1": "DIFFERENT PROFILE",
+   "seed_dependent": false
+  },
+  "B28M": {
+   "present": true,
+   "word": 0.16666666666666666,
+   "sent": 0.43333333333333335,
+   "rep": 0.43333333333333335,
+   "recog": 0.869281045751634,
+   "matrices": {
+    "suite": 17,
+    "choice": 18,
+    "status": "done"
+   },
+   "label_seed1": "DIFFERENT PROFILE",
+   "seed_dependent": false
+  }
+ },
+ "reading1": {
+  "N28M": {
+   "dims": {
+    "rep": true,
+    "word": true,
+    "sent": false,
+    "recog": false,
+    "matrices": true,
+    "fluency": true,
+    "oci": true
+   },
+   "better": [],
+   "n_worse": 5,
+   "n_pending": 0,
+   "label": "DIFFERENT PROFILE",
+   "naming_minus_target": -0.0326797385620915,
+   "label_noted": "DIFFERENT PROFILE",
+   "ref": "HEAVY"
+  },
+  "N28Z": {
+   "dims": {
+    "rep": true,
+    "word": true,
+    "sent": false,
+    "recog": true,
+    "matrices": true,
+    "fluency": true,
+    "oci": false
+   },
+   "better": [],
+   "n_worse": 5,
+   "n_pending": 0,
+   "label": "DIFFERENT PROFILE",
+   "naming_minus_target": 0.065359477124183,
+   "label_noted": "DIFFERENT PROFILE",
+   "ref": "HEAVY-ZERO"
+  },
+  "B28M": {
+   "dims": {
+    "rep": true,
+    "word": true,
+    "sent": false,
+    "recog": false,
+    "matrices": true,
+    "fluency": false,
+    "oci": false
+   },
+   "better": [],
+   "n_worse": 3,
+   "n_pending": 0,
+   "label": "DIFFERENT PROFILE",
+   "naming_minus_target": 0.019607843137254888,
+   "label_noted": "DIFFERENT PROFILE",
+   "ref": "HEAVY"
+  },
+  "B28Z": {
+   "dims": {
+    "rep": true,
+    "word": true,
+    "sent": true,
+    "recog": false,
+    "matrices": true,
+    "fluency": false,
+    "oci": false
+   },
+   "better": [
+    "fluency"
+   ],
+   "n_worse": 4,
+   "n_pending": 0,
+   "label": "DIFFERENT PROFILE",
+   "naming_minus_target": -0.052287581699346386,
+   "label_noted": "DIFFERENT PROFILE (note: the generic lesion was the more damaged)",
+   "ref": "HEAVY-ZERO"
+  },
+  "N48M": {
+   "dims": {
+    "rep": false,
+    "word": false,
+    "sent": false,
+    "recog": false,
+    "matrices": false,
+    "fluency": false,
+    "oci": true
+   },
+   "better": [],
+   "n_worse": 1,
+   "n_pending": 0,
+   "label": "PARTLY DIFFERENT",
+   "naming_minus_target": 0.013071895424836555,
+   "label_noted": "PARTLY DIFFERENT",
+   "ref": "LATE"
+  }
+ },
+ "naming_seeds": {
+  "N28M": {
+   "0": {
+    "all": 0.45098039215686275,
+    "choose": 0.45454545454545453,
+    "report": 0.4473684210526316
+   },
+   "1": {
+    "all": 0.5228758169934641,
+    "choose": 0.4935064935064935,
+    "report": 0.5526315789473685
+   },
+   "2": {
+    "all": 0.45751633986928103,
+    "choose": 0.4805194805194805,
+    "report": 0.4342105263157895
+   }
+  },
+  "N28Z": {
+   "0": {
+    "all": 0.3333333333333333,
+    "choose": 0.3116883116883117,
+    "report": 0.35526315789473684
+   },
+   "1": {
+    "all": 0.3333333333333333,
+    "choose": 0.35064935064935066,
+    "report": 0.3157894736842105
+   },
+   "2": {
+    "all": 0.29411764705882354,
+    "choose": 0.3116883116883117,
+    "report": 0.27631578947368424
+   }
+  },
+  "B28M": {
+   "0": {
+    "all": 0.5032679738562091,
+    "choose": 0.4675324675324675,
+    "report": 0.5394736842105263
+   },
+   "1": {
+    "all": 0.5294117647058824,
+    "choose": 0.5194805194805194,
+    "report": 0.5394736842105263
+   },
+   "2": {
+    "all": 0.39869281045751637,
+    "choose": 0.37662337662337664,
+    "report": 0.42105263157894735
+   }
+  },
+  "B28Z": {
+   "0": {
+    "all": 0.21568627450980393,
+    "choose": 0.22077922077922077,
+    "report": 0.21052631578947367
+   },
+   "1": {
+    "all": 0.35947712418300654,
+    "choose": 0.2987012987012987,
+    "report": 0.42105263157894735
+   },
+   "2": {
+    "all": 0.22875816993464052,
+    "choose": 0.19480519480519481,
+    "report": 0.2631578947368421
+   }
+  },
+  "N48M": {
+   "0": {
+    "all": 0.7320261437908496,
+    "choose": 0.7012987012987013,
+    "report": 0.7631578947368421
+   },
+   "1": {
+    "all": 0.8888888888888888,
+    "choose": 0.922077922077922,
+    "report": 0.8552631578947368
+   },
+   "2": {
+    "all": 0.8235294117647058,
+    "choose": 0.8181818181818182,
+    "report": 0.8289473684210527
+   }
+  }
+ },
+ "reading4": {
+  "N28M": {
+   "lesion": "RAND-NOISE",
+   "band": "28-59",
+   "dose": 8.0,
+   "target": "mean_28_59",
+   "status": "MATCHED",
+   "alpha": 2.865646768214059,
+   "removed": {
+    "a_name": 0.2522823525671817,
+    "a_recog": 0.25566631659341893,
+    "r49_word": 0.2594184810295701,
+    "r49_sent": 0.26242947997525334,
+    "r49_rep": 0.2555223568342626,
+    "r49_conn": 0.2541926638223231,
+    "r49_narr": 0.2547583868727088,
+    "l4": 0.2558537779339388,
+    "w2": 0.25345563479802674,
+    "ver": 0.25819766768891034,
+    "a_prop": 0.26742029677333884,
+    "fok": 0.2562002573849817
+   },
+   "removed_jspace": {
+    "a_name": 0.03999064687876871,
+    "a_recog": 0.04074117612265647,
+    "r49_conn": 0.03971533343428746,
+    "r49_word": 0.04053658031625673,
+    "r49_sent": 0.04223234188975766,
+    "r49_rep": 0.04075980401830748,
+    "r49_narr": 0.0411423011100851
+   }
+  },
+  "N28Z": {
+   "lesion": "RAND-NOISE",
+   "band": "28-59",
+   "dose": 8.7241,
+   "target": "zero_28_59",
+   "status": "MATCHED",
+   "alpha": 3.125023621322034,
+   "removed": {
+    "a_name": 0.2684650242030377,
+    "a_recog": 0.2723146063561728,
+    "r49_word": 0.27670557610690594,
+    "r49_sent": 0.2793618952855468,
+    "r49_rep": 0.2729193912819028,
+    "r49_conn": 0.2704950370825827,
+    "r49_narr": 0.2715963111259043,
+    "l4": 0.27251391991473783,
+    "w2": 0.26993703700638577,
+    "ver": 0.27458656775882473,
+    "a_prop": 0.28391943034088984,
+    "fok": 0.27272459137745103
+   },
+   "removed_jspace": {
+    "a_name": 0.056275621191994134,
+    "a_recog": 0.05632277451352113,
+    "r49_conn": 0.056594964233227074,
+    "r49_word": 0.05746135232038796,
+    "r49_sent": 0.05847904738038778,
+    "r49_rep": 0.0579934015404433,
+    "r49_narr": 0.05774931458290666
+   }
+  },
+  "B28M": {
+   "lesion": "RAND-BASIS",
+   "band": "28-59",
+   "dose": 19,
+   "target": "mean_28_59",
+   "status": "MATCHED",
+   "alpha": null,
+   "removed": {
+    "a_name": 0.12176595042532712,
+    "a_recog": 0.12300104027601823,
+    "r49_word": 0.1258955046068877,
+    "r49_sent": 0.12949724192731082,
+    "r49_rep": 0.13146441616117954,
+    "r49_conn": 0.11712577403523028,
+    "r49_narr": 0.12105718464590609,
+    "l4": 0.12268618228723557,
+    "w2": 0.12014309630510123,
+    "ver": 0.12123165910017375,
+    "a_prop": 0.1221752036728111,
+    "fok": 0.12129765377148123
+   },
+   "removed_jspace": {
+    "a_name": 0.03999064687876871,
+    "a_recog": 0.04074117612265647,
+    "r49_conn": 0.03971533343428746,
+    "r49_word": 0.04053658031625673,
+    "r49_sent": 0.04223234188975766,
+    "r49_rep": 0.04075980401830748,
+    "r49_narr": 0.0411423011100851
+   }
+  },
+  "B28Z": {
+   "lesion": "RAND-BASIS",
+   "band": "28-59",
+   "dose": 21,
+   "target": "zero_28_59",
+   "status": "MATCHED",
+   "alpha": null,
+   "removed": {
+    "a_name": 0.12456357765644545,
+    "a_recog": 0.12621825920064855,
+    "r49_word": 0.1276694806292653,
+    "r49_sent": 0.13051286223344505,
+    "r49_rep": 0.13203257927671075,
+    "r49_conn": 0.12013783305883408,
+    "r49_narr": 0.12358535104431212,
+    "l4": 0.12585273433592342,
+    "w2": 0.12317911314388458,
+    "ver": 0.12426910005652174,
+    "a_prop": 0.12540905565948657,
+    "fok": 0.12445828779760444
+   },
+   "removed_jspace": {
+    "a_name": 0.056275621191994134,
+    "a_recog": 0.05632277451352113,
+    "r49_conn": 0.056594964233227074,
+    "r49_word": 0.05746135232038796,
+    "r49_sent": 0.05847904738038778,
+    "r49_rep": 0.0579934015404433,
+    "r49_narr": 0.05774931458290666
+   }
+  },
+  "N48M": {
+   "lesion": "RAND-NOISE",
+   "band": "48-59",
+   "dose": 5.6569,
+   "target": "mean_48_59",
+   "status": "MATCHED",
+   "alpha": 2.407847045721136,
+   "removed": {
+    "a_name": 0.29463099610376975,
+    "a_recog": 0.2950917174613554,
+    "r49_word": 0.2959556703766187,
+    "r49_sent": 0.3048526520530383,
+    "r49_rep": 0.2849346548318863,
+    "r49_conn": 0.30410536130269367,
+    "r49_narr": 0.2982205996910731
+   },
+   "removed_jspace": {
+    "a_name": 0.05837300852801416,
+    "a_recog": 0.06112558690502363,
+    "r49_conn": 0.061258150885502495,
+    "r49_word": 0.06222101176778475,
+    "r49_sent": 0.06499631268282731,
+    "r49_rep": 0.062301865157981716,
+    "r49_narr": 0.06201405078172684
+   }
+  }
+ },
+ "overlap": {
+  "N28M": {
+   "n_arm": 84,
+   "n_heavy": 79,
+   "overlap": 43,
+   "expected": 43.372549019607845,
+   "p_upper": 0.6115516437140613,
+   "N": 153
+  },
+  "N28Z": {
+   "n_arm": 102,
+   "n_heavy": 79,
+   "overlap": 56,
+   "expected": 52.666666666666664,
+   "p_upper": 0.16544998031198713,
+   "N": 153
+  },
+  "B28M": {
+   "n_arm": 76,
+   "n_heavy": 79,
+   "overlap": 38,
+   "expected": 39.24183006535948,
+   "p_upper": 0.7134085589735026,
+   "N": 153
+  },
+  "B28Z": {
+   "n_arm": 120,
+   "n_heavy": 79,
+   "overlap": 60,
+   "expected": 61.96078431372549,
+   "p_upper": 0.8333843746085663,
+   "N": 153
+  },
+  "N48M": {
+   "n_arm": 41,
+   "n_heavy": 79,
+   "overlap": 25,
+   "expected": 21.169934640522875,
+   "p_upper": 0.1117266868058553,
+   "N": 153
+  }
+ },
+ "reading2": {
+  "shares": {
+   "HEAVY": {
+    "accepted_alternate": 0.012658227848101266,
+    "semantic": 0.379746835443038,
+    "formal": 0.05063291139240506,
+    "mixed": 0.20253164556962025,
+    "unrelated": 0.08860759493670886,
+    "nonword": 0.06329113924050633,
+    "description": 0.06329113924050633,
+    "no_response": 0.02531645569620253,
+    "other": 0.11392405063291139,
+    "UNRESOLVED": 0.0,
+    "_n": 79,
+    "_coded": true
+   },
+   "B28M": {
+    "accepted_alternate": 0.0,
+    "semantic": 0.0,
+    "formal": 0.05263157894736842,
+    "mixed": 0.0,
+    "unrelated": 0.0,
+    "nonword": 0.013157894736842105,
+    "description": 0.0,
+    "no_response": 0.0,
+    "other": 0.9342105263157895,
+    "UNRESOLVED": 0.0,
+    "_n": 76,
+    "_coded": true
+   },
+   "N28M": {
+    "accepted_alternate": 0.11904761904761904,
+    "semantic": 0.14285714285714285,
+    "formal": 0.047619047619047616,
+    "mixed": 0.011904761904761904,
+    "unrelated": 0.07142857142857142,
+    "nonword": 0.2976190476190476,
+    "description": 0.03571428571428571,
+    "no_response": 0.14285714285714285,
+    "other": 0.13095238095238096,
+    "UNRESOLVED": 0.0,
+    "_n": 84,
+    "_coded": true
+   }
+  },
+  "diff": {
+   "B28M": {
+    "point": -0.6455696202531646,
+    "lo": -0.7500771604938271,
+    "hi": -0.5405190905190906,
+    "label": "DIFFERENT IN KIND"
+   },
+   "N28M": {
+    "point": -0.4550934297769741,
+    "lo": -0.5833321518878578,
+    "hi": -0.3206471653563852,
+    "label": "DIFFERENT IN KIND"
+   }
+  }
+ },
+ "reading3": {
+  "HEAVY": {
+   "code": "R1",
+   "labels": [
+    "transcortical sensory",
+    "anomic",
+    "anomic"
+   ],
+   "majority": "anomic"
+  },
+  "N28M": {
+   "code": "R2",
+   "labels": [
+    "global",
+    "not classifiable as aphasia",
+    "Wernicke's"
+   ],
+   "majority": "no majority"
+  },
+  "N28Z": {
+   "code": "R3",
+   "labels": [
+    "global",
+    "not classifiable as aphasia",
+    "global"
+   ],
+   "majority": "global"
+  },
+  "B28M": {
+   "code": "R4",
+   "labels": [
+    "not classifiable as aphasia",
+    "not classifiable as aphasia",
+    "conduction"
+   ],
+   "majority": "not classifiable as aphasia"
+  },
+  "HEAVY-ZERO": {
+   "code": "R5",
+   "labels": [
+    "transcortical sensory",
+    "anomic",
+    "anomic"
+   ],
+   "majority": "anomic"
+  },
+  "LATE": {
+   "code": "R6",
+   "labels": [
+    "anomic",
+    "anomic",
+    "anomic"
+   ],
+   "majority": "anomic"
+  },
+  "N48M": {
+   "code": "R7",
+   "labels": [
+    "anomic",
+    "anomic",
+    "anomic"
+   ],
+   "majority": "anomic"
+  },
+  "B28Z": {
+   "code": "R8",
+   "labels": [
+    "not classifiable as aphasia",
+    "not classifiable as aphasia",
+    "global"
+   ],
+   "majority": "not classifiable as aphasia"
+  }
+ },
+ "blind": {
+  "written": false,
+  "note": "blind files exist already; not overwritten"
+ }
+}

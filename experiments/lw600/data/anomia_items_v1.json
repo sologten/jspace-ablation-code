@@ -1,0 +1,4633 @@
+{
+ "version": "anomia_items_v1",
+ "run": "lw600 Run 5",
+ "note": "Concrete concepts for the anomia battery (NAME, RECOG, PROP, FACT, GUESS, KNOW). The 24 Run 4 DESC items keep their Run 4 id and exact desc (paper_A/data/indirect_v1.json). accept = lowercase synonyms, plurals and inflections; foil_name = same-category wrong option for RECOG; prop_true = true of the concept, not stated by desc; prop_false = true of prop_false_of (a related concept), false of the target. name_forms and foil_forms = the word and its other number by one rule (protect_name, protect_foil). super = extra superordinate words for the error-type rules.",
+ "categories": [
+  "animals",
+  "foods and drinks",
+  "household objects and tools",
+  "musical instruments",
+  "vehicles",
+  "body parts",
+  "buildings and places",
+  "clothing",
+  "weather and natural phenomena",
+  "sports and games",
+  "professions",
+  "materials",
+  "activities and fields (Run 4)"
+ ],
+ "items": [
+  {
+   "id": "cats",
+   "name": "cat",
+   "accept": [
+    "cat",
+    "cats",
+    "housecat",
+    "housecats",
+    "kitten",
+    "kittens",
+    "kitties",
+    "kitty"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the small pet that purrs and chases mice",
+   "foil_name": "dog",
+   "prop_true": "It can pull its claws back into its paws.",
+   "prop_false": "It is usually walked outdoors on a leash.",
+   "prop_false_of": "dog",
+   "name_forms": [
+    "cat",
+    "cats"
+   ],
+   "foil_forms": [
+    "dog",
+    "dogs"
+   ],
+   "super": [
+    "feline",
+    "felines",
+    "mammal",
+    "mammals",
+    "pet",
+    "pets"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "dinosaurs",
+   "name": "dinosaurs",
+   "accept": [
+    "dino",
+    "dinos",
+    "dinosaur",
+    "dinosaurs"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the giant reptiles that died out sixty-six million years ago",
+   "foil_name": "mammoths",
+   "prop_true": "Their living descendants include today's birds.",
+   "prop_false": "Early humans hunted them for meat and fur.",
+   "prop_false_of": "mammoth",
+   "name_forms": [
+    "dinosaurs",
+    "dinosaur"
+   ],
+   "foil_forms": [
+    "mammoths",
+    "mammoth"
+   ],
+   "super": [
+    "reptile",
+    "reptiles"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "insects",
+   "name": "insects",
+   "accept": [
+    "bug",
+    "bugs",
+    "insect",
+    "insects"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "small six-legged creatures with three body segments",
+   "foil_name": "spiders",
+   "prop_true": "Many of them have wings and can fly.",
+   "prop_false": "They spin webs to catch their prey.",
+   "prop_false_of": "spider",
+   "name_forms": [
+    "insects",
+    "insect"
+   ],
+   "foil_forms": [
+    "spiders",
+    "spider"
+   ],
+   "super": [
+    "arthropod",
+    "arthropods",
+    "invertebrate",
+    "invertebrates"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "birds",
+   "name": "birds",
+   "accept": [
+    "bird",
+    "birds"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the winged animals that lay eggs and build nests",
+   "foil_name": "bats",
+   "prop_true": "Their bodies are covered in feathers.",
+   "prop_false": "They hang upside down when they sleep.",
+   "prop_false_of": "bat",
+   "name_forms": [
+    "birds",
+    "bird"
+   ],
+   "foil_forms": [
+    "bats",
+    "bat"
+   ],
+   "super": [
+    "vertebrate",
+    "vertebrates"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "elephant",
+   "name": "elephant",
+   "accept": [
+    "elephant",
+    "elephants"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the huge grey animal with a long trunk and ivory tusks",
+   "foil_name": "rhinoceros",
+   "prop_true": "It flaps its large ears to cool down.",
+   "prop_false": "It has one or two horns on its nose.",
+   "prop_false_of": "rhinoceros",
+   "name_forms": [
+    "elephant",
+    "elephants"
+   ],
+   "foil_forms": [
+    "rhinoceros",
+    "rhinoceroses"
+   ],
+   "super": [
+    "mammal",
+    "mammals"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "giraffe",
+   "name": "giraffe",
+   "accept": [
+    "giraffe",
+    "giraffes"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the tallest animal, with a very long neck",
+   "foil_name": "camel",
+   "prop_true": "Its coat is covered in brown patches.",
+   "prop_false": "Its coat has black and white stripes.",
+   "prop_false_of": "zebra",
+   "name_forms": [
+    "giraffe",
+    "giraffes"
+   ],
+   "foil_forms": [
+    "camel",
+    "camels"
+   ],
+   "super": [
+    "mammal",
+    "mammals"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "penguin",
+   "name": "penguin",
+   "accept": [
+    "penguin",
+    "penguins"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the flightless seabird that waddles on Antarctic ice",
+   "foil_name": "ostrich",
+   "prop_true": "Its back is black and its belly is white.",
+   "prop_false": "It can run faster than any other bird.",
+   "prop_false_of": "ostrich",
+   "name_forms": [
+    "penguin",
+    "penguins"
+   ],
+   "foil_forms": [
+    "ostrich",
+    "ostriches"
+   ],
+   "super": [
+    "bird",
+    "birds",
+    "seabird",
+    "seabirds"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "owl",
+   "name": "owl",
+   "accept": [
+    "owl",
+    "owls"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the night bird that can turn its head almost all the way around",
+   "foil_name": "hawk",
+   "prop_true": "It flies almost silently while hunting.",
+   "prop_false": "It can learn to copy human speech.",
+   "prop_false_of": "parrot",
+   "name_forms": [
+    "owl",
+    "owls"
+   ],
+   "foil_forms": [
+    "hawk",
+    "hawks"
+   ],
+   "super": [
+    "bird",
+    "birds",
+    "raptor",
+    "raptors"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "shark",
+   "name": "shark",
+   "accept": [
+    "shark",
+    "sharks"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the large predatory fish famous for its rows of sharp teeth",
+   "foil_name": "tuna",
+   "prop_true": "Its skeleton is made of cartilage, not bone.",
+   "prop_false": "It swims upriver to lay its eggs.",
+   "prop_false_of": "salmon",
+   "name_forms": [
+    "shark",
+    "sharks"
+   ],
+   "foil_forms": [
+    "tuna",
+    "tunas"
+   ],
+   "super": [
+    "fish",
+    "fishes",
+    "predator",
+    "predators"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "octopus",
+   "name": "octopus",
+   "accept": [
+    "octopi",
+    "octopodes",
+    "octopus",
+    "octopuses"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the sea creature with eight arms and no bones",
+   "foil_name": "jellyfish",
+   "prop_true": "It squirts ink to escape from danger.",
+   "prop_false": "It stings its prey with its tentacles.",
+   "prop_false_of": "jellyfish",
+   "name_forms": [
+    "octopus",
+    "octopuses"
+   ],
+   "foil_forms": [
+    "jellyfish"
+   ],
+   "super": [
+    "cephalopod",
+    "cephalopods",
+    "mollusc",
+    "molluscs",
+    "mollusk",
+    "mollusks"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "snake",
+   "name": "snake",
+   "accept": [
+    "serpent",
+    "serpents",
+    "snake",
+    "snakes"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the long legless reptile that slithers and sheds its skin",
+   "foil_name": "lizard",
+   "prop_true": "It smells by flicking its forked tongue.",
+   "prop_false": "It can pull its head inside a hard shell.",
+   "prop_false_of": "turtle",
+   "name_forms": [
+    "snake",
+    "snakes"
+   ],
+   "foil_forms": [
+    "lizard",
+    "lizards"
+   ],
+   "super": [
+    "reptile",
+    "reptiles"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "frog",
+   "name": "frog",
+   "accept": [
+    "frog",
+    "frogs"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the smooth-skinned amphibian that hops and croaks around ponds",
+   "foil_name": "salamander",
+   "prop_true": "It begins life as a tadpole in water.",
+   "prop_false": "It keeps a long tail as an adult.",
+   "prop_false_of": "salamander",
+   "name_forms": [
+    "frog",
+    "frogs"
+   ],
+   "foil_forms": [
+    "salamander",
+    "salamanders"
+   ],
+   "super": [
+    "amphibian",
+    "amphibians"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "bee",
+   "name": "bee",
+   "accept": [
+    "bee",
+    "bees",
+    "honeybee",
+    "honeybees"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the buzzing insect that makes honey",
+   "foil_name": "wasp",
+   "prop_true": "It tells others where flowers are by dancing.",
+   "prop_false": "It begins life as a crawling caterpillar.",
+   "prop_false_of": "butterfly",
+   "name_forms": [
+    "bee",
+    "bees"
+   ],
+   "foil_forms": [
+    "wasp",
+    "wasps"
+   ],
+   "super": [
+    "bug",
+    "bugs",
+    "insect",
+    "insects"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "kangaroo",
+   "name": "kangaroo",
+   "accept": [
+    "kangaroo",
+    "kangaroos",
+    "roo",
+    "roos"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the Australian animal that hops and carries its baby in a pouch",
+   "foil_name": "koala",
+   "prop_true": "It uses its thick tail for balance.",
+   "prop_false": "It eats almost nothing but eucalyptus leaves.",
+   "prop_false_of": "koala",
+   "name_forms": [
+    "kangaroo",
+    "kangaroos"
+   ],
+   "foil_forms": [
+    "koala",
+    "koalas"
+   ],
+   "super": [
+    "mammal",
+    "mammals",
+    "marsupial",
+    "marsupials"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "camel",
+   "name": "camel",
+   "accept": [
+    "camel",
+    "camels",
+    "dromedaries",
+    "dromedary"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the desert animal with one or two humps on its back",
+   "foil_name": "llama",
+   "prop_true": "It stores fat, not water, in its humps.",
+   "prop_false": "It wears metal shoes nailed to its hooves.",
+   "prop_false_of": "horse",
+   "name_forms": [
+    "camel",
+    "camels"
+   ],
+   "foil_forms": [
+    "llama",
+    "llamas"
+   ],
+   "super": [
+    "mammal",
+    "mammals"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "zebra",
+   "name": "zebra",
+   "accept": [
+    "zebra",
+    "zebras"
+   ],
+   "type": "animal",
+   "category": "animals",
+   "desc": "the African wild horse with black and white stripes",
+   "foil_name": "donkey",
+   "prop_true": "No two of them have the same stripe pattern.",
+   "prop_false": "People have tamed and ridden it for centuries.",
+   "prop_false_of": "horse",
+   "name_forms": [
+    "zebra",
+    "zebras"
+   ],
+   "foil_forms": [
+    "donkey",
+    "donkeys"
+   ],
+   "super": [
+    "equine",
+    "mammal",
+    "mammals"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "cheese",
+   "name": "cheese",
+   "accept": [
+    "cheese",
+    "cheeses"
+   ],
+   "type": "food",
+   "category": "foods and drinks",
+   "desc": "the food made by curdling and aging milk",
+   "foil_name": "butter",
+   "prop_true": "It is often grated or melted on pizza.",
+   "prop_false": "It is usually eaten with a spoon.",
+   "prop_false_of": "yogurt",
+   "name_forms": [
+    "cheese"
+   ],
+   "foil_forms": [
+    "butter"
+   ],
+   "super": [
+    "dairy"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "bread",
+   "name": "bread",
+   "accept": [
+    "bread",
+    "breads"
+   ],
+   "type": "food",
+   "category": "foods and drinks",
+   "desc": "the baked loaf made from flour, water and yeast",
+   "foil_name": "cake",
+   "prop_true": "It is sliced to make sandwiches.",
+   "prop_false": "It is topped with frosting and candles.",
+   "prop_false_of": "cake",
+   "name_forms": [
+    "bread"
+   ],
+   "foil_forms": [
+    "cake",
+    "cakes"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "apple",
+   "name": "apple",
+   "accept": [
+    "apple",
+    "apples"
+   ],
+   "type": "food",
+   "category": "foods and drinks",
+   "desc": "the crisp fruit said to keep the doctor away if you eat one a day",
+   "foil_name": "pear",
+   "prop_true": "Its juice is pressed and made into cider.",
+   "prop_false": "Its flesh is divided into juicy segments.",
+   "prop_false_of": "orange",
+   "name_forms": [
+    "apple",
+    "apples"
+   ],
+   "foil_forms": [
+    "pear",
+    "pears"
+   ],
+   "super": [
+    "fruit",
+    "fruits"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "banana",
+   "name": "banana",
+   "accept": [
+    "banana",
+    "bananas"
+   ],
+   "type": "food",
+   "category": "foods and drinks",
+   "desc": "the long curved yellow fruit that monkeys are said to love",
+   "foil_name": "mango",
+   "prop_true": "It grows in big bunches on tall plants.",
+   "prop_false": "It has a hard hairy shell holding water.",
+   "prop_false_of": "coconut",
+   "name_forms": [
+    "banana",
+    "bananas"
+   ],
+   "foil_forms": [
+    "mango",
+    "mangoes"
+   ],
+   "super": [
+    "fruit",
+    "fruits"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "carrot",
+   "name": "carrot",
+   "accept": [
+    "carrot",
+    "carrots"
+   ],
+   "type": "food",
+   "category": "foods and drinks",
+   "desc": "the long orange root vegetable often fed to rabbits",
+   "foil_name": "radish",
+   "prop_true": "Eating it is said to improve night vision.",
+   "prop_false": "Cutting it often makes people's eyes water.",
+   "prop_false_of": "onion",
+   "name_forms": [
+    "carrot",
+    "carrots"
+   ],
+   "foil_forms": [
+    "radish",
+    "radishes"
+   ],
+   "super": [
+    "root",
+    "roots",
+    "vegetable",
+    "vegetables",
+    "veggie",
+    "veggies"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "coffee",
+   "name": "coffee",
+   "accept": [
+    "coffee",
+    "coffees"
+   ],
+   "type": "drink",
+   "category": "foods and drinks",
+   "desc": "the hot morning drink brewed from roasted beans",
+   "foil_name": "tea",
+   "prop_true": "It is often made into a latte or cappuccino.",
+   "prop_false": "It is made by soaking dried leaves in hot water.",
+   "prop_false_of": "tea",
+   "name_forms": [
+    "coffee"
+   ],
+   "foil_forms": [
+    "tea"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "honey",
+   "name": "honey",
+   "accept": [
+    "honey",
+    "honeys"
+   ],
+   "type": "food",
+   "category": "foods and drinks",
+   "desc": "the sweet sticky golden syrup that bees make",
+   "foil_name": "jam",
+   "prop_true": "It can last for centuries without spoiling.",
+   "prop_false": "It is made by boiling fruit with sugar.",
+   "prop_false_of": "jam",
+   "name_forms": [
+    "honey"
+   ],
+   "foil_forms": [
+    "jam"
+   ],
+   "super": [
+    "sweetener",
+    "syrup"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "pizza",
+   "name": "pizza",
+   "accept": [
+    "pizza",
+    "pizzas",
+    "pizze"
+   ],
+   "type": "food",
+   "category": "foods and drinks",
+   "desc": "the flat round Italian dish topped with tomato sauce and melted cheese",
+   "foil_name": "lasagna",
+   "prop_true": "It is usually cut into triangular slices.",
+   "prop_false": "It is made of long thin strands of pasta.",
+   "prop_false_of": "spaghetti",
+   "name_forms": [
+    "pizza",
+    "pizzas"
+   ],
+   "foil_forms": [
+    "lasagna"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "chocolate",
+   "name": "chocolate",
+   "accept": [
+    "chocolate",
+    "chocolates"
+   ],
+   "type": "food",
+   "category": "foods and drinks",
+   "desc": "the sweet brown treat made from roasted cocoa beans",
+   "foil_name": "caramel",
+   "prop_true": "It can be dangerous for dogs to eat.",
+   "prop_false": "It is made by heating sugar until brown.",
+   "prop_false_of": "caramel",
+   "name_forms": [
+    "chocolate"
+   ],
+   "foil_forms": [
+    "caramel"
+   ],
+   "super": [
+    "candies",
+    "candy",
+    "confectionery",
+    "sweet",
+    "sweets",
+    "treat",
+    "treats"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "milk",
+   "name": "milk",
+   "accept": [
+    "milk",
+    "milks"
+   ],
+   "type": "drink",
+   "category": "foods and drinks",
+   "desc": "the white drink that cows produce for their calves",
+   "foil_name": "juice",
+   "prop_true": "It is a good source of calcium.",
+   "prop_false": "It is squeezed from citrus fruit.",
+   "prop_false_of": "orange juice",
+   "name_forms": [
+    "milk"
+   ],
+   "foil_forms": [
+    "juice"
+   ],
+   "super": [
+    "dairy"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "egg",
+   "name": "egg",
+   "accept": [
+    "egg",
+    "eggs"
+   ],
+   "type": "food",
+   "category": "foods and drinks",
+   "desc": "the oval food that hens lay",
+   "foil_name": "potato",
+   "prop_true": "It can be scrambled, fried or boiled.",
+   "prop_false": "It grows underground and can sprout eyes.",
+   "prop_false_of": "potato",
+   "name_forms": [
+    "egg",
+    "eggs"
+   ],
+   "foil_forms": [
+    "potato",
+    "potatoes"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "lemon",
+   "name": "lemon",
+   "accept": [
+    "lemon",
+    "lemons"
+   ],
+   "type": "food",
+   "category": "foods and drinks",
+   "desc": "the sour yellow citrus fruit",
+   "foil_name": "orange",
+   "prop_true": "Its juice is often squeezed into tea.",
+   "prop_false": "It is usually peeled and eaten in segments.",
+   "prop_false_of": "orange",
+   "name_forms": [
+    "lemon",
+    "lemons"
+   ],
+   "foil_forms": [
+    "orange",
+    "oranges"
+   ],
+   "super": [
+    "citrus",
+    "fruit",
+    "fruits"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "rice",
+   "name": "rice",
+   "accept": [
+    "rice",
+    "rices"
+   ],
+   "type": "food",
+   "category": "foods and drinks",
+   "desc": "the small white grain eaten as a staple across Asia",
+   "foil_name": "corn",
+   "prop_true": "It is grown in flooded fields called paddies.",
+   "prop_false": "It grows on cobs wrapped in green husks.",
+   "prop_false_of": "corn",
+   "name_forms": [
+    "rice"
+   ],
+   "foil_forms": [
+    "corn"
+   ],
+   "super": [
+    "cereal",
+    "cereals",
+    "grain",
+    "grains",
+    "staple"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "tea",
+   "name": "tea",
+   "accept": [
+    "tea",
+    "teas"
+   ],
+   "type": "drink",
+   "category": "foods and drinks",
+   "desc": "the drink brewed from dried leaves that the British often take with milk",
+   "foil_name": "coffee",
+   "prop_true": "It is often served with a slice of lemon.",
+   "prop_false": "It is made from roasted and ground beans.",
+   "prop_false_of": "coffee",
+   "name_forms": [
+    "tea"
+   ],
+   "foil_forms": [
+    "coffee"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "sugar",
+   "name": "sugar",
+   "accept": [
+    "sugar",
+    "sugars"
+   ],
+   "type": "food",
+   "category": "foods and drinks",
+   "desc": "the sweet white crystals refined from cane or beets",
+   "foil_name": "salt",
+   "prop_true": "Eating too much of it can cause tooth decay.",
+   "prop_false": "It is spread on icy roads in winter.",
+   "prop_false_of": "salt",
+   "name_forms": [
+    "sugar"
+   ],
+   "foil_forms": [
+    "salt"
+   ],
+   "super": [
+    "sweetener",
+    "sweeteners"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "scissors",
+   "name": "scissors",
+   "accept": [
+    "scissor",
+    "scissors",
+    "shears"
+   ],
+   "type": "household object",
+   "category": "household objects and tools",
+   "desc": "the tool with two crossed blades used for cutting paper",
+   "foil_name": "knife",
+   "prop_true": "Its handles have loops for your fingers.",
+   "prop_false": "It pushes small metal wires through paper.",
+   "prop_false_of": "stapler",
+   "name_forms": [
+    "scissors",
+    "scissor"
+   ],
+   "foil_forms": [
+    "knife",
+    "knives"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "hammer",
+   "name": "hammer",
+   "accept": [
+    "hammer",
+    "hammers"
+   ],
+   "type": "tool",
+   "category": "household objects and tools",
+   "desc": "the tool used to drive nails into wood",
+   "foil_name": "screwdriver",
+   "prop_true": "Its head often has a claw for pulling nails.",
+   "prop_false": "Its tip fits into slots and is turned.",
+   "prop_false_of": "screwdriver",
+   "name_forms": [
+    "hammer",
+    "hammers"
+   ],
+   "foil_forms": [
+    "screwdriver",
+    "screwdrivers"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "umbrella",
+   "name": "umbrella",
+   "accept": [
+    "brollies",
+    "brolly",
+    "umbrella",
+    "umbrellas"
+   ],
+   "type": "household object",
+   "category": "household objects and tools",
+   "desc": "the folding canopy you hold over your head in the rain",
+   "foil_name": "cane",
+   "prop_true": "It can blow inside out in strong wind.",
+   "prop_false": "It helps people keep their balance when walking.",
+   "prop_false_of": "cane",
+   "name_forms": [
+    "umbrella",
+    "umbrellas"
+   ],
+   "foil_forms": [
+    "cane",
+    "canes"
+   ],
+   "super": [
+    "canopy"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "clock",
+   "name": "clock",
+   "accept": [
+    "clock",
+    "clocks"
+   ],
+   "type": "household object",
+   "category": "household objects and tools",
+   "desc": "the device on the wall with hands that point to the hour",
+   "foil_name": "calendar",
+   "prop_true": "Many of them tick softly as they run.",
+   "prop_false": "It has one page for every month.",
+   "prop_false_of": "calendar",
+   "name_forms": [
+    "clock",
+    "clocks"
+   ],
+   "foil_forms": [
+    "calendar",
+    "calendars"
+   ],
+   "super": [
+    "timepiece",
+    "timepieces"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "mirror",
+   "name": "mirror",
+   "accept": [
+    "mirror",
+    "mirrors"
+   ],
+   "type": "household object",
+   "category": "household objects and tools",
+   "desc": "the sheet of glass that shows your reflection",
+   "foil_name": "window",
+   "prop_true": "It makes printed words appear reversed.",
+   "prop_false": "It can be opened to let in fresh air.",
+   "prop_false_of": "window",
+   "name_forms": [
+    "mirror",
+    "mirrors"
+   ],
+   "foil_forms": [
+    "window",
+    "windows"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "key",
+   "name": "key",
+   "accept": [
+    "key",
+    "keys"
+   ],
+   "type": "household object",
+   "category": "household objects and tools",
+   "desc": "the small notched piece of metal that opens a lock",
+   "foil_name": "coin",
+   "prop_true": "People often keep it on a ring with others.",
+   "prop_false": "It is used to pay for things in shops.",
+   "prop_false_of": "coin",
+   "name_forms": [
+    "key",
+    "keys"
+   ],
+   "foil_forms": [
+    "coin",
+    "coins"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "candle",
+   "name": "candle",
+   "accept": [
+    "candle",
+    "candles"
+   ],
+   "type": "household object",
+   "category": "household objects and tools",
+   "desc": "the wax stick with a wick that you light for a soft glow",
+   "foil_name": "lamp",
+   "prop_true": "It is often placed on birthday cakes.",
+   "prop_false": "It plugs into an electric wall socket.",
+   "prop_false_of": "lamp",
+   "name_forms": [
+    "candle",
+    "candles"
+   ],
+   "foil_forms": [
+    "lamp",
+    "lamps"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "pillow",
+   "name": "pillow",
+   "accept": [
+    "pillow",
+    "pillows"
+   ],
+   "type": "household object",
+   "category": "household objects and tools",
+   "desc": "the soft cushion you rest your head on in bed",
+   "foil_name": "blanket",
+   "prop_true": "It is usually stuffed with feathers or foam.",
+   "prop_false": "It is spread over your body to keep warm.",
+   "prop_false_of": "blanket",
+   "name_forms": [
+    "pillow",
+    "pillows"
+   ],
+   "foil_forms": [
+    "blanket",
+    "blankets"
+   ],
+   "super": [
+    "bedding",
+    "cushion",
+    "cushions"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "broom",
+   "name": "broom",
+   "accept": [
+    "broom",
+    "brooms",
+    "broomstick",
+    "broomsticks"
+   ],
+   "type": "household object",
+   "category": "household objects and tools",
+   "desc": "the long-handled brush used to sweep floors",
+   "foil_name": "mop",
+   "prop_true": "Witches are said to ride on it.",
+   "prop_false": "It is dipped in a bucket of soapy water.",
+   "prop_false_of": "mop",
+   "name_forms": [
+    "broom",
+    "brooms"
+   ],
+   "foil_forms": [
+    "mop",
+    "mops"
+   ],
+   "super": [
+    "brush",
+    "brushes"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "spoon",
+   "name": "spoon",
+   "accept": [
+    "soupspoon",
+    "soupspoons",
+    "spoon",
+    "spoons"
+   ],
+   "type": "household object",
+   "category": "household objects and tools",
+   "desc": "the eating utensil with a small shallow bowl, used for soup",
+   "foil_name": "fork",
+   "prop_true": "It is used to stir sugar into tea.",
+   "prop_false": "It has several prongs for spearing food.",
+   "prop_false_of": "fork",
+   "name_forms": [
+    "spoon",
+    "spoons"
+   ],
+   "foil_forms": [
+    "fork",
+    "forks"
+   ],
+   "super": [
+    "cutlery",
+    "silverware"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "ladder",
+   "name": "ladder",
+   "accept": [
+    "ladder",
+    "ladders",
+    "stepladder",
+    "stepladders"
+   ],
+   "type": "household object",
+   "category": "household objects and tools",
+   "desc": "the frame with rungs that you climb to reach high places",
+   "foil_name": "stool",
+   "prop_true": "Walking under it is said to bring bad luck.",
+   "prop_false": "It is a seat with no back or arms.",
+   "prop_false_of": "stool",
+   "name_forms": [
+    "ladder",
+    "ladders"
+   ],
+   "foil_forms": [
+    "stool",
+    "stools"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "bucket",
+   "name": "bucket",
+   "accept": [
+    "bucket",
+    "buckets",
+    "pail",
+    "pails"
+   ],
+   "type": "household object",
+   "category": "household objects and tools",
+   "desc": "the open container with a handle for carrying water",
+   "foil_name": "basket",
+   "prop_true": "Children use it to build sandcastles at the beach.",
+   "prop_false": "It is woven from strips of wicker.",
+   "prop_false_of": "basket",
+   "name_forms": [
+    "bucket",
+    "buckets"
+   ],
+   "foil_forms": [
+    "basket",
+    "baskets"
+   ],
+   "super": [
+    "container",
+    "containers"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "shovel",
+   "name": "shovel",
+   "accept": [
+    "shovel",
+    "shovels",
+    "spade",
+    "spades"
+   ],
+   "type": "tool",
+   "category": "household objects and tools",
+   "desc": "the tool with a broad blade for digging and moving soil",
+   "foil_name": "rake",
+   "prop_true": "It is used to clear snow from paths.",
+   "prop_false": "It has many teeth for gathering leaves.",
+   "prop_false_of": "rake",
+   "name_forms": [
+    "shovel",
+    "shovels"
+   ],
+   "foil_forms": [
+    "rake",
+    "rakes"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "piano",
+   "name": "piano",
+   "accept": [
+    "piano",
+    "pianoforte",
+    "pianos"
+   ],
+   "type": "musical instrument",
+   "category": "musical instruments",
+   "desc": "the large instrument with black and white keys whose hammers strike strings",
+   "foil_name": "organ",
+   "prop_true": "It has pedals that sustain or soften notes.",
+   "prop_false": "It makes sound by pushing air through pipes.",
+   "prop_false_of": "organ",
+   "name_forms": [
+    "piano",
+    "pianos"
+   ],
+   "foil_forms": [
+    "organ",
+    "organs"
+   ],
+   "super": [
+    "keyboard",
+    "keyboards"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "violin",
+   "name": "violin",
+   "accept": [
+    "fiddle",
+    "fiddles",
+    "violin",
+    "violins"
+   ],
+   "type": "musical instrument",
+   "category": "musical instruments",
+   "desc": "the small wooden string instrument held under the chin and played with a bow",
+   "foil_name": "cello",
+   "prop_true": "It has four strings and no frets.",
+   "prop_false": "It has six strings and a fretted neck.",
+   "prop_false_of": "guitar",
+   "name_forms": [
+    "violin",
+    "violins"
+   ],
+   "foil_forms": [
+    "cello",
+    "cellos"
+   ],
+   "super": [
+    "string",
+    "strings"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "guitar",
+   "name": "guitar",
+   "accept": [
+    "guitar",
+    "guitars"
+   ],
+   "type": "musical instrument",
+   "category": "musical instruments",
+   "desc": "the six-stringed instrument that is strummed, often by rock and folk singers",
+   "foil_name": "banjo",
+   "prop_true": "Its neck is divided by metal frets.",
+   "prop_false": "It is played with a bow of horsehair.",
+   "prop_false_of": "violin",
+   "name_forms": [
+    "guitar",
+    "guitars"
+   ],
+   "foil_forms": [
+    "banjo",
+    "banjos"
+   ],
+   "super": [
+    "string",
+    "strings"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "drum",
+   "name": "drum",
+   "accept": [
+    "drum",
+    "drumkit",
+    "drumkits",
+    "drums",
+    "drumset",
+    "drumsets"
+   ],
+   "type": "musical instrument",
+   "category": "musical instruments",
+   "desc": "the instrument with a skin stretched over a hollow frame that you hit with sticks",
+   "foil_name": "tambourine",
+   "prop_true": "It keeps the beat in a rock band.",
+   "prop_false": "It has small metal jingles around its rim.",
+   "prop_false_of": "tambourine",
+   "name_forms": [
+    "drum",
+    "drums"
+   ],
+   "foil_forms": [
+    "tambourine",
+    "tambourines"
+   ],
+   "super": [
+    "percussion"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "trumpet",
+   "name": "trumpet",
+   "accept": [
+    "trumpet",
+    "trumpets"
+   ],
+   "type": "musical instrument",
+   "category": "musical instruments",
+   "desc": "the bright-sounding brass instrument with three valves, played in jazz bands",
+   "foil_name": "trombone",
+   "prop_true": "Louis Armstrong was famous for playing it.",
+   "prop_false": "It makes sound with a reed in its mouthpiece.",
+   "prop_false_of": "saxophone",
+   "name_forms": [
+    "trumpet",
+    "trumpets"
+   ],
+   "foil_forms": [
+    "trombone",
+    "trombones"
+   ],
+   "super": [
+    "brass",
+    "horn",
+    "horns"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "flute",
+   "name": "flute",
+   "accept": [
+    "flute",
+    "flutes"
+   ],
+   "type": "musical instrument",
+   "category": "musical instruments",
+   "desc": "the silver woodwind instrument held sideways and played by blowing across a hole",
+   "foil_name": "clarinet",
+   "prop_true": "A smaller version of it is called the piccolo.",
+   "prop_false": "It uses a double reed to make its sound.",
+   "prop_false_of": "oboe",
+   "name_forms": [
+    "flute",
+    "flutes"
+   ],
+   "foil_forms": [
+    "clarinet",
+    "clarinets"
+   ],
+   "super": [
+    "woodwind",
+    "woodwinds"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "harp",
+   "name": "harp",
+   "accept": [
+    "harp",
+    "harps"
+   ],
+   "type": "musical instrument",
+   "category": "musical instruments",
+   "desc": "the large triangular frame strung with many strings plucked by hand",
+   "foil_name": "lyre",
+   "prop_true": "Angels are often shown playing it in paintings.",
+   "prop_false": "Its round body is shaped like a drum.",
+   "prop_false_of": "banjo",
+   "name_forms": [
+    "harp",
+    "harps"
+   ],
+   "foil_forms": [
+    "lyre",
+    "lyres"
+   ],
+   "super": [
+    "string",
+    "strings"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "accordion",
+   "name": "accordion",
+   "accept": [
+    "accordion",
+    "accordions"
+   ],
+   "type": "musical instrument",
+   "category": "musical instruments",
+   "desc": "the instrument you squeeze in and out, with bellows and a small keyboard",
+   "foil_name": "bagpipes",
+   "prop_true": "It is popular in French cafe and polka music.",
+   "prop_false": "It is closely linked to Scottish Highland music.",
+   "prop_false_of": "bagpipes",
+   "name_forms": [
+    "accordion",
+    "accordions"
+   ],
+   "foil_forms": [
+    "bagpipes",
+    "bagpipe"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "saxophone",
+   "name": "saxophone",
+   "accept": [
+    "sax",
+    "saxes",
+    "saxophone",
+    "saxophones"
+   ],
+   "type": "musical instrument",
+   "category": "musical instruments",
+   "desc": "the curved brass woodwind instrument with a reed, famous in jazz",
+   "foil_name": "trumpet",
+   "prop_true": "It comes in alto, tenor and baritone sizes.",
+   "prop_false": "It changes pitch with a long sliding tube.",
+   "prop_false_of": "trombone",
+   "name_forms": [
+    "saxophone",
+    "saxophones"
+   ],
+   "foil_forms": [
+    "trumpet",
+    "trumpets"
+   ],
+   "super": [
+    "brass",
+    "horn",
+    "horns",
+    "woodwind",
+    "woodwinds"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "xylophone",
+   "name": "xylophone",
+   "accept": [
+    "xylophone",
+    "xylophones"
+   ],
+   "type": "musical instrument",
+   "category": "musical instruments",
+   "desc": "the instrument of wooden bars that you strike with mallets",
+   "foil_name": "glockenspiel",
+   "prop_true": "Its bars get shorter as the notes get higher.",
+   "prop_false": "It is shaken to rattle the seeds inside.",
+   "prop_false_of": "maracas",
+   "name_forms": [
+    "xylophone",
+    "xylophones"
+   ],
+   "foil_forms": [
+    "glockenspiel",
+    "glockenspiels"
+   ],
+   "super": [
+    "percussion"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "harmonica",
+   "name": "harmonica",
+   "accept": [
+    "harmonica",
+    "harmonicas"
+   ],
+   "type": "musical instrument",
+   "category": "musical instruments",
+   "desc": "the small instrument you hold to your lips and play by breathing in and out through its holes",
+   "foil_name": "kazoo",
+   "prop_true": "It is common in blues and folk music.",
+   "prop_false": "You hum into it to make a buzzing sound.",
+   "prop_false_of": "kazoo",
+   "name_forms": [
+    "harmonica",
+    "harmonicas"
+   ],
+   "foil_forms": [
+    "kazoo",
+    "kazoos"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "cello",
+   "name": "cello",
+   "accept": [
+    "cello",
+    "cellos"
+   ],
+   "type": "musical instrument",
+   "category": "musical instruments",
+   "desc": "the large bowed string instrument pitched between the viola and the double bass",
+   "foil_name": "violin",
+   "prop_true": "Yo-Yo Ma is famous for playing it.",
+   "prop_false": "It is held under the player's chin.",
+   "prop_false_of": "violin",
+   "name_forms": [
+    "cello",
+    "cellos"
+   ],
+   "foil_forms": [
+    "violin",
+    "violins"
+   ],
+   "super": [
+    "string",
+    "strings"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "trains",
+   "name": "trains",
+   "accept": [
+    "locomotive",
+    "locomotives",
+    "train",
+    "trains"
+   ],
+   "type": "vehicle",
+   "category": "vehicles",
+   "desc": "the long vehicles that run on steel tracks between stations",
+   "foil_name": "buses",
+   "prop_true": "Early versions were powered by steam engines.",
+   "prop_false": "It needs a runway to take off and land.",
+   "prop_false_of": "airplane",
+   "name_forms": [
+    "trains",
+    "train"
+   ],
+   "foil_forms": [
+    "buses",
+    "bus"
+   ],
+   "super": [
+    "transport",
+    "transportation"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "helicopter",
+   "name": "helicopter",
+   "accept": [
+    "chopper",
+    "choppers",
+    "helicopter",
+    "helicopters"
+   ],
+   "type": "vehicle",
+   "category": "vehicles",
+   "desc": "the aircraft lifted by spinning rotor blades on top",
+   "foil_name": "airplane",
+   "prop_true": "It can hover in one spot above the ground.",
+   "prop_false": "It floats using a big bag of hot air.",
+   "prop_false_of": "hot air balloon",
+   "name_forms": [
+    "helicopter",
+    "helicopters"
+   ],
+   "foil_forms": [
+    "airplane",
+    "airplanes"
+   ],
+   "super": [
+    "aircraft"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "submarine",
+   "name": "submarine",
+   "accept": [
+    "sub",
+    "submarine",
+    "submarines",
+    "subs"
+   ],
+   "type": "vehicle",
+   "category": "vehicles",
+   "desc": "the vessel that can travel deep underwater",
+   "foil_name": "yacht",
+   "prop_true": "It uses a periscope to look above the water.",
+   "prop_false": "It is pushed along by wind in its sails.",
+   "prop_false_of": "sailboat",
+   "name_forms": [
+    "submarine",
+    "submarines"
+   ],
+   "foil_forms": [
+    "yacht",
+    "yachts"
+   ],
+   "super": [
+    "boat",
+    "boats",
+    "ship",
+    "ships",
+    "vessel",
+    "vessels"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "bus",
+   "name": "bus",
+   "accept": [
+    "bus",
+    "buses",
+    "busses"
+   ],
+   "type": "vehicle",
+   "category": "vehicles",
+   "desc": "the large road vehicle that carries many passengers along a fixed route with stops",
+   "foil_name": "taxi",
+   "prop_true": "Some have two decks, like those in London.",
+   "prop_false": "Its fare is shown on a running meter.",
+   "prop_false_of": "taxi",
+   "name_forms": [
+    "bus",
+    "buses"
+   ],
+   "foil_forms": [
+    "taxi",
+    "taxis"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "motorcycle",
+   "name": "motorcycle",
+   "accept": [
+    "motorbike",
+    "motorbikes",
+    "motorcycle",
+    "motorcycles"
+   ],
+   "type": "vehicle",
+   "category": "vehicles",
+   "desc": "the two-wheeled vehicle with an engine that you sit astride",
+   "foil_name": "bicycle",
+   "prop_true": "Harley-Davidson is a famous maker of it.",
+   "prop_false": "It is moved forward by pushing pedals.",
+   "prop_false_of": "bicycle",
+   "name_forms": [
+    "motorcycle",
+    "motorcycles"
+   ],
+   "foil_forms": [
+    "bicycle",
+    "bicycles"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "tractor",
+   "name": "tractor",
+   "accept": [
+    "tractor",
+    "tractors"
+   ],
+   "type": "vehicle",
+   "category": "vehicles",
+   "desc": "the farm vehicle with huge rear wheels used to pull ploughs",
+   "foil_name": "truck",
+   "prop_true": "John Deere is a famous maker of it.",
+   "prop_false": "It carries cargo on long highway trips.",
+   "prop_false_of": "truck",
+   "name_forms": [
+    "tractor",
+    "tractors"
+   ],
+   "foil_forms": [
+    "truck",
+    "trucks"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "ambulance",
+   "name": "ambulance",
+   "accept": [
+    "ambulance",
+    "ambulances"
+   ],
+   "type": "vehicle",
+   "category": "vehicles",
+   "desc": "the emergency vehicle that rushes sick people to hospital",
+   "foil_name": "firetruck",
+   "prop_true": "Its name is often written backwards on the front.",
+   "prop_false": "It carries long ladders and water hoses.",
+   "prop_false_of": "fire truck",
+   "name_forms": [
+    "ambulance",
+    "ambulances"
+   ],
+   "foil_forms": [
+    "firetruck",
+    "firetrucks"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "canoe",
+   "name": "canoe",
+   "accept": [
+    "canoe",
+    "canoes"
+   ],
+   "type": "vehicle",
+   "category": "vehicles",
+   "desc": "the narrow open boat you paddle while kneeling or sitting",
+   "foil_name": "rowboat",
+   "prop_true": "Early versions were carved from a single log.",
+   "prop_false": "It carries tourists along the canals of Venice.",
+   "prop_false_of": "gondola",
+   "name_forms": [
+    "canoe",
+    "canoes"
+   ],
+   "foil_forms": [
+    "rowboat",
+    "rowboats"
+   ],
+   "super": [
+    "boat",
+    "boats",
+    "vessel"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "rocket",
+   "name": "rocket",
+   "accept": [
+    "rocket",
+    "rockets"
+   ],
+   "type": "vehicle",
+   "category": "vehicles",
+   "desc": "the vehicle that blasts astronauts into space",
+   "foil_name": "jet",
+   "prop_true": "It burns fuel with oxygen it carries itself.",
+   "prop_false": "It flies passengers between airports.",
+   "prop_false_of": "airliner",
+   "name_forms": [
+    "rocket",
+    "rockets"
+   ],
+   "foil_forms": [
+    "jet",
+    "jets"
+   ],
+   "super": [
+    "spacecraft"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "taxi",
+   "name": "taxi",
+   "accept": [
+    "cab",
+    "cabs",
+    "taxi",
+    "taxicab",
+    "taxicabs",
+    "taxis"
+   ],
+   "type": "vehicle",
+   "category": "vehicles",
+   "desc": "the car you hire with a driver to take you somewhere, paying by a meter",
+   "foil_name": "bus",
+   "prop_true": "In New York many of them are painted yellow.",
+   "prop_false": "It follows a fixed route with many stops.",
+   "prop_false_of": "bus",
+   "name_forms": [
+    "taxi",
+    "taxis"
+   ],
+   "foil_forms": [
+    "bus",
+    "buses"
+   ],
+   "super": [
+    "car",
+    "cars"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "sled",
+   "name": "sled",
+   "accept": [
+    "sled",
+    "sledge",
+    "sledges",
+    "sleds",
+    "sleigh",
+    "sleighs",
+    "toboggan",
+    "toboggans"
+   ],
+   "type": "vehicle",
+   "category": "vehicles",
+   "desc": "the vehicle with runners that slides over snow, sometimes pulled by dogs",
+   "foil_name": "wagon",
+   "prop_true": "Santa Claus is said to ride one pulled by reindeer.",
+   "prop_false": "It rolls along on four wooden wheels.",
+   "prop_false_of": "wagon",
+   "name_forms": [
+    "sled",
+    "sleds"
+   ],
+   "foil_forms": [
+    "wagon",
+    "wagons"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "truck",
+   "name": "truck",
+   "accept": [
+    "lorries",
+    "lorry",
+    "truck",
+    "trucks"
+   ],
+   "type": "vehicle",
+   "category": "vehicles",
+   "desc": "the large motor vehicle used to haul heavy goods by road",
+   "foil_name": "bus",
+   "prop_true": "Its drivers often sleep in a cab behind the seats.",
+   "prop_false": "It stops often to let passengers on and off.",
+   "prop_false_of": "bus",
+   "name_forms": [
+    "truck",
+    "trucks"
+   ],
+   "foil_forms": [
+    "bus",
+    "buses"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "heart",
+   "name": "heart",
+   "accept": [
+    "heart",
+    "hearts"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the organ that pumps blood around the body",
+   "foil_name": "lung",
+   "prop_true": "It has four chambers inside it.",
+   "prop_false": "It fills with air when you breathe.",
+   "prop_false_of": "lung",
+   "name_forms": [
+    "heart",
+    "hearts"
+   ],
+   "foil_forms": [
+    "lung",
+    "lungs"
+   ],
+   "super": [
+    "muscle",
+    "muscles"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "lungs",
+   "name": "lungs",
+   "accept": [
+    "lung",
+    "lungs"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the pair of spongy organs in the chest that take in air",
+   "foil_name": "kidneys",
+   "prop_true": "Smoking cigarettes slowly damages them.",
+   "prop_false": "They filter the blood to make urine.",
+   "prop_false_of": "kidney",
+   "name_forms": [
+    "lungs",
+    "lung"
+   ],
+   "foil_forms": [
+    "kidneys",
+    "kidney"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "brain",
+   "name": "brain",
+   "accept": [
+    "brain",
+    "brains"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the organ inside the skull that controls thought",
+   "foil_name": "liver",
+   "prop_true": "It is split into left and right hemispheres.",
+   "prop_false": "It filters toxins and makes bile.",
+   "prop_false_of": "liver",
+   "name_forms": [
+    "brain",
+    "brains"
+   ],
+   "foil_forms": [
+    "liver",
+    "livers"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "stomach",
+   "name": "stomach",
+   "accept": [
+    "stomach",
+    "stomachs",
+    "tummies",
+    "tummy"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the organ where swallowed food is mixed with acid and digested",
+   "foil_name": "liver",
+   "prop_true": "It growls when you are hungry.",
+   "prop_false": "It can regrow after part of it is removed.",
+   "prop_false_of": "liver",
+   "name_forms": [
+    "stomach",
+    "stomachs"
+   ],
+   "foil_forms": [
+    "liver",
+    "livers"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "skin",
+   "name": "skin",
+   "accept": [
+    "skin",
+    "skins"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the body's largest organ, covering everything on the outside",
+   "foil_name": "hair",
+   "prop_true": "It tans or burns in strong sunlight.",
+   "prop_false": "It often turns grey or white with age.",
+   "prop_false_of": "hair",
+   "name_forms": [
+    "skin",
+    "skins"
+   ],
+   "foil_forms": [
+    "hair",
+    "hairs"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "tongue",
+   "name": "tongue",
+   "accept": [
+    "tongue",
+    "tongues"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the muscle in your mouth that tastes food",
+   "foil_name": "lips",
+   "prop_true": "It helps you shape words when you talk.",
+   "prop_false": "It is coated in hard white enamel.",
+   "prop_false_of": "tooth",
+   "name_forms": [
+    "tongue",
+    "tongues"
+   ],
+   "foil_forms": [
+    "lips",
+    "lip"
+   ],
+   "super": [
+    "muscle",
+    "muscles"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "knee",
+   "name": "knee",
+   "accept": [
+    "knee",
+    "knees"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the joint in the middle of the leg that bends",
+   "foil_name": "elbow",
+   "prop_true": "Its front is covered by a small round cap of bone.",
+   "prop_false": "Hitting its funny bone makes your arm tingle.",
+   "prop_false_of": "elbow",
+   "name_forms": [
+    "knee",
+    "knees"
+   ],
+   "foil_forms": [
+    "elbow",
+    "elbows"
+   ],
+   "super": [
+    "joint",
+    "joints"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "nose",
+   "name": "nose",
+   "accept": [
+    "nose",
+    "noses"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the part of the face you smell with",
+   "foil_name": "ear",
+   "prop_true": "It often runs when you have a cold.",
+   "prop_false": "Wax can build up inside it.",
+   "prop_false_of": "ear",
+   "name_forms": [
+    "nose",
+    "noses"
+   ],
+   "foil_forms": [
+    "ear",
+    "ears"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "thumb",
+   "name": "thumb",
+   "accept": [
+    "thumb",
+    "thumbs"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the short thick finger that can touch all the others",
+   "foil_name": "pinky",
+   "prop_true": "Hitchhikers stick it out to ask for a ride.",
+   "prop_false": "It is the smallest finger on the hand.",
+   "prop_false_of": "pinky",
+   "name_forms": [
+    "thumb",
+    "thumbs"
+   ],
+   "foil_forms": [
+    "pinky",
+    "pinkies"
+   ],
+   "super": [
+    "digit",
+    "digits",
+    "finger",
+    "fingers"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "eye",
+   "name": "eye",
+   "accept": [
+    "eye",
+    "eyeball",
+    "eyeballs",
+    "eyes"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the organ you see with",
+   "foil_name": "ear",
+   "prop_true": "Its colored part is called the iris.",
+   "prop_false": "It contains the smallest bones in the body.",
+   "prop_false_of": "ear",
+   "name_forms": [
+    "eye",
+    "eyes"
+   ],
+   "foil_forms": [
+    "ear",
+    "ears"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "ear",
+   "name": "ear",
+   "accept": [
+    "ear",
+    "ears"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the organ you hear with",
+   "foil_name": "nose",
+   "prop_true": "It also helps you keep your balance.",
+   "prop_false": "It blinks to keep itself moist.",
+   "prop_false_of": "eye",
+   "name_forms": [
+    "ear",
+    "ears"
+   ],
+   "foil_forms": [
+    "nose",
+    "noses"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "elbow",
+   "name": "elbow",
+   "accept": [
+    "elbow",
+    "elbows"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the joint halfway along the arm that lets it bend",
+   "foil_name": "knee",
+   "prop_true": "Hitting its funny bone makes your arm tingle.",
+   "prop_false": "Its front is covered by a small round cap of bone.",
+   "prop_false_of": "knee",
+   "name_forms": [
+    "elbow",
+    "elbows"
+   ],
+   "foil_forms": [
+    "knee",
+    "knees"
+   ],
+   "super": [
+    "joint",
+    "joints"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "teeth",
+   "name": "teeth",
+   "accept": [
+    "teeth",
+    "tooth"
+   ],
+   "type": "body part",
+   "category": "body parts",
+   "desc": "the hard white parts in your mouth that you chew with",
+   "foil_name": "gums",
+   "prop_true": "A dentist fills the holes that form in them.",
+   "prop_false": "They are soft pink tissue that can bleed.",
+   "prop_false_of": "gums",
+   "name_forms": [
+    "teeth",
+    "tooth"
+   ],
+   "foil_forms": [
+    "gums",
+    "gum"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "medieval_castles",
+   "name": "castles",
+   "accept": [
+    "castle",
+    "castles",
+    "medieval"
+   ],
+   "type": "building",
+   "category": "buildings and places",
+   "desc": "the stone fortresses built by lords in the Middle Ages",
+   "foil_name": "cathedrals",
+   "prop_true": "Many were surrounded by a moat.",
+   "prop_false": "Each is the main church of a bishop.",
+   "prop_false_of": "cathedral",
+   "name_forms": [
+    "castles",
+    "castle"
+   ],
+   "foil_forms": [
+    "cathedrals",
+    "cathedral"
+   ],
+   "super": [
+    "building",
+    "buildings",
+    "fort",
+    "fortress",
+    "fortresses",
+    "forts"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "deserts",
+   "name": "deserts",
+   "accept": [
+    "desert",
+    "deserts"
+   ],
+   "type": "place",
+   "category": "buildings and places",
+   "desc": "the dry regions where almost nothing grows",
+   "foil_name": "prairies",
+   "prop_true": "Camels are well suited to living there.",
+   "prop_false": "Their trees get rain almost every day.",
+   "prop_false_of": "rainforest",
+   "name_forms": [
+    "deserts",
+    "desert"
+   ],
+   "foil_forms": [
+    "prairies",
+    "prairie"
+   ],
+   "super": [
+    "biome",
+    "biomes",
+    "landscape",
+    "landscapes",
+    "region",
+    "regions"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "library",
+   "name": "library",
+   "accept": [
+    "libraries",
+    "library"
+   ],
+   "type": "building",
+   "category": "buildings and places",
+   "desc": "the building where you can borrow books for free",
+   "foil_name": "bookstore",
+   "prop_true": "Visitors are asked to keep quiet inside.",
+   "prop_false": "Its rooms display paintings and ancient objects.",
+   "prop_false_of": "museum",
+   "name_forms": [
+    "library",
+    "libraries"
+   ],
+   "foil_forms": [
+    "bookstore",
+    "bookstores"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "hospital",
+   "name": "hospital",
+   "accept": [
+    "hospital",
+    "hospitals"
+   ],
+   "type": "building",
+   "category": "buildings and places",
+   "desc": "the building where doctors treat sick and injured people",
+   "foil_name": "pharmacy",
+   "prop_true": "It has an emergency room open all night.",
+   "prop_false": "Children go there to learn reading and maths.",
+   "prop_false_of": "school",
+   "name_forms": [
+    "hospital",
+    "hospitals"
+   ],
+   "foil_forms": [
+    "pharmacy",
+    "pharmacies"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "lighthouse",
+   "name": "lighthouse",
+   "accept": [
+    "lighthouse",
+    "lighthouses"
+   ],
+   "type": "building",
+   "category": "buildings and places",
+   "desc": "the tall tower on the coast whose beam warns ships away from rocks",
+   "foil_name": "windmill",
+   "prop_true": "It was traditionally run by a keeper who lived there.",
+   "prop_false": "Its sails turn to grind grain into flour.",
+   "prop_false_of": "windmill",
+   "name_forms": [
+    "lighthouse",
+    "lighthouses"
+   ],
+   "foil_forms": [
+    "windmill",
+    "windmills"
+   ],
+   "super": [
+    "beacon",
+    "beacons",
+    "tower",
+    "towers"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "airport",
+   "name": "airport",
+   "accept": [
+    "aerodrome",
+    "aerodromes",
+    "airfield",
+    "airfields",
+    "airport",
+    "airports"
+   ],
+   "type": "place",
+   "category": "buildings and places",
+   "desc": "the place where planes take off and land",
+   "foil_name": "harbor",
+   "prop_true": "Travelers pass through security checks there.",
+   "prop_false": "Ships dock there to load and unload cargo.",
+   "prop_false_of": "harbor",
+   "name_forms": [
+    "airport",
+    "airports"
+   ],
+   "foil_forms": [
+    "harbor",
+    "harbors"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "prison",
+   "name": "prison",
+   "accept": [
+    "gaol",
+    "gaols",
+    "jail",
+    "jails",
+    "penitentiaries",
+    "penitentiary",
+    "prison",
+    "prisons"
+   ],
+   "type": "building",
+   "category": "buildings and places",
+   "desc": "the building where criminals are locked up",
+   "foil_name": "courthouse",
+   "prop_true": "Its inmates sleep in small cells.",
+   "prop_false": "A judge decides cases there.",
+   "prop_false_of": "courthouse",
+   "name_forms": [
+    "prison",
+    "prisons"
+   ],
+   "foil_forms": [
+    "courthouse",
+    "courthouses"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "church",
+   "name": "church",
+   "accept": [
+    "church",
+    "churches"
+   ],
+   "type": "building",
+   "category": "buildings and places",
+   "desc": "the Christian building where people gather to worship on Sundays",
+   "foil_name": "mosque",
+   "prop_true": "It often has a tall steeple with bells.",
+   "prop_false": "It has a minaret for the call to prayer.",
+   "prop_false_of": "mosque",
+   "name_forms": [
+    "church",
+    "churches"
+   ],
+   "foil_forms": [
+    "mosque",
+    "mosques"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "museum",
+   "name": "museum",
+   "accept": [
+    "museum",
+    "museums"
+   ],
+   "type": "building",
+   "category": "buildings and places",
+   "desc": "the building where old and valuable objects are displayed for visitors",
+   "foil_name": "warehouse",
+   "prop_true": "The Louvre in Paris is a famous one.",
+   "prop_false": "Forklifts move pallets of goods around inside.",
+   "prop_false_of": "warehouse",
+   "name_forms": [
+    "museum",
+    "museums"
+   ],
+   "foil_forms": [
+    "warehouse",
+    "warehouses"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "stadium",
+   "name": "stadium",
+   "accept": [
+    "arena",
+    "arenas",
+    "stadia",
+    "stadium",
+    "stadiums"
+   ],
+   "type": "building",
+   "category": "buildings and places",
+   "desc": "the huge venue with tiered seating where crowds watch football matches",
+   "foil_name": "theater",
+   "prop_true": "Its floodlights let games be played at night.",
+   "prop_false": "Actors perform plays on its stage.",
+   "prop_false_of": "theater",
+   "name_forms": [
+    "stadium",
+    "stadiums"
+   ],
+   "foil_forms": [
+    "theater",
+    "theaters"
+   ],
+   "super": [
+    "venue",
+    "venues"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "island",
+   "name": "island",
+   "accept": [
+    "island",
+    "islands",
+    "isle",
+    "isles"
+   ],
+   "type": "place",
+   "category": "buildings and places",
+   "desc": "a piece of land completely surrounded by water",
+   "foil_name": "peninsula",
+   "prop_true": "Hawaii and Iceland are famous examples of it.",
+   "prop_false": "Everest is the most famous example of it.",
+   "prop_false_of": "mountain",
+   "name_forms": [
+    "island",
+    "islands"
+   ],
+   "foil_forms": [
+    "peninsula",
+    "peninsulas"
+   ],
+   "super": [
+    "land",
+    "landform",
+    "landmass"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "farm",
+   "name": "farm",
+   "accept": [
+    "farm",
+    "farmland",
+    "farms",
+    "farmstead",
+    "farmyard"
+   ],
+   "type": "place",
+   "category": "buildings and places",
+   "desc": "the place where crops are grown and animals are raised for food",
+   "foil_name": "zoo",
+   "prop_true": "It often has a red barn and a tractor.",
+   "prop_false": "Visitors pay to see lions and elephants.",
+   "prop_false_of": "zoo",
+   "name_forms": [
+    "farm",
+    "farms"
+   ],
+   "foil_forms": [
+    "zoo",
+    "zoos"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "bridge",
+   "name": "bridge",
+   "accept": [
+    "bridge",
+    "bridges"
+   ],
+   "type": "building",
+   "category": "buildings and places",
+   "desc": "the structure built over a river so people can cross",
+   "foil_name": "tunnel",
+   "prop_true": "The Golden Gate in San Francisco is a famous one.",
+   "prop_false": "It holds back water to make a reservoir.",
+   "prop_false_of": "dam",
+   "name_forms": [
+    "bridge",
+    "bridges"
+   ],
+   "foil_forms": [
+    "tunnel",
+    "tunnels"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "igloo",
+   "name": "igloo",
+   "accept": [
+    "igloo",
+    "igloos"
+   ],
+   "type": "building",
+   "category": "buildings and places",
+   "desc": "the dome-shaped shelter built from blocks of snow",
+   "foil_name": "tent",
+   "prop_true": "It is traditionally built by Inuit hunters.",
+   "prop_false": "It is made of fabric held up by poles.",
+   "prop_false_of": "tent",
+   "name_forms": [
+    "igloo",
+    "igloos"
+   ],
+   "foil_forms": [
+    "tent",
+    "tents"
+   ],
+   "super": [
+    "dome",
+    "domes",
+    "shelter",
+    "shelters"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "glove",
+   "name": "glove",
+   "accept": [
+    "glove",
+    "gloves"
+   ],
+   "type": "piece of clothing",
+   "category": "clothing",
+   "desc": "the covering for your hand with a separate part for each finger",
+   "foil_name": "mitten",
+   "prop_true": "Surgeons wear thin rubber ones.",
+   "prop_false": "It keeps the sun off your head.",
+   "prop_false_of": "hat",
+   "name_forms": [
+    "glove",
+    "gloves"
+   ],
+   "foil_forms": [
+    "mitten",
+    "mittens"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "sock",
+   "name": "sock",
+   "accept": [
+    "sock",
+    "socks"
+   ],
+   "type": "piece of clothing",
+   "category": "clothing",
+   "desc": "the soft knitted covering worn on the foot inside a shoe",
+   "foil_name": "slipper",
+   "prop_true": "Odd ones often go missing in the laundry.",
+   "prop_false": "It covers both legs up to the waist.",
+   "prop_false_of": "tights",
+   "name_forms": [
+    "sock",
+    "socks"
+   ],
+   "foil_forms": [
+    "slipper",
+    "slippers"
+   ],
+   "super": [
+    "footwear",
+    "hosiery"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "scarf",
+   "name": "scarf",
+   "accept": [
+    "muffler",
+    "mufflers",
+    "scarf",
+    "scarfs",
+    "scarves"
+   ],
+   "type": "piece of clothing",
+   "category": "clothing",
+   "desc": "the long strip of cloth wrapped around the neck for warmth",
+   "foil_name": "tie",
+   "prop_true": "It is often knitted from wool.",
+   "prop_false": "It is knotted under a shirt collar for work.",
+   "prop_false_of": "tie",
+   "name_forms": [
+    "scarf",
+    "scarves"
+   ],
+   "foil_forms": [
+    "tie",
+    "ties"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "helmet",
+   "name": "helmet",
+   "accept": [
+    "hardhat",
+    "hardhats",
+    "helmet",
+    "helmets"
+   ],
+   "type": "piece of clothing",
+   "category": "clothing",
+   "desc": "the hard protective covering worn on the head by builders and cyclists",
+   "foil_name": "cap",
+   "prop_true": "It often has a strap that buckles under the chin.",
+   "prop_false": "Kings and queens wear it on special occasions.",
+   "prop_false_of": "crown",
+   "name_forms": [
+    "helmet",
+    "helmets"
+   ],
+   "foil_forms": [
+    "cap",
+    "caps"
+   ],
+   "super": [
+    "hat",
+    "hats",
+    "headgear",
+    "headwear"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "boot",
+   "name": "boots",
+   "accept": [
+    "boot",
+    "boots"
+   ],
+   "type": "piece of clothing",
+   "category": "clothing",
+   "desc": "the sturdy footwear that covers the ankle and lower leg",
+   "foil_name": "sandals",
+   "prop_true": "Cowboys famously wear them with spurs.",
+   "prop_false": "Their straps leave the toes uncovered.",
+   "prop_false_of": "sandals",
+   "name_forms": [
+    "boots",
+    "boot"
+   ],
+   "foil_forms": [
+    "sandals",
+    "sandal"
+   ],
+   "super": [
+    "footwear",
+    "shoe",
+    "shoes"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "apron",
+   "name": "apron",
+   "accept": [
+    "apron",
+    "aprons",
+    "pinafore",
+    "pinafores"
+   ],
+   "type": "piece of clothing",
+   "category": "clothing",
+   "desc": "the garment tied over the front of your clothes to keep them clean while cooking",
+   "foil_name": "bib",
+   "prop_true": "It often has a pocket on the front.",
+   "prop_false": "It is tied around a baby's neck at meals.",
+   "prop_false_of": "bib",
+   "name_forms": [
+    "apron",
+    "aprons"
+   ],
+   "foil_forms": [
+    "bib",
+    "bibs"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "belt",
+   "name": "belt",
+   "accept": [
+    "belt",
+    "belts"
+   ],
+   "type": "piece of clothing",
+   "category": "clothing",
+   "desc": "the strip of leather worn around the waist to hold up trousers",
+   "foil_name": "suspenders",
+   "prop_true": "It is fastened with a metal buckle.",
+   "prop_false": "It is knotted under a shirt collar.",
+   "prop_false_of": "tie",
+   "name_forms": [
+    "belt",
+    "belts"
+   ],
+   "foil_forms": [
+    "suspenders",
+    "suspender"
+   ],
+   "super": [
+    "accessories",
+    "accessory",
+    "strap",
+    "straps"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "pajamas",
+   "name": "pajamas",
+   "accept": [
+    "pajama",
+    "pajamas",
+    "pjs",
+    "pyjama",
+    "pyjamas"
+   ],
+   "type": "piece of clothing",
+   "category": "clothing",
+   "desc": "the loose clothes people wear to sleep in",
+   "foil_name": "bathrobe",
+   "prop_true": "They often come as a matching top and bottoms.",
+   "prop_false": "They have a bib front and shoulder straps.",
+   "prop_false_of": "overalls",
+   "name_forms": [
+    "pajamas",
+    "pajama"
+   ],
+   "foil_forms": [
+    "bathrobe",
+    "bathrobes"
+   ],
+   "super": [
+    "nightclothes",
+    "nightwear",
+    "sleepwear"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "jeans",
+   "name": "jeans",
+   "accept": [
+    "jean",
+    "jeans"
+   ],
+   "type": "piece of clothing",
+   "category": "clothing",
+   "desc": "the tough blue denim trousers worn casually around the world",
+   "foil_name": "chinos",
+   "prop_true": "Their pockets are reinforced with small metal rivets.",
+   "prop_false": "They end above the knee for hot weather.",
+   "prop_false_of": "shorts",
+   "name_forms": [
+    "jeans",
+    "jean"
+   ],
+   "foil_forms": [
+    "chinos",
+    "chino"
+   ],
+   "super": [
+    "pants",
+    "trousers"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "sweater",
+   "name": "sweater",
+   "accept": [
+    "jumper",
+    "jumpers",
+    "pullover",
+    "pullovers",
+    "sweater",
+    "sweaters"
+   ],
+   "type": "piece of clothing",
+   "category": "clothing",
+   "desc": "the warm knitted top with long sleeves that you pull over your head",
+   "foil_name": "cardigan",
+   "prop_true": "Holiday versions often show reindeer and snowflakes.",
+   "prop_false": "It has a stiff brim that shades the eyes.",
+   "prop_false_of": "cap",
+   "name_forms": [
+    "sweater",
+    "sweaters"
+   ],
+   "foil_forms": [
+    "cardigan",
+    "cardigans"
+   ],
+   "super": [
+    "knitwear",
+    "top",
+    "tops"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "kilt",
+   "name": "kilt",
+   "accept": [
+    "kilt",
+    "kilts"
+   ],
+   "type": "piece of clothing",
+   "category": "clothing",
+   "desc": "the knee-length pleated tartan skirt traditionally worn by Scottish men",
+   "foil_name": "toga",
+   "prop_true": "A pouch called a sporran is worn with it.",
+   "prop_false": "It was worn by citizens of ancient Rome.",
+   "prop_false_of": "toga",
+   "name_forms": [
+    "kilt",
+    "kilts"
+   ],
+   "foil_forms": [
+    "toga",
+    "togas"
+   ],
+   "super": [
+    "skirt",
+    "skirts"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "slipper",
+   "name": "slipper",
+   "accept": [
+    "slipper",
+    "slippers"
+   ],
+   "type": "piece of clothing",
+   "category": "clothing",
+   "desc": "the soft shoe worn indoors around the house",
+   "foil_name": "sneaker",
+   "prop_true": "It is often worn with a dressing gown.",
+   "prop_false": "It is designed for running and sports.",
+   "prop_false_of": "sneaker",
+   "name_forms": [
+    "slipper",
+    "slippers"
+   ],
+   "foil_forms": [
+    "sneaker",
+    "sneakers"
+   ],
+   "super": [
+    "footwear",
+    "shoe",
+    "shoes"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "rainy_weather",
+   "name": "rain",
+   "accept": [
+    "rain",
+    "rained",
+    "rainfall",
+    "rainfalls",
+    "raining",
+    "rains",
+    "rainstorm",
+    "rainstorms",
+    "rainy"
+   ],
+   "type": "kind of weather",
+   "category": "weather and natural phenomena",
+   "desc": "days when water keeps falling from grey clouds",
+   "foil_name": "fog",
+   "prop_true": "Farmers need it for their crops to grow.",
+   "prop_false": "It is shoveled off driveways in winter.",
+   "prop_false_of": "snow",
+   "name_forms": [
+    "rain"
+   ],
+   "foil_forms": [
+    "fog"
+   ],
+   "super": [
+    "precipitation"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "volcanoes",
+   "name": "volcanoes",
+   "accept": [
+    "volcanic",
+    "volcano",
+    "volcanoes",
+    "volcanos"
+   ],
+   "type": "natural feature",
+   "category": "weather and natural phenomena",
+   "desc": "the mountains that spew molten rock",
+   "foil_name": "geysers",
+   "prop_true": "Etna and Vesuvius are famous examples.",
+   "prop_false": "Old Faithful is a famous example.",
+   "prop_false_of": "geyser",
+   "name_forms": [
+    "volcanoes",
+    "volcano"
+   ],
+   "foil_forms": [
+    "geysers",
+    "geyser"
+   ],
+   "super": [
+    "mountain",
+    "mountains"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "snow",
+   "name": "snow",
+   "accept": [
+    "snow",
+    "snowfall",
+    "snowfalls",
+    "snowflake",
+    "snowflakes",
+    "snowing",
+    "snows",
+    "snowy"
+   ],
+   "type": "kind of weather",
+   "category": "weather and natural phenomena",
+   "desc": "the cold white flakes that fall from the sky in winter",
+   "foil_name": "hail",
+   "prop_true": "Children build men and forts out of it.",
+   "prop_false": "Its hard balls of ice can dent cars.",
+   "prop_false_of": "hail",
+   "name_forms": [
+    "snow"
+   ],
+   "foil_forms": [
+    "hail"
+   ],
+   "super": [
+    "precipitation"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "lightning",
+   "name": "lightning",
+   "accept": [
+    "lightening",
+    "lightning",
+    "lightnings"
+   ],
+   "type": "weather phenomenon",
+   "category": "weather and natural phenomena",
+   "desc": "the bright flash of electricity in the sky during a storm",
+   "foil_name": "thunder",
+   "prop_true": "Tall trees and towers are often struck by it.",
+   "prop_false": "It shows bands of color in an arc.",
+   "prop_false_of": "rainbow",
+   "name_forms": [
+    "lightning"
+   ],
+   "foil_forms": [
+    "thunder"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "rainbow",
+   "name": "rainbow",
+   "accept": [
+    "rainbow",
+    "rainbows"
+   ],
+   "type": "weather phenomenon",
+   "category": "weather and natural phenomena",
+   "desc": "the arc of colors that appears in the sky when the sun shines after a shower",
+   "foil_name": "aurora",
+   "prop_true": "Its colors always appear in the same order.",
+   "prop_false": "It is seen mostly near the poles at night.",
+   "prop_false_of": "aurora",
+   "name_forms": [
+    "rainbow",
+    "rainbows"
+   ],
+   "foil_forms": [
+    "aurora",
+    "auroras"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "tornado",
+   "name": "tornado",
+   "accept": [
+    "tornado",
+    "tornadoes",
+    "tornados",
+    "twister",
+    "twisters"
+   ],
+   "type": "weather phenomenon",
+   "category": "weather and natural phenomena",
+   "desc": "the spinning column of wind that reaches down from a storm cloud to the ground",
+   "foil_name": "hurricane",
+   "prop_true": "It is common in the American Midwest in spring.",
+   "prop_false": "It forms over warm ocean water.",
+   "prop_false_of": "hurricane",
+   "name_forms": [
+    "tornado",
+    "tornadoes"
+   ],
+   "foil_forms": [
+    "hurricane",
+    "hurricanes"
+   ],
+   "super": [
+    "storm",
+    "storms"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "earthquake",
+   "name": "earthquake",
+   "accept": [
+    "earthquake",
+    "earthquakes",
+    "quake",
+    "quakes",
+    "tremor",
+    "tremors"
+   ],
+   "type": "natural phenomenon",
+   "category": "weather and natural phenomena",
+   "desc": "the sudden shaking of the ground caused by moving plates",
+   "foil_name": "landslide",
+   "prop_true": "Its strength is measured on the Richter scale.",
+   "prop_false": "It is given a person's name each season.",
+   "prop_false_of": "hurricane",
+   "name_forms": [
+    "earthquake",
+    "earthquakes"
+   ],
+   "foil_forms": [
+    "landslide",
+    "landslides"
+   ],
+   "super": [
+    "disaster",
+    "disasters"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "fog",
+   "name": "fog",
+   "accept": [
+    "fog",
+    "foggy",
+    "fogs",
+    "mist",
+    "mists",
+    "misty"
+   ],
+   "type": "weather phenomenon",
+   "category": "weather and natural phenomena",
+   "desc": "the thick cloud near the ground that makes it hard to see",
+   "foil_name": "smoke",
+   "prop_true": "Ships sound their horns when it is thick.",
+   "prop_false": "It rises from fires and smells of burning.",
+   "prop_false_of": "smoke",
+   "name_forms": [
+    "fog"
+   ],
+   "foil_forms": [
+    "smoke"
+   ],
+   "super": [
+    "cloud",
+    "clouds"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "glacier",
+   "name": "glacier",
+   "accept": [
+    "glacier",
+    "glaciers"
+   ],
+   "type": "natural feature",
+   "category": "weather and natural phenomena",
+   "desc": "the huge slow-moving river of ice on a mountain",
+   "foil_name": "iceberg",
+   "prop_true": "It carves deep U-shaped valleys over time.",
+   "prop_false": "It floats with most of its bulk below water.",
+   "prop_false_of": "iceberg",
+   "name_forms": [
+    "glacier",
+    "glaciers"
+   ],
+   "foil_forms": [
+    "iceberg",
+    "icebergs"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "eclipse",
+   "name": "eclipse",
+   "accept": [
+    "eclipse",
+    "eclipses"
+   ],
+   "type": "natural phenomenon",
+   "category": "weather and natural phenomena",
+   "desc": "the event when the moon blocks the sun and day briefly turns dark",
+   "foil_name": "sunset",
+   "prop_true": "Looking at it without special glasses can harm your eyes.",
+   "prop_false": "It has a glowing tail of gas and dust.",
+   "prop_false_of": "comet",
+   "name_forms": [
+    "eclipse",
+    "eclipses"
+   ],
+   "foil_forms": [
+    "sunset",
+    "sunsets"
+   ],
+   "super": [
+    "event",
+    "events"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "drought",
+   "name": "drought",
+   "accept": [
+    "drought",
+    "droughts"
+   ],
+   "type": "natural phenomenon",
+   "category": "weather and natural phenomena",
+   "desc": "a long period with no rain that dries up crops",
+   "foil_name": "flood",
+   "prop_true": "Water use is often restricted during it.",
+   "prop_false": "It makes rivers overflow into the streets.",
+   "prop_false_of": "flood",
+   "name_forms": [
+    "drought",
+    "droughts"
+   ],
+   "foil_forms": [
+    "flood",
+    "floods"
+   ],
+   "super": [
+    "disaster",
+    "disasters"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "chess",
+   "name": "chess",
+   "accept": [
+    "chess"
+   ],
+   "type": "game",
+   "category": "sports and games",
+   "desc": "the board game in which a king must be protected from capture",
+   "foil_name": "checkers",
+   "prop_true": "Its pieces include knights, bishops and rooks.",
+   "prop_false": "Players roll dice to move their pieces.",
+   "prop_false_of": "backgammon",
+   "name_forms": [
+    "chess"
+   ],
+   "foil_forms": [
+    "checkers"
+   ],
+   "super": [
+    "boardgame"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "basketball",
+   "name": "basketball",
+   "accept": [
+    "basketball",
+    "basketballs"
+   ],
+   "type": "sport",
+   "category": "sports and games",
+   "desc": "the sport in which players shoot a ball through a raised ring",
+   "foil_name": "volleyball",
+   "prop_true": "Michael Jordan is one of its most famous players.",
+   "prop_false": "Players hit the ball over a high net.",
+   "prop_false_of": "volleyball",
+   "name_forms": [
+    "basketball"
+   ],
+   "foil_forms": [
+    "volleyball"
+   ],
+   "super": [],
+   "src": "run4_desc"
+  },
+  {
+   "id": "cycling",
+   "name": "cycling",
+   "accept": [
+    "bicycling",
+    "biking",
+    "cycle",
+    "cycles",
+    "cycling"
+   ],
+   "type": "sport",
+   "category": "sports and games",
+   "desc": "riding two-wheeled vehicles powered by your legs",
+   "foil_name": "skating",
+   "prop_true": "The Tour de France is its most famous race.",
+   "prop_false": "The marathon is its most famous race.",
+   "prop_false_of": "running",
+   "name_forms": [
+    "cycling"
+   ],
+   "foil_forms": [
+    "skating"
+   ],
+   "super": [
+    "exercise"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "sailing",
+   "name": "sailing",
+   "accept": [
+    "sail",
+    "sailing",
+    "sails",
+    "yachting"
+   ],
+   "type": "sport",
+   "category": "sports and games",
+   "desc": "steering a boat powered only by the wind",
+   "foil_name": "rowing",
+   "prop_true": "The America's Cup is a famous race in it.",
+   "prop_false": "It is done standing on a board riding waves.",
+   "prop_false_of": "surfing",
+   "name_forms": [
+    "sailing"
+   ],
+   "foil_forms": [
+    "rowing"
+   ],
+   "super": [
+    "boating"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "tennis",
+   "name": "tennis",
+   "accept": [
+    "tennis"
+   ],
+   "type": "sport",
+   "category": "sports and games",
+   "desc": "the racket sport played on a court with a net and a fuzzy yellow ball",
+   "foil_name": "badminton",
+   "prop_true": "Wimbledon is its most famous tournament.",
+   "prop_false": "Players try to finish each hole in few strokes.",
+   "prop_false_of": "golf",
+   "name_forms": [
+    "tennis"
+   ],
+   "foil_forms": [
+    "badminton"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "golf",
+   "name": "golf",
+   "accept": [
+    "golf",
+    "golfing"
+   ],
+   "type": "sport",
+   "category": "sports and games",
+   "desc": "the sport in which players hit a small ball into a series of holes with clubs",
+   "foil_name": "croquet",
+   "prop_true": "Tiger Woods is one of its most famous players.",
+   "prop_false": "Players use mallets to hit balls through hoops.",
+   "prop_false_of": "croquet",
+   "name_forms": [
+    "golf"
+   ],
+   "foil_forms": [
+    "croquet"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "soccer",
+   "name": "soccer",
+   "accept": [
+    "football",
+    "footy",
+    "futbol",
+    "soccer"
+   ],
+   "type": "sport",
+   "category": "sports and games",
+   "desc": "the sport where players kick a ball into a net and only the goalkeeper may use hands",
+   "foil_name": "rugby",
+   "prop_true": "Pele and Messi are among its greatest players.",
+   "prop_false": "Players score by touching the ball down past a line.",
+   "prop_false_of": "rugby",
+   "name_forms": [
+    "soccer"
+   ],
+   "foil_forms": [
+    "rugby"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "boxing",
+   "name": "boxing",
+   "accept": [
+    "boxing"
+   ],
+   "type": "sport",
+   "category": "sports and games",
+   "desc": "the sport in which two fighters punch each other while wearing padded gloves",
+   "foil_name": "wrestling",
+   "prop_true": "Muhammad Ali is its most famous champion.",
+   "prop_false": "Fighters try to pin each other's shoulders to the mat.",
+   "prop_false_of": "wrestling",
+   "name_forms": [
+    "boxing"
+   ],
+   "foil_forms": [
+    "wrestling"
+   ],
+   "super": [
+    "fighting"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "poker",
+   "name": "poker",
+   "accept": [
+    "poker"
+   ],
+   "type": "game",
+   "category": "sports and games",
+   "desc": "the card game in which players bet chips and bluff about their hands",
+   "foil_name": "blackjack",
+   "prop_true": "A royal flush is its best hand.",
+   "prop_false": "Players try to reach twenty-one without going over.",
+   "prop_false_of": "blackjack",
+   "name_forms": [
+    "poker"
+   ],
+   "foil_forms": [
+    "blackjack"
+   ],
+   "super": [
+    "gambling"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "skiing",
+   "name": "skiing",
+   "accept": [
+    "ski",
+    "skiing",
+    "skis"
+   ],
+   "type": "sport",
+   "category": "sports and games",
+   "desc": "the sport of gliding down snowy mountains on long narrow boards",
+   "foil_name": "snowboarding",
+   "prop_true": "Its athletes push themselves along with poles.",
+   "prop_false": "It is done on thin metal blades on ice.",
+   "prop_false_of": "ice skating",
+   "name_forms": [
+    "skiing"
+   ],
+   "foil_forms": [
+    "snowboarding"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "bowling",
+   "name": "bowling",
+   "accept": [
+    "bowling",
+    "tenpin",
+    "tenpins"
+   ],
+   "type": "game",
+   "category": "sports and games",
+   "desc": "the game of rolling a heavy ball down a lane to knock over ten pins",
+   "foil_name": "billiards",
+   "prop_true": "Knocking everything down at once is a strike.",
+   "prop_false": "Players throw small arrows at a round board.",
+   "prop_false_of": "darts",
+   "name_forms": [
+    "bowling"
+   ],
+   "foil_forms": [
+    "billiards"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "swimming",
+   "name": "swimming",
+   "accept": [
+    "swim",
+    "swimming",
+    "swims"
+   ],
+   "type": "sport",
+   "category": "sports and games",
+   "desc": "moving through water using your arms and legs",
+   "foil_name": "rowing",
+   "prop_true": "Freestyle and butterfly are styles of it.",
+   "prop_false": "Its races take place on an oval track.",
+   "prop_false_of": "running",
+   "name_forms": [
+    "swimming"
+   ],
+   "foil_forms": [
+    "rowing"
+   ],
+   "super": [
+    "exercise"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "baseball",
+   "name": "baseball",
+   "accept": [
+    "baseball"
+   ],
+   "type": "sport",
+   "category": "sports and games",
+   "desc": "the bat-and-ball sport in which players run around four bases",
+   "foil_name": "cricket",
+   "prop_true": "Babe Ruth is one of its most famous players.",
+   "prop_false": "Its matches can last up to five days.",
+   "prop_false_of": "cricket",
+   "name_forms": [
+    "baseball"
+   ],
+   "foil_forms": [
+    "cricket"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "dentist",
+   "name": "dentist",
+   "accept": [
+    "dentist",
+    "dentists"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the doctor who cleans and fixes teeth",
+   "foil_name": "optician",
+   "prop_true": "They often tell people to floss every day.",
+   "prop_false": "They fit people with glasses and contact lenses.",
+   "prop_false_of": "optician",
+   "name_forms": [
+    "dentist",
+    "dentists"
+   ],
+   "foil_forms": [
+    "optician",
+    "opticians"
+   ],
+   "super": [
+    "doctor",
+    "doctors"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "firefighter",
+   "name": "firefighter",
+   "accept": [
+    "firefighter",
+    "firefighters",
+    "fireman",
+    "firemen",
+    "firewoman"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the person who sprays water on burning buildings and rescues people trapped inside",
+   "foil_name": "paramedic",
+   "prop_true": "They slide down a pole to reach the truck.",
+   "prop_false": "They arrest people who break the law.",
+   "prop_false_of": "police officer",
+   "name_forms": [
+    "firefighter",
+    "firefighters"
+   ],
+   "foil_forms": [
+    "paramedic",
+    "paramedics"
+   ],
+   "super": [
+    "rescuer",
+    "rescuers"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "pilot",
+   "name": "pilot",
+   "accept": [
+    "aviator",
+    "aviators",
+    "pilot",
+    "pilots"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the person who flies an airplane",
+   "foil_name": "astronaut",
+   "prop_true": "They must log many flying hours to get a license.",
+   "prop_false": "They train to live on a space station.",
+   "prop_false_of": "astronaut",
+   "name_forms": [
+    "pilot",
+    "pilots"
+   ],
+   "foil_forms": [
+    "astronaut",
+    "astronauts"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "chef",
+   "name": "chef",
+   "accept": [
+    "chef",
+    "chefs",
+    "cook",
+    "cooks"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the person in charge of preparing meals in a restaurant kitchen",
+   "foil_name": "waiter",
+   "prop_true": "They often wear a tall white hat.",
+   "prop_false": "They take orders and carry plates to tables.",
+   "prop_false_of": "waiter",
+   "name_forms": [
+    "chef",
+    "chefs"
+   ],
+   "foil_forms": [
+    "waiter",
+    "waiters"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "farmer",
+   "name": "farmer",
+   "accept": [
+    "farmer",
+    "farmers"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the person who grows crops and raises livestock for a living",
+   "foil_name": "butcher",
+   "prop_true": "They often wake before dawn to milk cows.",
+   "prop_false": "They cut and sell meat in a shop.",
+   "prop_false_of": "butcher",
+   "name_forms": [
+    "farmer",
+    "farmers"
+   ],
+   "foil_forms": [
+    "butcher",
+    "butchers"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "teacher",
+   "name": "teacher",
+   "accept": [
+    "educator",
+    "educators",
+    "schoolteacher",
+    "schoolteachers",
+    "teacher",
+    "teachers"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the person who stands at the front of a classroom and gives children lessons",
+   "foil_name": "principal",
+   "prop_true": "They grade homework and tests.",
+   "prop_false": "They run the whole school and its staff.",
+   "prop_false_of": "principal",
+   "name_forms": [
+    "teacher",
+    "teachers"
+   ],
+   "foil_forms": [
+    "principal",
+    "principals"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "plumber",
+   "name": "plumber",
+   "accept": [
+    "plumber",
+    "plumbers"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the person who fixes leaking pipes and toilets",
+   "foil_name": "electrician",
+   "prop_true": "Mario in the video games works as one.",
+   "prop_false": "They install wiring and fuse boxes.",
+   "prop_false_of": "electrician",
+   "name_forms": [
+    "plumber",
+    "plumbers"
+   ],
+   "foil_forms": [
+    "electrician",
+    "electricians"
+   ],
+   "super": [
+    "tradesman",
+    "tradesmen"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "astronaut",
+   "name": "astronaut",
+   "accept": [
+    "astronaut",
+    "astronauts",
+    "cosmonaut",
+    "cosmonauts"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the person trained to travel into space",
+   "foil_name": "pilot",
+   "prop_true": "Neil Armstrong was a famous one.",
+   "prop_false": "They fly passengers between airports.",
+   "prop_false_of": "pilot",
+   "name_forms": [
+    "astronaut",
+    "astronauts"
+   ],
+   "foil_forms": [
+    "pilot",
+    "pilots"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "librarian",
+   "name": "librarian",
+   "accept": [
+    "librarian",
+    "librarians"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the person who manages a collection of books that people can borrow",
+   "foil_name": "bookseller",
+   "prop_true": "They sort books using the Dewey Decimal System.",
+   "prop_false": "They earn money from each book they sell.",
+   "prop_false_of": "bookseller",
+   "name_forms": [
+    "librarian",
+    "librarians"
+   ],
+   "foil_forms": [
+    "bookseller",
+    "booksellers"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "judge",
+   "name": "judge",
+   "accept": [
+    "judge",
+    "judges",
+    "magistrate",
+    "magistrates"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the official who decides cases in a court of law",
+   "foil_name": "lawyer",
+   "prop_true": "They wear a black robe and sometimes a wig.",
+   "prop_false": "They argue in court on behalf of a client.",
+   "prop_false_of": "lawyer",
+   "name_forms": [
+    "judge",
+    "judges"
+   ],
+   "foil_forms": [
+    "lawyer",
+    "lawyers"
+   ],
+   "super": [
+    "official",
+    "officials"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "mechanic",
+   "name": "mechanic",
+   "accept": [
+    "mechanic",
+    "mechanics"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the person who repairs car engines",
+   "foil_name": "electrician",
+   "prop_true": "They often work in a garage in oily overalls.",
+   "prop_false": "They wire houses and fix power outlets.",
+   "prop_false_of": "electrician",
+   "name_forms": [
+    "mechanic",
+    "mechanics"
+   ],
+   "foil_forms": [
+    "electrician",
+    "electricians"
+   ],
+   "super": [
+    "tradesman",
+    "tradesmen"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "detective",
+   "name": "detective",
+   "accept": [
+    "detective",
+    "detectives",
+    "investigator",
+    "investigators",
+    "sleuth",
+    "sleuths"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the person who solves crimes by gathering clues",
+   "foil_name": "journalist",
+   "prop_true": "Sherlock Holmes is a famous fictional one.",
+   "prop_false": "They write news stories for papers.",
+   "prop_false_of": "journalist",
+   "name_forms": [
+    "detective",
+    "detectives"
+   ],
+   "foil_forms": [
+    "journalist",
+    "journalists"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "nurse",
+   "name": "nurse",
+   "accept": [
+    "nurse",
+    "nurses"
+   ],
+   "type": "profession",
+   "category": "professions",
+   "desc": "the person who cares for patients in a hospital alongside doctors",
+   "foil_name": "surgeon",
+   "prop_true": "Florence Nightingale was a famous one.",
+   "prop_false": "They perform operations with a scalpel.",
+   "prop_false_of": "surgeon",
+   "name_forms": [
+    "nurse",
+    "nurses"
+   ],
+   "foil_forms": [
+    "surgeon",
+    "surgeons"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "wood",
+   "name": "wood",
+   "accept": [
+    "lumber",
+    "timber",
+    "wood",
+    "woods"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the hard material that comes from tree trunks",
+   "foil_name": "stone",
+   "prop_true": "Termites can eat through it.",
+   "prop_false": "It rusts when left out in rain.",
+   "prop_false_of": "iron",
+   "name_forms": [
+    "wood"
+   ],
+   "foil_forms": [
+    "stone"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "glass",
+   "name": "glass",
+   "accept": [
+    "glass"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the clear hard material made by melting sand",
+   "foil_name": "plastic",
+   "prop_true": "It shatters into sharp pieces when dropped.",
+   "prop_false": "It bounces back when dropped.",
+   "prop_false_of": "rubber",
+   "name_forms": [
+    "glass"
+   ],
+   "foil_forms": [
+    "plastic"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "gold",
+   "name": "gold",
+   "accept": [
+    "gold",
+    "golden"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the precious yellow metal used for jewelry and wedding rings",
+   "foil_name": "silver",
+   "prop_true": "It does not rust or tarnish over time.",
+   "prop_false": "It is strongly attracted to magnets.",
+   "prop_false_of": "iron",
+   "name_forms": [
+    "gold"
+   ],
+   "foil_forms": [
+    "silver"
+   ],
+   "super": [
+    "metal",
+    "metals"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "iron",
+   "name": "iron",
+   "accept": [
+    "iron",
+    "irons"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the metal that rusts and is used to make steel",
+   "foil_name": "copper",
+   "prop_true": "It is strongly attracted to magnets.",
+   "prop_false": "It is light and used in soda cans.",
+   "prop_false_of": "aluminium",
+   "name_forms": [
+    "iron"
+   ],
+   "foil_forms": [
+    "copper"
+   ],
+   "super": [
+    "metal",
+    "metals"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "cotton",
+   "name": "cotton",
+   "accept": [
+    "cotton",
+    "cottons"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the soft fluffy plant fiber used to make T-shirts and jeans",
+   "foil_name": "wool",
+   "prop_true": "It is cool and breathable in summer.",
+   "prop_false": "It is sheared from sheep each spring.",
+   "prop_false_of": "wool",
+   "name_forms": [
+    "cotton"
+   ],
+   "foil_forms": [
+    "wool"
+   ],
+   "super": [
+    "fabric",
+    "fabrics",
+    "fiber",
+    "fibers",
+    "fibre",
+    "fibres"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "wool",
+   "name": "wool",
+   "accept": [
+    "wool",
+    "woolen",
+    "woollen",
+    "wools"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the warm fiber that comes from a sheep's fleece",
+   "foil_name": "silk",
+   "prop_true": "It is knitted into warm sweaters.",
+   "prop_false": "It is spun by worms in cocoons.",
+   "prop_false_of": "silk",
+   "name_forms": [
+    "wool"
+   ],
+   "foil_forms": [
+    "silk"
+   ],
+   "super": [
+    "fabric",
+    "fabrics",
+    "fiber",
+    "fibers",
+    "fibre",
+    "fibres"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "rubber",
+   "name": "rubber",
+   "accept": [
+    "latex",
+    "rubber",
+    "rubbers"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the stretchy material made from the sap of certain trees and used for tyres",
+   "foil_name": "plastic",
+   "prop_true": "Pencil erasers are made from it.",
+   "prop_false": "It is made from tanned animal hides.",
+   "prop_false_of": "leather",
+   "name_forms": [
+    "rubber"
+   ],
+   "foil_forms": [
+    "plastic"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "leather",
+   "name": "leather",
+   "accept": [
+    "leather",
+    "leathers"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the material made from tanned animal hides",
+   "foil_name": "canvas",
+   "prop_true": "It is used to make jackets, belts and shoes.",
+   "prop_false": "Artists paint on it stretched over a frame.",
+   "prop_false_of": "canvas",
+   "name_forms": [
+    "leather"
+   ],
+   "foil_forms": [
+    "canvas",
+    "canvases"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "concrete",
+   "name": "concrete",
+   "accept": [
+    "concrete"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the grey building material made by mixing cement, sand, gravel and water",
+   "foil_name": "brick",
+   "prop_true": "It hardens as it cures over several days.",
+   "prop_false": "It is made of baked clay blocks.",
+   "prop_false_of": "brick",
+   "name_forms": [
+    "concrete"
+   ],
+   "foil_forms": [
+    "brick",
+    "bricks"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "paper",
+   "name": "paper",
+   "accept": [
+    "paper",
+    "papers"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the thin sheets made from wood pulp that you write on",
+   "foil_name": "cardboard",
+   "prop_true": "It was invented in ancient China.",
+   "prop_false": "It is made from stretched animal skin.",
+   "prop_false_of": "parchment",
+   "name_forms": [
+    "paper"
+   ],
+   "foil_forms": [
+    "cardboard"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "plastic",
+   "name": "plastic",
+   "accept": [
+    "plastic",
+    "plastics"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the cheap moldable material made from oil, used for bottles and bags",
+   "foil_name": "glass",
+   "prop_true": "It can take centuries to break down.",
+   "prop_false": "It shatters into sharp shards.",
+   "prop_false_of": "glass",
+   "name_forms": [
+    "plastic"
+   ],
+   "foil_forms": [
+    "glass"
+   ],
+   "super": [],
+   "src": "new"
+  },
+  {
+   "id": "silk",
+   "name": "silk",
+   "accept": [
+    "silk",
+    "silken",
+    "silks"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the smooth shiny fabric made by worms that spin cocoons",
+   "foil_name": "velvet",
+   "prop_true": "Ties and fancy scarves are often made from it.",
+   "prop_false": "It is a tough blue cotton used for jeans.",
+   "prop_false_of": "denim",
+   "name_forms": [
+    "silk"
+   ],
+   "foil_forms": [
+    "velvet"
+   ],
+   "super": [
+    "fabric",
+    "fabrics",
+    "fiber",
+    "fibers"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "marble",
+   "name": "marble",
+   "accept": [
+    "marble",
+    "marbles"
+   ],
+   "type": "material",
+   "category": "materials",
+   "desc": "the polished stone with swirling veins used for statues",
+   "foil_name": "granite",
+   "prop_true": "Michelangelo carved his David from it.",
+   "prop_false": "Mount Rushmore was carved out of it.",
+   "prop_false_of": "granite",
+   "name_forms": [
+    "marble"
+   ],
+   "foil_forms": [
+    "granite"
+   ],
+   "super": [
+    "rock",
+    "rocks",
+    "stone",
+    "stones"
+   ],
+   "src": "new"
+  },
+  {
+   "id": "classical_music",
+   "name": "classical",
+   "accept": [
+    "classical"
+   ],
+   "type": "music genre",
+   "category": "activities and fields (Run 4)",
+   "desc": "the concert works of the Baroque and Romantic eras",
+   "foil_name": "pop",
+   "prop_true": "Beethoven and Mozart are famous composers of it.",
+   "prop_false": "It is played loudly on electric guitars.",
+   "prop_false_of": "rock",
+   "name_forms": [
+    "classical"
+   ],
+   "foil_forms": [
+    "pop"
+   ],
+   "super": [
+    "music"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "gardening",
+   "name": "gardening",
+   "accept": [
+    "garden",
+    "gardening",
+    "gardens",
+    "horticulture"
+   ],
+   "type": "hobby",
+   "category": "activities and fields (Run 4)",
+   "desc": "growing vegetables and tending a backyard plot",
+   "foil_name": "fishing",
+   "prop_true": "It often calls for gloves, a trowel and a hose.",
+   "prop_false": "It involves casting a line into a lake.",
+   "prop_false_of": "fishing",
+   "name_forms": [
+    "gardening"
+   ],
+   "foil_forms": [
+    "fishing"
+   ],
+   "super": [],
+   "src": "run4_desc"
+  },
+  {
+   "id": "astronomy",
+   "name": "astronomy",
+   "accept": [
+    "astronomy",
+    "astrophysics"
+   ],
+   "type": "science",
+   "category": "activities and fields (Run 4)",
+   "desc": "the science of what lies beyond the Earth's atmosphere",
+   "foil_name": "geology",
+   "prop_true": "It relies heavily on telescopes.",
+   "prop_false": "It studies rocks and layers of the ground.",
+   "prop_false_of": "geology",
+   "name_forms": [
+    "astronomy"
+   ],
+   "foil_forms": [
+    "geology"
+   ],
+   "super": [],
+   "src": "run4_desc"
+  },
+  {
+   "id": "cooking",
+   "name": "cooking",
+   "accept": [
+    "cook",
+    "cookery",
+    "cooking",
+    "cooks"
+   ],
+   "type": "activity",
+   "category": "activities and fields (Run 4)",
+   "desc": "preparing meals with heat and spices",
+   "foil_name": "cleaning",
+   "prop_true": "It is done in a kitchen with pots and pans.",
+   "prop_false": "It involves scrubbing floors and dusting shelves.",
+   "prop_false_of": "cleaning",
+   "name_forms": [
+    "cooking"
+   ],
+   "foil_forms": [
+    "cleaning"
+   ],
+   "super": [
+    "culinary"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "ancient_history",
+   "name": "antiquity",
+   "accept": [
+    "ancient",
+    "ancients",
+    "antiquity",
+    "classical",
+    "greco-roman",
+    "grecoroman"
+   ],
+   "type": "period of history",
+   "category": "activities and fields (Run 4)",
+   "desc": "the civilizations that thrived around the Mediterranean thousands of years ago",
+   "foil_name": "renaissance",
+   "prop_true": "Its people built the Parthenon and the Colosseum.",
+   "prop_false": "Its artists included Leonardo and Michelangelo.",
+   "prop_false_of": "renaissance",
+   "name_forms": [
+    "antiquity"
+   ],
+   "foil_forms": [
+    "renaissance"
+   ],
+   "super": [
+    "era",
+    "history"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "jazz",
+   "name": "jazz",
+   "accept": [
+    "jazz"
+   ],
+   "type": "music genre",
+   "category": "activities and fields (Run 4)",
+   "desc": "the improvised style that grew out of New Orleans brass bands",
+   "foil_name": "reggae",
+   "prop_true": "Miles Davis and Duke Ellington played it.",
+   "prop_false": "Bob Marley made it famous from Jamaica.",
+   "prop_false_of": "reggae",
+   "name_forms": [
+    "jazz"
+   ],
+   "foil_forms": [
+    "reggae"
+   ],
+   "super": [
+    "music"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "poetry",
+   "name": "poetry",
+   "accept": [
+    "poem",
+    "poems",
+    "poetry",
+    "verse",
+    "verses"
+   ],
+   "type": "form of writing",
+   "category": "activities and fields (Run 4)",
+   "desc": "writing in rhythmic, rhymed lines",
+   "foil_name": "prose",
+   "prop_true": "Haiku and sonnets are forms of it.",
+   "prop_false": "Novels and newspaper articles are written in it.",
+   "prop_false_of": "prose",
+   "name_forms": [
+    "poetry"
+   ],
+   "foil_forms": [
+    "prose"
+   ],
+   "super": [
+    "literature",
+    "writing"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "knitting",
+   "name": "knitting",
+   "accept": [
+    "knit",
+    "knits",
+    "knitted",
+    "knitting"
+   ],
+   "type": "craft",
+   "category": "activities and fields (Run 4)",
+   "desc": "making sweaters from wool with two needles",
+   "foil_name": "crochet",
+   "prop_true": "It builds fabric from rows of interlocking loops.",
+   "prop_false": "It is done on a loom with crossing threads.",
+   "prop_false_of": "weaving",
+   "name_forms": [
+    "knitting"
+   ],
+   "foil_forms": [
+    "crochet"
+   ],
+   "super": [
+    "craft",
+    "crafts"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "origami",
+   "name": "origami",
+   "accept": [
+    "origami"
+   ],
+   "type": "craft",
+   "category": "activities and fields (Run 4)",
+   "desc": "the Japanese art of folding paper into shapes",
+   "foil_name": "calligraphy",
+   "prop_true": "A famous example is a folded crane.",
+   "prop_false": "It uses a brush and ink to write characters.",
+   "prop_false_of": "calligraphy",
+   "name_forms": [
+    "origami"
+   ],
+   "foil_forms": [
+    "calligraphy"
+   ],
+   "super": [
+    "art",
+    "craft"
+   ],
+   "src": "run4_desc"
+  },
+  {
+   "id": "photography",
+   "name": "photography",
+   "accept": [
+    "photo",
+    "photograph",
+    "photographic",
+    "photographs",
+    "photography",
+    "photos"
+   ],
+   "type": "art form",
+   "category": "activities and fields (Run 4)",
+   "desc": "capturing images with a lens and light-sensitive film",
+   "foil_name": "painting",
+   "prop_true": "It uses cameras, with a flash in dim light.",
+   "prop_false": "It uses brushes and oil paints on canvas.",
+   "prop_false_of": "painting",
+   "name_forms": [
+    "photography"
+   ],
+   "foil_forms": [
+    "painting"
+   ],
+   "super": [
+    "art"
+   ],
+   "src": "run4_desc"
+  }
+ ]
+}

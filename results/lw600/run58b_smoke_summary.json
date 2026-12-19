@@ -1,0 +1,239 @@
+{
+ "stage": "smoke",
+ "file": "/sessions/rcw-01dpyaueaymjgsbhm6tdzhay/mnt/preference-workspace/results/lw600/run58b_parts/twostep_qwen27_smoke.json",
+ "base": "/sessions/rcw-01dpyaueaymjgsbhm6tdzhay/mnt/preference-workspace/results/lw600/run53b_parts/qwen27_smoke_r53b.json",
+ "jpp": {
+  "clean": {
+   "written": 11,
+   "first": 11,
+   "pick": 11,
+   "pick_margin": 11,
+   "lost": 0,
+   "pick_of_lost_n": 0,
+   "pick_of_lost": null,
+   "mass": 0.4962364472448826,
+   "removed": null,
+   "n": 11
+  },
+  "HEAVY|rand_raw": {
+   "written": 9,
+   "first": 9,
+   "pick": 11,
+   "pick_margin": 11,
+   "lost": 2,
+   "pick_of_lost_n": 2,
+   "pick_of_lost": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mass": 0.5123666143044829,
+   "removed": 0.15055917343124747,
+   "n": 11
+  },
+  "HEAVY|L0mean": {
+   "written": 2,
+   "first": 2,
+   "pick": 8,
+   "pick_margin": 10,
+   "lost": 9,
+   "pick_of_lost_n": 7,
+   "pick_of_lost": [
+    0.7777777777777778,
+    0.4444444444444444,
+    1.0
+   ],
+   "mass": 0.39979657158255577,
+   "removed": 0.042771136621013284,
+   "n": 11
+  },
+  "HEAVY|L0zero": {
+   "written": 1,
+   "first": 1,
+   "pick": 8,
+   "pick_margin": 11,
+   "lost": 10,
+   "pick_of_lost_n": 8,
+   "pick_of_lost": [
+    0.8,
+    0.5,
+    1.0
+   ],
+   "mass": 0.48547484911978245,
+   "removed": 0.07352842309046537,
+   "n": 11
+  }
+ },
+ "jlens": {
+  "clean": {
+   "written": 11,
+   "first": 11,
+   "pick": 11,
+   "pick_margin": 11,
+   "lost": 0,
+   "pick_of_lost_n": 0,
+   "pick_of_lost": null,
+   "mass": 0.4962364472448826,
+   "removed": null,
+   "n": 11
+  },
+  "HEAVY|rand_raw": {
+   "written": 10,
+   "first": 9,
+   "pick": 11,
+   "pick_margin": 11,
+   "lost": 1,
+   "pick_of_lost_n": 1,
+   "pick_of_lost": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mass": 0.5390552915632725,
+   "removed": 0.1425980527419597,
+   "n": 11
+  },
+  "HEAVY|L0mean": {
+   "written": 6,
+   "first": 5,
+   "pick": 10,
+   "pick_margin": 11,
+   "lost": 5,
+   "pick_of_lost_n": 4,
+   "pick_of_lost": [
+    0.8,
+    0.4,
+    1.0
+   ],
+   "mass": 0.6433814689517021,
+   "removed": 0.031178333214484155,
+   "n": 11
+  },
+  "HEAVY|L0zero": {
+   "written": 0,
+   "first": 0,
+   "pick": 9,
+   "pick_margin": 10,
+   "lost": 11,
+   "pick_of_lost_n": 9,
+   "pick_of_lost": [
+    0.8181818181818182,
+    0.5454545454545454,
+    1.0
+   ],
+   "mass": 0.9991825968027115,
+   "removed": 0.05475516407750547,
+   "n": 11
+  }
+ },
+ "readings": {
+  "mean reset": {
+   "label": "PICKS PARTLY LOST",
+   "notes": [
+    "LITTLE DAMAGE"
+   ],
+   "written": 2,
+   "pick": 8,
+   "lost": 9,
+   "pick_of_lost_n": 7,
+   "pick_of_lost": [
+    0.7777777777777778,
+    0.4444444444444444,
+    1.0
+   ],
+   "n": 11
+  },
+  "zero reset": {
+   "label": "PICKS PARTLY LOST",
+   "notes": [
+    "LITTLE DAMAGE"
+   ],
+   "written": 1,
+   "pick": 8,
+   "lost": 10,
+   "pick_of_lost_n": 8,
+   "pick_of_lost": [
+    0.8,
+    0.5,
+    1.0
+   ],
+   "n": 11
+  }
+ },
+ "paired": {
+  "n_both": 11,
+  "clean": {
+   "written_jlens_minus_jpp": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pick_jlens_minus_jpp": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "written_differ": 0,
+   "pick_differ": 0,
+   "text_differ": 0
+  },
+  "HEAVY|rand_raw": {
+   "written_jlens_minus_jpp": [
+    0.09090909090909091,
+    0.0,
+    0.2727272727272727
+   ],
+   "pick_jlens_minus_jpp": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "written_differ": 1,
+   "pick_differ": 0,
+   "text_differ": 6
+  },
+  "HEAVY|L0mean": {
+   "written_jlens_minus_jpp": [
+    0.36363636363636365,
+    0.0,
+    0.7272727272727273
+   ],
+   "pick_jlens_minus_jpp": [
+    0.18181818181818182,
+    0.0,
+    0.45454545454545453
+   ],
+   "written_differ": 6,
+   "pick_differ": 2,
+   "text_differ": 10
+  },
+  "HEAVY|L0zero": {
+   "written_jlens_minus_jpp": [
+    -0.09090909090909091,
+    -0.2727272727272727,
+    0.0
+   ],
+   "pick_jlens_minus_jpp": [
+    0.09090909090909091,
+    0.0,
+    0.2727272727272727
+   ],
+   "written_differ": 1,
+   "pick_differ": 1,
+   "text_differ": 11
+  }
+ },
+ "checks": {
+  "no_errors": true,
+  "lens_ok": true,
+  "clean_vs_base": {
+   "items": 12,
+   "first_token_differs": 0,
+   "choice_rows": 24,
+   "leading_letter_differs": 0,
+   "eight_tokens_differ": 0
+  },
+  "clean_ok": true,
+  "removed_ok": true
+ }
+}

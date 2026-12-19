@@ -1,0 +1,12 @@
+spawned fc-01M8WSH7MZBKPZVPF82H0ZXEG1 qwen27/smk_r49 app=lw600-r49 fn=run49_smoke modal_timeout=420 cfg={"tag":"_r49","parts":"B","t_max":300.0,"t_hard":340.0,"load_kill":150,"text_parts":["csub"],"r49_calibrate":true} (+ hard 67, keep_items 153) 2026-12-03T01:50:33Z
+# smoke fetched 2026-12-03T02:00Z (wall 5.7 min; HEAVY's narrative skipped at t_hard 340 s). Production NOT spawned: projected production time
+#   does not fit the cap. Model from the smoke timings (lesioned step = 0.44 s + 0.39 ms per padded batch token; clean conn 0.24 s/step):
+#   per lesioned arm conn ~155 s, narr ~95 s, word ~40 s, sent ~30 s, rep ~15 s = ~335 s; x7 = ~2345 s; INTACT battery ~110 s; NAME/RECOG phase
+#   ~225 s; load and setup ~65 s; total ~2750 s (~46 min). Allowed production timeout under the $4.00 worst-case cap with the smoke's 420 s:
+#   (4.00 - 0.8075) / 0.095 x 60 - 90 = 1926 s. Even at half the per-token slope the projection is ~2100 s. Stopped for the orchestrator.
+# addendum 4: cap raised to $6.20; production timeout 3150 s; battery order INTACT, HEAVY, LATE, EARLY, LIGHT, CONTROL, MEDIUM, HEAVY-ZERO (CONTROL ahead of MEDIUM, orchestrator); deployed 2026-12-03T02:23:46Z
+# worst case at $0.095 per container-minute, (Modal timeout + startup timeout 90 s) per call:
+#   smoke: (420 + 90) s = 8.500 min x $0.095 = $0.8075 (t_max 300 s, t_hard 340 s)
+#   run: (3150 + 90) s = 54.000 min x $0.095 = $5.1300 (t_max 2700 s, t_hard 2850 s)
+#   whole run (one smoke + one production call) $5.9375 <= cap $6.20: True  [2026-12-03T02:23:46Z]
+spawned fc-01M8WVE2WDFCEH3Q09DHSDE811 qwen27/run_r49 app=lw600-r49 fn=run49 modal_timeout=3150 cfg={"tag":"_r49","parts":"B","t_max":2700.0,"t_hard":2850.0,"load_kill":150,"text_parts":["csub"],"r49_alpha":0.35820584602675737} (+ hard 67, keep_items 153) 2026-12-03T02:23:47Z

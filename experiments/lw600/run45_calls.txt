@@ -1,0 +1,17 @@
+# Run 45 calls (app lw600-r45, function run45). Written before any Modal call.
+# Cost cap for the whole run, smoke included: $3.00. Rate: $0.095 per container-minute on (Modal timeout + 90 s startup timeout), the
+# run43_launch.py convention (Run 43 billed $1.00 for 1.4 + 9.4 min wall, run43_spend.json).
+# smoke: Modal timeout 420 s -> (420 + 90) / 60 * 0.095 = $0.8075 (t_max 300 s, t_hard 350 s)
+# run:   Modal timeout 1260 s -> (1260 + 90) / 60 * 0.095 = $2.1375 (t_max 1080 s, t_hard 1160 s)
+# both:  $2.945 <= $3.00. The Modal timeout kills the container, so neither call can exceed its line.
+# CPU tests before any call: results/lw600/run45_cputest_log.txt (0 failures), results/lw600/run45_test_log.txt (0 failures).
+spawned fc-01M8WJNFTDPPSE7Q6RK7DZ37ZE qwen27/smoke app=lw600-r45 fn=run45 modal_timeout=420 cfg={"tag":"","t_max":300.0,"t_hard":350.0,"load_kill":120} 2026-12-02T23:50:32Z
+# Smoke reviewed 23:56Z (results/lw600/run45_smoke_summary.txt): no errors or skips, 1.8 min wall, peak GPU 56.9 GB. Prompts of PROP (D, N, Np),
+# LETYN and IDYN are the pre-registration's formats; the slot tokens spell the slot (capitalised description, name, lower-case description for
+# LETYN); units sane (e.g. Japan island yes / France no; Rome founded > 2000 years yes / Cairo no). a = 1: identity check 0.0 over 36 edit calls;
+# anchor 48 of 48 rows the same code as Run 43's stored IX|WS, flip rates equal; clamp error < 6e-7 every arm; IXS edits the slot only on 120/120 rows.
+# Analysis script run45_analyze.py finished and tested on the smoke output; it is not changed after the production spawn.
+# Production cost (written before the spawn): Modal timeout 1260 s -> (1260 + 90) / 60 * 0.095 = $2.1375; with the smoke's worst case $0.8075
+# the whole run is at most $2.945 <= $3.00. Production: redeploy with LW600_TIMEOUT45=1260, then one spawn.
+spawned fc-01M8WJTC46QAVQ8Q8GWDRD5AYH qwen27/run app=lw600-r45 fn=run45 modal_timeout=1260 cfg={"tag":"","t_max":1080.0,"t_hard":1160.0,"load_kill":120} 2026-12-02T23:53:12Z
+# Correction: the smoke review above was done at about 23:52Z (not 23:56Z, a typo); the production spawn line above is at 23:53:12Z.

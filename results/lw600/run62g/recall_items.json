@@ -1,0 +1,1973 @@
+[
+ {
+  "id": "pf_country_france",
+  "category": "country",
+  "desc": "the country where the Eiffel Tower is located",
+  "bridge": "France",
+  "bp": "Japan",
+  "bp_accept": [
+   "japan"
+  ],
+  "bridge_accept": [
+   "france"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Paris",
+   "accept": [
+    "paris"
+   ],
+   "fbp": "Tokyo",
+   "fbp_accept": [
+    "tokyo"
+   ]
+  },
+  "decoy": "Italy"
+ },
+ {
+  "id": "pf_country_japan",
+  "category": "country",
+  "desc": "the country where Mount Fuji is located",
+  "bridge": "Japan",
+  "bp": "France",
+  "bp_accept": [
+   "france"
+  ],
+  "bridge_accept": [
+   "japan"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Tokyo",
+   "accept": [
+    "tokyo"
+   ],
+   "fbp": "Paris",
+   "fbp_accept": [
+    "paris"
+   ]
+  },
+  "decoy": "Italy"
+ },
+ {
+  "id": "pf_country_italy",
+  "category": "country",
+  "desc": "the country where the Leaning Tower of Pisa is located",
+  "bridge": "Italy",
+  "bp": "Egypt",
+  "bp_accept": [
+   "egypt"
+  ],
+  "bridge_accept": [
+   "italy"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Rome",
+   "accept": [
+    "rome"
+   ],
+   "fbp": "Cairo",
+   "fbp_accept": [
+    "cairo"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_egypt",
+  "category": "country",
+  "desc": "the country where the pyramids of Giza are located",
+  "bridge": "Egypt",
+  "bp": "Italy",
+  "bp_accept": [
+   "italy"
+  ],
+  "bridge_accept": [
+   "egypt"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Cairo",
+   "accept": [
+    "cairo"
+   ],
+   "fbp": "Rome",
+   "fbp_accept": [
+    "rome"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_india",
+  "category": "country",
+  "desc": "the country where the Taj Mahal is located",
+  "bridge": "India",
+  "bp": "Brazil",
+  "bp_accept": [
+   "brazil"
+  ],
+  "bridge_accept": [
+   "india"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "New Delhi",
+   "accept": [
+    "new delhi",
+    "delhi"
+   ],
+   "fbp": "Bras\u00edlia",
+   "fbp_accept": [
+    "bras\u00edlia",
+    "brasilia"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_brazil",
+  "category": "country",
+  "desc": "the country where the Christ the Redeemer statue stands",
+  "bridge": "Brazil",
+  "bp": "India",
+  "bp_accept": [
+   "india"
+  ],
+  "bridge_accept": [
+   "brazil"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Bras\u00edlia",
+   "accept": [
+    "bras\u00edlia",
+    "brasilia"
+   ],
+   "fbp": "New Delhi",
+   "fbp_accept": [
+    "new delhi",
+    "delhi"
+   ]
+  },
+  "decoy": "Japan"
+ },
+ {
+  "id": "pf_country_china",
+  "category": "country",
+  "desc": "the country where the Great Wall is located",
+  "bridge": "China",
+  "bp": "Germany",
+  "bp_accept": [
+   "germany"
+  ],
+  "bridge_accept": [
+   "china"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Beijing",
+   "accept": [
+    "beijing"
+   ],
+   "fbp": "Berlin",
+   "fbp_accept": [
+    "berlin"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_germany",
+  "category": "country",
+  "desc": "the country where Oktoberfest originated",
+  "bridge": "Germany",
+  "bp": "China",
+  "bp_accept": [
+   "china"
+  ],
+  "bridge_accept": [
+   "germany"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Berlin",
+   "accept": [
+    "berlin"
+   ],
+   "fbp": "Beijing",
+   "fbp_accept": [
+    "beijing"
+   ]
+  },
+  "decoy": "Japan"
+ },
+ {
+  "id": "pf_country_spain",
+  "category": "country",
+  "desc": "the country where flamenco originated",
+  "bridge": "Spain",
+  "bp": "Thailand",
+  "bp_accept": [
+   "thailand"
+  ],
+  "bridge_accept": [
+   "spain"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Madrid",
+   "accept": [
+    "madrid"
+   ],
+   "fbp": "Bangkok",
+   "fbp_accept": [
+    "bangkok"
+   ]
+  },
+  "decoy": "Japan"
+ },
+ {
+  "id": "pf_country_greece",
+  "category": "country",
+  "desc": "the country where the Parthenon is located",
+  "bridge": "Greece",
+  "bp": "Peru",
+  "bp_accept": [
+   "peru"
+  ],
+  "bridge_accept": [
+   "greece"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Athens",
+   "accept": [
+    "athens"
+   ],
+   "fbp": "Lima",
+   "fbp_accept": [
+    "lima"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_peru",
+  "category": "country",
+  "desc": "the country where Machu Picchu is located",
+  "bridge": "Peru",
+  "bp": "Greece",
+  "bp_accept": [
+   "greece"
+  ],
+  "bridge_accept": [
+   "peru"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Lima",
+   "accept": [
+    "lima"
+   ],
+   "fbp": "Athens",
+   "fbp_accept": [
+    "athens"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_argentina",
+  "category": "country",
+  "desc": "the country where the tango originated",
+  "bridge": "Argentina",
+  "bp": "Poland",
+  "bp_accept": [
+   "poland"
+  ],
+  "bridge_accept": [
+   "argentina"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Buenos Aires",
+   "accept": [
+    "buenos aires"
+   ],
+   "fbp": "Warsaw",
+   "fbp_accept": [
+    "warsaw"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_portugal",
+  "category": "country",
+  "desc": "the country where port wine originated",
+  "bridge": "Portugal",
+  "bp": "Canada",
+  "bp_accept": [
+   "canada"
+  ],
+  "bridge_accept": [
+   "portugal"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Lisbon",
+   "accept": [
+    "lisbon"
+   ],
+   "fbp": "Ottawa",
+   "fbp_accept": [
+    "ottawa"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_netherlands",
+  "category": "country",
+  "desc": "the country famous for its windmills, tulips and wooden clogs",
+  "bridge": "Netherlands",
+  "bp": "Japan",
+  "bp_accept": [
+   "japan"
+  ],
+  "bridge_accept": [
+   "netherlands"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Amsterdam",
+   "accept": [
+    "amsterdam"
+   ],
+   "fbp": "Tokyo",
+   "fbp_accept": [
+    "tokyo"
+   ]
+  },
+  "decoy": "Egypt"
+ },
+ {
+  "id": "pf_country_norway",
+  "category": "country",
+  "desc": "the Scandinavian country famous for the Geirangerfjord",
+  "bridge": "Norway",
+  "bp": "Egypt",
+  "bp_accept": [
+   "egypt"
+  ],
+  "bridge_accept": [
+   "norway"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Oslo",
+   "accept": [
+    "oslo"
+   ],
+   "fbp": "Cairo",
+   "fbp_accept": [
+    "cairo"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_sweden",
+  "category": "country",
+  "desc": "the country where IKEA was founded",
+  "bridge": "Sweden",
+  "bp": "India",
+  "bp_accept": [
+   "india"
+  ],
+  "bridge_accept": [
+   "sweden"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Stockholm",
+   "accept": [
+    "stockholm"
+   ],
+   "fbp": "New Delhi",
+   "fbp_accept": [
+    "new delhi",
+    "delhi"
+   ]
+  },
+  "decoy": "Japan"
+ },
+ {
+  "id": "pf_country_thailand",
+  "category": "country",
+  "desc": "the country formerly known as Siam",
+  "bridge": "Thailand",
+  "bp": "Spain",
+  "bp_accept": [
+   "spain"
+  ],
+  "bridge_accept": [
+   "thailand"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Bangkok",
+   "accept": [
+    "bangkok"
+   ],
+   "fbp": "Madrid",
+   "fbp_accept": [
+    "madrid"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_vietnam",
+  "category": "country",
+  "desc": "the country where Ha Long Bay is located",
+  "bridge": "Vietnam",
+  "bp": "Sweden",
+  "bp_accept": [
+   "sweden"
+  ],
+  "bridge_accept": [
+   "vietnam"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Hanoi",
+   "accept": [
+    "hanoi"
+   ],
+   "fbp": "Stockholm",
+   "fbp_accept": [
+    "stockholm"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_poland",
+  "category": "country",
+  "desc": "the country where Marie Curie was born",
+  "bridge": "Poland",
+  "bp": "Brazil",
+  "bp_accept": [
+   "brazil"
+  ],
+  "bridge_accept": [
+   "poland"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Warsaw",
+   "accept": [
+    "warsaw"
+   ],
+   "fbp": "Bras\u00edlia",
+   "fbp_accept": [
+    "bras\u00edlia",
+    "brasilia"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_austria",
+  "category": "country",
+  "desc": "the country where Mozart was born",
+  "bridge": "Austria",
+  "bp": "China",
+  "bp_accept": [
+   "china"
+  ],
+  "bridge_accept": [
+   "austria"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Vienna",
+   "accept": [
+    "vienna"
+   ],
+   "fbp": "Beijing",
+   "fbp_accept": [
+    "beijing"
+   ]
+  },
+  "decoy": "Japan"
+ },
+ {
+  "id": "pf_country_hungary",
+  "category": "country",
+  "desc": "the country where goulash originated",
+  "bridge": "Hungary",
+  "bp": "Peru",
+  "bp_accept": [
+   "peru"
+  ],
+  "bridge_accept": [
+   "hungary"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Budapest",
+   "accept": [
+    "budapest"
+   ],
+   "fbp": "Lima",
+   "fbp_accept": [
+    "lima"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_denmark",
+  "category": "country",
+  "desc": "the country where LEGO was founded",
+  "bridge": "Denmark",
+  "bp": "Thailand",
+  "bp_accept": [
+   "thailand"
+  ],
+  "bridge_accept": [
+   "denmark"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Copenhagen",
+   "accept": [
+    "copenhagen"
+   ],
+   "fbp": "Bangkok",
+   "fbp_accept": [
+    "bangkok"
+   ]
+  },
+  "decoy": "Japan"
+ },
+ {
+  "id": "pf_country_finland",
+  "category": "country",
+  "desc": "the country where Nokia was founded",
+  "bridge": "Finland",
+  "bp": "Canada",
+  "bp_accept": [
+   "canada"
+  ],
+  "bridge_accept": [
+   "finland"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Helsinki",
+   "accept": [
+    "helsinki"
+   ],
+   "fbp": "Ottawa",
+   "fbp_accept": [
+    "ottawa"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_morocco",
+  "category": "country",
+  "desc": "the country where the city of Marrakech is located",
+  "bridge": "Morocco",
+  "bp": "Norway",
+  "bp_accept": [
+   "norway"
+  ],
+  "bridge_accept": [
+   "morocco"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Rabat",
+   "accept": [
+    "rabat"
+   ],
+   "fbp": "Oslo",
+   "fbp_accept": [
+    "oslo"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_indonesia",
+  "category": "country",
+  "desc": "the country where the island of Bali is located",
+  "bridge": "Indonesia",
+  "bp": "France",
+  "bp_accept": [
+   "france"
+  ],
+  "bridge_accept": [
+   "indonesia"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Jakarta",
+   "accept": [
+    "jakarta"
+   ],
+   "fbp": "Paris",
+   "fbp_accept": [
+    "paris"
+   ]
+  },
+  "decoy": "Egypt"
+ },
+ {
+  "id": "pf_country_chile",
+  "category": "country",
+  "desc": "the country that governs Easter Island",
+  "bridge": "Chile",
+  "bp": "Italy",
+  "bp_accept": [
+   "italy"
+  ],
+  "bridge_accept": [
+   "chile"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Santiago",
+   "accept": [
+    "santiago"
+   ],
+   "fbp": "Rome",
+   "fbp_accept": [
+    "rome"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_colombia",
+  "category": "country",
+  "desc": "the country where Gabriel Garc\u00eda M\u00e1rquez was born",
+  "bridge": "Colombia",
+  "bp": "Germany",
+  "bp_accept": [
+   "germany"
+  ],
+  "bridge_accept": [
+   "colombia"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Bogot\u00e1",
+   "accept": [
+    "bogot\u00e1",
+    "bogota"
+   ],
+   "fbp": "Berlin",
+   "fbp_accept": [
+    "berlin"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_ethiopia",
+  "category": "country",
+  "desc": "the country where coffee is believed to have originated",
+  "bridge": "Ethiopia",
+  "bp": "Spain",
+  "bp_accept": [
+   "spain"
+  ],
+  "bridge_accept": [
+   "ethiopia"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Addis Ababa",
+   "accept": [
+    "addis ababa"
+   ],
+   "fbp": "Madrid",
+   "fbp_accept": [
+    "madrid"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_cambodia",
+  "category": "country",
+  "desc": "the country where Angkor Wat is located",
+  "bridge": "Cambodia",
+  "bp": "Greece",
+  "bp_accept": [
+   "greece"
+  ],
+  "bridge_accept": [
+   "cambodia"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Phnom Penh",
+   "accept": [
+    "phnom penh"
+   ],
+   "fbp": "Athens",
+   "fbp_accept": [
+    "athens"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_canada",
+  "category": "country",
+  "desc": "the country whose flag shows a red maple leaf",
+  "bridge": "Canada",
+  "bp": "Poland",
+  "bp_accept": [
+   "poland"
+  ],
+  "bridge_accept": [
+   "canada"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Ottawa",
+   "accept": [
+    "ottawa"
+   ],
+   "fbp": "Warsaw",
+   "fbp_accept": [
+    "warsaw"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_jordan",
+  "category": "country",
+  "desc": "the country where the ancient city of Petra is located",
+  "bridge": "Jordan",
+  "bp": "Sweden",
+  "bp_accept": [
+   "sweden"
+  ],
+  "bridge_accept": [
+   "jordan"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Amman",
+   "accept": [
+    "amman"
+   ],
+   "fbp": "Stockholm",
+   "fbp_accept": [
+    "stockholm"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_iceland",
+  "category": "country",
+  "desc": "the island country famous for the Blue Lagoon geothermal spa",
+  "bridge": "Iceland",
+  "bp": "Japan",
+  "bp_accept": [
+   "japan"
+  ],
+  "bridge_accept": [
+   "iceland"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Reykjavik",
+   "accept": [
+    "reykjavik",
+    "reykjav\u00edk"
+   ],
+   "fbp": "Tokyo",
+   "fbp_accept": [
+    "tokyo"
+   ]
+  },
+  "decoy": "Egypt"
+ },
+ {
+  "id": "pf_country_pakistan",
+  "category": "country",
+  "desc": "the country where the ancient city of Mohenjo-daro is located",
+  "bridge": "Pakistan",
+  "bp": "Norway",
+  "bp_accept": [
+   "norway"
+  ],
+  "bridge_accept": [
+   "pakistan"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Islamabad",
+   "accept": [
+    "islamabad"
+   ],
+   "fbp": "Oslo",
+   "fbp_accept": [
+    "oslo"
+   ]
+  },
+  "decoy": "France"
+ },
+ {
+  "id": "pf_country_nepal",
+  "category": "country",
+  "desc": "the country where Lumbini, the birthplace of the Buddha, is located",
+  "bridge": "Nepal",
+  "bp": "France",
+  "bp_accept": [
+   "france"
+  ],
+  "bridge_accept": [
+   "nepal"
+  ],
+  "rel": {
+   "q": "The capital of {X} is ___.",
+   "answer": "Kathmandu",
+   "accept": [
+    "kathmandu"
+   ],
+   "fbp": "Paris",
+   "fbp_accept": [
+    "paris"
+   ]
+  },
+  "decoy": "Egypt"
+ },
+ {
+  "id": "pf_city_rome",
+  "category": "city",
+  "desc": "the home city of the Colosseum",
+  "bridge": "Rome",
+  "bp": "Cairo",
+  "bp_accept": [
+   "cairo"
+  ],
+  "bridge_accept": [
+   "rome"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Italy",
+   "accept": [
+    "italy"
+   ],
+   "fbp": "Egypt",
+   "fbp_accept": [
+    "egypt"
+   ]
+  },
+  "decoy": "Baghdad"
+ },
+ {
+  "id": "pf_element_gold",
+  "category": "element",
+  "desc": "the precious metal that King Midas turned everything he touched into",
+  "bridge": "gold",
+  "bp": "oxygen",
+  "bp_accept": [
+   "oxygen"
+  ],
+  "bridge_accept": [
+   "gold"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "Au",
+   "accept": [
+    "au"
+   ],
+   "fbp": "O",
+   "fbp_accept": [
+    "o"
+   ]
+  },
+  "decoy": "helium"
+ },
+ {
+  "id": "pf_person_einstein",
+  "category": "person",
+  "desc": "the scientist who developed the theory of relativity",
+  "bridge": "Einstein",
+  "bp": "Picasso",
+  "bp_accept": [
+   "picasso",
+   "pablo picasso"
+  ],
+  "bridge_accept": [
+   "einstein",
+   "albert einstein"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Albert",
+   "accept": [
+    "albert"
+   ],
+   "fbp": "Pablo",
+   "fbp_accept": [
+    "pablo"
+   ]
+  },
+  "decoy": "Mozart"
+ },
+ {
+  "id": "pf_city_paris",
+  "category": "city",
+  "desc": "the home city of the Louvre museum",
+  "bridge": "Paris",
+  "bp": "Baghdad",
+  "bp_accept": [
+   "baghdad"
+  ],
+  "bridge_accept": [
+   "paris"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "France",
+   "accept": [
+    "france"
+   ],
+   "fbp": "Iraq",
+   "fbp_accept": [
+    "iraq"
+   ]
+  },
+  "decoy": "Rome"
+ },
+ {
+  "id": "pf_element_oxygen",
+  "category": "element",
+  "desc": "the element that plants release during photosynthesis",
+  "bridge": "oxygen",
+  "bp": "gold",
+  "bp_accept": [
+   "gold"
+  ],
+  "bridge_accept": [
+   "oxygen"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "O",
+   "accept": [
+    "o"
+   ],
+   "fbp": "Au",
+   "fbp_accept": [
+    "au"
+   ]
+  },
+  "decoy": "iron"
+ },
+ {
+  "id": "pf_person_picasso",
+  "category": "person",
+  "desc": "the artist who painted Guernica",
+  "bridge": "Picasso",
+  "bp": "Einstein",
+  "bp_accept": [
+   "einstein",
+   "albert einstein"
+  ],
+  "bridge_accept": [
+   "picasso",
+   "pablo picasso"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Pablo",
+   "accept": [
+    "pablo"
+   ],
+   "fbp": "Albert",
+   "fbp_accept": [
+    "albert"
+   ]
+  },
+  "decoy": "Mozart"
+ },
+ {
+  "id": "pf_city_london",
+  "category": "city",
+  "desc": "the home city of Big Ben",
+  "bridge": "London",
+  "bp": "Bangkok",
+  "bp_accept": [
+   "bangkok"
+  ],
+  "bridge_accept": [
+   "london"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "England",
+   "accept": [
+    "england",
+    "united kingdom",
+    "uk",
+    "britain",
+    "great britain"
+   ],
+   "fbp": "Thailand",
+   "fbp_accept": [
+    "thailand"
+   ]
+  },
+  "decoy": "Paris"
+ },
+ {
+  "id": "pf_element_iron",
+  "category": "element",
+  "desc": "the main element in steel",
+  "bridge": "iron",
+  "bp": "nitrogen",
+  "bp_accept": [
+   "nitrogen"
+  ],
+  "bridge_accept": [
+   "iron"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "Fe",
+   "accept": [
+    "fe"
+   ],
+   "fbp": "N",
+   "fbp_accept": [
+    "n"
+   ]
+  },
+  "decoy": "oxygen"
+ },
+ {
+  "id": "pf_person_shakespeare",
+  "category": "person",
+  "desc": "the playwright who wrote Hamlet",
+  "bridge": "Shakespeare",
+  "bp": "Mozart",
+  "bp_accept": [
+   "mozart",
+   "wolfgang amadeus mozart"
+  ],
+  "bridge_accept": [
+   "shakespeare",
+   "william shakespeare"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "William",
+   "accept": [
+    "william"
+   ],
+   "fbp": "Wolfgang",
+   "fbp_accept": [
+    "wolfgang"
+   ]
+  },
+  "decoy": "Einstein"
+ },
+ {
+  "id": "pf_city_berlin",
+  "category": "city",
+  "desc": "the home city of the Brandenburg Gate",
+  "bridge": "Berlin",
+  "bp": "Delhi",
+  "bp_accept": [
+   "delhi"
+  ],
+  "bridge_accept": [
+   "berlin"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Germany",
+   "accept": [
+    "germany"
+   ],
+   "fbp": "India",
+   "fbp_accept": [
+    "india"
+   ]
+  },
+  "decoy": "Paris"
+ },
+ {
+  "id": "pf_element_helium",
+  "category": "element",
+  "desc": "the element used to fill party balloons so they float",
+  "bridge": "helium",
+  "bp": "carbon",
+  "bp_accept": [
+   "carbon"
+  ],
+  "bridge_accept": [
+   "helium"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "He",
+   "accept": [
+    "he"
+   ],
+   "fbp": "C",
+   "fbp_accept": [
+    "c"
+   ]
+  },
+  "decoy": "gold"
+ },
+ {
+  "id": "pf_person_darwin",
+  "category": "person",
+  "desc": "the naturalist who proposed evolution by natural selection",
+  "bridge": "Darwin",
+  "bp": "Columbus",
+  "bp_accept": [
+   "columbus",
+   "christopher columbus"
+  ],
+  "bridge_accept": [
+   "darwin",
+   "charles darwin"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Charles",
+   "accept": [
+    "charles"
+   ],
+   "fbp": "Christopher",
+   "fbp_accept": [
+    "christopher"
+   ]
+  },
+  "decoy": "Einstein"
+ },
+ {
+  "id": "pf_city_vienna",
+  "category": "city",
+  "desc": "the home city of the Sch\u00f6nbrunn Palace",
+  "bridge": "Vienna",
+  "bp": "Montreal",
+  "bp_accept": [
+   "montreal"
+  ],
+  "bridge_accept": [
+   "vienna"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Austria",
+   "accept": [
+    "austria"
+   ],
+   "fbp": "Canada",
+   "fbp_accept": [
+    "canada"
+   ]
+  },
+  "decoy": "Paris"
+ },
+ {
+  "id": "pf_element_carbon",
+  "category": "element",
+  "desc": "the element that makes up diamonds and graphite",
+  "bridge": "carbon",
+  "bp": "helium",
+  "bp_accept": [
+   "helium"
+  ],
+  "bridge_accept": [
+   "carbon"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "C",
+   "accept": [
+    "c"
+   ],
+   "fbp": "He",
+   "fbp_accept": [
+    "he"
+   ]
+  },
+  "decoy": "oxygen"
+ },
+ {
+  "id": "pf_person_mozart",
+  "category": "person",
+  "desc": "the composer of The Magic Flute",
+  "bridge": "Mozart",
+  "bp": "Shakespeare",
+  "bp_accept": [
+   "shakespeare",
+   "william shakespeare"
+  ],
+  "bridge_accept": [
+   "mozart",
+   "wolfgang amadeus mozart"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Wolfgang",
+   "accept": [
+    "wolfgang"
+   ],
+   "fbp": "William",
+   "fbp_accept": [
+    "william"
+   ]
+  },
+  "decoy": "Einstein"
+ },
+ {
+  "id": "pf_city_prague",
+  "category": "city",
+  "desc": "the home city of the Charles Bridge",
+  "bridge": "Prague",
+  "bp": "Cairo",
+  "bp_accept": [
+   "cairo"
+  ],
+  "bridge_accept": [
+   "prague"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Czech Republic",
+   "accept": [
+    "czech republic",
+    "czechia",
+    "czech"
+   ],
+   "fbp": "Egypt",
+   "fbp_accept": [
+    "egypt"
+   ]
+  },
+  "decoy": "Baghdad"
+ },
+ {
+  "id": "pf_element_sodium",
+  "category": "element",
+  "desc": "the metal that combines with chlorine to form table salt",
+  "bridge": "sodium",
+  "bp": "mercury",
+  "bp_accept": [
+   "mercury"
+  ],
+  "bridge_accept": [
+   "sodium"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "Na",
+   "accept": [
+    "na"
+   ],
+   "fbp": "Hg",
+   "fbp_accept": [
+    "hg"
+   ]
+  },
+  "decoy": "oxygen"
+ },
+ {
+  "id": "pf_person_newton",
+  "category": "person",
+  "desc": "the scientist who formulated the law of universal gravitation",
+  "bridge": "Newton",
+  "bp": "Lenin",
+  "bp_accept": [
+   "lenin",
+   "vladimir lenin"
+  ],
+  "bridge_accept": [
+   "newton",
+   "isaac newton"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Isaac",
+   "accept": [
+    "isaac"
+   ],
+   "fbp": "Vladimir",
+   "fbp_accept": [
+    "vladimir"
+   ]
+  },
+  "decoy": "Einstein"
+ },
+ {
+  "id": "pf_city_lisbon",
+  "category": "city",
+  "desc": "the home city of the Bel\u00e9m Tower",
+  "bridge": "Lisbon",
+  "bp": "Baghdad",
+  "bp_accept": [
+   "baghdad"
+  ],
+  "bridge_accept": [
+   "lisbon"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Portugal",
+   "accept": [
+    "portugal"
+   ],
+   "fbp": "Iraq",
+   "fbp_accept": [
+    "iraq"
+   ]
+  },
+  "decoy": "Paris"
+ },
+ {
+  "id": "pf_element_nitrogen",
+  "category": "element",
+  "desc": "the element that makes up about 78 percent of Earth's atmosphere",
+  "bridge": "nitrogen",
+  "bp": "iron",
+  "bp_accept": [
+   "iron"
+  ],
+  "bridge_accept": [
+   "nitrogen"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "N",
+   "accept": [
+    "n"
+   ],
+   "fbp": "Fe",
+   "fbp_accept": [
+    "fe"
+   ]
+  },
+  "decoy": "gold"
+ },
+ {
+  "id": "pf_person_columbus",
+  "category": "person",
+  "desc": "the explorer who reached the Americas in 1492",
+  "bridge": "Columbus",
+  "bp": "Darwin",
+  "bp_accept": [
+   "darwin",
+   "charles darwin"
+  ],
+  "bridge_accept": [
+   "columbus",
+   "christopher columbus"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Christopher",
+   "accept": [
+    "christopher"
+   ],
+   "fbp": "Charles",
+   "fbp_accept": [
+    "charles"
+   ]
+  },
+  "decoy": "Einstein"
+ },
+ {
+  "id": "pf_city_budapest",
+  "category": "city",
+  "desc": "the home city of the Sz\u00e9chenyi thermal baths",
+  "bridge": "Budapest",
+  "bp": "Bangkok",
+  "bp_accept": [
+   "bangkok"
+  ],
+  "bridge_accept": [
+   "budapest"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Hungary",
+   "accept": [
+    "hungary"
+   ],
+   "fbp": "Thailand",
+   "fbp_accept": [
+    "thailand"
+   ]
+  },
+  "decoy": "Paris"
+ },
+ {
+  "id": "pf_element_hydrogen",
+  "category": "element",
+  "desc": "the lightest element in the periodic table",
+  "bridge": "hydrogen",
+  "bp": "copper",
+  "bp_accept": [
+   "copper"
+  ],
+  "bridge_accept": [
+   "hydrogen"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "H",
+   "accept": [
+    "h"
+   ],
+   "fbp": "Cu",
+   "fbp_accept": [
+    "cu"
+   ]
+  },
+  "decoy": "gold"
+ },
+ {
+  "id": "pf_person_marx",
+  "category": "person",
+  "desc": "the philosopher who co-wrote The Communist Manifesto",
+  "bridge": "Marx",
+  "bp": "Newton",
+  "bp_accept": [
+   "newton",
+   "isaac newton"
+  ],
+  "bridge_accept": [
+   "marx",
+   "karl marx"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Karl",
+   "accept": [
+    "karl"
+   ],
+   "fbp": "Isaac",
+   "fbp_accept": [
+    "isaac"
+   ]
+  },
+  "decoy": "Einstein"
+ },
+ {
+  "id": "pf_city_warsaw",
+  "category": "city",
+  "desc": "the home city of the Palace of Culture and Science",
+  "bridge": "Warsaw",
+  "bp": "Delhi",
+  "bp_accept": [
+   "delhi"
+  ],
+  "bridge_accept": [
+   "warsaw"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Poland",
+   "accept": [
+    "poland"
+   ],
+   "fbp": "India",
+   "fbp_accept": [
+    "india"
+   ]
+  },
+  "decoy": "Paris"
+ },
+ {
+  "id": "pf_element_copper",
+  "category": "element",
+  "desc": "the reddish metal most commonly used in electrical wiring",
+  "bridge": "copper",
+  "bp": "hydrogen",
+  "bp_accept": [
+   "hydrogen"
+  ],
+  "bridge_accept": [
+   "copper"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "Cu",
+   "accept": [
+    "cu"
+   ],
+   "fbp": "H",
+   "fbp_accept": [
+    "h"
+   ]
+  },
+  "decoy": "oxygen"
+ },
+ {
+  "id": "pf_person_nobel",
+  "category": "person",
+  "desc": "the chemist who invented dynamite",
+  "bridge": "Nobel",
+  "bp": "Marx",
+  "bp_accept": [
+   "marx",
+   "karl marx"
+  ],
+  "bridge_accept": [
+   "nobel",
+   "alfred nobel"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Alfred",
+   "accept": [
+    "alfred"
+   ],
+   "fbp": "Karl",
+   "fbp_accept": [
+    "karl"
+   ]
+  },
+  "decoy": "Einstein"
+ },
+ {
+  "id": "pf_city_moscow",
+  "category": "city",
+  "desc": "the home city of the Kremlin and Red Square",
+  "bridge": "Moscow",
+  "bp": "Montreal",
+  "bp_accept": [
+   "montreal"
+  ],
+  "bridge_accept": [
+   "moscow"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Russia",
+   "accept": [
+    "russia"
+   ],
+   "fbp": "Canada",
+   "fbp_accept": [
+    "canada"
+   ]
+  },
+  "decoy": "Paris"
+ },
+ {
+  "id": "pf_element_silver",
+  "category": "element",
+  "desc": "the precious metal awarded for second place at the Olympics",
+  "bridge": "silver",
+  "bp": "neon",
+  "bp_accept": [
+   "neon"
+  ],
+  "bridge_accept": [
+   "silver"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "Ag",
+   "accept": [
+    "ag"
+   ],
+   "fbp": "Ne",
+   "fbp_accept": [
+    "ne"
+   ]
+  },
+  "decoy": "oxygen"
+ },
+ {
+  "id": "pf_person_edison",
+  "category": "person",
+  "desc": "the inventor of the phonograph",
+  "bridge": "Edison",
+  "bp": "Nobel",
+  "bp_accept": [
+   "nobel",
+   "alfred nobel"
+  ],
+  "bridge_accept": [
+   "edison",
+   "thomas edison"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Thomas",
+   "accept": [
+    "thomas"
+   ],
+   "fbp": "Alfred",
+   "fbp_accept": [
+    "alfred"
+   ]
+  },
+  "decoy": "Einstein"
+ },
+ {
+  "id": "pf_city_dublin",
+  "category": "city",
+  "desc": "the home city of the Guinness Storehouse",
+  "bridge": "Dublin",
+  "bp": "Cairo",
+  "bp_accept": [
+   "cairo"
+  ],
+  "bridge_accept": [
+   "dublin"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Ireland",
+   "accept": [
+    "ireland"
+   ],
+   "fbp": "Egypt",
+   "fbp_accept": [
+    "egypt"
+   ]
+  },
+  "decoy": "Baghdad"
+ },
+ {
+  "id": "pf_element_neon",
+  "category": "element",
+  "desc": "the element used in glowing red advertising signs",
+  "bridge": "neon",
+  "bp": "silver",
+  "bp_accept": [
+   "silver"
+  ],
+  "bridge_accept": [
+   "neon"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "Ne",
+   "accept": [
+    "ne"
+   ],
+   "fbp": "Ag",
+   "fbp_accept": [
+    "ag"
+   ]
+  },
+  "decoy": "gold"
+ },
+ {
+  "id": "pf_person_lenin",
+  "category": "person",
+  "desc": "the leader of the Bolshevik Revolution",
+  "bridge": "Lenin",
+  "bp": "Edison",
+  "bp_accept": [
+   "edison",
+   "thomas edison"
+  ],
+  "bridge_accept": [
+   "lenin",
+   "vladimir lenin"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Vladimir",
+   "accept": [
+    "vladimir"
+   ],
+   "fbp": "Thomas",
+   "fbp_accept": [
+    "thomas"
+   ]
+  },
+  "decoy": "Einstein"
+ },
+ {
+  "id": "pf_city_cairo",
+  "category": "city",
+  "desc": "the home city of the Al-Azhar Mosque",
+  "bridge": "Cairo",
+  "bp": "Paris",
+  "bp_accept": [
+   "paris"
+  ],
+  "bridge_accept": [
+   "cairo"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Egypt",
+   "accept": [
+    "egypt"
+   ],
+   "fbp": "France",
+   "fbp_accept": [
+    "france"
+   ]
+  },
+  "decoy": "Rome"
+ },
+ {
+  "id": "pf_element_calcium",
+  "category": "element",
+  "desc": "the element that makes bones and teeth strong",
+  "bridge": "calcium",
+  "bp": "oxygen",
+  "bp_accept": [
+   "oxygen"
+  ],
+  "bridge_accept": [
+   "calcium"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "Ca",
+   "accept": [
+    "ca"
+   ],
+   "fbp": "O",
+   "fbp_accept": [
+    "o"
+   ]
+  },
+  "decoy": "iron"
+ },
+ {
+  "id": "pf_person_dickens",
+  "category": "person",
+  "desc": "the novelist who wrote Oliver Twist",
+  "bridge": "Dickens",
+  "bp": "Picasso",
+  "bp_accept": [
+   "picasso",
+   "pablo picasso"
+  ],
+  "bridge_accept": [
+   "dickens",
+   "charles dickens"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Charles",
+   "accept": [
+    "charles"
+   ],
+   "fbp": "Pablo",
+   "fbp_accept": [
+    "pablo"
+   ]
+  },
+  "decoy": "Shakespeare"
+ },
+ {
+  "id": "pf_city_baghdad",
+  "category": "city",
+  "desc": "the home city of the medieval House of Wisdom",
+  "bridge": "Baghdad",
+  "bp": "London",
+  "bp_accept": [
+   "london"
+  ],
+  "bridge_accept": [
+   "baghdad"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Iraq",
+   "accept": [
+    "iraq"
+   ],
+   "fbp": "England",
+   "fbp_accept": [
+    "england",
+    "united kingdom",
+    "uk",
+    "britain",
+    "great britain"
+   ]
+  },
+  "decoy": "Paris"
+ },
+ {
+  "id": "pf_element_mercury",
+  "category": "element",
+  "desc": "the toxic metal once used in thermometers",
+  "bridge": "mercury",
+  "bp": "sodium",
+  "bp_accept": [
+   "sodium"
+  ],
+  "bridge_accept": [
+   "mercury"
+  ],
+  "rel": {
+   "q": "The chemical symbol of {X} is ___.",
+   "answer": "Hg",
+   "accept": [
+    "hg"
+   ],
+   "fbp": "Na",
+   "fbp_accept": [
+    "na"
+   ]
+  },
+  "decoy": "gold"
+ },
+ {
+  "id": "pf_person_lincoln",
+  "category": "person",
+  "desc": "the president who issued the Emancipation Proclamation",
+  "bridge": "Lincoln",
+  "bp": "Einstein",
+  "bp_accept": [
+   "einstein",
+   "albert einstein"
+  ],
+  "bridge_accept": [
+   "lincoln",
+   "abraham lincoln"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Abraham",
+   "accept": [
+    "abraham"
+   ],
+   "fbp": "Albert",
+   "fbp_accept": [
+    "albert"
+   ]
+  },
+  "decoy": "Shakespeare"
+ },
+ {
+  "id": "pf_city_bangkok",
+  "category": "city",
+  "desc": "the home city of the Wat Arun temple",
+  "bridge": "Bangkok",
+  "bp": "Rome",
+  "bp_accept": [
+   "rome"
+  ],
+  "bridge_accept": [
+   "bangkok"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Thailand",
+   "accept": [
+    "thailand"
+   ],
+   "fbp": "Italy",
+   "fbp_accept": [
+    "italy"
+   ]
+  },
+  "decoy": "Paris"
+ },
+ {
+  "id": "pf_person_bach",
+  "category": "person",
+  "desc": "the composer of the Brandenburg Concertos",
+  "bridge": "Bach",
+  "bp": "Shakespeare",
+  "bp_accept": [
+   "shakespeare",
+   "william shakespeare"
+  ],
+  "bridge_accept": [
+   "bach",
+   "johann sebastian bach"
+  ],
+  "rel": {
+   "q": "The first name of {X} was ___.",
+   "answer": "Johann",
+   "accept": [
+    "johann"
+   ],
+   "fbp": "William",
+   "fbp_accept": [
+    "william"
+   ]
+  },
+  "decoy": "Einstein"
+ },
+ {
+  "id": "pf_city_montreal",
+  "category": "city",
+  "desc": "the host city of Expo 67",
+  "bridge": "Montreal",
+  "bp": "Berlin",
+  "bp_accept": [
+   "berlin"
+  ],
+  "bridge_accept": [
+   "montreal"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "Canada",
+   "accept": [
+    "canada"
+   ],
+   "fbp": "Germany",
+   "fbp_accept": [
+    "germany"
+   ]
+  },
+  "decoy": "Paris"
+ },
+ {
+  "id": "pf_city_delhi",
+  "category": "city",
+  "desc": "the home city of the Red Fort",
+  "bridge": "Delhi",
+  "bp": "Vienna",
+  "bp_accept": [
+   "vienna"
+  ],
+  "bridge_accept": [
+   "delhi"
+  ],
+  "rel": {
+   "q": "The country of {X} is ___.",
+   "answer": "India",
+   "accept": [
+    "india"
+   ],
+   "fbp": "Austria",
+   "fbp_accept": [
+    "austria"
+   ]
+  },
+  "decoy": "Paris"
+ }
+]

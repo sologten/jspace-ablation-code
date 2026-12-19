@@ -1,0 +1,26 @@
+{
+ "jobs": [
+  {
+   "name": "patients",
+   "run_id": "d754013eb1e8",
+   "n_texts": 8,
+   "wall_s": 3600.0
+  },
+  {
+   "name": "strong",
+   "run_id": "47f3ada5b84e",
+   "n_texts": 176,
+   "wall_s": 18000.0
+  },
+  {
+   "name": "primary",
+   "run_id": "af232a1e39ba",
+   "n_texts": 176,
+   "wall_s": 18000.0
+  }
+ ],
+ "call_id": "fc-01M8XF5RP763H050MH7ZS8KKTT",
+ "pace_s": 2.0,
+ "app": "lw600-r49g2",
+ "started_utc": "2026-12-03T08:08:46Z"
+}

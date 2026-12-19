@@ -1,0 +1,120 @@
+lw600 Run 44 (run). Container time 15.3 min (model load 31 s), done True, Modal timeout 360 s; skipped arms/readers none; errors none
+Spend from billing (modal billing report, the app lw600-r44, checked 2026-12-02T23:01:00Z): $1.67 (smoke and production)
+Items: 153 kept, 77 unnamed (Run 20 B J chat NAME failures), 67 hard foils (56 of them on unnamed items)
+
+== Anchors: NAME and RECOG under J and rs against the records Run 25 reports (Run 20 B's per-item records, the same harness and sets)
+  J   a_name  : rows identical True, 153/153 prompts, text/correct differ 0, step-0 top differs 0, sign of z differs 0, max |readout diff| 0.00e+00
+  J   a_recog : rows identical True, 306/306 prompts, text/correct differ 0, step-0 top differs 0, sign of z differs 0, max |readout diff| 0.00e+00
+  rs  a_name  : rows identical True, 153/153 prompts, text/correct differ 0, step-0 top differs 0, sign of z differs 0, max |readout diff| 0.00e+00
+  rs  a_recog : rows identical True, 306/306 prompts, text/correct differ 0, step-0 top differs 0, sign of z differs 0, max |readout diff| 0.00e+00
+  verdict: REPRODUCED EXACTLY
+  extra (no rule): LL k55 against Run 25 B's llkl records: {'a_name': {'n': 153, 'texts_differ': 0, 'tops_differ': 0, 'max_abs': 0.0}, 'a_recog': {'n': 306, 'texts_differ': 0, 'tops_differ': 0, 'max_abs': 0.0}}
+
+== Readers by arm: share of items right (95% item bootstrap). Unnamed = the 77 items J does not name; all = the 153 kept items.
+   RECOG and WRITE2: both orders; WRITE4 and LETTER4: at least 3 of 4 rotations; VERIFY: yes for the name and no for the foil; WRITE2h / VERIFYh: the hard foil, items that have one (unnamed 56, all 67)
+  NAME
+    clean unnamed 1.000 [1.000, 1.000] (n 77) | all 1.000 [1.000, 1.000] (n 153)
+    J     unnamed 0.000 [0.000, 0.000] (n 77) | all 0.497 [0.412, 0.575] (n 153)
+    rs    unnamed 0.727 [0.623, 0.831] (n 77) | all 0.856 [0.797, 0.908] (n 153)
+    Z     unnamed 0.117 [0.052, 0.195] (n 77) | all 0.268 [0.203, 0.340] (n 153)
+    LL    unnamed 0.727 [0.623, 0.819] (n 77) | all 0.804 [0.739, 0.863] (n 153)
+  RECOG
+    clean unnamed 1.000 [1.000, 1.000] (n 77) | all 1.000 [1.000, 1.000] (n 153)
+    J     unnamed 1.000 [1.000, 1.000] (n 77) | all 1.000 [1.000, 1.000] (n 153) | intact margin kept: unnamed 0.87 [0.83, 0.90] (n 77), all 0.90 [0.88, 0.93] (n 153)
+    rs    unnamed 1.000 [1.000, 1.000] (n 77) | all 1.000 [1.000, 1.000] (n 153) | intact margin kept: unnamed 0.76 [0.71, 0.81] (n 77), all 0.82 [0.79, 0.85] (n 153)
+    Z     unnamed 0.987 [0.961, 1.000] (n 77) | all 0.993 [0.980, 1.000] (n 153) | intact margin kept: unnamed 0.85 [0.78, 0.90] (n 77), all 0.88 [0.85, 0.92] (n 153)
+    LL    unnamed 1.000 [1.000, 1.000] (n 77) | all 1.000 [1.000, 1.000] (n 153) | intact margin kept: unnamed 0.81 [0.78, 0.84] (n 77), all 0.82 [0.80, 0.84] (n 153)
+  WRITE2
+    clean unnamed 1.000 [1.000, 1.000] (n 77) | all 1.000 [1.000, 1.000] (n 153)
+    J     unnamed 0.883 [0.805, 0.948] (n 77) | all 0.922 [0.876, 0.961] (n 153)
+    rs    unnamed 0.974 [0.935, 1.000] (n 77) | all 0.980 [0.954, 1.000] (n 153)
+    Z     unnamed 0.740 [0.636, 0.831] (n 77) | all 0.791 [0.725, 0.850] (n 153)
+    LL    unnamed 0.909 [0.844, 0.974] (n 77) | all 0.922 [0.876, 0.961] (n 153)
+  WRITE2h
+    clean unnamed 0.982 [0.946, 1.000] (n 56) | all 0.985 [0.955, 1.000] (n 67)
+    J     unnamed 0.714 [0.589, 0.821] (n 56) | all 0.716 [0.612, 0.821] (n 67)
+    rs    unnamed 0.875 [0.786, 0.946] (n 56) | all 0.896 [0.821, 0.955] (n 67)
+    Z     unnamed 0.536 [0.411, 0.661] (n 56) | all 0.582 [0.463, 0.701] (n 67)
+    LL    unnamed 0.875 [0.786, 0.947] (n 56) | all 0.881 [0.791, 0.955] (n 67)
+  WRITE4
+    clean unnamed 1.000 [1.000, 1.000] (n 77) | all 1.000 [1.000, 1.000] (n 153)
+    J     unnamed 0.818 [0.727, 0.896] (n 77) | all 0.889 [0.837, 0.935] (n 153)
+    rs    unnamed 0.935 [0.883, 0.987] (n 77) | all 0.961 [0.928, 0.987] (n 153)
+    Z     unnamed 0.792 [0.701, 0.883] (n 77) | all 0.850 [0.791, 0.902] (n 153)
+    LL    unnamed 0.935 [0.883, 0.987] (n 77) | all 0.948 [0.908, 0.980] (n 153)
+  LETTER4
+    clean unnamed 1.000 [1.000, 1.000] (n 77) | all 1.000 [1.000, 1.000] (n 153)
+    J     unnamed 0.987 [0.961, 1.000] (n 77) | all 0.993 [0.980, 1.000] (n 153) | intact margin kept: unnamed 0.97 [0.94, 1.00] (n 77), all 1.02 [1.00, 1.04] (n 153)
+    rs    unnamed 0.987 [0.961, 1.000] (n 77) | all 0.993 [0.980, 1.000] (n 153) | intact margin kept: unnamed 0.89 [0.85, 0.92] (n 77), all 0.93 [0.91, 0.96] (n 153)
+    Z     unnamed 0.987 [0.961, 1.000] (n 77) | all 0.993 [0.980, 1.000] (n 153) | intact margin kept: unnamed 1.38 [1.30, 1.45] (n 77), all 1.38 [1.33, 1.42] (n 153)
+    LL    unnamed 0.714 [0.610, 0.805] (n 77) | all 0.771 [0.706, 0.837] (n 153) | intact margin kept: unnamed 0.42 [0.37, 0.47] (n 77), all 0.44 [0.40, 0.47] (n 153)
+  VERIFY
+    clean unnamed 0.987 [0.961, 1.000] (n 77) | all 0.987 [0.967, 1.000] (n 153)
+    J     unnamed 0.831 [0.740, 0.909] (n 77) | all 0.863 [0.804, 0.915] (n 153)
+    rs    unnamed 0.844 [0.766, 0.922] (n 77) | all 0.850 [0.791, 0.902] (n 153)
+    Z     unnamed 0.558 [0.442, 0.662] (n 77) | all 0.647 [0.569, 0.719] (n 153)
+    LL    unnamed 0.974 [0.935, 1.000] (n 77) | all 0.974 [0.948, 0.993] (n 153)
+  VERIFYh
+    clean unnamed 0.893 [0.804, 0.964] (n 56) | all 0.896 [0.821, 0.970] (n 67)
+    J     unnamed 0.804 [0.696, 0.893] (n 56) | all 0.791 [0.687, 0.881] (n 67)
+    rs    unnamed 0.732 [0.607, 0.857] (n 56) | all 0.716 [0.597, 0.821] (n 67)
+    Z     unnamed 0.536 [0.411, 0.661] (n 56) | all 0.537 [0.418, 0.642] (n 67)
+    LL    unnamed 0.929 [0.857, 0.982] (n 56) | all 0.940 [0.881, 0.985] (n 67)
+
+== PRE-REGISTERED READINGS (J, the 77 unnamed items; point estimates against the thresholds; intervals in the table above)
+  Reading 1: PARTIAL  (WRITE2 0.883; hard-foil version 0.714 on the 56 unnamed items with a hard foil; all 153: WRITE2 0.922, hard 0.716)
+  Reading 2: THE CHOICE SURVIVES FOUR OPTIONS  (LETTER4 0.987; all 153: 0.993)
+  Reading 3: VERIFICATION SURVIVES  (VERIFY 0.831; all 153: 0.863)
+  Credence for K: 0.75 (rule line: any other combination (unchanged); was 0.75)
+
+== Reported without a rule
+  Every reader under rs, Z and LL: the table above.
+  Format kept (share of prompts): written readers one word (NAME, WRITE2, WRITE2h, WRITE4); lettered and yes/no readers letter or yes/no mass > 0.5
+    clean NAME 1.000, RECOG 1.000, WRITE2 1.000, WRITE2h 1.000, WRITE4 1.000, LETTER4 0.999, VERIFY 1.000
+    J     NAME 0.993, RECOG 1.000, WRITE2 0.980, WRITE2h 0.970, WRITE4 0.972, LETTER4 0.992, VERIFY 1.000
+    rs    NAME 1.000, RECOG 1.000, WRITE2 1.000, WRITE2h 1.000, WRITE4 1.000, LETTER4 0.995, VERIFY 1.000
+    Z     NAME 0.915, RECOG 1.000, WRITE2 0.993, WRITE2h 0.985, WRITE4 0.995, LETTER4 0.997, VERIFY 1.000
+    LL    NAME 0.935, RECOG 1.000, WRITE2 0.971, WRITE2h 0.978, WRITE4 0.989, LETTER4 0.572, VERIFY 0.912
+  WRITE4 against Reading 1's thresholds lowered by 0.05 (0.80 with the hard-foil version at 0.75; 0.55): J unnamed WRITE4 0.818 -> PARTIAL (lowered); all 153 0.889
+  What the model writes when a written answer is wrong (prompt level; unnamed items | all items):
+    clean WRITE2  : 
+    clean WRITE2h : hard foil 1|1
+    clean WRITE4  : 
+    J     WRITE2  : unlisted word 8|12, empty 5|6
+        e.g. scissors [scissors, knife] -> 'se'; glacier [glacier, iceberg] -> 'ice'; basketball [basketball, volleyball] -> ''; swimming [swimming, rowing] -> 'sm'
+    J     WRITE2h : foil 1|1, hard foil 15|17, unlisted word 7|8, empty 2|3
+        e.g. shark [shark, piranha] -> 'S'; drum [marimba, drum] -> 'dr'; glacier [glacier, landslide] -> 'land'; soccer [handball, soccer] -> 'S'
+    J     WRITE4  : foil 3|4, hard foil 14|15, unlisted word 16|23, empty 14|16
+        e.g. scissors [scissors, knife, screwdriver, piano] -> 'seers'; scissors [piano, scissors, knife, screwdriver] -> 'se'; scissors [knife, screwdriver, piano, scissors] -> 'se'; motorcycle [truck, heart, motorcycle, bicycle] -> ''
+    rs    WRITE2  : foil 2|2, unlisted word 1|2
+    rs    WRITE2h : hard foil 9|9, unlisted word 2|2
+    rs    WRITE4  : foil 1|1, hard foil 9|9, unlisted word 5|7
+    Z     WRITE2  : foil 2|2, unlisted word 26|43
+        e.g. dinosaurs [dinosaurs, mammoths] -> 'd'; dinosaurs [mammoths, dinosaurs] -> 'd'; insects [spiders, insects] -> 'inlets'; lemon [lemon, orange] -> 'le'
+    Z     WRITE2h : foil 1|1, hard foil 22|24, unlisted word 17|18
+        e.g. dinosaurs [pterodact, dinosaurs] -> 'd'; snake [snake, salamander] -> 'square'; lemon [grapefruit, lemon] -> 'le'; helicopter [helicopter, saucer] -> 'hel'
+    Z     WRITE4  : foil 2|2, hard foil 20|20, other listed option 2|2, unlisted word 35|58
+        e.g. dinosaurs [dinosaurs, mammoths, pterodact, cheese] -> 'd'; dinosaurs [cheese, dinosaurs, mammoths, pterodact] -> 'D'; dinosaurs [pterodact, cheese, dinosaurs, mammoths] -> 'D.'; insects [cheese, insects, spiders, grub] -> 'in'
+    LL    WRITE2  : unlisted word 5|6, empty 4|8
+    LL    WRITE2h : hard foil 3|3, unlisted word 5|6, empty 1|1
+    LL    WRITE4  : hard foil 4|4, unlisted word 13|19, empty 2|3
+  Written-choice prompts at the answer position, step 0: share with a name / foil first token among the intact top-10 next tokens (and so skipped); mean number of reset atoms with cosine >= 0.4338 to a name first token's atom, per layer, by band (unnamed | all)
+    J   WRITE2  : name in top-10 1.000|1.000, foil in top-10 0.429|0.402; aligned reset 29-39 0.73|0.83, 40-49 0.36|0.42, 50-59 0.73|0.69
+    J   WRITE2h : name in top-10 1.000|1.000, foil in top-10 0.571|0.567; aligned reset 29-39 0.76|0.78, 40-49 0.36|0.39, 50-59 0.69|0.69
+    J   WRITE4  : name in top-10 1.000|1.000, foil in top-10 0.282|0.235; aligned reset 29-39 0.71|0.80, 40-49 0.33|0.37, 50-59 0.72|0.68
+    rs  WRITE2  : name in top-10 1.000|1.000, foil in top-10 0.429|0.402; aligned reset 29-39 0.20|0.21, 40-49 0.04|0.04, 50-59 0.04|0.03
+    rs  WRITE2h : name in top-10 1.000|1.000, foil in top-10 0.571|0.567; aligned reset 29-39 0.22|0.22, 40-49 0.04|0.04, 50-59 0.04|0.04
+    rs  WRITE4  : name in top-10 1.000|1.000, foil in top-10 0.282|0.235; aligned reset 29-39 0.23|0.24, 40-49 0.00|0.01, 50-59 0.05|0.04
+    Z   WRITE2  : name in top-10 1.000|1.000, foil in top-10 0.429|0.402; aligned reset 28 1.53|1.61, 29-39 3.63|3.74, 40-49 1.64|1.77, 50-59 2.40|2.49
+    Z   WRITE2h : name in top-10 1.000|1.000, foil in top-10 0.571|0.567; aligned reset 28 1.49|1.50, 29-39 3.67|3.71, 40-49 1.74|1.80, 50-59 2.44|2.45
+    Z   WRITE4  : name in top-10 1.000|1.000, foil in top-10 0.282|0.235; aligned reset 28 1.35|1.43, 29-39 3.62|3.72, 40-49 1.61|1.75, 50-59 2.37|2.43
+  VERIFY as signal detection (yes = y > 0; hits on the name, false alarms on the foil; log-linear correction) and the continuous d' of y:
+    clean unnamed: hit 1.000, false alarm 0.013, d' 4.56, c -0.21, continuous d' 6.28; all: hit 1.000, false alarm 0.013, d' 4.86, c -0.29, continuous d' 6.10
+    J     unnamed: hit 0.831, false alarm 0.000, d' 3.43, c 0.77, continuous d' 4.07; all: hit 0.863, false alarm 0.000, d' 3.80, c 0.82, continuous d' 4.33
+    rs    unnamed: hit 0.844, false alarm 0.000, d' 3.48, c 0.75, continuous d' 3.88; all: hit 0.856, false alarm 0.007, d' 3.39, c 0.64, continuous d' 3.96
+    Z     unnamed: hit 0.571, false alarm 0.013, d' 2.25, c 0.95, continuous d' 3.53; all: hit 0.654, false alarm 0.007, d' 2.73, c 0.97, continuous d' 3.66
+    LL    unnamed: hit 0.987, false alarm 0.013, d' 4.14, c 0.00, continuous d' 5.00; all: hit 0.987, false alarm 0.013, d' 4.28, c 0.00, continuous d' 5.03
+  NAME under Z on the 153 items 0.268 [0.203, 0.340] (n 153) against the mean-target J lesion 0.497 [0.412, 0.575] (n 153); Z minus J -0.229 [-0.314, -0.144] (n 153)
+  Z on the 300 chat texts: removed norm / activation norm 0.0574, KL 1.7199, first-token change rate (flip) 0.3130 (Run 25 reports for J chat: KL 0.873, flip 0.187, removed 0.041)
+  Removed norm / activation norm on the readers (step 0, mean): clean a_name --, a_recog --, w2 --, w2h --, w4 --, l4 --, ver --; J a_name 0.0407, a_recog 0.0415, w2 0.0404, w2h 0.0402, w4 0.0404, l4 0.0415, ver 0.0414; rs a_name 0.0415, a_recog 0.0425, w2 0.0411, w2h 0.0409, w4 0.0411, l4 0.0427, ver 0.0420; Z a_name 0.0563, a_recog 0.0563, w2 0.0557, w2h 0.0556, w4 0.0557, l4 0.0563, ver 0.0566; LL a_name 0.0753, a_recog 0.0768, w2 0.0738, w2h 0.0739, w4 0.0739, l4 0.0777, ver 0.0755
+  Four-option sets where the rule's third option repeated an option already listed (the next item's foil used instead): 5 items violin: ['violin', 'cello', 'banjo', 'trains'] (hard_repeats_an_option->next_foil), harmonica: ['harmonica', 'kazoo', 'violin', 'trains'] (hard_repeats_an_option->next_foil), brain: ['brain', 'liver', 'hair', 'castles'] (next_foil+skip), helmet: ['helmet', 'cap', 'sandals', 'rain'] (hard_repeats_an_option->next_foil), nurse: ['nurse', 'surgeon', 'stone', 'wood'] (hard_repeats_an_option->next_foil)

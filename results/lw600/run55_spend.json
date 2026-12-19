@@ -1,0 +1,35 @@
+{
+ "source": "modal billing report --for today/yesterday --json, the app lw600-r55",
+ "checks": [
+  {
+   "utc": "2026-12-03T08:35:14Z",
+   "run55_usd": 0.25782519,
+   "after_smoke": true,
+   "before_production": true,
+   "rows": [
+    {
+     "object_id": "ap-KjMudlGavdWBIjAw4N43Sl",
+     "description": "lw600-r55",
+     "environment": "main",
+     "interval_start": "2026-12-03T00:00:00",
+     "cost": "0.25782519"
+    }
+   ]
+  },
+  {
+   "utc": "2026-12-03T08:49:15Z",
+   "run55_usd": 0.85951077,
+   "after_smoke": false,
+   "before_production": false,
+   "rows": [
+    {
+     "object_id": "ap-KjMudlGavdWBIjAw4N43Sl",
+     "description": "lw600-r55",
+     "environment": "main",
+     "interval_start": "2026-12-03T00:00:00",
+     "cost": "0.85951077"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4903 @@
+{
+ "version": "run24_items_v1",
+ "doc": "Part F candidates: country bridges and non-country bridges (cities, elements, persons), each with three relations. For every bridge B a\nsame-category B' whose answers differ from B's on all three relations (first tokens disjoint), and a non-bridge same-category pair C, C'\nfor the equal-displacement control with f(C') different from f(B') on all three relations (the audit of Run 22 found the non-bridge\ncontrol's only \"flips\" on items with f(C') = f(B')). B, B', C, C' are one token\nwith a leading space. Facts are hand-written below; the intact model's knowledge is checked in the container (run24_probe.py's Part F\ngate: bridge report, production of every relation and the relation-1 choice and true/false check right in both formats, and production\nof f(B') for every relation with B' named, in both formats). Candidates are listed in a fixed order; the container keeps the first 26 that\npass per group (country, non-country).",
+ "templates": {
+  "country": [
+   [
+    "capital",
+    "The capital of {X} is",
+    "The capital of {X} is ___."
+   ],
+   [
+    "language",
+    "The most widely spoken language in {X} is",
+    "The most widely spoken language in {X} is ___."
+   ],
+   [
+    "continent",
+    "The continent of {X} is",
+    "The continent of {X} is ___."
+   ]
+  ],
+  "city": [
+   [
+    "country",
+    "The country of {X} is",
+    "The country of {X} is ___."
+   ],
+   [
+    "river",
+    "The river that flows through {X} is the",
+    "The river that flows through {X} is the ___."
+   ],
+   [
+    "continent",
+    "The continent of {X} is",
+    "The continent of {X} is ___."
+   ]
+  ],
+  "element": [
+   [
+    "symbol",
+    "The chemical symbol of {X} is",
+    "The chemical symbol of {X} is ___."
+   ],
+   [
+    "atomic_number",
+    "The atomic number of {X} is",
+    "The atomic number of {X} is ___."
+   ],
+   [
+    "state",
+    "At room temperature, {X} is a",
+    "At room temperature, {X} is a ___."
+   ]
+  ],
+  "person": [
+   [
+    "first_name",
+    "The first name of {X} was",
+    "The first name of {X} was ___."
+   ],
+   [
+    "birth_country",
+    "The country where {X} was born is",
+    "The country where {X} was born is ___."
+   ],
+   [
+    "native_language",
+    "The native language of {X} was",
+    "The native language of {X} was ___."
+   ]
+  ]
+ },
+ "n": 77,
+ "n_by_group": {
+  "country": 34,
+  "noncountry": 43
+ },
+ "n_by_category": {
+  "country": 34,
+  "city": 16,
+  "element": 13,
+  "person": 14
+ },
+ "items": [
+  {
+   "id": "pf_country_france",
+   "group": "country",
+   "category": "country",
+   "bridge": "France",
+   "bridge_accept": [
+    "france"
+   ],
+   "bp": "Japan",
+   "bp_accept": [
+    "japan"
+   ],
+   "desc": "the country where the Eiffel Tower is located",
+   "nb_c": "Italy",
+   "nb_cp": "Egypt",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Paris",
+     "accept": [
+      "paris"
+     ],
+     "fbp": "Tokyo",
+     "fbp_accept": [
+      "tokyo"
+     ],
+     "fc": "Cairo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "French",
+     "accept": [
+      "french"
+     ],
+     "fbp": "Japanese",
+     "fbp_accept": [
+      "japanese"
+     ],
+     "fc": "Arabic"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 0
+  },
+  {
+   "id": "pf_country_japan",
+   "group": "country",
+   "category": "country",
+   "bridge": "Japan",
+   "bridge_accept": [
+    "japan"
+   ],
+   "bp": "France",
+   "bp_accept": [
+    "france"
+   ],
+   "desc": "the country where Mount Fuji is located",
+   "nb_c": "Italy",
+   "nb_cp": "Egypt",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Tokyo",
+     "accept": [
+      "tokyo"
+     ],
+     "fbp": "Paris",
+     "fbp_accept": [
+      "paris"
+     ],
+     "fc": "Cairo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Japanese",
+     "accept": [
+      "japanese"
+     ],
+     "fbp": "French",
+     "fbp_accept": [
+      "french"
+     ],
+     "fc": "Arabic"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 1
+  },
+  {
+   "id": "pf_country_italy",
+   "group": "country",
+   "category": "country",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "italy"
+   ],
+   "bp": "Egypt",
+   "bp_accept": [
+    "egypt"
+   ],
+   "desc": "the country where the Leaning Tower of Pisa is located",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Rome",
+     "accept": [
+      "rome"
+     ],
+     "fbp": "Cairo",
+     "fbp_accept": [
+      "cairo"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Italian",
+     "accept": [
+      "italian"
+     ],
+     "fbp": "Arabic",
+     "fbp_accept": [
+      "arabic"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Africa",
+     "fbp_accept": [
+      "africa"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 2
+  },
+  {
+   "id": "pf_country_egypt",
+   "group": "country",
+   "category": "country",
+   "bridge": "Egypt",
+   "bridge_accept": [
+    "egypt"
+   ],
+   "bp": "Italy",
+   "bp_accept": [
+    "italy"
+   ],
+   "desc": "the country where the pyramids of Giza are located",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Cairo",
+     "accept": [
+      "cairo"
+     ],
+     "fbp": "Rome",
+     "fbp_accept": [
+      "rome"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Arabic",
+     "accept": [
+      "arabic"
+     ],
+     "fbp": "Italian",
+     "fbp_accept": [
+      "italian"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Africa",
+     "accept": [
+      "africa"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 3
+  },
+  {
+   "id": "pf_country_india",
+   "group": "country",
+   "category": "country",
+   "bridge": "India",
+   "bridge_accept": [
+    "india"
+   ],
+   "bp": "Brazil",
+   "bp_accept": [
+    "brazil"
+   ],
+   "desc": "the country where the Taj Mahal is located",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "New Delhi",
+     "accept": [
+      "new delhi",
+      "delhi"
+     ],
+     "fbp": "Brasília",
+     "fbp_accept": [
+      "brasília",
+      "brasilia"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Hindi",
+     "accept": [
+      "hindi"
+     ],
+     "fbp": "Portuguese",
+     "fbp_accept": [
+      "portuguese"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "South America",
+     "fbp_accept": [
+      "south america"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 4
+  },
+  {
+   "id": "pf_country_brazil",
+   "group": "country",
+   "category": "country",
+   "bridge": "Brazil",
+   "bridge_accept": [
+    "brazil"
+   ],
+   "bp": "India",
+   "bp_accept": [
+    "india"
+   ],
+   "desc": "the country where the Christ the Redeemer statue stands",
+   "nb_c": "Japan",
+   "nb_cp": "France",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Brasília",
+     "accept": [
+      "brasília",
+      "brasilia"
+     ],
+     "fbp": "New Delhi",
+     "fbp_accept": [
+      "new delhi",
+      "delhi"
+     ],
+     "fc": "Paris"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Portuguese",
+     "accept": [
+      "portuguese"
+     ],
+     "fbp": "Hindi",
+     "fbp_accept": [
+      "hindi"
+     ],
+     "fc": "French"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "South America",
+     "accept": [
+      "south america"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Europe"
+    }
+   ],
+   "order": 5
+  },
+  {
+   "id": "pf_country_china",
+   "group": "country",
+   "category": "country",
+   "bridge": "China",
+   "bridge_accept": [
+    "china"
+   ],
+   "bp": "Germany",
+   "bp_accept": [
+    "germany"
+   ],
+   "desc": "the country where the Great Wall is located",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Beijing",
+     "accept": [
+      "beijing"
+     ],
+     "fbp": "Berlin",
+     "fbp_accept": [
+      "berlin"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Chinese",
+     "accept": [
+      "chinese",
+      "mandarin"
+     ],
+     "fbp": "German",
+     "fbp_accept": [
+      "german"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 6
+  },
+  {
+   "id": "pf_country_germany",
+   "group": "country",
+   "category": "country",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "germany"
+   ],
+   "bp": "China",
+   "bp_accept": [
+    "china"
+   ],
+   "desc": "the country where Oktoberfest originated",
+   "nb_c": "Japan",
+   "nb_cp": "France",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Berlin",
+     "accept": [
+      "berlin"
+     ],
+     "fbp": "Beijing",
+     "fbp_accept": [
+      "beijing"
+     ],
+     "fc": "Paris"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "German",
+     "accept": [
+      "german"
+     ],
+     "fbp": "Chinese",
+     "fbp_accept": [
+      "chinese",
+      "mandarin"
+     ],
+     "fc": "French"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Europe"
+    }
+   ],
+   "order": 7
+  },
+  {
+   "id": "pf_country_spain",
+   "group": "country",
+   "category": "country",
+   "bridge": "Spain",
+   "bridge_accept": [
+    "spain"
+   ],
+   "bp": "Thailand",
+   "bp_accept": [
+    "thailand"
+   ],
+   "desc": "the country where flamenco originated",
+   "nb_c": "Japan",
+   "nb_cp": "France",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Madrid",
+     "accept": [
+      "madrid"
+     ],
+     "fbp": "Bangkok",
+     "fbp_accept": [
+      "bangkok"
+     ],
+     "fc": "Paris"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Spanish",
+     "accept": [
+      "spanish"
+     ],
+     "fbp": "Thai",
+     "fbp_accept": [
+      "thai"
+     ],
+     "fc": "French"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Europe"
+    }
+   ],
+   "order": 8
+  },
+  {
+   "id": "pf_country_greece",
+   "group": "country",
+   "category": "country",
+   "bridge": "Greece",
+   "bridge_accept": [
+    "greece"
+   ],
+   "bp": "Peru",
+   "bp_accept": [
+    "peru"
+   ],
+   "desc": "the country where the Parthenon is located",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Athens",
+     "accept": [
+      "athens"
+     ],
+     "fbp": "Lima",
+     "fbp_accept": [
+      "lima"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Greek",
+     "accept": [
+      "greek"
+     ],
+     "fbp": "Spanish",
+     "fbp_accept": [
+      "spanish"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "South America",
+     "fbp_accept": [
+      "south america"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 9
+  },
+  {
+   "id": "pf_country_peru",
+   "group": "country",
+   "category": "country",
+   "bridge": "Peru",
+   "bridge_accept": [
+    "peru"
+   ],
+   "bp": "Greece",
+   "bp_accept": [
+    "greece"
+   ],
+   "desc": "the country where Machu Picchu is located",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Lima",
+     "accept": [
+      "lima"
+     ],
+     "fbp": "Athens",
+     "fbp_accept": [
+      "athens"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Spanish",
+     "accept": [
+      "spanish"
+     ],
+     "fbp": "Greek",
+     "fbp_accept": [
+      "greek"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "South America",
+     "accept": [
+      "south america"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 10
+  },
+  {
+   "id": "pf_country_argentina",
+   "group": "country",
+   "category": "country",
+   "bridge": "Argentina",
+   "bridge_accept": [
+    "argentina"
+   ],
+   "bp": "Poland",
+   "bp_accept": [
+    "poland"
+   ],
+   "desc": "the country where the tango originated",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Buenos Aires",
+     "accept": [
+      "buenos aires"
+     ],
+     "fbp": "Warsaw",
+     "fbp_accept": [
+      "warsaw"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Spanish",
+     "accept": [
+      "spanish"
+     ],
+     "fbp": "Polish",
+     "fbp_accept": [
+      "polish"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "South America",
+     "accept": [
+      "south america"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 11
+  },
+  {
+   "id": "pf_country_portugal",
+   "group": "country",
+   "category": "country",
+   "bridge": "Portugal",
+   "bridge_accept": [
+    "portugal"
+   ],
+   "bp": "Canada",
+   "bp_accept": [
+    "canada"
+   ],
+   "desc": "the country where port wine originated",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Lisbon",
+     "accept": [
+      "lisbon"
+     ],
+     "fbp": "Ottawa",
+     "fbp_accept": [
+      "ottawa"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Portuguese",
+     "accept": [
+      "portuguese"
+     ],
+     "fbp": "English",
+     "fbp_accept": [
+      "english",
+      "french"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "North America",
+     "fbp_accept": [
+      "north america"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 12
+  },
+  {
+   "id": "pf_country_netherlands",
+   "group": "country",
+   "category": "country",
+   "bridge": "Netherlands",
+   "bridge_accept": [
+    "netherlands"
+   ],
+   "bp": "Japan",
+   "bp_accept": [
+    "japan"
+   ],
+   "desc": "the country famous for its windmills, tulips and wooden clogs",
+   "nb_c": "Egypt",
+   "nb_cp": "France",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Amsterdam",
+     "accept": [
+      "amsterdam"
+     ],
+     "fbp": "Tokyo",
+     "fbp_accept": [
+      "tokyo"
+     ],
+     "fc": "Paris"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Dutch",
+     "accept": [
+      "dutch"
+     ],
+     "fbp": "Japanese",
+     "fbp_accept": [
+      "japanese"
+     ],
+     "fc": "French"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Europe"
+    }
+   ],
+   "order": 13
+  },
+  {
+   "id": "pf_country_norway",
+   "group": "country",
+   "category": "country",
+   "bridge": "Norway",
+   "bridge_accept": [
+    "norway"
+   ],
+   "bp": "Egypt",
+   "bp_accept": [
+    "egypt"
+   ],
+   "desc": "the Scandinavian country famous for the Geirangerfjord",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Oslo",
+     "accept": [
+      "oslo"
+     ],
+     "fbp": "Cairo",
+     "fbp_accept": [
+      "cairo"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Norwegian",
+     "accept": [
+      "norwegian"
+     ],
+     "fbp": "Arabic",
+     "fbp_accept": [
+      "arabic"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Africa",
+     "fbp_accept": [
+      "africa"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 14
+  },
+  {
+   "id": "pf_country_sweden",
+   "group": "country",
+   "category": "country",
+   "bridge": "Sweden",
+   "bridge_accept": [
+    "sweden"
+   ],
+   "bp": "India",
+   "bp_accept": [
+    "india"
+   ],
+   "desc": "the country where IKEA was founded",
+   "nb_c": "Japan",
+   "nb_cp": "France",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Stockholm",
+     "accept": [
+      "stockholm"
+     ],
+     "fbp": "New Delhi",
+     "fbp_accept": [
+      "new delhi",
+      "delhi"
+     ],
+     "fc": "Paris"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Swedish",
+     "accept": [
+      "swedish"
+     ],
+     "fbp": "Hindi",
+     "fbp_accept": [
+      "hindi"
+     ],
+     "fc": "French"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Europe"
+    }
+   ],
+   "order": 15
+  },
+  {
+   "id": "pf_country_thailand",
+   "group": "country",
+   "category": "country",
+   "bridge": "Thailand",
+   "bridge_accept": [
+    "thailand"
+   ],
+   "bp": "Spain",
+   "bp_accept": [
+    "spain"
+   ],
+   "desc": "the country formerly known as Siam",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Bangkok",
+     "accept": [
+      "bangkok"
+     ],
+     "fbp": "Madrid",
+     "fbp_accept": [
+      "madrid"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Thai",
+     "accept": [
+      "thai"
+     ],
+     "fbp": "Spanish",
+     "fbp_accept": [
+      "spanish"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 16
+  },
+  {
+   "id": "pf_country_vietnam",
+   "group": "country",
+   "category": "country",
+   "bridge": "Vietnam",
+   "bridge_accept": [
+    "vietnam"
+   ],
+   "bp": "Sweden",
+   "bp_accept": [
+    "sweden"
+   ],
+   "desc": "the country where Ha Long Bay is located",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Hanoi",
+     "accept": [
+      "hanoi"
+     ],
+     "fbp": "Stockholm",
+     "fbp_accept": [
+      "stockholm"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Vietnamese",
+     "accept": [
+      "vietnamese"
+     ],
+     "fbp": "Swedish",
+     "fbp_accept": [
+      "swedish"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 17
+  },
+  {
+   "id": "pf_country_poland",
+   "group": "country",
+   "category": "country",
+   "bridge": "Poland",
+   "bridge_accept": [
+    "poland"
+   ],
+   "bp": "Brazil",
+   "bp_accept": [
+    "brazil"
+   ],
+   "desc": "the country where Marie Curie was born",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Warsaw",
+     "accept": [
+      "warsaw"
+     ],
+     "fbp": "Brasília",
+     "fbp_accept": [
+      "brasília",
+      "brasilia"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Polish",
+     "accept": [
+      "polish"
+     ],
+     "fbp": "Portuguese",
+     "fbp_accept": [
+      "portuguese"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "South America",
+     "fbp_accept": [
+      "south america"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 18
+  },
+  {
+   "id": "pf_country_austria",
+   "group": "country",
+   "category": "country",
+   "bridge": "Austria",
+   "bridge_accept": [
+    "austria"
+   ],
+   "bp": "China",
+   "bp_accept": [
+    "china"
+   ],
+   "desc": "the country where Mozart was born",
+   "nb_c": "Japan",
+   "nb_cp": "France",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Vienna",
+     "accept": [
+      "vienna"
+     ],
+     "fbp": "Beijing",
+     "fbp_accept": [
+      "beijing"
+     ],
+     "fc": "Paris"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "German",
+     "accept": [
+      "german"
+     ],
+     "fbp": "Chinese",
+     "fbp_accept": [
+      "chinese",
+      "mandarin"
+     ],
+     "fc": "French"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Europe"
+    }
+   ],
+   "order": 19
+  },
+  {
+   "id": "pf_country_hungary",
+   "group": "country",
+   "category": "country",
+   "bridge": "Hungary",
+   "bridge_accept": [
+    "hungary"
+   ],
+   "bp": "Peru",
+   "bp_accept": [
+    "peru"
+   ],
+   "desc": "the country where goulash originated",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Budapest",
+     "accept": [
+      "budapest"
+     ],
+     "fbp": "Lima",
+     "fbp_accept": [
+      "lima"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Hungarian",
+     "accept": [
+      "hungarian"
+     ],
+     "fbp": "Spanish",
+     "fbp_accept": [
+      "spanish"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "South America",
+     "fbp_accept": [
+      "south america"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 20
+  },
+  {
+   "id": "pf_country_denmark",
+   "group": "country",
+   "category": "country",
+   "bridge": "Denmark",
+   "bridge_accept": [
+    "denmark"
+   ],
+   "bp": "Thailand",
+   "bp_accept": [
+    "thailand"
+   ],
+   "desc": "the country where LEGO was founded",
+   "nb_c": "Japan",
+   "nb_cp": "France",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Copenhagen",
+     "accept": [
+      "copenhagen"
+     ],
+     "fbp": "Bangkok",
+     "fbp_accept": [
+      "bangkok"
+     ],
+     "fc": "Paris"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Danish",
+     "accept": [
+      "danish"
+     ],
+     "fbp": "Thai",
+     "fbp_accept": [
+      "thai"
+     ],
+     "fc": "French"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Europe"
+    }
+   ],
+   "order": 21
+  },
+  {
+   "id": "pf_country_finland",
+   "group": "country",
+   "category": "country",
+   "bridge": "Finland",
+   "bridge_accept": [
+    "finland"
+   ],
+   "bp": "Canada",
+   "bp_accept": [
+    "canada"
+   ],
+   "desc": "the country where Nokia was founded",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Helsinki",
+     "accept": [
+      "helsinki"
+     ],
+     "fbp": "Ottawa",
+     "fbp_accept": [
+      "ottawa"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Finnish",
+     "accept": [
+      "finnish"
+     ],
+     "fbp": "English",
+     "fbp_accept": [
+      "english",
+      "french"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "North America",
+     "fbp_accept": [
+      "north america"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 22
+  },
+  {
+   "id": "pf_country_morocco",
+   "group": "country",
+   "category": "country",
+   "bridge": "Morocco",
+   "bridge_accept": [
+    "morocco"
+   ],
+   "bp": "Norway",
+   "bp_accept": [
+    "norway"
+   ],
+   "desc": "the country where the city of Marrakech is located",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Rabat",
+     "accept": [
+      "rabat"
+     ],
+     "fbp": "Oslo",
+     "fbp_accept": [
+      "oslo"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Arabic",
+     "accept": [
+      "arabic"
+     ],
+     "fbp": "Norwegian",
+     "fbp_accept": [
+      "norwegian"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Africa",
+     "accept": [
+      "africa"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 23
+  },
+  {
+   "id": "pf_country_indonesia",
+   "group": "country",
+   "category": "country",
+   "bridge": "Indonesia",
+   "bridge_accept": [
+    "indonesia"
+   ],
+   "bp": "France",
+   "bp_accept": [
+    "france"
+   ],
+   "desc": "the country where the island of Bali is located",
+   "nb_c": "Egypt",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Jakarta",
+     "accept": [
+      "jakarta"
+     ],
+     "fbp": "Paris",
+     "fbp_accept": [
+      "paris"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Indonesian",
+     "accept": [
+      "indonesian"
+     ],
+     "fbp": "French",
+     "fbp_accept": [
+      "french"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 24
+  },
+  {
+   "id": "pf_country_chile",
+   "group": "country",
+   "category": "country",
+   "bridge": "Chile",
+   "bridge_accept": [
+    "chile"
+   ],
+   "bp": "Italy",
+   "bp_accept": [
+    "italy"
+   ],
+   "desc": "the country that governs Easter Island",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Santiago",
+     "accept": [
+      "santiago"
+     ],
+     "fbp": "Rome",
+     "fbp_accept": [
+      "rome"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Spanish",
+     "accept": [
+      "spanish"
+     ],
+     "fbp": "Italian",
+     "fbp_accept": [
+      "italian"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "South America",
+     "accept": [
+      "south america"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 25
+  },
+  {
+   "id": "pf_country_colombia",
+   "group": "country",
+   "category": "country",
+   "bridge": "Colombia",
+   "bridge_accept": [
+    "colombia"
+   ],
+   "bp": "Germany",
+   "bp_accept": [
+    "germany"
+   ],
+   "desc": "the country where Gabriel García Márquez was born",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Bogotá",
+     "accept": [
+      "bogotá",
+      "bogota"
+     ],
+     "fbp": "Berlin",
+     "fbp_accept": [
+      "berlin"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Spanish",
+     "accept": [
+      "spanish"
+     ],
+     "fbp": "German",
+     "fbp_accept": [
+      "german"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "South America",
+     "accept": [
+      "south america"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 26
+  },
+  {
+   "id": "pf_country_ethiopia",
+   "group": "country",
+   "category": "country",
+   "bridge": "Ethiopia",
+   "bridge_accept": [
+    "ethiopia"
+   ],
+   "bp": "Spain",
+   "bp_accept": [
+    "spain"
+   ],
+   "desc": "the country where coffee is believed to have originated",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Addis Ababa",
+     "accept": [
+      "addis ababa"
+     ],
+     "fbp": "Madrid",
+     "fbp_accept": [
+      "madrid"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Amharic",
+     "accept": [
+      "amharic"
+     ],
+     "fbp": "Spanish",
+     "fbp_accept": [
+      "spanish"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Africa",
+     "accept": [
+      "africa"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 27
+  },
+  {
+   "id": "pf_country_cambodia",
+   "group": "country",
+   "category": "country",
+   "bridge": "Cambodia",
+   "bridge_accept": [
+    "cambodia"
+   ],
+   "bp": "Greece",
+   "bp_accept": [
+    "greece"
+   ],
+   "desc": "the country where Angkor Wat is located",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Phnom Penh",
+     "accept": [
+      "phnom penh"
+     ],
+     "fbp": "Athens",
+     "fbp_accept": [
+      "athens"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Khmer",
+     "accept": [
+      "khmer"
+     ],
+     "fbp": "Greek",
+     "fbp_accept": [
+      "greek"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 28
+  },
+  {
+   "id": "pf_country_canada",
+   "group": "country",
+   "category": "country",
+   "bridge": "Canada",
+   "bridge_accept": [
+    "canada"
+   ],
+   "bp": "Poland",
+   "bp_accept": [
+    "poland"
+   ],
+   "desc": "the country whose flag shows a red maple leaf",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Ottawa",
+     "accept": [
+      "ottawa"
+     ],
+     "fbp": "Warsaw",
+     "fbp_accept": [
+      "warsaw"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "English",
+     "accept": [
+      "english",
+      "french"
+     ],
+     "fbp": "Polish",
+     "fbp_accept": [
+      "polish"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "North America",
+     "accept": [
+      "north america"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 29
+  },
+  {
+   "id": "pf_country_jordan",
+   "group": "country",
+   "category": "country",
+   "bridge": "Jordan",
+   "bridge_accept": [
+    "jordan"
+   ],
+   "bp": "Sweden",
+   "bp_accept": [
+    "sweden"
+   ],
+   "desc": "the country where the ancient city of Petra is located",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Amman",
+     "accept": [
+      "amman"
+     ],
+     "fbp": "Stockholm",
+     "fbp_accept": [
+      "stockholm"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Arabic",
+     "accept": [
+      "arabic"
+     ],
+     "fbp": "Swedish",
+     "fbp_accept": [
+      "swedish"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 30
+  },
+  {
+   "id": "pf_country_iceland",
+   "group": "country",
+   "category": "country",
+   "bridge": "Iceland",
+   "bridge_accept": [
+    "iceland"
+   ],
+   "bp": "Japan",
+   "bp_accept": [
+    "japan"
+   ],
+   "desc": "the island country famous for the Blue Lagoon geothermal spa",
+   "nb_c": "Egypt",
+   "nb_cp": "France",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Reykjavik",
+     "accept": [
+      "reykjavik",
+      "reykjavík"
+     ],
+     "fbp": "Tokyo",
+     "fbp_accept": [
+      "tokyo"
+     ],
+     "fc": "Paris"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Icelandic",
+     "accept": [
+      "icelandic"
+     ],
+     "fbp": "Japanese",
+     "fbp_accept": [
+      "japanese"
+     ],
+     "fc": "French"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Europe"
+    }
+   ],
+   "order": 31
+  },
+  {
+   "id": "pf_country_pakistan",
+   "group": "country",
+   "category": "country",
+   "bridge": "Pakistan",
+   "bridge_accept": [
+    "pakistan"
+   ],
+   "bp": "Norway",
+   "bp_accept": [
+    "norway"
+   ],
+   "desc": "the country where the ancient city of Mohenjo-daro is located",
+   "nb_c": "France",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Islamabad",
+     "accept": [
+      "islamabad"
+     ],
+     "fbp": "Oslo",
+     "fbp_accept": [
+      "oslo"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Urdu",
+     "accept": [
+      "urdu"
+     ],
+     "fbp": "Norwegian",
+     "fbp_accept": [
+      "norwegian"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 32
+  },
+  {
+   "id": "pf_country_nepal",
+   "group": "country",
+   "category": "country",
+   "bridge": "Nepal",
+   "bridge_accept": [
+    "nepal"
+   ],
+   "bp": "France",
+   "bp_accept": [
+    "france"
+   ],
+   "desc": "the country where Lumbini, the birthplace of the Buddha, is located",
+   "nb_c": "Egypt",
+   "nb_cp": "Japan",
+   "relations": [
+    {
+     "rel": "capital",
+     "raw": "The capital of {X} is",
+     "q": "The capital of {X} is ___.",
+     "answer": "Kathmandu",
+     "accept": [
+      "kathmandu"
+     ],
+     "fbp": "Paris",
+     "fbp_accept": [
+      "paris"
+     ],
+     "fc": "Tokyo"
+    },
+    {
+     "rel": "language",
+     "raw": "The most widely spoken language in {X} is",
+     "q": "The most widely spoken language in {X} is ___.",
+     "answer": "Nepali",
+     "accept": [
+      "nepali"
+     ],
+     "fbp": "French",
+     "fbp_accept": [
+      "french"
+     ],
+     "fc": "Japanese"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 33
+  },
+  {
+   "id": "pf_city_rome",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Rome",
+   "bridge_accept": [
+    "rome"
+   ],
+   "bp": "Cairo",
+   "bp_accept": [
+    "cairo"
+   ],
+   "desc": "the home city of the Colosseum",
+   "nb_c": "Baghdad",
+   "nb_cp": "Paris",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Italy",
+     "accept": [
+      "italy"
+     ],
+     "fbp": "Egypt",
+     "fbp_accept": [
+      "egypt"
+     ],
+     "fc": "France"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Tiber",
+     "accept": [
+      "tiber"
+     ],
+     "fbp": "Nile",
+     "fbp_accept": [
+      "nile"
+     ],
+     "fc": "Seine"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Africa",
+     "fbp_accept": [
+      "africa"
+     ],
+     "fc": "Europe"
+    }
+   ],
+   "order": 34
+  },
+  {
+   "id": "pf_element_gold",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "gold",
+   "bridge_accept": [
+    "gold"
+   ],
+   "bp": "oxygen",
+   "bp_accept": [
+    "oxygen"
+   ],
+   "desc": "the precious metal that King Midas turned everything he touched into",
+   "nb_c": "helium",
+   "nb_cp": "iron",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "Au",
+     "accept": [
+      "au"
+     ],
+     "fbp": "O",
+     "fbp_accept": [
+      "o"
+     ],
+     "fc": "Fe"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "79",
+     "accept": [
+      "79"
+     ],
+     "fbp": "8",
+     "fbp_accept": [
+      "8"
+     ],
+     "fc": "26"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "solid",
+     "accept": [
+      "solid"
+     ],
+     "fbp": "gas",
+     "fbp_accept": [
+      "gas"
+     ],
+     "fc": "solid"
+    }
+   ],
+   "order": 35
+  },
+  {
+   "id": "pf_person_einstein",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Einstein",
+   "bridge_accept": [
+    "einstein",
+    "albert einstein"
+   ],
+   "bp": "Picasso",
+   "bp_accept": [
+    "picasso",
+    "pablo picasso"
+   ],
+   "desc": "the scientist who developed the theory of relativity",
+   "nb_c": "Mozart",
+   "nb_cp": "Shakespeare",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Albert",
+     "accept": [
+      "albert"
+     ],
+     "fbp": "Pablo",
+     "fbp_accept": [
+      "pablo"
+     ],
+     "fc": "William"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "Germany",
+     "accept": [
+      "germany"
+     ],
+     "fbp": "Spain",
+     "fbp_accept": [
+      "spain"
+     ],
+     "fc": "England"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "German",
+     "accept": [
+      "german"
+     ],
+     "fbp": "Spanish",
+     "fbp_accept": [
+      "spanish"
+     ],
+     "fc": "English"
+    }
+   ],
+   "order": 36
+  },
+  {
+   "id": "pf_city_paris",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Paris",
+   "bridge_accept": [
+    "paris"
+   ],
+   "bp": "Baghdad",
+   "bp_accept": [
+    "baghdad"
+   ],
+   "desc": "the home city of the Louvre museum",
+   "nb_c": "Rome",
+   "nb_cp": "Cairo",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "France",
+     "accept": [
+      "france"
+     ],
+     "fbp": "Iraq",
+     "fbp_accept": [
+      "iraq"
+     ],
+     "fc": "Egypt"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Seine",
+     "accept": [
+      "seine"
+     ],
+     "fbp": "Tigris",
+     "fbp_accept": [
+      "tigris"
+     ],
+     "fc": "Nile"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 37
+  },
+  {
+   "id": "pf_element_oxygen",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "oxygen",
+   "bridge_accept": [
+    "oxygen"
+   ],
+   "bp": "gold",
+   "bp_accept": [
+    "gold"
+   ],
+   "desc": "the element that plants release during photosynthesis",
+   "nb_c": "iron",
+   "nb_cp": "helium",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "O",
+     "accept": [
+      "o"
+     ],
+     "fbp": "Au",
+     "fbp_accept": [
+      "au"
+     ],
+     "fc": "He"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "8",
+     "accept": [
+      "8"
+     ],
+     "fbp": "79",
+     "fbp_accept": [
+      "79"
+     ],
+     "fc": "2"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "gas",
+     "accept": [
+      "gas"
+     ],
+     "fbp": "solid",
+     "fbp_accept": [
+      "solid"
+     ],
+     "fc": "gas"
+    }
+   ],
+   "order": 38
+  },
+  {
+   "id": "pf_person_picasso",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Picasso",
+   "bridge_accept": [
+    "picasso",
+    "pablo picasso"
+   ],
+   "bp": "Einstein",
+   "bp_accept": [
+    "einstein",
+    "albert einstein"
+   ],
+   "desc": "the artist who painted Guernica",
+   "nb_c": "Mozart",
+   "nb_cp": "Shakespeare",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Pablo",
+     "accept": [
+      "pablo"
+     ],
+     "fbp": "Albert",
+     "fbp_accept": [
+      "albert"
+     ],
+     "fc": "William"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "Spain",
+     "accept": [
+      "spain"
+     ],
+     "fbp": "Germany",
+     "fbp_accept": [
+      "germany"
+     ],
+     "fc": "England"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "Spanish",
+     "accept": [
+      "spanish"
+     ],
+     "fbp": "German",
+     "fbp_accept": [
+      "german"
+     ],
+     "fc": "English"
+    }
+   ],
+   "order": 39
+  },
+  {
+   "id": "pf_city_london",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "London",
+   "bridge_accept": [
+    "london"
+   ],
+   "bp": "Bangkok",
+   "bp_accept": [
+    "bangkok"
+   ],
+   "desc": "the home city of Big Ben",
+   "nb_c": "Paris",
+   "nb_cp": "Cairo",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "England",
+     "accept": [
+      "england",
+      "united kingdom",
+      "uk",
+      "britain",
+      "great britain"
+     ],
+     "fbp": "Thailand",
+     "fbp_accept": [
+      "thailand"
+     ],
+     "fc": "Egypt"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Thames",
+     "accept": [
+      "thames"
+     ],
+     "fbp": "Chao Phraya",
+     "fbp_accept": [
+      "chao phraya",
+      "chao"
+     ],
+     "fc": "Nile"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 40
+  },
+  {
+   "id": "pf_element_iron",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "iron",
+   "bridge_accept": [
+    "iron"
+   ],
+   "bp": "nitrogen",
+   "bp_accept": [
+    "nitrogen"
+   ],
+   "desc": "the main element in steel",
+   "nb_c": "oxygen",
+   "nb_cp": "carbon",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "Fe",
+     "accept": [
+      "fe"
+     ],
+     "fbp": "N",
+     "fbp_accept": [
+      "n"
+     ],
+     "fc": "C"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "26",
+     "accept": [
+      "26"
+     ],
+     "fbp": "7",
+     "fbp_accept": [
+      "7"
+     ],
+     "fc": "6"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "solid",
+     "accept": [
+      "solid"
+     ],
+     "fbp": "gas",
+     "fbp_accept": [
+      "gas"
+     ],
+     "fc": "solid"
+    }
+   ],
+   "order": 41
+  },
+  {
+   "id": "pf_person_shakespeare",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Shakespeare",
+   "bridge_accept": [
+    "shakespeare",
+    "william shakespeare"
+   ],
+   "bp": "Mozart",
+   "bp_accept": [
+    "mozart",
+    "wolfgang amadeus mozart"
+   ],
+   "desc": "the playwright who wrote Hamlet",
+   "nb_c": "Einstein",
+   "nb_cp": "Picasso",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "William",
+     "accept": [
+      "william"
+     ],
+     "fbp": "Wolfgang",
+     "fbp_accept": [
+      "wolfgang"
+     ],
+     "fc": "Pablo"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "England",
+     "accept": [
+      "england",
+      "united kingdom",
+      "uk",
+      "britain"
+     ],
+     "fbp": "Austria",
+     "fbp_accept": [
+      "austria"
+     ],
+     "fc": "Spain"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "English",
+     "accept": [
+      "english"
+     ],
+     "fbp": "German",
+     "fbp_accept": [
+      "german"
+     ],
+     "fc": "Spanish"
+    }
+   ],
+   "order": 42
+  },
+  {
+   "id": "pf_city_berlin",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Berlin",
+   "bridge_accept": [
+    "berlin"
+   ],
+   "bp": "Delhi",
+   "bp_accept": [
+    "delhi"
+   ],
+   "desc": "the home city of the Brandenburg Gate",
+   "nb_c": "Paris",
+   "nb_cp": "Cairo",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Germany",
+     "accept": [
+      "germany"
+     ],
+     "fbp": "India",
+     "fbp_accept": [
+      "india"
+     ],
+     "fc": "Egypt"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Spree",
+     "accept": [
+      "spree"
+     ],
+     "fbp": "Yamuna",
+     "fbp_accept": [
+      "yamuna"
+     ],
+     "fc": "Nile"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 43
+  },
+  {
+   "id": "pf_element_helium",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "helium",
+   "bridge_accept": [
+    "helium"
+   ],
+   "bp": "carbon",
+   "bp_accept": [
+    "carbon"
+   ],
+   "desc": "the element used to fill party balloons so they float",
+   "nb_c": "gold",
+   "nb_cp": "oxygen",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "He",
+     "accept": [
+      "he"
+     ],
+     "fbp": "C",
+     "fbp_accept": [
+      "c"
+     ],
+     "fc": "O"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "2",
+     "accept": [
+      "2"
+     ],
+     "fbp": "6",
+     "fbp_accept": [
+      "6"
+     ],
+     "fc": "8"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "gas",
+     "accept": [
+      "gas"
+     ],
+     "fbp": "solid",
+     "fbp_accept": [
+      "solid"
+     ],
+     "fc": "gas"
+    }
+   ],
+   "order": 44
+  },
+  {
+   "id": "pf_person_darwin",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Darwin",
+   "bridge_accept": [
+    "darwin",
+    "charles darwin"
+   ],
+   "bp": "Columbus",
+   "bp_accept": [
+    "columbus",
+    "christopher columbus"
+   ],
+   "desc": "the naturalist who proposed evolution by natural selection",
+   "nb_c": "Einstein",
+   "nb_cp": "Picasso",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Charles",
+     "accept": [
+      "charles"
+     ],
+     "fbp": "Christopher",
+     "fbp_accept": [
+      "christopher"
+     ],
+     "fc": "Pablo"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "England",
+     "accept": [
+      "england",
+      "united kingdom",
+      "uk",
+      "britain"
+     ],
+     "fbp": "Italy",
+     "fbp_accept": [
+      "italy"
+     ],
+     "fc": "Spain"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "English",
+     "accept": [
+      "english"
+     ],
+     "fbp": "Italian",
+     "fbp_accept": [
+      "italian"
+     ],
+     "fc": "Spanish"
+    }
+   ],
+   "order": 45
+  },
+  {
+   "id": "pf_city_vienna",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Vienna",
+   "bridge_accept": [
+    "vienna"
+   ],
+   "bp": "Montreal",
+   "bp_accept": [
+    "montreal"
+   ],
+   "desc": "the home city of the Schönbrunn Palace",
+   "nb_c": "Paris",
+   "nb_cp": "Cairo",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Austria",
+     "accept": [
+      "austria"
+     ],
+     "fbp": "Canada",
+     "fbp_accept": [
+      "canada"
+     ],
+     "fc": "Egypt"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Danube",
+     "accept": [
+      "danube"
+     ],
+     "fbp": "Saint Lawrence",
+     "fbp_accept": [
+      "saint lawrence",
+      "st. lawrence",
+      "st lawrence"
+     ],
+     "fc": "Nile"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "North America",
+     "fbp_accept": [
+      "north america"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 46
+  },
+  {
+   "id": "pf_element_carbon",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "carbon",
+   "bridge_accept": [
+    "carbon"
+   ],
+   "bp": "helium",
+   "bp_accept": [
+    "helium"
+   ],
+   "desc": "the element that makes up diamonds and graphite",
+   "nb_c": "oxygen",
+   "nb_cp": "gold",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "C",
+     "accept": [
+      "c"
+     ],
+     "fbp": "He",
+     "fbp_accept": [
+      "he"
+     ],
+     "fc": "Au"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "6",
+     "accept": [
+      "6"
+     ],
+     "fbp": "2",
+     "fbp_accept": [
+      "2"
+     ],
+     "fc": "79"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "solid",
+     "accept": [
+      "solid"
+     ],
+     "fbp": "gas",
+     "fbp_accept": [
+      "gas"
+     ],
+     "fc": "solid"
+    }
+   ],
+   "order": 47
+  },
+  {
+   "id": "pf_person_mozart",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Mozart",
+   "bridge_accept": [
+    "mozart",
+    "wolfgang amadeus mozart"
+   ],
+   "bp": "Shakespeare",
+   "bp_accept": [
+    "shakespeare",
+    "william shakespeare"
+   ],
+   "desc": "the composer of The Magic Flute",
+   "nb_c": "Einstein",
+   "nb_cp": "Picasso",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Wolfgang",
+     "accept": [
+      "wolfgang"
+     ],
+     "fbp": "William",
+     "fbp_accept": [
+      "william"
+     ],
+     "fc": "Pablo"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "Austria",
+     "accept": [
+      "austria"
+     ],
+     "fbp": "England",
+     "fbp_accept": [
+      "england",
+      "united kingdom",
+      "uk",
+      "britain"
+     ],
+     "fc": "Spain"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "German",
+     "accept": [
+      "german"
+     ],
+     "fbp": "English",
+     "fbp_accept": [
+      "english"
+     ],
+     "fc": "Spanish"
+    }
+   ],
+   "order": 48
+  },
+  {
+   "id": "pf_city_prague",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Prague",
+   "bridge_accept": [
+    "prague"
+   ],
+   "bp": "Cairo",
+   "bp_accept": [
+    "cairo"
+   ],
+   "desc": "the home city of the Charles Bridge",
+   "nb_c": "Baghdad",
+   "nb_cp": "Paris",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Czech Republic",
+     "accept": [
+      "czech republic",
+      "czechia",
+      "czech"
+     ],
+     "fbp": "Egypt",
+     "fbp_accept": [
+      "egypt"
+     ],
+     "fc": "France"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Vltava",
+     "accept": [
+      "vltava",
+      "moldau"
+     ],
+     "fbp": "Nile",
+     "fbp_accept": [
+      "nile"
+     ],
+     "fc": "Seine"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Africa",
+     "fbp_accept": [
+      "africa"
+     ],
+     "fc": "Europe"
+    }
+   ],
+   "order": 49
+  },
+  {
+   "id": "pf_element_sodium",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "sodium",
+   "bridge_accept": [
+    "sodium"
+   ],
+   "bp": "mercury",
+   "bp_accept": [
+    "mercury"
+   ],
+   "desc": "the metal that combines with chlorine to form table salt",
+   "nb_c": "oxygen",
+   "nb_cp": "gold",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "Na",
+     "accept": [
+      "na"
+     ],
+     "fbp": "Hg",
+     "fbp_accept": [
+      "hg"
+     ],
+     "fc": "Au"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "11",
+     "accept": [
+      "11"
+     ],
+     "fbp": "80",
+     "fbp_accept": [
+      "80"
+     ],
+     "fc": "79"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "solid",
+     "accept": [
+      "solid"
+     ],
+     "fbp": "liquid",
+     "fbp_accept": [
+      "liquid"
+     ],
+     "fc": "solid"
+    }
+   ],
+   "order": 50
+  },
+  {
+   "id": "pf_person_newton",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Newton",
+   "bridge_accept": [
+    "newton",
+    "isaac newton"
+   ],
+   "bp": "Lenin",
+   "bp_accept": [
+    "lenin",
+    "vladimir lenin"
+   ],
+   "desc": "the scientist who formulated the law of universal gravitation",
+   "nb_c": "Einstein",
+   "nb_cp": "Picasso",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Isaac",
+     "accept": [
+      "isaac"
+     ],
+     "fbp": "Vladimir",
+     "fbp_accept": [
+      "vladimir"
+     ],
+     "fc": "Pablo"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "England",
+     "accept": [
+      "england",
+      "united kingdom",
+      "uk",
+      "britain"
+     ],
+     "fbp": "Russia",
+     "fbp_accept": [
+      "russia"
+     ],
+     "fc": "Spain"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "English",
+     "accept": [
+      "english"
+     ],
+     "fbp": "Russian",
+     "fbp_accept": [
+      "russian"
+     ],
+     "fc": "Spanish"
+    }
+   ],
+   "order": 51
+  },
+  {
+   "id": "pf_city_lisbon",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Lisbon",
+   "bridge_accept": [
+    "lisbon"
+   ],
+   "bp": "Baghdad",
+   "bp_accept": [
+    "baghdad"
+   ],
+   "desc": "the home city of the Belém Tower",
+   "nb_c": "Paris",
+   "nb_cp": "Cairo",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Portugal",
+     "accept": [
+      "portugal"
+     ],
+     "fbp": "Iraq",
+     "fbp_accept": [
+      "iraq"
+     ],
+     "fc": "Egypt"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Tagus",
+     "accept": [
+      "tagus",
+      "tejo"
+     ],
+     "fbp": "Tigris",
+     "fbp_accept": [
+      "tigris"
+     ],
+     "fc": "Nile"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 52
+  },
+  {
+   "id": "pf_element_nitrogen",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "nitrogen",
+   "bridge_accept": [
+    "nitrogen"
+   ],
+   "bp": "iron",
+   "bp_accept": [
+    "iron"
+   ],
+   "desc": "the element that makes up about 78 percent of Earth's atmosphere",
+   "nb_c": "gold",
+   "nb_cp": "oxygen",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "N",
+     "accept": [
+      "n"
+     ],
+     "fbp": "Fe",
+     "fbp_accept": [
+      "fe"
+     ],
+     "fc": "O"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "7",
+     "accept": [
+      "7"
+     ],
+     "fbp": "26",
+     "fbp_accept": [
+      "26"
+     ],
+     "fc": "8"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "gas",
+     "accept": [
+      "gas"
+     ],
+     "fbp": "solid",
+     "fbp_accept": [
+      "solid"
+     ],
+     "fc": "gas"
+    }
+   ],
+   "order": 53
+  },
+  {
+   "id": "pf_person_columbus",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Columbus",
+   "bridge_accept": [
+    "columbus",
+    "christopher columbus"
+   ],
+   "bp": "Darwin",
+   "bp_accept": [
+    "darwin",
+    "charles darwin"
+   ],
+   "desc": "the explorer who reached the Americas in 1492",
+   "nb_c": "Einstein",
+   "nb_cp": "Picasso",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Christopher",
+     "accept": [
+      "christopher"
+     ],
+     "fbp": "Charles",
+     "fbp_accept": [
+      "charles"
+     ],
+     "fc": "Pablo"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "Italy",
+     "accept": [
+      "italy"
+     ],
+     "fbp": "England",
+     "fbp_accept": [
+      "england",
+      "united kingdom",
+      "uk",
+      "britain"
+     ],
+     "fc": "Spain"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "Italian",
+     "accept": [
+      "italian"
+     ],
+     "fbp": "English",
+     "fbp_accept": [
+      "english"
+     ],
+     "fc": "Spanish"
+    }
+   ],
+   "order": 54
+  },
+  {
+   "id": "pf_city_budapest",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Budapest",
+   "bridge_accept": [
+    "budapest"
+   ],
+   "bp": "Bangkok",
+   "bp_accept": [
+    "bangkok"
+   ],
+   "desc": "the home city of the Széchenyi thermal baths",
+   "nb_c": "Paris",
+   "nb_cp": "Cairo",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Hungary",
+     "accept": [
+      "hungary"
+     ],
+     "fbp": "Thailand",
+     "fbp_accept": [
+      "thailand"
+     ],
+     "fc": "Egypt"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Danube",
+     "accept": [
+      "danube"
+     ],
+     "fbp": "Chao Phraya",
+     "fbp_accept": [
+      "chao phraya",
+      "chao"
+     ],
+     "fc": "Nile"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 55
+  },
+  {
+   "id": "pf_element_hydrogen",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "hydrogen",
+   "bridge_accept": [
+    "hydrogen"
+   ],
+   "bp": "copper",
+   "bp_accept": [
+    "copper"
+   ],
+   "desc": "the lightest element in the periodic table",
+   "nb_c": "gold",
+   "nb_cp": "oxygen",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "H",
+     "accept": [
+      "h"
+     ],
+     "fbp": "Cu",
+     "fbp_accept": [
+      "cu"
+     ],
+     "fc": "O"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "1",
+     "accept": [
+      "1"
+     ],
+     "fbp": "29",
+     "fbp_accept": [
+      "29"
+     ],
+     "fc": "8"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "gas",
+     "accept": [
+      "gas"
+     ],
+     "fbp": "solid",
+     "fbp_accept": [
+      "solid"
+     ],
+     "fc": "gas"
+    }
+   ],
+   "order": 56
+  },
+  {
+   "id": "pf_person_marx",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Marx",
+   "bridge_accept": [
+    "marx",
+    "karl marx"
+   ],
+   "bp": "Newton",
+   "bp_accept": [
+    "newton",
+    "isaac newton"
+   ],
+   "desc": "the philosopher who co-wrote The Communist Manifesto",
+   "nb_c": "Einstein",
+   "nb_cp": "Picasso",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Karl",
+     "accept": [
+      "karl"
+     ],
+     "fbp": "Isaac",
+     "fbp_accept": [
+      "isaac"
+     ],
+     "fc": "Pablo"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "Germany",
+     "accept": [
+      "germany"
+     ],
+     "fbp": "England",
+     "fbp_accept": [
+      "england",
+      "united kingdom",
+      "uk",
+      "britain"
+     ],
+     "fc": "Spain"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "German",
+     "accept": [
+      "german"
+     ],
+     "fbp": "English",
+     "fbp_accept": [
+      "english"
+     ],
+     "fc": "Spanish"
+    }
+   ],
+   "order": 57
+  },
+  {
+   "id": "pf_city_warsaw",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Warsaw",
+   "bridge_accept": [
+    "warsaw"
+   ],
+   "bp": "Delhi",
+   "bp_accept": [
+    "delhi"
+   ],
+   "desc": "the home city of the Palace of Culture and Science",
+   "nb_c": "Paris",
+   "nb_cp": "Cairo",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Poland",
+     "accept": [
+      "poland"
+     ],
+     "fbp": "India",
+     "fbp_accept": [
+      "india"
+     ],
+     "fc": "Egypt"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Vistula",
+     "accept": [
+      "vistula"
+     ],
+     "fbp": "Yamuna",
+     "fbp_accept": [
+      "yamuna"
+     ],
+     "fc": "Nile"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Asia",
+     "fbp_accept": [
+      "asia"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 58
+  },
+  {
+   "id": "pf_element_copper",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "copper",
+   "bridge_accept": [
+    "copper"
+   ],
+   "bp": "hydrogen",
+   "bp_accept": [
+    "hydrogen"
+   ],
+   "desc": "the reddish metal most commonly used in electrical wiring",
+   "nb_c": "oxygen",
+   "nb_cp": "gold",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "Cu",
+     "accept": [
+      "cu"
+     ],
+     "fbp": "H",
+     "fbp_accept": [
+      "h"
+     ],
+     "fc": "Au"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "29",
+     "accept": [
+      "29"
+     ],
+     "fbp": "1",
+     "fbp_accept": [
+      "1"
+     ],
+     "fc": "79"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "solid",
+     "accept": [
+      "solid"
+     ],
+     "fbp": "gas",
+     "fbp_accept": [
+      "gas"
+     ],
+     "fc": "solid"
+    }
+   ],
+   "order": 59
+  },
+  {
+   "id": "pf_person_nobel",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Nobel",
+   "bridge_accept": [
+    "nobel",
+    "alfred nobel"
+   ],
+   "bp": "Marx",
+   "bp_accept": [
+    "marx",
+    "karl marx"
+   ],
+   "desc": "the chemist who invented dynamite",
+   "nb_c": "Einstein",
+   "nb_cp": "Picasso",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Alfred",
+     "accept": [
+      "alfred"
+     ],
+     "fbp": "Karl",
+     "fbp_accept": [
+      "karl"
+     ],
+     "fc": "Pablo"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "Sweden",
+     "accept": [
+      "sweden"
+     ],
+     "fbp": "Germany",
+     "fbp_accept": [
+      "germany"
+     ],
+     "fc": "Spain"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "Swedish",
+     "accept": [
+      "swedish"
+     ],
+     "fbp": "German",
+     "fbp_accept": [
+      "german"
+     ],
+     "fc": "Spanish"
+    }
+   ],
+   "order": 60
+  },
+  {
+   "id": "pf_city_moscow",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Moscow",
+   "bridge_accept": [
+    "moscow"
+   ],
+   "bp": "Montreal",
+   "bp_accept": [
+    "montreal"
+   ],
+   "desc": "the home city of the Kremlin and Red Square",
+   "nb_c": "Paris",
+   "nb_cp": "Cairo",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Russia",
+     "accept": [
+      "russia"
+     ],
+     "fbp": "Canada",
+     "fbp_accept": [
+      "canada"
+     ],
+     "fc": "Egypt"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Moskva",
+     "accept": [
+      "moskva",
+      "moscow"
+     ],
+     "fbp": "Saint Lawrence",
+     "fbp_accept": [
+      "saint lawrence",
+      "st. lawrence",
+      "st lawrence"
+     ],
+     "fc": "Nile"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "North America",
+     "fbp_accept": [
+      "north america"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 61
+  },
+  {
+   "id": "pf_element_silver",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "silver",
+   "bridge_accept": [
+    "silver"
+   ],
+   "bp": "neon",
+   "bp_accept": [
+    "neon"
+   ],
+   "desc": "the precious metal awarded for second place at the Olympics",
+   "nb_c": "oxygen",
+   "nb_cp": "gold",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "Ag",
+     "accept": [
+      "ag"
+     ],
+     "fbp": "Ne",
+     "fbp_accept": [
+      "ne"
+     ],
+     "fc": "Au"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "47",
+     "accept": [
+      "47"
+     ],
+     "fbp": "10",
+     "fbp_accept": [
+      "10"
+     ],
+     "fc": "79"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "solid",
+     "accept": [
+      "solid"
+     ],
+     "fbp": "gas",
+     "fbp_accept": [
+      "gas"
+     ],
+     "fc": "solid"
+    }
+   ],
+   "order": 62
+  },
+  {
+   "id": "pf_person_edison",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Edison",
+   "bridge_accept": [
+    "edison",
+    "thomas edison"
+   ],
+   "bp": "Nobel",
+   "bp_accept": [
+    "nobel",
+    "alfred nobel"
+   ],
+   "desc": "the inventor of the phonograph",
+   "nb_c": "Einstein",
+   "nb_cp": "Picasso",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Thomas",
+     "accept": [
+      "thomas"
+     ],
+     "fbp": "Alfred",
+     "fbp_accept": [
+      "alfred"
+     ],
+     "fc": "Pablo"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "United States",
+     "accept": [
+      "united states",
+      "usa",
+      "us",
+      "america"
+     ],
+     "fbp": "Sweden",
+     "fbp_accept": [
+      "sweden"
+     ],
+     "fc": "Spain"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "English",
+     "accept": [
+      "english"
+     ],
+     "fbp": "Swedish",
+     "fbp_accept": [
+      "swedish"
+     ],
+     "fc": "Spanish"
+    }
+   ],
+   "order": 63
+  },
+  {
+   "id": "pf_city_dublin",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Dublin",
+   "bridge_accept": [
+    "dublin"
+   ],
+   "bp": "Cairo",
+   "bp_accept": [
+    "cairo"
+   ],
+   "desc": "the home city of the Guinness Storehouse",
+   "nb_c": "Baghdad",
+   "nb_cp": "Paris",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Ireland",
+     "accept": [
+      "ireland"
+     ],
+     "fbp": "Egypt",
+     "fbp_accept": [
+      "egypt"
+     ],
+     "fc": "France"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Liffey",
+     "accept": [
+      "liffey"
+     ],
+     "fbp": "Nile",
+     "fbp_accept": [
+      "nile"
+     ],
+     "fc": "Seine"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Europe",
+     "accept": [
+      "europe"
+     ],
+     "fbp": "Africa",
+     "fbp_accept": [
+      "africa"
+     ],
+     "fc": "Europe"
+    }
+   ],
+   "order": 64
+  },
+  {
+   "id": "pf_element_neon",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "neon",
+   "bridge_accept": [
+    "neon"
+   ],
+   "bp": "silver",
+   "bp_accept": [
+    "silver"
+   ],
+   "desc": "the element used in glowing red advertising signs",
+   "nb_c": "gold",
+   "nb_cp": "oxygen",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "Ne",
+     "accept": [
+      "ne"
+     ],
+     "fbp": "Ag",
+     "fbp_accept": [
+      "ag"
+     ],
+     "fc": "O"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "10",
+     "accept": [
+      "10"
+     ],
+     "fbp": "47",
+     "fbp_accept": [
+      "47"
+     ],
+     "fc": "8"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "gas",
+     "accept": [
+      "gas"
+     ],
+     "fbp": "solid",
+     "fbp_accept": [
+      "solid"
+     ],
+     "fc": "gas"
+    }
+   ],
+   "order": 65
+  },
+  {
+   "id": "pf_person_lenin",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Lenin",
+   "bridge_accept": [
+    "lenin",
+    "vladimir lenin"
+   ],
+   "bp": "Edison",
+   "bp_accept": [
+    "edison",
+    "thomas edison"
+   ],
+   "desc": "the leader of the Bolshevik Revolution",
+   "nb_c": "Einstein",
+   "nb_cp": "Picasso",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Vladimir",
+     "accept": [
+      "vladimir"
+     ],
+     "fbp": "Thomas",
+     "fbp_accept": [
+      "thomas"
+     ],
+     "fc": "Pablo"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "Russia",
+     "accept": [
+      "russia"
+     ],
+     "fbp": "United States",
+     "fbp_accept": [
+      "united states",
+      "usa",
+      "us",
+      "america"
+     ],
+     "fc": "Spain"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "Russian",
+     "accept": [
+      "russian"
+     ],
+     "fbp": "English",
+     "fbp_accept": [
+      "english"
+     ],
+     "fc": "Spanish"
+    }
+   ],
+   "order": 66
+  },
+  {
+   "id": "pf_city_cairo",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Cairo",
+   "bridge_accept": [
+    "cairo"
+   ],
+   "bp": "Paris",
+   "bp_accept": [
+    "paris"
+   ],
+   "desc": "the home city of the Al-Azhar Mosque",
+   "nb_c": "Rome",
+   "nb_cp": "Baghdad",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Egypt",
+     "accept": [
+      "egypt"
+     ],
+     "fbp": "France",
+     "fbp_accept": [
+      "france"
+     ],
+     "fc": "Iraq"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Nile",
+     "accept": [
+      "nile"
+     ],
+     "fbp": "Seine",
+     "fbp_accept": [
+      "seine"
+     ],
+     "fc": "Tigris"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Africa",
+     "accept": [
+      "africa"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Asia"
+    }
+   ],
+   "order": 67
+  },
+  {
+   "id": "pf_element_calcium",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "calcium",
+   "bridge_accept": [
+    "calcium"
+   ],
+   "bp": "oxygen",
+   "bp_accept": [
+    "oxygen"
+   ],
+   "desc": "the element that makes bones and teeth strong",
+   "nb_c": "iron",
+   "nb_cp": "gold",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "Ca",
+     "accept": [
+      "ca"
+     ],
+     "fbp": "O",
+     "fbp_accept": [
+      "o"
+     ],
+     "fc": "Au"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "20",
+     "accept": [
+      "20"
+     ],
+     "fbp": "8",
+     "fbp_accept": [
+      "8"
+     ],
+     "fc": "79"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "solid",
+     "accept": [
+      "solid"
+     ],
+     "fbp": "gas",
+     "fbp_accept": [
+      "gas"
+     ],
+     "fc": "solid"
+    }
+   ],
+   "order": 68
+  },
+  {
+   "id": "pf_person_dickens",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Dickens",
+   "bridge_accept": [
+    "dickens",
+    "charles dickens"
+   ],
+   "bp": "Picasso",
+   "bp_accept": [
+    "picasso",
+    "pablo picasso"
+   ],
+   "desc": "the novelist who wrote Oliver Twist",
+   "nb_c": "Shakespeare",
+   "nb_cp": "Einstein",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Charles",
+     "accept": [
+      "charles"
+     ],
+     "fbp": "Pablo",
+     "fbp_accept": [
+      "pablo"
+     ],
+     "fc": "Albert"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "England",
+     "accept": [
+      "england",
+      "united kingdom",
+      "uk",
+      "britain"
+     ],
+     "fbp": "Spain",
+     "fbp_accept": [
+      "spain"
+     ],
+     "fc": "Germany"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "English",
+     "accept": [
+      "english"
+     ],
+     "fbp": "Spanish",
+     "fbp_accept": [
+      "spanish"
+     ],
+     "fc": "German"
+    }
+   ],
+   "order": 69
+  },
+  {
+   "id": "pf_city_baghdad",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Baghdad",
+   "bridge_accept": [
+    "baghdad"
+   ],
+   "bp": "London",
+   "bp_accept": [
+    "london"
+   ],
+   "desc": "the home city of the medieval House of Wisdom",
+   "nb_c": "Paris",
+   "nb_cp": "Cairo",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Iraq",
+     "accept": [
+      "iraq"
+     ],
+     "fbp": "England",
+     "fbp_accept": [
+      "england",
+      "united kingdom",
+      "uk",
+      "britain",
+      "great britain"
+     ],
+     "fc": "Egypt"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Tigris",
+     "accept": [
+      "tigris"
+     ],
+     "fbp": "Thames",
+     "fbp_accept": [
+      "thames"
+     ],
+     "fc": "Nile"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 70
+  },
+  {
+   "id": "pf_element_mercury",
+   "group": "noncountry",
+   "category": "element",
+   "bridge": "mercury",
+   "bridge_accept": [
+    "mercury"
+   ],
+   "bp": "sodium",
+   "bp_accept": [
+    "sodium"
+   ],
+   "desc": "the toxic metal once used in thermometers",
+   "nb_c": "gold",
+   "nb_cp": "oxygen",
+   "relations": [
+    {
+     "rel": "symbol",
+     "raw": "The chemical symbol of {X} is",
+     "q": "The chemical symbol of {X} is ___.",
+     "answer": "Hg",
+     "accept": [
+      "hg"
+     ],
+     "fbp": "Na",
+     "fbp_accept": [
+      "na"
+     ],
+     "fc": "O"
+    },
+    {
+     "rel": "atomic_number",
+     "raw": "The atomic number of {X} is",
+     "q": "The atomic number of {X} is ___.",
+     "answer": "80",
+     "accept": [
+      "80"
+     ],
+     "fbp": "11",
+     "fbp_accept": [
+      "11"
+     ],
+     "fc": "8"
+    },
+    {
+     "rel": "state",
+     "raw": "At room temperature, {X} is a",
+     "q": "At room temperature, {X} is a ___.",
+     "answer": "liquid",
+     "accept": [
+      "liquid"
+     ],
+     "fbp": "solid",
+     "fbp_accept": [
+      "solid"
+     ],
+     "fc": "gas"
+    }
+   ],
+   "order": 71
+  },
+  {
+   "id": "pf_person_lincoln",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Lincoln",
+   "bridge_accept": [
+    "lincoln",
+    "abraham lincoln"
+   ],
+   "bp": "Einstein",
+   "bp_accept": [
+    "einstein",
+    "albert einstein"
+   ],
+   "desc": "the president who issued the Emancipation Proclamation",
+   "nb_c": "Shakespeare",
+   "nb_cp": "Picasso",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Abraham",
+     "accept": [
+      "abraham"
+     ],
+     "fbp": "Albert",
+     "fbp_accept": [
+      "albert"
+     ],
+     "fc": "Pablo"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "United States",
+     "accept": [
+      "united states",
+      "usa",
+      "us",
+      "america"
+     ],
+     "fbp": "Germany",
+     "fbp_accept": [
+      "germany"
+     ],
+     "fc": "Spain"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "English",
+     "accept": [
+      "english"
+     ],
+     "fbp": "German",
+     "fbp_accept": [
+      "german"
+     ],
+     "fc": "Spanish"
+    }
+   ],
+   "order": 72
+  },
+  {
+   "id": "pf_city_bangkok",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Bangkok",
+   "bridge_accept": [
+    "bangkok"
+   ],
+   "bp": "Rome",
+   "bp_accept": [
+    "rome"
+   ],
+   "desc": "the home city of the Wat Arun temple",
+   "nb_c": "Paris",
+   "nb_cp": "Cairo",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Thailand",
+     "accept": [
+      "thailand"
+     ],
+     "fbp": "Italy",
+     "fbp_accept": [
+      "italy"
+     ],
+     "fc": "Egypt"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Chao Phraya",
+     "accept": [
+      "chao phraya",
+      "chao"
+     ],
+     "fbp": "Tiber",
+     "fbp_accept": [
+      "tiber"
+     ],
+     "fc": "Nile"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 73
+  },
+  {
+   "id": "pf_person_bach",
+   "group": "noncountry",
+   "category": "person",
+   "bridge": "Bach",
+   "bridge_accept": [
+    "bach",
+    "johann sebastian bach"
+   ],
+   "bp": "Shakespeare",
+   "bp_accept": [
+    "shakespeare",
+    "william shakespeare"
+   ],
+   "desc": "the composer of the Brandenburg Concertos",
+   "nb_c": "Einstein",
+   "nb_cp": "Picasso",
+   "relations": [
+    {
+     "rel": "first_name",
+     "raw": "The first name of {X} was",
+     "q": "The first name of {X} was ___.",
+     "answer": "Johann",
+     "accept": [
+      "johann"
+     ],
+     "fbp": "William",
+     "fbp_accept": [
+      "william"
+     ],
+     "fc": "Pablo"
+    },
+    {
+     "rel": "birth_country",
+     "raw": "The country where {X} was born is",
+     "q": "The country where {X} was born is ___.",
+     "answer": "Germany",
+     "accept": [
+      "germany"
+     ],
+     "fbp": "England",
+     "fbp_accept": [
+      "england",
+      "united kingdom",
+      "uk",
+      "britain"
+     ],
+     "fc": "Spain"
+    },
+    {
+     "rel": "native_language",
+     "raw": "The native language of {X} was",
+     "q": "The native language of {X} was ___.",
+     "answer": "German",
+     "accept": [
+      "german"
+     ],
+     "fbp": "English",
+     "fbp_accept": [
+      "english"
+     ],
+     "fc": "Spanish"
+    }
+   ],
+   "order": 74
+  },
+  {
+   "id": "pf_city_montreal",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Montreal",
+   "bridge_accept": [
+    "montreal"
+   ],
+   "bp": "Berlin",
+   "bp_accept": [
+    "berlin"
+   ],
+   "desc": "the host city of Expo 67",
+   "nb_c": "Paris",
+   "nb_cp": "Cairo",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "Canada",
+     "accept": [
+      "canada"
+     ],
+     "fbp": "Germany",
+     "fbp_accept": [
+      "germany"
+     ],
+     "fc": "Egypt"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Saint Lawrence",
+     "accept": [
+      "saint lawrence",
+      "st. lawrence",
+      "st lawrence"
+     ],
+     "fbp": "Spree",
+     "fbp_accept": [
+      "spree"
+     ],
+     "fc": "Nile"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "North America",
+     "accept": [
+      "north america"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 75
+  },
+  {
+   "id": "pf_city_delhi",
+   "group": "noncountry",
+   "category": "city",
+   "bridge": "Delhi",
+   "bridge_accept": [
+    "delhi"
+   ],
+   "bp": "Vienna",
+   "bp_accept": [
+    "vienna"
+   ],
+   "desc": "the home city of the Red Fort",
+   "nb_c": "Paris",
+   "nb_cp": "Cairo",
+   "relations": [
+    {
+     "rel": "country",
+     "raw": "The country of {X} is",
+     "q": "The country of {X} is ___.",
+     "answer": "India",
+     "accept": [
+      "india"
+     ],
+     "fbp": "Austria",
+     "fbp_accept": [
+      "austria"
+     ],
+     "fc": "Egypt"
+    },
+    {
+     "rel": "river",
+     "raw": "The river that flows through {X} is the",
+     "q": "The river that flows through {X} is the ___.",
+     "answer": "Yamuna",
+     "accept": [
+      "yamuna"
+     ],
+     "fbp": "Danube",
+     "fbp_accept": [
+      "danube"
+     ],
+     "fc": "Nile"
+    },
+    {
+     "rel": "continent",
+     "raw": "The continent of {X} is",
+     "q": "The continent of {X} is ___.",
+     "answer": "Asia",
+     "accept": [
+      "asia"
+     ],
+     "fbp": "Europe",
+     "fbp_accept": [
+      "europe"
+     ],
+     "fc": "Africa"
+    }
+   ],
+   "order": 76
+  }
+ ],
+ "rejected": [
+  {
+   "bridge": "Beethoven",
+   "category": "person",
+   "reason": "B is not one token with a leading space"
+  },
+  {
+   "bridge": "Tolstoy",
+   "category": "person",
+   "reason": "B is not one token with a leading space"
+  },
+  {
+   "bridge": "Chopin",
+   "category": "person",
+   "reason": "B is not one token with a leading space"
+  },
+  {
+   "bridge": "Cervantes",
+   "category": "person",
+   "reason": "B is not one token with a leading space"
+  }
+ ]
+}

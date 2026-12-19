@@ -1,0 +1,263 @@
+{
+ "stage": "smoke",
+ "models": {
+  "qwen27": {
+   "model": "qwen27",
+   "mech": [
+    [
+     "letters single tokens",
+     true,
+     "{'A': [357], 'B': [417], 'single': True}"
+    ],
+    [
+     "choice prefix tokens equal W2's",
+     true,
+     ""
+    ],
+    [
+     "foil tokenizer recheck",
+     true,
+     ""
+    ],
+    [
+     "stream two row_item equal to Run 52",
+     true,
+     ""
+    ],
+    [
+     "stream two tgt equal to Run 52",
+     true,
+     ""
+    ],
+    [
+     "stream two clean_ok equal to Run 52",
+     true,
+     ""
+    ],
+    [
+     "stream one row_item equal to Run 52",
+     true,
+     ""
+    ],
+    [
+     "stream one tgt equal to Run 52",
+     true,
+     ""
+    ],
+    [
+     "stream one clean_ok equal to Run 52",
+     true,
+     ""
+    ],
+    [
+     "reproduces Run 52 two|MID|L0|mean",
+     true,
+     "0 items differ"
+    ],
+    [
+     "reproduces Run 52 one|MID|L0|mean",
+     true,
+     "0 items differ"
+    ],
+    [
+     "reproduces Run 52 two|MID|L0|zero",
+     true,
+     "0 items differ"
+    ],
+    [
+     "reproduces Run 52 one|MID|L0|zero",
+     true,
+     "0 items differ"
+    ],
+    [
+     "reproduces Run 52 two|MID|rand_raw|zero",
+     true,
+     "0 items differ"
+    ],
+    [
+     "reproduces Run 52 one|MID|rand_raw|zero",
+     true,
+     "0 items differ"
+    ],
+    [
+     "prefix activations HEAVY|L0mean",
+     false,
+     "max 17.5"
+    ],
+    [
+     "prefix activations HEAVY|L0zero",
+     false,
+     "max 36.2"
+    ],
+    [
+     "prefix activations MID|L0mean",
+     false,
+     "max 12"
+    ],
+    [
+     "prefix activations MID|L0zero",
+     false,
+     "max 15.5"
+    ],
+    [
+     "prefix activations clean",
+     true,
+     "max 0"
+    ],
+    [
+     "full clean CH2 accuracy >= 0.85",
+     true,
+     "0.974"
+    ],
+    [
+     "full clean median letter mass >= 0.5",
+     false,
+     "0.484"
+    ],
+    [
+     "full clean kept items >= 40",
+     true,
+     "75"
+    ]
+   ],
+   "mech_ok": false,
+   "n_kept": 11,
+   "full_clean": {
+    "acc": 0.9743589743589743,
+    "mass": 0.4843508042395115,
+    "kept": 75,
+    "said8": 105,
+    "n": 107
+   }
+  },
+  "gemma27": {
+   "model": "gemma27",
+   "mech": [
+    [
+     "letters single tokens",
+     true,
+     "{'A': [562], 'B': [603], 'single': True}"
+    ],
+    [
+     "choice prefix tokens equal W2's",
+     true,
+     ""
+    ],
+    [
+     "foil tokenizer recheck",
+     true,
+     ""
+    ],
+    [
+     "stream two row_item equal to Run 52",
+     true,
+     ""
+    ],
+    [
+     "stream two tgt equal to Run 52",
+     true,
+     ""
+    ],
+    [
+     "stream two clean_ok equal to Run 52",
+     true,
+     ""
+    ],
+    [
+     "stream one row_item equal to Run 52",
+     true,
+     ""
+    ],
+    [
+     "stream one tgt equal to Run 52",
+     true,
+     ""
+    ],
+    [
+     "stream one clean_ok equal to Run 52",
+     true,
+     ""
+    ],
+    [
+     "reproduces Run 52 two|LATE-W|L0|mean",
+     true,
+     "0 items differ"
+    ],
+    [
+     "reproduces Run 52 one|LATE-W|L0|mean",
+     true,
+     "0 items differ"
+    ],
+    [
+     "reproduces Run 52 two|LATE-W|L0|zero",
+     true,
+     "0 items differ"
+    ],
+    [
+     "reproduces Run 52 one|LATE-W|L0|zero",
+     true,
+     "0 items differ"
+    ],
+    [
+     "reproduces Run 52 two|LATE-W|rand_raw|zero",
+     true,
+     "0 items differ"
+    ],
+    [
+     "reproduces Run 52 one|LATE-W|rand_raw|zero",
+     true,
+     "0 items differ"
+    ],
+    [
+     "prefix activations EARLY|L0mean",
+     false,
+     "max 1.15e+05"
+    ],
+    [
+     "prefix activations EARLY|L0zero",
+     false,
+     "max 1.09e+05"
+    ],
+    [
+     "prefix activations LATE-W|L0mean",
+     false,
+     "max 5.99e+04"
+    ],
+    [
+     "prefix activations LATE-W|L0zero",
+     false,
+     "max 6.4e+04"
+    ],
+    [
+     "prefix activations clean",
+     true,
+     "max 0"
+    ],
+    [
+     "full clean CH2 accuracy >= 0.85",
+     true,
+     "0.961"
+    ],
+    [
+     "full clean median letter mass >= 0.5",
+     true,
+     "0.917"
+    ],
+    [
+     "full clean kept items >= 40",
+     true,
+     "71"
+    ]
+   ],
+   "mech_ok": false,
+   "n_kept": 11,
+   "full_clean": {
+    "acc": 0.9605263157894737,
+    "mass": 0.9172830665502261,
+    "kept": 71,
+    "said8": 99,
+    "n": 101
+   }
+  }
+ }
+}

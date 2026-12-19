@@ -1,0 +1,33 @@
+{
+ "source": "modal billing report --for today/yesterday --json, the app lw600-r49",
+ "checks": [
+  {
+   "utc": "2026-12-03T02:07:47Z",
+   "run49_usd": 0.51694928,
+   "before_production": true,
+   "rows": [
+    {
+     "object_id": "ap-tpKlkGs0ygAodYB97uLpaE",
+     "description": "lw600-r49",
+     "environment": "main",
+     "interval_start": "2026-12-03T00:00:00",
+     "cost": "0.51694928"
+    }
+   ]
+  },
+  {
+   "utc": "2026-12-03T03:00:59Z",
+   "run49_usd": 3.5457023,
+   "before_production": false,
+   "rows": [
+    {
+     "object_id": "ap-tpKlkGs0ygAodYB97uLpaE",
+     "description": "lw600-r49",
+     "environment": "main",
+     "interval_start": "2026-12-03T00:00:00",
+     "cost": "3.54570230"
+    }
+   ]
+  }
+ ]
+}

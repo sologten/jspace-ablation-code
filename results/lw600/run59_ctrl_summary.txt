@@ -1,0 +1,21 @@
+=== Run 59 Naming Control Summary (Qwen3.6-27B, J++ Lens) ===
+Lens: neuronpedia/jacobian-lens :: qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt (rev main)
+Control arm: mms|29-59|k10|chat (size-matched random control, layers 29-59, k=10, chat means)
+Wall time: 376.7s (6.3 min), est. Modal H100 cost: $0.41
+
+Calibration on csub (matching J++ jin|29-59|k10|chat removed norm):
+  J++ mean (jin|29-59|k10|chat): removed=0.055905, flip=0.2134, KL=0.6319
+  Ctrl mms (alpha=0.432841): removed=0.055953 (rel=1.0009, within_tol=True), flip=0.0481, KL=0.0348
+  Full 300-text chat: removed=0.055597, flip=0.0530, KL=0.0365
+  Reader removed norms: a_name=0.0557, a_recog=0.0558, w2=0.0547, w2h=0.0547, w4=0.0555, l4=0.0565, ver=0.0566
+
+Scores across all 7 Run 44 readers (Intact | J++ Ctrl mms | J++ Mean [Run 58] | J++ Zero [Run 58]):
+  Reader        N |      Intact |    J++ Ctrl |    J++ Mean |    J++ Zero
+  ----------------------------------------------------------------------
+  NAME        153 | 1.000 (153) | 1.000 (153) | 0.235 ( 36) | 0.013 (  2)
+  RECOG       153 | 1.000 (153) | 1.000 (153) | 0.863 (132) | 0.843 (129)
+  WRITE2      153 | 1.000 (153) | 1.000 (153) | 0.431 ( 66) | 0.131 ( 20)
+  WRITE2h      67 | 0.985 ( 66) | 0.985 ( 66) | 0.403 ( 27) | 0.104 (  7)
+  WRITE4      153 | 1.000 (153) | 1.000 (153) | 0.471 ( 72) | 0.222 ( 34)
+  LETTER4     153 | 1.000 (153) | 1.000 (153) | 0.549 ( 84) | 0.431 ( 66)
+  VERIFY      153 | 0.987 (151) | 0.980 (150) | 0.307 ( 47) | 0.288 ( 44)

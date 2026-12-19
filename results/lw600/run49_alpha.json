@@ -1,0 +1,30 @@
+{
+ "alpha": 0.35820584602675737,
+ "ratio_heavy": 0.041683536814525725,
+ "ratio_control": 0.041691315712523644,
+ "band": "28-59",
+ "k": 10,
+ "mu": "chat",
+ "how": "lesion_formats.calibrate's logic in the Run 49 smoke call (run49_probe.py hook): realised mean ||delta||/||h|| (step-free forward pass, every real position, mean over the band's layers, prompt-weighted) on Run 20's 100 chat-wrapped neutral texts (csub); HEAVY = jin 28-59 k10 chat means; CONTROL = mms 28-59 k10 chat means (run44_probe._mms_edit_u); alpha 0.35 and 0.6, then log-log secant steps until within CAL_TOL 0.1 (relative); the closest trial kept. within_tol True, rel 1.0002, 3 trials",
+ "trials": [
+  {
+   "alpha": 0.35,
+   "removed": 0.04074436362425331,
+   "flip": 0.03534283459186549,
+   "kl": 0.017841635826043784
+  },
+  {
+   "alpha": 0.6,
+   "removed": 0.06922335415147245,
+   "flip": 0.06059481382369991,
+   "kl": 0.052193081299774347
+  },
+  {
+   "alpha": 0.35820584602675737,
+   "removed": 0.041691315712523644,
+   "flip": 0.036244777441024834,
+   "kl": 0.018706156882690266
+  }
+ ],
+ "source": "results/lw600/run49_parts/qwen27_smk_r49.json"
+}

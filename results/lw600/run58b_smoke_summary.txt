@@ -1,0 +1,26 @@
+lw600 Run 58b (smoke): the two-step answers of Run 53c on the J++ lens, beside the stored J-lens call. Readings are LW600_prereg_run58_addendum2.md's.
+  lens loaded: {'repo': 'neuronpedia/jacobian-lens', 'file': 'qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt', 'rev': 'main'}; lens_rev main -> J++ file
+  in-memory changes: {"lens": {"before": {"jlens": ["neuronpedia/jacobian-lens", "qwen3.6-27b/jlens/Salesforce-wikitext/Qwen3.6-27B_jacobian_lens_n1000.pt", ["d2527c3cdbaa60dd4b65cbca1604921f044e989a", "qwen-n1000", "main"]], "model_id": "Qwen/Qwen3.6-27B"}, "after": ["neuronpedia/jacobian-lens", "qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt", ["main"]]}, "conds53": ["clean", "HEAVY|L0mean", "HEAVY|rand_raw", "HEAVY|L0zero"]}
+  container: wall 1.9 min, conditions ['clean', 'HEAVY|L0mean', 'HEAVY|rand_raw', 'HEAVY|L0zero'], skipped [], errors [], done True
+  J++: two-step rows 12, with a checked wrong option 12, kept items K 11
+    arm            | WRITTEN | first token | PICK (both orders) | pick by margin | LOST | PICK OF LOST | letter mass, median | norm removed
+    intact         | 11/11 | 11 | 11 | 11 | 0 | 0/0 -- | 0.496 | --
+    random control | 9/11 | 9 | 11 | 11 | 2 | 2/2 1.000 [1.000, 1.000] | 0.512 | 0.1506
+    mean reset     | 2/11 | 2 | 8 | 10 | 9 | 7/9 0.778 [0.444, 1.000] | 0.400 | 0.0428
+    zero reset     | 1/11 | 1 | 8 | 11 | 10 | 8/10 0.800 [0.500, 1.000] | 0.485 | 0.0735
+  J-lens (stored): two-step rows 12, with a checked wrong option 12, kept items K 11
+    arm            | WRITTEN | first token | PICK (both orders) | pick by margin | LOST | PICK OF LOST | letter mass, median | norm removed
+    intact         | 11/11 | 11 | 11 | 11 | 0 | 0/0 -- | 0.496 | --
+    random control | 10/11 | 9 | 11 | 11 | 1 | 1/1 1.000 [1.000, 1.000] | 0.539 | 0.1426
+    mean reset     | 6/11 | 5 | 10 | 11 | 5 | 4/5 0.800 [0.400, 1.000] | 0.643 | 0.0312
+    zero reset     | 0/11 | 0 | 9 | 10 | 11 | 9/11 0.818 [0.545, 1.000] | 0.999 | 0.0548
+  READING, J++ mean reset: PICKS PARTLY LOST (LITTLE DAMAGE). WRITTEN 2 of 11, PICK 8, PICK OF LOST 7 of 9 0.778 [0.444, 1.000]
+  READING, J++ zero reset: PICKS PARTLY LOST (LITTLE DAMAGE). WRITTEN 1 of 11, PICK 8, PICK OF LOST 8 of 10 0.800 [0.500, 1.000]
+  items kept by both calls 11 (J++ 11, J-lens 11)
+    intact         J-lens minus J++: WRITTEN 0.000 [0.000, 0.000], PICK 0.000 [0.000, 0.000]; items whose WRITTEN differs 0, PICK differs 0, eight tokens differ 0
+    random control J-lens minus J++: WRITTEN 0.091 [0.000, 0.273], PICK 0.000 [0.000, 0.000]; items whose WRITTEN differs 1, PICK differs 0, eight tokens differ 6
+    mean reset     J-lens minus J++: WRITTEN 0.364 [0.000, 0.727], PICK 0.182 [0.000, 0.455]; items whose WRITTEN differs 6, PICK differs 2, eight tokens differ 10
+    zero reset     J-lens minus J++: WRITTEN -0.091 [-0.273, 0.000], PICK 0.091 [0.000, 0.273]; items whose WRITTEN differs 1, PICK differs 1, eight tokens differ 11
+  clean condition against the stored call: first token differs on 0 of 12 items, leading letter on 0 of 24 choice rows, eight written tokens on 0 of 12
+  norm removed by the mean reset: J-lens 0.031178333214484155, J++ 0.042771136621013284; by the random control: J-lens 0.1425980527419597, J++ 0.15055917343124747
+  STOPPING CHECKS (smoke): no error or skip True; J++ lens True; clean equals the stored call True; norm removed above zero and not the J-lens value True

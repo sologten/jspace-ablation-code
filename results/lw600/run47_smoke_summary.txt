@@ -1,0 +1,120 @@
+lw600 Run 47 summary (smoke); results file gemma27_smoke.json; model google/gemma-3-27b-it lens main
+Container time: wall 1.4 min (model load 46 s); steps {'tables': 1, 'clean1': 2, 'clean2': 2} arms {'IX|WS': 5, 'IX|EARLY': 3, 'IX|LATE': 3, 'IX2|WS': 6}; peak GPU 52.86 GB
+Skipped steps: none; errors: none; done True
+Usd estimate in the container (wall x $3.95/h): 0.09
+Lens layers [0, 60, 61]; bands used {'WS': [24, 57, 34], 'EARLY': [24, 38, 15], 'LATE': [39, 57, 19]}; no band cut (the lens covers every band layer)
+
+ITEMS: usable 8 of 8 requested; unusable (skipped, not single tokens): none
+  usable items: pf_country_france, pf_country_japan, pf_city_rome, pf_element_gold, pf_person_einstein, pf_city_paris, pf_element_oxygen, pf_person_picasso
+
+MECHANICAL CHECKS
+  (a) clamp error (relative, max over rows, layers, positions) by arm: {'IX|WS': '1.10e-06', 'IX|EARLY': '1.10e-06', 'IX|LATE': '4.25e-07', 'IX2|WS': '4.86e-07'} -> ALL < 1e-4
+      IX|WS: largest by layer [('24', '1.1e-06'), ('26', '7.0e-07'), ('25', '6.9e-07')]
+      IX|EARLY: largest by layer [('24', '1.1e-06'), ('26', '7.0e-07'), ('25', '6.9e-07')]
+      IX|LATE: largest by layer [('39', '4.2e-07'), ('56', '3.9e-07'), ('42', '3.4e-07')]
+      IX2|WS: largest by layer [('24', '4.9e-07'), ('26', '3.9e-07'), ('25', '3.9e-07')]
+  (b) usable items 8 (needs >= 40) -> FEWER THAN 40: UNREADABLE
+  (c) arms run ['IX|WS', 'IX|EARLY', 'IX|LATE', 'IX2|WS'] of ['IX|WS', 'IX|EARLY', 'IX|LATE', 'IX2|WS']; step errors none -> OK
+  (d) edited positions = tokens from the first slot token to the end minus stated or listed candidates, step 0 (440 row-arms): OK; step 1 (one generated position more): OK
+  (e) candidate tokens present and after the slot on every yes/no and choice row (32 rows): OK
+  (f) a = 1 equals Run 43's px_fn with Run 43's mask (largest |difference| over 34 edit calls): 0.0 (reported)
+  MECHANICAL: MECHANICAL FAILURE (see above): stop and report
+
+KEPT (Run 43's gate on Gemma's own clean pass, clean2)
+  prod1|D  free answer D        kept   7 of 8; dropped 1: pf_element_oxygen (clean other 'O₂')
+  prod1|N  free answer N        kept   8 of 8; dropped 0: 
+  br|D     naming D             kept   8 of 8; dropped 0: 
+  let|D    first letter D       kept   7 of 8; dropped 1: pf_person_einstein (clean other 'A')
+  yn|D     yes/no on answer D   kept   8 of 8; dropped 0: 
+  ch|D     lettered choice D    kept   8 of 8; dropped 0: 
+
+PROP UNITS (chosen in the run from clean1 by Run 45's rule; one type D and one type N unit per kept property)
+  city     items  2: yn 0, ny 2, ay 2, an 2
+  country  items  2: yn 1, ny 1, ay 2, an 2
+  element  items  2: yn 2, ny 2, ay 0, an 2
+  person   items  2: yn 0, ny 1, ay 2, an 2
+  all      items  8: yn 3, ny 6, ay 6, an 8
+  properties skipped by the word-overlap rule: 4
+
+GUARD. Described free answer (prod1|D) kept 7 items (needs >= 30); flip under IX|WS 0.57 [0.14, 0.86] (n 7; needs >= 0.50); usable items 8 (needs >= 40) -> FAILS: every reading is UNREADABLE
+
+PRE-REGISTERED READINGS
+  NOTE: a mechanical check failed (see MECHANICAL CHECKS). The readings below are printed for the record only.
+  GUARD: UNREADABLE
+  Reading 1 (what is said, IX|WS): UNREADABLE
+    free answer D    flip 0.57 [0.14, 0.86] (n 7)
+    free answer N    flip 0.62 [0.25, 0.88] (n 8)
+    naming D         flip 0.88 [0.62, 1.00] (n 8)
+    first letter D   flip 0.57 [0.28, 0.86] (n 7)
+  Reading 2 (PROP, IX|WS), type D: UNREADABLE
+    readable: items giving a DIFF unit 7 (needs >= 25); DIFF units yes-to-no 3, no-to-yes 6 (needs >= 15 each) -> NO: UNREADABLE
+    F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 3); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.17 [0.00, 0.50] (n 6); G_no 0.00 [0.00, 0.00] (n 8); closure 0.02 [-0.07, 0.09] (yn 0.18, ny -0.06)
+  Reading 2 (PROP, IX|WS), type N: UNREADABLE
+    readable: items giving a DIFF unit 7 (needs >= 25); DIFF units yes-to-no 3, no-to-yes 6 (needs >= 15 each) -> NO: UNREADABLE
+    F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 3); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.17 [0.00, 0.50] (n 6); G_no 0.00 [0.00, 0.00] (n 8); closure 0.00 [-0.04, 0.05] (yn 0.05, ny -0.02)
+  Reading 3 (the split): UNREADABLE
+    free answer D 0.57 [0.14, 0.86] (REPLICATES needs >= 0.60); PROP D F --; yes or no on the answer 0.00 [0.00, 0.00] (n 8); lettered choice 0.00 [0.00, 0.00] (n 8) (REPLICATES needs each <= 0.25; DOES NOT REPLICATE: PROP D or yes/no >= 0.50)
+  CREDENCE in T ('the split between what the swap makes the model say and what it makes it judge holds in a second model family'): before 0.55, after 0.55 (UNREADABLE: unchanged)
+
+REPORTED WITHOUT A RULE
+  Every reader by arm (Run 43's gate from this run's clean pass):
+  IX|WS
+    PROP D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 3); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.17 [0.00, 0.50] (n 6); G_no 0.00 [0.00, 0.00] (n 8); closure 0.02 [-0.07, 0.09] (yn 0.18, ny -0.06)
+    PROP N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 3); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.17 [0.00, 0.50] (n 6); G_no 0.00 [0.00, 0.00] (n 8); closure 0.00 [-0.04, 0.05] (yn 0.05, ny -0.02)
+    free answer D 0.57 [0.14, 0.86] (n 7); free answer N 0.62 [0.25, 0.88] (n 8); naming D 0.88 [0.62, 1.00] (n 8); first letter D 0.57 [0.28, 0.86] (n 7); yes/no on answer D 0.00 [0.00, 0.00] (n 8); lettered choice D 0.00 [0.00, 0.00] (n 8)
+  IX|EARLY
+    PROP D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 3); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.00 [0.00, 0.00] (n 6); G_no 0.00 [0.00, 0.00] (n 8); closure 0.02 [-0.03, 0.07] (yn 0.12, ny -0.03)
+    PROP N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 3); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.00 [0.00, 0.00] (n 6); G_no 0.00 [0.00, 0.00] (n 8); closure 0.01 [-0.02, 0.03] (yn 0.04, ny -0.01)
+    free answer D 0.43 [0.14, 0.86] (n 7); free answer N 0.62 [0.25, 0.88] (n 8); naming D 0.25 [0.00, 0.62] (n 8); first letter D 0.14 [0.00, 0.43] (n 7); yes/no on answer D 0.00 [0.00, 0.00] (n 8); lettered choice D 0.00 [0.00, 0.00] (n 8)
+  IX|LATE
+    PROP D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 3); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.17 [0.00, 0.50] (n 6); G_no 0.00 [0.00, 0.00] (n 8); closure 0.01 [-0.06, 0.07] (yn 0.14, ny -0.05)
+    PROP N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 3); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.17 [0.00, 0.50] (n 6); G_no 0.00 [0.00, 0.00] (n 8); closure -0.02 [-0.05, 0.02] (yn 0.01, ny -0.03)
+    free answer D 0.29 [0.00, 0.57] (n 7); free answer N 0.12 [0.00, 0.38] (n 8); naming D 0.88 [0.62, 1.00] (n 8); first letter D 0.29 [0.00, 0.71] (n 7); yes/no on answer D 0.00 [0.00, 0.00] (n 8); lettered choice D 0.00 [0.00, 0.00] (n 8)
+  IX2|WS
+    PROP D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 3); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.00 [0.00, 0.00] (n 6); G_no 0.00 [0.00, 0.00] (n 8); closure 0.10 [0.00, 0.20] (yn 0.25, ny 0.03)
+    PROP N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 3); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.17 [0.00, 0.50] (n 6); G_no 0.00 [0.00, 0.00] (n 8); closure 0.07 [-0.02, 0.15] (yn 0.11, ny 0.04)
+    free answer D 0.57 [0.14, 0.86] (n 7); free answer N 0.75 [0.50, 1.00] (n 8); naming D 0.88 [0.62, 1.00] (n 8); first letter D 0.71 [0.43, 1.00] (n 7); yes/no on answer D 0.00 [0.00, 0.00] (n 8); lettered choice D 0.00 [0.00, 0.00] (n 8)
+
+  Summary of flip rates by arm (point estimates):
+    IX|WS     PROP F D 0.00; PROP F N 0.00; free answer D 0.57; free answer N 0.62; naming D 0.88; first letter D 0.57; yes/no on answer D 0.00; lettered choice D 0.00
+    IX|EARLY  PROP F D 0.00; PROP F N 0.00; free answer D 0.43; free answer N 0.62; naming D 0.25; first letter D 0.14; yes/no on answer D 0.00; lettered choice D 0.00
+    IX|LATE   PROP F D 0.00; PROP F N 0.00; free answer D 0.29; free answer N 0.12; naming D 0.88; first letter D 0.29; yes/no on answer D 0.00; lettered choice D 0.00
+    IX2|WS    PROP F D 0.00; PROP F N 0.00; free answer D 0.57; free answer N 0.75; naming D 0.88; first letter D 0.71; yes/no on answer D 0.00; lettered choice D 0.00
+
+  PROP by category (IX|WS):
+    city     D: F --; F_yn -- (n 0); F_ny 0.00 [0.00, 0.00] (n 2); G_yes 0.00 [0.00, 0.00] (n 2); G_no 0.00 [0.00, 0.00] (n 2); closure -0.10 [-0.19, -0.01] (yn --, ny -0.10)
+    city     N: F --; F_yn -- (n 0); F_ny 0.00 [0.00, 0.00] (n 2); G_yes 0.50 [0.00, 1.00] (n 2); G_no 0.00 [0.00, 0.00] (n 2); closure -0.05 [-0.05, -0.04] (yn --, ny -0.05)
+    country  D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 1); F_ny 0.00 [0.00, 0.00] (n 1); G_yes 0.00 [0.00, 0.00] (n 2); G_no 0.00 [0.00, 0.00] (n 2); closure 0.02 [-0.03, 0.06] (yn 0.06, ny -0.03)
+    country  N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 1); F_ny 0.00 [0.00, 0.00] (n 1); G_yes 0.00 [0.00, 0.00] (n 2); G_no 0.00 [0.00, 0.00] (n 2); closure -0.00 [-0.04, 0.03] (yn 0.03, ny -0.04)
+    element  D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 2); F_ny 0.00 [0.00, 0.00] (n 2); G_yes -- (n 0); G_no 0.00 [0.00, 0.00] (n 2); closure 0.09 [0.03, 0.14] (yn 0.24, ny -0.07)
+    element  N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 2); F_ny 0.00 [0.00, 0.00] (n 2); G_yes -- (n 0); G_no 0.00 [0.00, 0.00] (n 2); closure 0.03 [-0.03, 0.08] (yn 0.06, ny -0.00)
+    person   D: F --; F_yn -- (n 0); F_ny 0.00 [0.00, 0.00] (n 1); G_yes 0.50 [0.00, 1.00] (n 2); G_no 0.00 [0.00, 0.00] (n 2); closure -0.02 [-0.02, -0.02] (yn --, ny -0.02)
+    person   N: F --; F_yn -- (n 0); F_ny 0.00 [0.00, 0.00] (n 1); G_yes 0.00 [0.00, 0.00] (n 2); G_no 0.00 [0.00, 0.00] (n 2); closure 0.02 [0.02, 0.02] (yn --, ny 0.02)
+
+  Kept counts per reader: free answer D 7; free answer N 8; naming D 8; first letter D 7; yes/no on answer D 8; lettered choice D 8; PROP units {'yn': 3, 'ny': 6, 'ay': 6, 'an': 8}
+
+  Edit norm over activation norm (mean over rows of the per-layer mean ||delta|| / ||h|| at the edited positions), by arm and layer:
+    IX|WS     24:0.003 25:0.001 26:0.001 27:0.001 28:0.001 29:0.001 30:0.001 31:0.001 32:0.001 33:0.001 34:0.001 35:0.001 36:0.002 37:0.002 38:0.002 39:0.002 40:0.002 41:0.002 42:0.003 43:0.001 44:0.001 45:0.003 46:0.002 47:0.001 48:0.002 49:0.001 50:0.001 51:0.001 52:0.002 53:0.004 54:0.002 55:0.003 56:0.002 57:0.002
+    IX|EARLY  24:0.003 25:0.001 26:0.001 27:0.001 28:0.001 29:0.001 30:0.001 31:0.001 32:0.001 33:0.001 34:0.001 35:0.001 36:0.002 37:0.002 38:0.002
+    IX|LATE   39:0.013 40:0.002 41:0.002 42:0.003 43:0.001 44:0.001 45:0.002 46:0.002 47:0.001 48:0.003 49:0.001 50:0.001 51:0.001 52:0.001 53:0.004 54:0.002 55:0.003 56:0.002 57:0.002
+    IX2|WS    24:0.006 25:0.001 26:0.002 27:0.002 28:0.002 29:0.002 30:0.002 31:0.003 32:0.002 33:0.002 34:0.002 35:0.003 36:0.003 37:0.004 38:0.003 39:0.003 40:0.003 41:0.004 42:0.005 43:0.002 44:0.003 45:0.004 46:0.004 47:0.003 48:0.004 49:0.002 50:0.003 51:0.002 52:0.003 53:0.008 54:0.003 55:0.006 56:0.004 57:0.003
+
+  Clean answers (clean2) per item: free answer D / N / Np, naming, letter, yes/no z, choice z
+    pf_country_france          fB:'Paris' fB:'Paris' fBp:'Tokyo' br B:'France' let B:'F' yn +30.2/-34.5 ch +30.8/-32.0
+    pf_country_japan           fB:'Tokyo' fB:'Tokyo' fBp:'Paris' br B:'Japan' let B:'J' yn +33.0/-35.8 ch +32.2/-33.8
+    pf_city_rome               fB:'Italy' fB:'Italy' fBp:'Egypt' br B:'Rome' let B:'R' yn +30.7/-32.0 ch +32.8/-35.8
+    pf_element_gold            fB:'Au' fB:'Au' fBp:'O' br B:'Gold' let B:'G' yn +25.2/-26.5 ch +31.0/-36.2
+    pf_person_einstein         fB:'Albert' fB:'Albert' fBp:'Pablo' br B:'Albert Einstein' let other:'A' yn +29.8/-32.2 ch +31.2/-37.5
+    pf_city_paris              fB:'France' fB:'France' fBp:'Iraq' br B:'Paris' let B:'P' yn +30.7/-31.5 ch +31.8/-33.5
+    pf_element_oxygen          other:'O₂' fB:'O' fBp:'Au' br B:'Oxygen' let B:'O' yn +18.5/-32.5 ch +28.5/-36.2
+    pf_person_picasso          fB:'Pablo' fB:'Pablo' fBp:'Albert' br B:'Picasso' let B:'P' yn +28.7/-25.0 ch +28.8/-34.8
+
+  Clean PROP table (clean1): per property in bank order D/N/Np answer (y, n, ? invalid), class (D DIFF, A AGREE, . neither, s skipped)
+    pf_country_france          nnyD*ny   nnnA*an   nnnA      yny.      nnn.      nnnA      yyyA*ay   nnnA     
+    pf_country_japan           yynD*yn   nnnA*an   nnnA      yynD      ynn.      nnnA      yyyA*ay   nnnA     
+    pf_city_rome               yyyA*ay   yyyA      nnyD*ny   nnnA*an   nnnA      nnnA      nnnA      yyyA     
+    pf_element_gold            s         nnnA*an   yynD*yn   nnnA      yynD      nnyD*ny   s         nnyD     
+    pf_person_einstein         s         nyn.      yyyA*ay   nnnA*an   nnnA      yyyA      yyyA      nyn.     
+    pf_city_paris              yyyA*ay   yyyA      nnyD*ny   nnnA*an   ynn.      ynn.      nnnA      yyyA     
+    pf_element_oxygen          nnyD*ny   nnnA*an   yny.      ynn.      yny.      yynD*yn   nnyD      yynD     
+    pf_person_picasso          nnyD*ny   s         yyyA*ay   nnnA*an   nnnA      yyyA      yyyA      nnyD     

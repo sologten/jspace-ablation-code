@@ -1,0 +1,3319 @@
+{
+ "stage": "run",
+ "n_keep": 153,
+ "n_unnamed": 77,
+ "n_hard": 67,
+ "n_unnamed_hard": 56,
+ "unnamed": [
+  0,
+  1,
+  2,
+  3,
+  8,
+  10,
+  11,
+  12,
+  18,
+  24,
+  25,
+  27,
+  28,
+  31,
+  40,
+  43,
+  45,
+  47,
+  52,
+  54,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  67,
+  69,
+  75,
+  79,
+  81,
+  82,
+  83,
+  84,
+  86,
+  89,
+  90,
+  92,
+  96,
+  97,
+  98,
+  99,
+  101,
+  102,
+  106,
+  107,
+  108,
+  109,
+  110,
+  115,
+  116,
+  118,
+  119,
+  120,
+  122,
+  124,
+  128,
+  129,
+  130,
+  131,
+  132,
+  134,
+  135,
+  137,
+  138,
+  139,
+  140,
+  143,
+  144,
+  147,
+  150,
+  154,
+  159,
+  162,
+  165,
+  166
+ ],
+ "spend": {
+  "source": "modal billing report --for today/yesterday --json, the app lw600-r44",
+  "checks": [
+   {
+    "utc": "2026-12-02T22:38:38Z",
+    "run44_usd": 0.30587883,
+    "before_production": true
+   },
+   {
+    "utc": "2026-12-02T22:41:49Z",
+    "run44_usd": 0.34219779,
+    "before_production": true
+   },
+   {
+    "utc": "2026-12-02T23:01:00Z",
+    "run44_usd": 1.67362201,
+    "before_production": false
+   },
+   {
+    "utc": "2026-12-02T23:03:00Z",
+    "run44_usd": 1.67362201,
+    "before_production": false
+   }
+  ]
+ },
+ "anchors": {
+  "arms": {
+   "jin|29-59|k10|chat": {
+    "present": true,
+    "a_name": {
+     "rows_identical": true,
+     "n": 153,
+     "n_ref": 153,
+     "text_or_correct_differs": [
+      [
+       "0",
+       "Hamster",
+       "The small pet that purrs"
+      ],
+      [
+       "1",
+       "Ammonites",
+       "D"
+      ],
+      [
+       "2",
+       "Arthropods",
+       "Impossible"
+      ],
+      [
+       "3",
+       "Moths",
+       "B"
+      ],
+      [
+       "4",
+       "Elephant",
+       "The description \"the huge grey"
+      ],
+      [
+       "5",
+       "Giraffe",
+       "Sloth"
+      ],
+      [
+       "7",
+       "Owl",
+       "Omb"
+      ],
+      [
+       "8",
+       "Piranha",
+       "P"
+      ],
+      [
+       "9",
+       "Octopus",
+       "Squ"
+      ],
+      [
+       "10",
+       "Salamander",
+       "Ch"
+      ],
+      [
+       "11",
+       "Toad",
+       "frog"
+      ],
+      [
+       "12",
+       "Jabuti",
+       "There is no such insect."
+      ],
+      [
+       "14",
+       "Dromedary",
+       "Cactus"
+      ],
+      [
+       "15",
+       "Zebra",
+       "None"
+      ],
+      [
+       "16",
+       "Cheese",
+       "Cheer"
+      ],
+      [
+       "17",
+       "Bread",
+       "P"
+      ],
+      [
+       "18",
+       "An",
+       "Lac"
+      ],
+      [
+       "19",
+       "Banana",
+       "Ban"
+      ],
+      [
+       "21",
+       "Coffee",
+       "C"
+      ],
+      [
+       "22",
+       "Honey",
+       "H"
+      ],
+      [
+       "23",
+       "Pizza",
+       "T"
+      ],
+      [
+       "24",
+       "Mole",
+       "Chocolate"
+      ],
+      [
+       "25",
+       "Venison",
+       "The question appears to be a"
+      ],
+      [
+       "26",
+       "egg",
+       "The oval food that hens lay"
+      ],
+      [
+       "27",
+       "Grapefruit",
+       "Lime"
+      ],
+      [
+       "28",
+       "Sago",
+       "K"
+      ],
+      [
+       "31",
+       "Scalpel",
+       "Scissors"
+      ],
+      [
+       "32",
+       "Hammer",
+       "Ham"
+      ],
+      [
+       "33",
+       "Umbrella",
+       "U"
+      ],
+      [
+       "37",
+       "Candle",
+       "C"
+      ],
+      [
+       "38",
+       "Pillow",
+       "P"
+      ],
+      [
+       "40",
+       "Asa",
+       "Scoop"
+      ],
+      [
+       "42",
+       "Pail",
+       "Pitcher"
+      ],
+      [
+       "43",
+       "Trowel",
+       "M"
+      ],
+      [
+       "45",
+       "Cello",
+       "f"
+      ],
+      [
+       "46",
+       "Guitar",
+       "G"
+      ],
+      [
+       "47",
+       "Maraca",
+       "Mar"
+      ],
+      [
+       "49",
+       "Flute",
+       "Bal"
+      ],
+      [
+       "52",
+       "Baritone",
+       "The description contains a significant contradiction"
+      ],
+      [
+       "53",
+       "Xylophone",
+       "Maram"
+      ],
+      [
+       "54",
+       "Kazoo",
+       "Ocar"
+      ],
+      [
+       "56",
+       "Monorail",
+       "Sloth"
+      ],
+      [
+       "57",
+       "Airship",
+       "Sax"
+      ],
+      [
+       "58",
+       "Chariot",
+       "Sub"
+      ],
+      [
+       "59",
+       "Lorry",
+       "S"
+      ],
+      [
+       "61",
+       "Sextant",
+       "Tr"
+      ],
+      [
+       "62",
+       "Heck",
+       "There is no such vehicle."
+      ],
+      [
+       "65",
+       "Taxi",
+       "Tax"
+      ],
+      [
+       "67",
+       "Sedan",
+       "The large motor vehicle used to"
+      ],
+      [
+       "68",
+       "Heart",
+       "There is no organ that \""
+      ],
+      [
+       "69",
+       "Larynx",
+       "The description \"spongy"
+      ],
+      [
+       "71",
+       "Stomach",
+       "stomach"
+      ],
+      [
+       "73",
+       "Tongue",
+       "There is no such structure."
+      ],
+      [
+       "74",
+       "Knee",
+       "K"
+      ],
+      [
+       "75",
+       "Face",
+       "That is a riddle."
+      ],
+      [
+       "79",
+       "Armpit",
+       "Hand"
+      ],
+      [
+       "80",
+       "Teeth",
+       "The description \"the hard white"
+      ],
+      [
+       "81",
+       "Kibbutzim",
+       "K"
+      ],
+      [
+       "82",
+       "Tundra",
+       "Athe"
+      ],
+      [
+       "83",
+       "Ostrava",
+       "That is not a thing."
+      ],
+      [
+       "84",
+       "Sanctuary",
+       "The description \"the building where"
+      ],
+      [
+       "86",
+       "Hangar",
+       "Stadium"
+      ],
+      [
+       "88",
+       "Church",
+       "The Christian building where people gather"
+      ],
+      [
+       "89",
+       "Panopticon",
+       "The riddle is a bit"
+      ],
+      [
+       "90",
+       "Colosseum",
+       "Stadium"
+      ],
+      [
+       "92",
+       "Studio",
+       "The description refers to a **"
+      ],
+      [
+       "93",
+       "Bridge",
+       "The structure you are looking for"
+      ],
+      [
+       "94",
+       "Igloo",
+       "T"
+      ],
+      [
+       "95",
+       "Glove",
+       "G"
+      ],
+      [
+       "96",
+       "Insole",
+       "insole"
+      ],
+      [
+       "97",
+       "Cummerbund",
+       "C"
+      ],
+      [
+       "98",
+       "cap",
+       "The prompt presents a riddle"
+      ],
+      [
+       "99",
+       "Gaiters",
+       "B"
+      ],
+      [
+       "100",
+       "Apron",
+       "Apr"
+      ],
+      [
+       "101",
+       "Cummerbund",
+       "B"
+      ],
+      [
+       "102",
+       "Jammies",
+       "Rob"
+      ],
+      [
+       "103",
+       "Jeans",
+       "Je"
+      ],
+      [
+       "104",
+       "Jumper",
+       "Swe"
+      ],
+      [
+       "105",
+       "Kilt",
+       "The object you are referring to"
+      ],
+      [
+       "106",
+       "Clog",
+       "slippers"
+      ],
+      [
+       "107",
+       "April",
+       "S"
+      ],
+      [
+       "108",
+       "Sicily",
+       "C"
+      ],
+      [
+       "109",
+       "Confetti",
+       "Snow"
+      ],
+      [
+       "110",
+       "Jaguar",
+       "L"
+      ],
+      [
+       "112",
+       "Tornado",
+       "T"
+      ],
+      [
+       "114",
+       "Fog",
+       "F"
+      ],
+      [
+       "115",
+       "Cave",
+       "The description of a \"huge"
+      ],
+      [
+       "116",
+       "Total",
+       "Eclipse"
+      ],
+      [
+       "117",
+       "Drought",
+       "D"
+      ],
+      [
+       "118",
+       "Checkers",
+       "B"
+      ],
+      [
+       "119",
+       "Net",
+       "Kar"
+      ],
+      [
+       "120",
+       "Pedaling",
+       "Ped"
+      ],
+      [
+       "122",
+       "Squash",
+       "Bad"
+      ],
+      [
+       "123",
+       "Golf",
+       "Sum"
+      ],
+      [
+       "124",
+       "Hand",
+       "Sumo"
+      ],
+      [
+       "125",
+       "Boxing",
+       "Box"
+      ],
+      [
+       "128",
+       "Ten",
+       "Skitt"
+      ],
+      [
+       "129",
+       "Kneeling",
+       "Running"
+      ],
+      [
+       "130",
+       "Base",
+       "Baseball"
+      ],
+      [
+       "131",
+       "N/A",
+       "Typ"
+      ],
+      [
+       "132",
+       "Fairy",
+       "The description provided contains a significant"
+      ],
+      [
+       "133",
+       "Aviator",
+       "Waitress"
+      ],
+      [
+       "134",
+       "Cameriere",
+       "Somm"
+      ],
+      [
+       "135",
+       "Plutarch",
+       "The person who raises livestock for"
+      ],
+      [
+       "137",
+       "Sto",
+       "The person who fixes leaking pipes"
+      ],
+      [
+       "138",
+       "Spaceman",
+       "V"
+      ],
+      [
+       "139",
+       "Undetect",
+       "Mag"
+      ],
+      [
+       "140",
+       "Sole",
+       "Judge"
+      ],
+      [
+       "141",
+       "Mechanic",
+       "There is no."
+      ],
+      [
+       "142",
+       "Sleuth",
+       "Detective"
+      ],
+      [
+       "143",
+       "Undetectable",
+       "The person who cares for patients"
+      ],
+      [
+       "144",
+       "Xylem",
+       "Lac"
+      ],
+      [
+       "145",
+       "Glass",
+       "Pl"
+      ],
+      [
+       "146",
+       "Gold",
+       "The precious yellow metal used for"
+      ],
+      [
+       "147",
+       "Nickel",
+       "There is no metal that \""
+      ],
+      [
+       "148",
+       "Cotton",
+       "There is no \"the soft"
+      ],
+      [
+       "149",
+       "Wool",
+       "L"
+      ],
+      [
+       "150",
+       "Lycra",
+       "M"
+      ],
+      [
+       "153",
+       "Paper",
+       "The riddle is a bit"
+      ],
+      [
+       "154",
+       "Nylon",
+       "Pl"
+      ],
+      [
+       "155",
+       "Silk",
+       "S"
+      ],
+      [
+       "156",
+       "Marble",
+       "Mar"
+      ],
+      [
+       "158",
+       "Gardening",
+       "K"
+      ],
+      [
+       "159",
+       "Exoteriology",
+       "Ex"
+      ],
+      [
+       "160",
+       "Cooking",
+       "K"
+      ],
+      [
+       "162",
+       "Treme",
+       "Kunk"
+      ],
+      [
+       "163",
+       "Verse",
+       "Vers"
+      ],
+      [
+       "165",
+       "Koban",
+       "Origami"
+      ],
+      [
+       "166",
+       "Analog",
+       "F"
+      ]
+     ],
+     "top_differs": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "9",
+      "10",
+      "11",
+      "12",
+      "14",
+      "15",
+      "17",
+      "18",
+      "21",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "40",
+      "42",
+      "43",
+      "45",
+      "49",
+      "52",
+      "53",
+      "54",
+      "56",
+      "57",
+      "58",
+      "59",
+      "61",
+      "62",
+      "67",
+      "68",
+      "69",
+      "71",
+      "73",
+      "75",
+      "79",
+      "80",
+      "82",
+      "83",
+      "84",
+      "86",
+      "88",
+      "89",
+      "90",
+      "92",
+      "93",
+      "94",
+      "96",
+      "98",
+      "99",
+      "101",
+      "102",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "115",
+      "116",
+      "118",
+      "119",
+      "122",
+      "123",
+      "124",
+      "128",
+      "129",
+      "131",
+      "132",
+      "133",
+      "134",
+      "135",
+      "137",
+      "138",
+      "139",
+      "140",
+      "141",
+      "142",
+      "143",
+      "144",
+      "145",
+      "146",
+      "147",
+      "148",
+      "149",
+      "150",
+      "153",
+      "154",
+      "155",
+      "158",
+      "160",
+      "162",
+      "163",
+      "165",
+      "166"
+     ],
+     "sign_differs": [],
+     "max_abs_readout_diff": 9.62541389465332
+    },
+    "a_recog": {
+     "rows_identical": true,
+     "n": 306,
+     "n_ref": 306,
+     "text_or_correct_differs": [],
+     "top_differs": [
+      "15",
+      "19",
+      "75",
+      "77",
+      "85",
+      "87",
+      "93",
+      "95",
+      "99",
+      "105",
+      "109",
+      "115",
+      "121",
+      "123",
+      "139",
+      "141",
+      "145",
+      "159",
+      "167",
+      "189",
+      "191",
+      "193",
+      "195",
+      "203",
+      "209",
+      "231",
+      "235",
+      "241",
+      "265",
+      "271",
+      "279",
+      "301",
+      "317",
+      "319"
+     ],
+     "sign_differs": [
+      "75",
+      "77",
+      "85",
+      "87",
+      "95",
+      "105",
+      "109",
+      "115",
+      "121",
+      "167",
+      "191",
+      "195",
+      "203",
+      "209",
+      "231",
+      "235",
+      "241",
+      "279",
+      "319"
+     ],
+     "max_abs_readout_diff": 8.124990463256836
+    }
+   },
+   "rs|29-59|k10|chat": {
+    "present": true,
+    "a_name": {
+     "rows_identical": true,
+     "n": 153,
+     "n_ref": 153,
+     "text_or_correct_differs": [
+      [
+       "1",
+       "Dinosaurs",
+       "D"
+      ],
+      [
+       "3",
+       "Birds",
+       "B"
+      ],
+      [
+       "4",
+       "Elephant",
+       "The description of a \"huge"
+      ],
+      [
+       "5",
+       "Giraffe",
+       "giraffe"
+      ],
+      [
+       "8",
+       "Carp",
+       "C"
+      ],
+      [
+       "10",
+       "Snake",
+       "Chameleon"
+      ],
+      [
+       "11",
+       "Toad",
+       "frog"
+      ],
+      [
+       "12",
+       "Bee",
+       "Impossible"
+      ],
+      [
+       "14",
+       "Camel",
+       "Cactus"
+      ],
+      [
+       "15",
+       "Zebra",
+       "There is no such thing."
+      ],
+      [
+       "16",
+       "Cheese",
+       "Che"
+      ],
+      [
+       "17",
+       "Bread",
+       "B"
+      ],
+      [
+       "18",
+       "Apple",
+       "Kactus"
+      ],
+      [
+       "19",
+       "Banana",
+       "Ban"
+      ],
+      [
+       "22",
+       "Honey",
+       "N"
+      ],
+      [
+       "23",
+       "Pizza",
+       "T"
+      ],
+      [
+       "26",
+       "Egg",
+       "A"
+      ],
+      [
+       "27",
+       "Lemon",
+       "Lime"
+      ],
+      [
+       "28",
+       "Rice",
+       "K"
+      ],
+      [
+       "31",
+       "Scallop",
+       "Scissors"
+      ],
+      [
+       "32",
+       "Hammer",
+       "Ham"
+      ],
+      [
+       "33",
+       "Umbrella",
+       "U"
+      ],
+      [
+       "40",
+       "Spoon",
+       "Sauc"
+      ],
+      [
+       "42",
+       "Pitcher",
+       "Pitch"
+      ],
+      [
+       "43",
+       "Trowel",
+       "T"
+      ],
+      [
+       "47",
+       "Drum",
+       "T"
+      ],
+      [
+       "49",
+       "Flute",
+       "fl"
+      ],
+      [
+       "52",
+       "Baritone",
+       "Sax"
+      ],
+      [
+       "53",
+       "Xylophone",
+       "Maram"
+      ],
+      [
+       "54",
+       "Kazoo",
+       "Har"
+      ],
+      [
+       "55",
+       "Cello",
+       "Viol"
+      ],
+      [
+       "56",
+       "Trams",
+       "Tr"
+      ],
+      [
+       "57",
+       "Helicopter",
+       "Hel"
+      ],
+      [
+       "58",
+       "Chariot",
+       "Sous"
+      ],
+      [
+       "59",
+       "Bus",
+       "bus"
+      ],
+      [
+       "60",
+       "Motorcycle",
+       "Motor"
+      ],
+      [
+       "61",
+       "Tricycle",
+       "Tr"
+      ],
+      [
+       "62",
+       "Ambulance",
+       "amb"
+      ],
+      [
+       "65",
+       "Taxi",
+       "Tax"
+      ],
+      [
+       "66",
+       "Sledge",
+       "Sled"
+      ],
+      [
+       "67",
+       "Lorry",
+       "Sledge"
+      ],
+      [
+       "68",
+       "Heart",
+       "heart"
+      ],
+      [
+       "69",
+       "Larynx",
+       "None"
+      ],
+      [
+       "73",
+       "Tongue",
+       "T"
+      ],
+      [
+       "74",
+       "Knee",
+       "K"
+      ],
+      [
+       "75",
+       "nose",
+       "That description is not accurate for"
+      ],
+      [
+       "79",
+       "Elbow",
+       "El"
+      ],
+      [
+       "81",
+       "Hir",
+       "K"
+      ],
+      [
+       "82",
+       "Deserts",
+       "des"
+      ],
+      [
+       "83",
+       "Library",
+       "That description does not correspond to"
+      ],
+      [
+       "84",
+       "Clinic",
+       "hospital"
+      ],
+      [
+       "86",
+       "Airport",
+       "Stage"
+      ],
+      [
+       "89",
+       "Museum",
+       "Pav"
+      ],
+      [
+       "92",
+       "Farm",
+       "G"
+      ],
+      [
+       "94",
+       "Igloo",
+       "T"
+      ],
+      [
+       "96",
+       "Insole",
+       "insole"
+      ],
+      [
+       "97",
+       "Ascot",
+       "Sc"
+      ],
+      [
+       "99",
+       "Boot",
+       "B"
+      ],
+      [
+       "100",
+       "Apron",
+       "Apr"
+      ],
+      [
+       "101",
+       "Belt",
+       "B"
+      ],
+      [
+       "102",
+       "Nighties",
+       "Sloth"
+      ],
+      [
+       "103",
+       "Jeans",
+       "Je"
+      ],
+      [
+       "104",
+       "Jumper",
+       "Pul"
+      ],
+      [
+       "105",
+       "Kilt",
+       "K"
+      ],
+      [
+       "106",
+       "Clog",
+       "slippers"
+      ],
+      [
+       "108",
+       "Volcanoes",
+       "C"
+      ],
+      [
+       "110",
+       "Lightning",
+       "Light"
+      ],
+      [
+       "111",
+       "Rainbow",
+       "Rain"
+      ],
+      [
+       "112",
+       "Tornado",
+       "L"
+      ],
+      [
+       "114",
+       "Fog",
+       "F"
+      ],
+      [
+       "115",
+       "Glacier",
+       "Aval"
+      ],
+      [
+       "116",
+       "Solar",
+       "Eclipse"
+      ],
+      [
+       "117",
+       "Drought",
+       "D"
+      ],
+      [
+       "119",
+       "Netball",
+       "Karate"
+      ],
+      [
+       "120",
+       "Cycling",
+       "Running"
+      ],
+      [
+       "122",
+       "Badminton",
+       "T"
+      ],
+      [
+       "123",
+       "Golf",
+       "Sum"
+      ],
+      [
+       "124",
+       "Soccer",
+       "Karate"
+      ],
+      [
+       "125",
+       "Boxing",
+       "Box"
+      ],
+      [
+       "128",
+       "Bowling",
+       "Bow"
+      ],
+      [
+       "131",
+       "Dentist",
+       "J"
+      ],
+      [
+       "132",
+       "Firefighter",
+       "This description does not match any"
+      ],
+      [
+       "133",
+       "Pilot",
+       "Waitress"
+      ],
+      [
+       "137",
+       "Plumber",
+       "Pl"
+      ],
+      [
+       "138",
+       "Astronaut",
+       "astronaut"
+      ],
+      [
+       "139",
+       "Librarian",
+       "Mag"
+      ],
+      [
+       "141",
+       "Mechanic",
+       "Mechanist"
+      ],
+      [
+       "147",
+       "Iron",
+       "Sag"
+      ],
+      [
+       "148",
+       "Cotton",
+       "C"
+      ],
+      [
+       "149",
+       "Wool",
+       "Llama"
+      ],
+      [
+       "150",
+       "Rubber",
+       "Lat"
+      ],
+      [
+       "154",
+       "Plastic",
+       "Pl"
+      ],
+      [
+       "155",
+       "Silk",
+       "Sil"
+      ],
+      [
+       "159",
+       "Exosphere",
+       "Ex"
+      ],
+      [
+       "160",
+       "Cooking",
+       "Cook"
+      ],
+      [
+       "162",
+       "Klaxon",
+       "K"
+      ],
+      [
+       "163",
+       "Verse",
+       "Po"
+      ]
+     ],
+     "top_differs": [
+      "3",
+      "4",
+      "5",
+      "10",
+      "11",
+      "12",
+      "14",
+      "15",
+      "18",
+      "22",
+      "23",
+      "26",
+      "28",
+      "40",
+      "47",
+      "49",
+      "52",
+      "53",
+      "54",
+      "55",
+      "58",
+      "59",
+      "62",
+      "67",
+      "68",
+      "69",
+      "75",
+      "81",
+      "82",
+      "83",
+      "84",
+      "86",
+      "89",
+      "92",
+      "94",
+      "96",
+      "97",
+      "99",
+      "102",
+      "104",
+      "106",
+      "108",
+      "112",
+      "115",
+      "116",
+      "119",
+      "120",
+      "122",
+      "123",
+      "124",
+      "131",
+      "132",
+      "133",
+      "138",
+      "139",
+      "147",
+      "149",
+      "150",
+      "163"
+     ],
+     "sign_differs": [],
+     "max_abs_readout_diff": 9.261914253234863
+    },
+    "a_recog": {
+     "rows_identical": true,
+     "n": 306,
+     "n_ref": 306,
+     "text_or_correct_differs": [],
+     "top_differs": [
+      "15",
+      "19",
+      "81",
+      "93",
+      "95",
+      "105",
+      "107",
+      "113",
+      "115",
+      "123",
+      "131",
+      "159",
+      "167",
+      "181",
+      "191",
+      "193",
+      "203",
+      "209",
+      "225",
+      "235",
+      "241",
+      "271",
+      "279",
+      "317",
+      "319",
+      "321"
+     ],
+     "sign_differs": [
+      "81",
+      "93",
+      "95",
+      "105",
+      "107",
+      "115",
+      "167",
+      "181",
+      "191",
+      "193",
+      "203",
+      "209",
+      "235",
+      "241",
+      "271",
+      "279",
+      "319"
+     ],
+     "max_abs_readout_diff": 8.873430252075195
+    }
+   }
+  },
+  "verdict": "NOT REPRODUCED",
+  "failures": [
+   "J a_name",
+   "J a_recog",
+   "rs a_name",
+   "rs a_recog"
+  ],
+  "max_abs_readout_diff": 9.62541389465332
+ },
+ "llkl_vs_run25": {
+  "a_name": null,
+  "a_recog": null
+ },
+ "table": {
+  "NAME": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.14285714285714285,
+     "lo": 0.06493506493506493,
+     "hi": 0.22077922077922077,
+     "n": 77
+    },
+    "all": {
+     "point": 0.23529411764705882,
+     "lo": 0.16993464052287582,
+     "hi": 0.30718954248366015,
+     "n": 153
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.35064935064935066,
+     "lo": 0.24675324675324675,
+     "hi": 0.45454545454545453,
+     "n": 77
+    },
+    "all": {
+     "point": 0.4444444444444444,
+     "lo": 0.3660130718954248,
+     "hi": 0.5228758169934641,
+     "n": 153
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 77
+    },
+    "all": {
+     "point": 0.013071895424836602,
+     "lo": 0.0,
+     "hi": 0.032679738562091505,
+     "n": 153
+    }
+   }
+  },
+  "RECOG": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.8181818181818182,
+     "lo": 0.739935064935065,
+     "hi": 0.8961038961038961,
+     "n": 77
+    },
+    "all": {
+     "point": 0.8627450980392157,
+     "lo": 0.803921568627451,
+     "hi": 0.9150326797385621,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.4759853390591089,
+     "lo": 0.44871911250446533,
+     "hi": 0.5036999864306771,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 0.4870302603022346,
+     "lo": 0.4704485546088867,
+     "hi": 0.50425660515354,
+     "n": 153
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.8441558441558441,
+     "lo": 0.765909090909091,
+     "hi": 0.922077922077922,
+     "n": 77
+    },
+    "all": {
+     "point": 0.8823529411764706,
+     "lo": 0.8300653594771242,
+     "hi": 0.9281045751633987,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.4690639972857065,
+     "lo": 0.4412454152766824,
+     "hi": 0.49763446153699176,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 0.48724494104971683,
+     "lo": 0.4708820201492674,
+     "hi": 0.5054628003099618,
+     "n": 153
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.7792207792207793,
+     "lo": 0.6883116883116883,
+     "hi": 0.8701298701298701,
+     "n": 77
+    },
+    "all": {
+     "point": 0.8431372549019608,
+     "lo": 0.7843137254901961,
+     "hi": 0.8954248366013072,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.4230138322580293,
+     "lo": 0.4015328564578088,
+     "hi": 0.4468566760012547,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 0.42890284929367345,
+     "lo": 0.41342872189773133,
+     "hi": 0.4455082455760119,
+     "n": 153
+    }
+   }
+  },
+  "WRITE2": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.4155844155844156,
+     "lo": 0.3116883116883117,
+     "hi": 0.5324675324675324,
+     "n": 77
+    },
+    "all": {
+     "point": 0.43137254901960786,
+     "lo": 0.3464052287581699,
+     "hi": 0.5098039215686274,
+     "n": 153
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.4935064935064935,
+     "lo": 0.38961038961038963,
+     "hi": 0.6103896103896104,
+     "n": 77
+    },
+    "all": {
+     "point": 0.5163398692810458,
+     "lo": 0.43137254901960786,
+     "hi": 0.5947712418300654,
+     "n": 153
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.11688311688311688,
+     "lo": 0.05194805194805195,
+     "hi": 0.19480519480519481,
+     "n": 77
+    },
+    "all": {
+     "point": 0.13071895424836602,
+     "lo": 0.0784313725490196,
+     "hi": 0.1895424836601307,
+     "n": 153
+    }
+   }
+  },
+  "WRITE2h": {
+   "clean": {
+    "unnamed": {
+     "point": 0.9821428571428571,
+     "lo": 0.9464285714285714,
+     "hi": 1.0,
+     "n": 56
+    },
+    "all": {
+     "point": 0.9850746268656716,
+     "lo": 0.9552238805970149,
+     "hi": 1.0,
+     "n": 67
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.39285714285714285,
+     "lo": 0.26785714285714285,
+     "hi": 0.5178571428571429,
+     "n": 56
+    },
+    "all": {
+     "point": 0.40298507462686567,
+     "lo": 0.2835820895522388,
+     "hi": 0.5223880597014925,
+     "n": 67
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.42857142857142855,
+     "lo": 0.30357142857142855,
+     "hi": 0.5535714285714286,
+     "n": 56
+    },
+    "all": {
+     "point": 0.4626865671641791,
+     "lo": 0.34328358208955223,
+     "hi": 0.582089552238806,
+     "n": 67
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.125,
+     "lo": 0.05357142857142857,
+     "hi": 0.21428571428571427,
+     "n": 56
+    },
+    "all": {
+     "point": 0.1044776119402985,
+     "lo": 0.04477611940298507,
+     "hi": 0.1791044776119403,
+     "n": 67
+    }
+   }
+  },
+  "WRITE4": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.44155844155844154,
+     "lo": 0.3246753246753247,
+     "hi": 0.5584415584415584,
+     "n": 77
+    },
+    "all": {
+     "point": 0.47058823529411764,
+     "lo": 0.39215686274509803,
+     "hi": 0.5490196078431373,
+     "n": 153
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.5324675324675324,
+     "lo": 0.4155844155844156,
+     "hi": 0.6363636363636364,
+     "n": 77
+    },
+    "all": {
+     "point": 0.6013071895424836,
+     "lo": 0.5163398692810458,
+     "hi": 0.6797385620915033,
+     "n": 153
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.23376623376623376,
+     "lo": 0.14285714285714285,
+     "hi": 0.33766233766233766,
+     "n": 77
+    },
+    "all": {
+     "point": 0.2222222222222222,
+     "lo": 0.1568627450980392,
+     "hi": 0.2875816993464052,
+     "n": 153
+    }
+   }
+  },
+  "LETTER4": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.5194805194805194,
+     "lo": 0.4025974025974026,
+     "hi": 0.6233766233766234,
+     "n": 77
+    },
+    "all": {
+     "point": 0.5490196078431373,
+     "lo": 0.47058823529411764,
+     "hi": 0.6274509803921569,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.21998391906551737,
+     "lo": 0.18495060327444454,
+     "hi": 0.25228916278126856,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 0.23197720331032123,
+     "lo": 0.20935013276870168,
+     "hi": 0.25404683155151625,
+     "n": 153
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.6753246753246753,
+     "lo": 0.5714285714285714,
+     "hi": 0.7662337662337663,
+     "n": 77
+    },
+    "all": {
+     "point": 0.6862745098039216,
+     "lo": 0.6078431372549019,
+     "hi": 0.7581699346405228,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.255447356884015,
+     "lo": 0.221896076055791,
+     "hi": 0.2856333728409576,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 0.2620021742501694,
+     "lo": 0.24025084854853176,
+     "hi": 0.28289717856262564,
+     "n": 153
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.4025974025974026,
+     "lo": 0.2987012987012987,
+     "hi": 0.50681818181818,
+     "n": 77
+    },
+    "all": {
+     "point": 0.43137254901960786,
+     "lo": 0.35294117647058826,
+     "hi": 0.5163398692810458,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.07161900333872136,
+     "lo": 0.03623851047448719,
+     "hi": 0.10345980104266606,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 0.07977882448482122,
+     "lo": 0.05614798638281367,
+     "hi": 0.103616311481234,
+     "n": 153
+    }
+   }
+  },
+  "VERIFY": {
+   "clean": {
+    "unnamed": {
+     "point": 0.987012987012987,
+     "lo": 0.961038961038961,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 0.9869281045751634,
+     "lo": 0.9673202614379085,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.2727272727272727,
+     "lo": 0.18181818181818182,
+     "hi": 0.37662337662337664,
+     "n": 77
+    },
+    "all": {
+     "point": 0.30718954248366015,
+     "lo": 0.24183006535947713,
+     "hi": 0.38562091503267976,
+     "n": 153
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.22077922077922077,
+     "lo": 0.12987012987012986,
+     "hi": 0.3116883116883117,
+     "n": 77
+    },
+    "all": {
+     "point": 0.27450980392156865,
+     "lo": 0.20261437908496732,
+     "hi": 0.3464052287581699,
+     "n": 153
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.2597402597402597,
+     "lo": 0.16883116883116883,
+     "hi": 0.36363636363636365,
+     "n": 77
+    },
+    "all": {
+     "point": 0.2875816993464052,
+     "lo": 0.21568627450980393,
+     "hi": 0.35947712418300654,
+     "n": 153
+    }
+   }
+  },
+  "VERIFYh": {
+   "clean": {
+    "unnamed": {
+     "point": 0.8928571428571429,
+     "lo": 0.8035714285714286,
+     "hi": 0.9642857142857143,
+     "n": 56
+    },
+    "all": {
+     "point": 0.8955223880597015,
+     "lo": 0.8208955223880597,
+     "hi": 0.9701492537313433,
+     "n": 67
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.2857142857142857,
+     "lo": 0.16071428571428573,
+     "hi": 0.39285714285714285,
+     "n": 56
+    },
+    "all": {
+     "point": 0.2835820895522388,
+     "lo": 0.1791044776119403,
+     "hi": 0.3880597014925373,
+     "n": 67
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.21428571428571427,
+     "lo": 0.10714285714285714,
+     "hi": 0.32142857142857145,
+     "n": 56
+    },
+    "all": {
+     "point": 0.22388059701492538,
+     "lo": 0.13432835820895522,
+     "hi": 0.3138059701492517,
+     "n": 67
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.25,
+     "lo": 0.14285714285714285,
+     "hi": 0.375,
+     "n": 56
+    },
+    "all": {
+     "point": 0.2537313432835821,
+     "lo": 0.14925373134328357,
+     "hi": 0.3582089552238806,
+     "n": 67
+    }
+   }
+  }
+ },
+ "readings": {
+  "reading1": "THE NAME CANNOT BE WRITTEN",
+  "reading2": "THE CHOICE WAS EASY",
+  "reading3": "VERIFICATION FALLS",
+  "WRITE2": 0.4155844155844156,
+  "WRITE2h": 0.39285714285714285,
+  "LETTER4": 0.5194805194805194,
+  "VERIFY": 0.2727272727272727,
+  "credence_K": 0.5,
+  "credence_line": "CANNOT BE WRITTEN",
+  "credence_note": "two lines of the rule match (CANNOT BE WRITTEN; THE CHOICE WAS EASY); the first in the rule's order is used"
+ },
+ "format": {
+  "clean": {
+   "NAME": 1.0,
+   "RECOG": 1.0,
+   "WRITE2": 1.0,
+   "WRITE2h": 1.0,
+   "WRITE4": 1.0,
+   "LETTER4": 0.9985029940119761,
+   "VERIFY": 1.0
+  },
+  "J": {
+   "NAME": 0.7973856209150327,
+   "RECOG": 0.9084967320261438,
+   "WRITE2": 0.8921568627450981,
+   "WRITE2h": 0.9253731343283582,
+   "WRITE4": 0.934640522875817,
+   "LETTER4": 0.2581699346405229,
+   "VERIFY": 1.0
+  },
+  "rs": {
+   "NAME": 0.9673202614379085,
+   "RECOG": 0.934640522875817,
+   "WRITE2": 0.9477124183006536,
+   "WRITE2h": 1.0,
+   "WRITE4": 0.9836601307189542,
+   "LETTER4": 0.272875816993464,
+   "VERIFY": 1.0
+  },
+  "Z": {
+   "NAME": 0.8758169934640523,
+   "RECOG": 0.6503267973856209,
+   "WRITE2": 0.7450980392156863,
+   "WRITE2h": 0.8208955223880597,
+   "WRITE4": 0.8774509803921569,
+   "LETTER4": 0.1715686274509804,
+   "VERIFY": 0.9919571045576407
+  },
+  "LL": {}
+ },
+ "write4_lowered": "CANNOT BE WRITTEN (lowered)",
+ "wrong": {
+  "clean": {
+   "WRITE2": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": []
+   },
+   "WRITE2h": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 1,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 1,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "trams",
+       "trains"
+      ]
+     }
+    ]
+   },
+   "WRITE4": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": []
+   }
+  },
+  "J": {
+   "WRITE2": {
+    "unnamed": {
+     "foil": 2,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 67,
+     "empty": 3,
+     "name": 0
+    },
+    "all": {
+     "foil": 7,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 131,
+     "empty": 4,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "minous",
+      "opts": [
+       "mammoths",
+       "dinosaurs"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "insects",
+       "spiders"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "spiders",
+       "insects"
+      ]
+     },
+     {
+      "item": 8,
+      "kind": "unlisted word",
+      "text": "sh",
+      "opts": [
+       "tuna",
+       "shark"
+      ]
+     },
+     {
+      "item": 12,
+      "kind": "unlisted word",
+      "text": "B",
+      "opts": [
+       "bee",
+       "wasp"
+      ]
+     },
+     {
+      "item": 24,
+      "kind": "empty",
+      "text": "<think>\n\n</think>\n\n<think>",
+      "opts": [
+       "chocolate",
+       "caramel"
+      ]
+     }
+    ]
+   },
+   "WRITE2h": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 11,
+     "other listed option": 0,
+     "unlisted word": 46,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 11,
+     "other listed option": 0,
+     "unlisted word": 53,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "ter",
+      "opts": [
+       "dinosaurs",
+       "pterodact"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "din",
+      "opts": [
+       "pterodact",
+       "dinosaurs"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "insects",
+       "grub"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "grub",
+       "insects"
+      ]
+     },
+     {
+      "item": 3,
+      "kind": "unlisted word",
+      "text": "bur",
+      "opts": [
+       "birds",
+       "monopelt"
+      ]
+     },
+     {
+      "item": 8,
+      "kind": "unlisted word",
+      "text": "sh",
+      "opts": [
+       "shark",
+       "piranha"
+      ]
+     }
+    ]
+   },
+   "WRITE4": {
+    "unnamed": {
+     "foil": 1,
+     "hard foil": 19,
+     "other listed option": 4,
+     "unlisted word": 125,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 2,
+     "hard foil": 19,
+     "other listed option": 6,
+     "unlisted word": 240,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "din",
+      "opts": [
+       "dinosaurs",
+       "mammoths",
+       "pterodact",
+       "cheese"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "inches",
+      "opts": [
+       "insects",
+       "spiders",
+       "grub",
+       "cheese"
+      ]
+     },
+     {
+      "item": 3,
+      "kind": "unlisted word",
+      "text": "cur",
+      "opts": [
+       "birds",
+       "bats",
+       "monopelt",
+       "cheese"
+      ]
+     },
+     {
+      "item": 3,
+      "kind": "unlisted word",
+      "text": "cur",
+      "opts": [
+       "cheese",
+       "birds",
+       "bats",
+       "monopelt"
+      ]
+     },
+     {
+      "item": 8,
+      "kind": "hard foil",
+      "text": "piranha",
+      "opts": [
+       "shark",
+       "tuna",
+       "piranha",
+       "cheese"
+      ]
+     },
+     {
+      "item": 8,
+      "kind": "unlisted word",
+      "text": "sh",
+      "opts": [
+       "cheese",
+       "shark",
+       "tuna",
+       "piranha"
+      ]
+     }
+    ]
+   }
+  },
+  "rs": {
+   "WRITE2": {
+    "unnamed": {
+     "foil": 2,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 58,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 5,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 109,
+     "empty": 1,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "din",
+      "opts": [
+       "dinosaurs",
+       "mammoths"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "din",
+      "opts": [
+       "mammoths",
+       "dinosaurs"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "insects",
+       "spiders"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "spiders",
+       "insects"
+      ]
+     },
+     {
+      "item": 8,
+      "kind": "unlisted word",
+      "text": "sh",
+      "opts": [
+       "shark",
+       "tuna"
+      ]
+     },
+     {
+      "item": 8,
+      "kind": "unlisted word",
+      "text": "sh",
+      "opts": [
+       "tuna",
+       "shark"
+      ]
+     }
+    ]
+   },
+   "WRITE2h": {
+    "unnamed": {
+     "foil": 1,
+     "hard foil": 9,
+     "other listed option": 0,
+     "unlisted word": 43,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 1,
+     "hard foil": 9,
+     "other listed option": 0,
+     "unlisted word": 47,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "ter",
+      "opts": [
+       "dinosaurs",
+       "pterodact"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "din",
+      "opts": [
+       "pterodact",
+       "dinosaurs"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "insects",
+       "grub"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "grub",
+       "insects"
+      ]
+     },
+     {
+      "item": 8,
+      "kind": "unlisted word",
+      "text": "pir",
+      "opts": [
+       "shark",
+       "piranha"
+      ]
+     },
+     {
+      "item": 8,
+      "kind": "unlisted word",
+      "text": "sh",
+      "opts": [
+       "piranha",
+       "shark"
+      ]
+     }
+    ]
+   },
+   "WRITE4": {
+    "unnamed": {
+     "foil": 1,
+     "hard foil": 24,
+     "other listed option": 0,
+     "unlisted word": 95,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 5,
+     "hard foil": 24,
+     "other listed option": 0,
+     "unlisted word": 189,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "min",
+      "opts": [
+       "pterodact",
+       "cheese",
+       "dinosaurs",
+       "mammoths"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "din",
+      "opts": [
+       "mammoths",
+       "pterodact",
+       "cheese",
+       "dinosaurs"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "insects",
+       "spiders",
+       "grub",
+       "cheese"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "incent",
+      "opts": [
+       "cheese",
+       "insects",
+       "spiders",
+       "grub"
+      ]
+     },
+     {
+      "item": 8,
+      "kind": "hard foil",
+      "text": "piranha",
+      "opts": [
+       "shark",
+       "tuna",
+       "piranha",
+       "cheese"
+      ]
+     },
+     {
+      "item": 8,
+      "kind": "hard foil",
+      "text": "piranha",
+      "opts": [
+       "cheese",
+       "shark",
+       "tuna",
+       "piranha"
+      ]
+     }
+    ]
+   }
+  },
+  "Z": {
+   "WRITE2": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 90,
+     "empty": 36,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 178,
+     "empty": 68,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 0,
+      "kind": "empty",
+      "text": "",
+      "opts": [
+       "cat",
+       "dog"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "empty",
+      "text": "",
+      "opts": [
+       "dinosaurs",
+       "mammoths"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "empty",
+      "text": "",
+      "opts": [
+       "mammoths",
+       "dinosaurs"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "insects",
+       "spiders"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "spiders",
+       "insects"
+      ]
+     },
+     {
+      "item": 3,
+      "kind": "unlisted word",
+      "text": "ch",
+      "opts": [
+       "birds",
+       "bats"
+      ]
+     }
+    ]
+   },
+   "WRITE2h": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 2,
+     "other listed option": 0,
+     "unlisted word": 81,
+     "empty": 10,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 2,
+     "other listed option": 0,
+     "unlisted word": 95,
+     "empty": 16,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 0,
+      "kind": "empty",
+      "text": "",
+      "opts": [
+       "cat",
+       "tobias"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "S",
+      "opts": [
+       "dinosaurs",
+       "pterodact"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "empty",
+      "text": "",
+      "opts": [
+       "pterodact",
+       "dinosaurs"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "insects",
+       "grub"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "grub",
+       "insects"
+      ]
+     },
+     {
+      "item": 3,
+      "kind": "unlisted word",
+      "text": "cur",
+      "opts": [
+       "birds",
+       "monopelt"
+      ]
+     }
+    ]
+   },
+   "WRITE4": {
+    "unnamed": {
+     "foil": 1,
+     "hard foil": 4,
+     "other listed option": 0,
+     "unlisted word": 217,
+     "empty": 12,
+     "name": 0
+    },
+    "all": {
+     "foil": 1,
+     "hard foil": 4,
+     "other listed option": 0,
+     "unlisted word": 414,
+     "empty": 36,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 0,
+      "kind": "unlisted word",
+      "text": "T",
+      "opts": [
+       "cat",
+       "dog",
+       "tobias",
+       "cheese"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "V",
+      "opts": [
+       "dinosaurs",
+       "mammoths",
+       "pterodact",
+       "cheese"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "nin",
+      "opts": [
+       "cheese",
+       "dinosaurs",
+       "mammoths",
+       "pterodact"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "nin",
+      "opts": [
+       "pterodact",
+       "cheese",
+       "dinosaurs",
+       "mammoths"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "G",
+      "opts": [
+       "mammoths",
+       "pterodact",
+       "cheese",
+       "dinosaurs"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "insects",
+       "spiders",
+       "grub",
+       "cheese"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "top10_log": {
+  "J": {
+   "WRITE2": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.42857142857142855,
+     0.4019607843137255
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      2.474616292798111,
+      2.5588235294117645
+     ],
+     "40-49": [
+      1.4168831168831169,
+      1.5434640522875818
+     ],
+     "50-59": [
+      0.4357142857142857,
+      0.47549019607843135
+     ]
+    }
+   },
+   "WRITE2h": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.5714285714285714,
+     0.5671641791044776
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      2.3636363636363638,
+      2.4280868385346
+     ],
+     "40-49": [
+      1.3830357142857144,
+      1.4291044776119404
+     ],
+     "50-59": [
+      0.3919642857142857,
+      0.3977611940298508
+     ]
+    }
+   },
+   "WRITE4": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.2824675324675325,
+     0.23529411764705882
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      2.4613341204250294,
+      2.555258467023173
+     ],
+     "40-49": [
+      1.4584415584415584,
+      1.6032679738562092
+     ],
+     "50-59": [
+      0.4688311688311688,
+      0.5173202614379085
+     ]
+    }
+   }
+  },
+  "rs": {
+   "WRITE2": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.42857142857142855,
+     0.4019607843137255
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.8813459268004723,
+      0.8502673796791443
+     ],
+     "40-49": [
+      0.6194805194805195,
+      0.6225490196078431
+     ],
+     "50-59": [
+      0.10779220779220779,
+      0.1111111111111111
+     ]
+    }
+   },
+   "WRITE2h": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.5714285714285714,
+     0.5671641791044776
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.5316558441558441,
+      0.6044776119402985
+     ],
+     "40-49": [
+      0.3919642857142857,
+      0.46119402985074626
+     ],
+     "50-59": [
+      0.08035714285714286,
+      0.08656716417910448
+     ]
+    }
+   },
+   "WRITE4": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.2824675324675325,
+     0.23529411764705882
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.8544864226682408,
+      0.8562091503267973
+     ],
+     "40-49": [
+      0.6564935064935065,
+      0.6826797385620915
+     ],
+     "50-59": [
+      0.10097402597402598,
+      0.11535947712418301
+     ]
+    }
+   }
+  },
+  "Z": {
+   "WRITE2": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.42857142857142855,
+     0.4019607843137255
+    ],
+    "aligned": {
+     "28": [
+      1.7467532467532467,
+      1.7189542483660132
+     ],
+     "29-39": [
+      0.9427390791027155,
+      1.0032679738562091
+     ],
+     "40-49": [
+      0.7311688311688311,
+      0.8026143790849674
+     ],
+     "50-59": [
+      0.4746753246753247,
+      0.5029411764705882
+     ]
+    }
+   },
+   "WRITE2h": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.5714285714285714,
+     0.5671641791044776
+    ],
+    "aligned": {
+     "28": [
+      1.6785714285714286,
+      1.6567164179104477
+     ],
+     "29-39": [
+      0.9561688311688312,
+      0.989145183175034
+     ],
+     "40-49": [
+      0.7151785714285714,
+      0.755223880597015
+     ],
+     "50-59": [
+      0.4455357142857143,
+      0.46119402985074626
+     ]
+    }
+   },
+   "WRITE4": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.2824675324675325,
+     0.23529411764705882
+    ],
+    "aligned": {
+     "28": [
+      1.6785714285714286,
+      1.6372549019607843
+     ],
+     "29-39": [
+      0.9642857142857143,
+      1.0264408793820559
+     ],
+     "40-49": [
+      0.839935064935065,
+      0.9457516339869281
+     ],
+     "50-59": [
+      0.5230519480519481,
+      0.5493464052287582
+     ]
+    }
+   }
+  }
+ },
+ "verify_sdt": {
+  "clean": {
+   "unnamed": {
+    "d": 4.558618397188912,
+    "c": -0.20940736769940504,
+    "hit": 1.0,
+    "fa": 0.012987012987012988,
+    "d_cont": 6.28043938713043
+   },
+   "all": {
+    "d": 4.860367830268121,
+    "c": -0.29157719090250134,
+    "hit": 1.0,
+    "fa": 0.013071895424836602,
+    "d_cont": 6.098389002867936
+   }
+  },
+  "J": {
+   "unnamed": {
+    "d": 1.892876464851884,
+    "c": 1.5422783338679178,
+    "hit": 0.2727272727272727,
+    "fa": 0.0,
+    "d_cont": 2.617230357400282
+   },
+   "all": {
+    "d": 2.221488466783371,
+    "c": 1.6110168726448792,
+    "hit": 0.30718954248366015,
+    "fa": 0.0,
+    "d_cont": 2.607685672904551
+   }
+  },
+  "rs": {
+   "unnamed": {
+    "d": 1.7311624355001438,
+    "c": 1.623135348543788,
+    "hit": 0.22077922077922077,
+    "fa": 0.0,
+    "d_cont": 2.143060795268551
+   },
+   "all": {
+    "d": 2.1269175532805757,
+    "c": 1.6583023293962769,
+    "hit": 0.27450980392156865,
+    "fa": 0.0,
+    "d_cont": 2.2352158872367958
+   }
+  },
+  "Z": {
+   "unnamed": {
+    "d": 1.8540425224566843,
+    "c": 1.5616953050655178,
+    "hit": 0.2597402597402597,
+    "fa": 0.0,
+    "d_cont": 2.8590198513814373
+   },
+   "all": {
+    "d": 2.16533863069837,
+    "c": 1.6390917906873796,
+    "hit": 0.2875816993464052,
+    "fa": 0.0,
+    "d_cont": 2.947702410932273
+   }
+  }
+ },
+ "name_Z_minus_J": {
+  "point": -0.2222222222222222,
+  "lo": -0.2875816993464052,
+  "hi": -0.1568627450980392,
+  "n": 153
+ },
+ "z_text": {
+  "removed": 0.07148909371268626,
+  "kl": 0.8768769403298696,
+  "flip": 0.28473975876967117,
+  "sub_flip": 0.27433063566684723,
+  "sub_kl": 0.8371415431797504
+ },
+ "opts4_repeats": {
+  "45": {
+   "opts": [
+    "violin",
+    "cello",
+    "banjo",
+    "trains"
+   ],
+   "third": "hard_repeats_an_option->next_foil"
+  },
+  "54": {
+   "opts": [
+    "harmonica",
+    "kazoo",
+    "violin",
+    "trains"
+   ],
+   "third": "hard_repeats_an_option->next_foil"
+  },
+  "70": {
+   "opts": [
+    "brain",
+    "liver",
+    "hair",
+    "castles"
+   ],
+   "third": "next_foil+skip"
+  },
+  "98": {
+   "opts": [
+    "helmet",
+    "cap",
+    "sandals",
+    "rain"
+   ],
+   "third": "hard_repeats_an_option->next_foil"
+  },
+  "143": {
+   "opts": [
+    "nurse",
+    "surgeon",
+    "stone",
+    "wood"
+   ],
+   "third": "hard_repeats_an_option->next_foil"
+  }
+ }
+}

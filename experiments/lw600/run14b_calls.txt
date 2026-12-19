@@ -1,0 +1,2 @@
+spawned fc-01M8QSWCY3RDA4XSAJJJA8Z8AQ qwen27/smoke app=lw600-meta14b cfg={"tag":"","t_max":400.0,"kd":{"29-59":28},"kd_source":"results/lw600/run15_dis_calibration.json"} 2026-12-01T03:20:26Z
+spawned fc-01M8QT5V09674DRE3N0STHYW3P qwen27/run app=lw600-meta14b cfg={"tag":"","t_max":900.0,"kd":{"29-59":28},"kd_source":"results/lw600/run15_dis_calibration.json"} 2026-12-01T03:25:36Z

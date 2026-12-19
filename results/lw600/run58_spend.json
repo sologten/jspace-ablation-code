@@ -1,0 +1,28 @@
+{
+ "source": "modal billing report --for today/yesterday --json, the app lw600-r58",
+ "checks": [
+  {
+   "utc": "2026-12-12T05:39:20Z",
+   "run58_usd": 0.53487616,
+   "lw600_usd": 0.53487616,
+   "calls": [
+    "names/smoke",
+    "avoid/smoke",
+    "swap/smoke"
+   ]
+  },
+  {
+   "utc": "2026-12-12T06:06:40Z",
+   "run58_usd": 3.17348067,
+   "lw600_usd": 3.37666058,
+   "calls": [
+    "names/smoke",
+    "avoid/smoke",
+    "swap/smoke",
+    "names/run",
+    "avoid/run",
+    "swap/run"
+   ]
+  }
+ ]
+}

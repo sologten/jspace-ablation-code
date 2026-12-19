@@ -1,0 +1,43 @@
+{
+ "source": "modal billing report --for <period> --json (UTC days), the app lw600-r45",
+ "checks": [
+  {
+   "utc": "2026-12-03T00:02:38Z",
+   "periods": [
+    "yesterday",
+    "today"
+   ],
+   "run45_usd": 0.8446773399999999,
+   "lw600_usd": 15.778283530000001,
+   "by_period": {
+    "yesterday": {
+     "run45_usd": 0.75384241,
+     "lw600_usd": 15.687448600000002
+    },
+    "today": {
+     "run45_usd": 0.09083493,
+     "lw600_usd": 0.09083493
+    }
+   }
+  },
+  {
+   "utc": "2026-12-03T00:07:12Z",
+   "periods": [
+    "yesterday",
+    "today"
+   ],
+   "run45_usd": 0.8446773399999999,
+   "lw600_usd": 15.778283530000001,
+   "by_period": {
+    "yesterday": {
+     "run45_usd": 0.75384241,
+     "lw600_usd": 15.687448600000002
+    },
+    "today": {
+     "run45_usd": 0.09083493,
+     "lw600_usd": 0.09083493
+    }
+   }
+  }
+ ]
+}

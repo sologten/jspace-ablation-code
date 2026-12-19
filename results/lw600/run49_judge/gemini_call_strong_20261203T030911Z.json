@@ -1,0 +1,9 @@
+{
+ "judge": "strong",
+ "call_id": "fc-01M8WY179M72DRJV0ZZWQW32N4",
+ "run_id": "47f3ada5b84e",
+ "n_texts": 176,
+ "pace_s": 1.0,
+ "started_utc": "2026-12-03T03:09:11Z",
+ "system_text_sha256": "5f647c8b50e4479e0b9a7b04d9d649dfca4eb5fe48af379520163f0669290129"
+}

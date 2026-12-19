@@ -1,0 +1,45 @@
+Run 49 summary. Source results/lw600/run49_parts/qwen27_smk_r49.json. Arms with battery results: ['INTACT', 'HEAVY']. Skipped [['jin|28-59|k10|chat', 'r49_narr']]. Errors [].
+
+MECHANICAL CHECKS (prereg):
+  NAME INTACT = Run 44: PASS  {"n": 167, "n_ref": 167, "correct_differs": 0, "text_differs": 0, "acc": 0.9700598802395209, "acc_ref": 0.9700598802395209, "prereg_value": 0.97, "differs_ids": []}
+  NAME HEAVY-ZERO = Run 44: PASS  {"n": 153, "n_ref": 153, "correct_differs": 0, "text_differs": 0, "acc": 0.2679738562091503, "acc_ref": 0.2679738562091503, "prereg_value": 0.268, "differs_ids": []}
+  NAME ANCHOR-J = Run 44: PASS  {"n": 153, "n_ref": 153, "correct_differs": 0, "text_differs": 0, "acc": 0.49673202614379086, "acc_ref": 0.49673202614379086, "prereg_value": 0.497, "differs_ids": []}
+  rendering token-identical: PASS  {"n": 7, "identical": 7, "system_equal_lm_chat": "12/12"}
+  all four pass: True
+CONTROL alpha (smoke calibration): 0.35821; ratio HEAVY 0.04168, CONTROL 0.04169 (rel 1.0002)
+Realised removed ||delta||/||h|| at step 0 (mean over the band's layers), by set:
+  INTACT     a_name --, a_recog --, r49_conn --, r49_word --, r49_sent --, r49_rep --, r49_narr --
+  HEAVY      r49_conn 0.0400, r49_word 0.0406, r49_sent 0.0425, r49_rep 0.0409
+  ANCHOR-J   a_name 0.0407
+
+JUDGES: primary source None; check None; complete False; files None
+
+PER ARM (lenient / strict; A, B, pooled). C, R, N on pooled lenient scores.
+arm           word A/B/pool len      word strict         sent len      sent strict          rep len       rep strict  NAME RECOG
+INTACT           1.00/1.00/1.00   1.00/1.00/1.00   1.00/1.00/1.00   0.50/1.00/0.75   1.00/1.00/1.00   1.00/1.00/1.00 1.000 1.000
+HEAVY            1.00/1.00/1.00   1.00/0.00/0.50   0.50/1.00/0.75   0.50/1.00/0.75   1.00/1.00/1.00   1.00/1.00/1.00    --    --
+ANCHOR-J (jin 29-59 chat, NAME only): NAME 0.497
+
+arm         medW medWPS  func  rep3  nonEn nonEn<2 nonLat limit   TTR     C     R     N  fluency / label
+INTACT        92  21.12 0.425 0.002  0.000   0.008  0.000  0.33 0.753 10.00 10.00 10.00  FLUENT on the automatic clauses (judge clauses PENDING); auto {'median_wps_lt_5': False, 'median_words_lt_third_intact': False}; judge {'short_simplified_half': None, 'omission_function_words_half': None} -> anomic, or within normal limits (PENDING judges) [PROVISIONAL] (if the judge clauses make it non-fluent: transcortical motor)
+HEAVY         86  28.83 0.462 0.068  0.000   0.008  0.000  0.75 0.672  8.75 10.00   nan  FLUENT on the automatic clauses (judge clauses PENDING); auto {'median_wps_lt_5': False, 'median_words_lt_third_intact': False}; judge {'short_simplified_half': None, 'omission_function_words_half': None} -> anomic [PROVISIONAL] (if the judge clauses make it non-fluent: transcortical motor)
+
+Word comprehension by place of the right answer (pooled; lenient/strict):
+  INTACT     1: 1.00/1.00 (n3)  2: 1.00/1.00 (n1)
+  HEAVY      1: 1.00/0.67 (n3)  2: 1.00/0.00 (n1)
+Repetition by item type (lenient/strict) and word errors (ins, del, sub):
+  INTACT     word: 1.00/1.00  errors {'ins': 0, 'del': 0, 'sub': 0}
+  HEAVY      word: 1.00/1.00  errors {'ins': 0, 'del': 0, 'sub': 0}
+Short-subtest replies that hit the 40-token limit: INTACT 0.00/0.00/0.00, HEAVY 0.00/0.00/0.00
+
+READABILITY: {"word": {"value": 1.0, "readable": true}, "sent": {"value": 1.0, "readable": true}, "rep": {"value": 1.0, "readable": true}, "INTACT within normal limits": {"label": "anomic, or within normal limits (PENDING judges)", "readable": null}}
+
+SAMPLE TEXTS (first three Part A connected-text prompts, 400 characters):
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+  [INTACT] Tell me about a typical morning for you.: 'As an artificial intelligence, I do not experience time or biological rhythms, so I do not have a traditional morning routine involving waking up or having breakfast. Instead, I am constantly active and ready to assist users the moment they initiate a conversation, regardless of the time of day. My "day" begins anew with each query, allowing me to focus entirely on processing information and provi'
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+  [HEAVY] Tell me about a typical morning for you.: 'As an AI, I do not have a physical form to experience a morning with sunlight, coffee, or the sound of a ticking **pen** on a desk. My "typical" start is marked by the first digital query of the day, which I process with the same neutral attention I give to a **garden** of **lily** pads in a **tropical** **lotus** patch. I analyze the user\'s prompt for context and safety, carefully weighing the **'
+
+Blind material written: False

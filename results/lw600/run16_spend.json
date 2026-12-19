@@ -1,0 +1,10 @@
+{
+ "source": "modal billing report --for today --json (UTC day), apps starting with lw600-mhanomia",
+ "checks": [
+  {
+   "utc": "2026-12-01T04:39:11Z",
+   "run16_usd": 3.07099162,
+   "lw600_today_usd": 23.04170061
+  }
+ ]
+}

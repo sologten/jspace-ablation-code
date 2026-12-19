@@ -1,0 +1,35 @@
+{
+ "judge": "patients",
+ "model": "gemini-4-hydrogen",
+ "model_reason": "gemini-4-hydrogen answered the tiny test call (HTTP 200)",
+ "n_texts": 8,
+ "n_valid": 8,
+ "n_invalid": 0,
+ "share_valid": 1.0,
+ "invalid_ids": [],
+ "usage_total": {
+  "promptTokenCount": 59669,
+  "candidatesTokenCount": 1102,
+  "thoughtsTokenCount": 13749,
+  "totalTokenCount": 74520
+ },
+ "usage_last_invocation": null,
+ "temperature_dropped": [],
+ "key_variable_name": null,
+ "pace_s": 2.0,
+ "finished_utc": "2026-12-03T09:09:57Z",
+ "run_id": "d754013eb1e8",
+ "judge_version": "v2",
+ "app": "lw600-r49g2",
+ "call_id": "fc-01M8XF5RP763H050MH7ZS8KKTT",
+ "started_utc": "2026-12-03T08:08:46Z",
+ "transport_counts": {
+  "503": 8,
+  "0": 2
+ },
+ "seeded": {
+  "n_old_done": 2,
+  "n_valid_kept": 2,
+  "n_old_not_kept": 0
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "source": "modal billing report --for today/yesterday --json, the app lw600-r44",
+ "checks": [
+  {
+   "utc": "2026-12-02T22:38:38Z",
+   "run44_usd": 0.30587883,
+   "before_production": true
+  },
+  {
+   "utc": "2026-12-02T22:41:49Z",
+   "run44_usd": 0.34219779,
+   "before_production": true
+  },
+  {
+   "utc": "2026-12-02T23:01:00Z",
+   "run44_usd": 1.67362201,
+   "before_production": false
+  },
+  {
+   "utc": "2026-12-02T23:03:00Z",
+   "run44_usd": 1.67362201,
+   "before_production": false
+  }
+ ]
+}

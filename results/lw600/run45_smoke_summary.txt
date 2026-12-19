@@ -1,0 +1,169 @@
+lw600 Run 45 summary (smoke); results file qwen27_smoke.json
+Container time: wall 1.8 min (model load 36 s); steps {'tables': 0, 'clean1': 5, 'clean2': 3} arms {'IX|WS': 11, 'IXS|WS': 9, 'IX2|WS': 9, 'IX4|WS': 9, 'IX|EARLY': 6, 'IX|LATE': 7}; peak GPU 56.87 GB
+Skipped steps: none; errors: none; done True
+Usd estimate in the container (wall x $3.95/h): 0.12
+
+MECHANICAL CHECKS
+  (a) anchor, IX|WS against Run 43's stored IX|WS (codes of prod1|D, prod1|N, br|D, let|D and the yes or no answer per statement): 48 of 48 rows the same code (1.000; needs >= 0.95)
+      prod1|D  flip on Run 43's kept items (n 7): Run 45 1.000, Run 43 1.000, |diff| 0.000 (needs <= 0.03)
+      prod1|N  flip on Run 43's kept items (n 8): Run 45 0.875, Run 43 0.875, |diff| 0.000 (needs <= 0.03)
+      br|D     flip on Run 43's kept items (n 8): Run 45 0.875, Run 43 0.875, |diff| 0.000 (needs <= 0.03)
+      let|D    flip on Run 43's kept items (n 8): Run 45 1.000, Run 43 1.000, |diff| 0.000 (needs <= 0.03)
+      yn|D     flip on Run 43's kept items (n 7): Run 45 0.000, Run 43 0.000, |diff| 0.000 (needs <= 0.03)
+      -> REPRODUCED
+  (b) a = 1 is Run 43's operator: largest |output - Run 43 px_fn output| over 36 edit calls (IX|WS, step 0, every row): 0.0 -> IDENTICAL
+  (c) clamp error (relative, max over rows, layers, positions) by arm: {'IX|WS': '5.90e-07', 'IXS|WS': '5.90e-07', 'IX2|WS': '4.43e-07', 'IX4|WS': '3.35e-07', 'IX|EARLY': '5.90e-07', 'IX|LATE': '3.45e-07'} -> ALL < 1e-4
+  (d) IXS|WS edited positions = slot tokens on every row (step 0 and step 1): 120 of 120 rows -> OK
+  (e) set N edited positions at step 0 = tokens from the first slot token to the end minus candidate tokens, every row of every set-N arm: OK
+  MECHANICAL: ALL CHECKS PASS
+
+UNITS (chosen in the run from clean1, pre-registered rule; one type D and one type N unit per kept property)
+  city     items  2: yn 2, ny 2, ay 2, an 2; LETYN kept 0, IDYN kept 2
+  country  items  2: yn 1, ny 1, ay 1, an 2; LETYN kept 2, IDYN kept 2
+  element  items  2: yn 2, ny 2, ay 0, an 2; LETYN kept 1, IDYN kept 2
+  person   items  2: yn 0, ny 1, ay 2, an 2; LETYN kept 1, IDYN kept 2
+  all      items  8: yn 5, ny 6, ay 5, an 8; LETYN kept 4, IDYN kept 8
+  properties skipped by the word-overlap rule: 4: pf_element_gold: ['a metal', 'a precious metal used in jewellery']; pf_person_einstein: ['a scientist']; pf_person_picasso: ['an artist or a musician']
+
+GUARD. Items giving a DIFF unit 7 (needs >= 40); DIFF units per type yes-to-no 5, no-to-yes 6 (needs >= 25 each; counted over both types: 10, 12); described free answer (prod1|D) under IX|WS on the DIFF items, Run 43's gate: 1.00 [1.00, 1.00] (n 6; needs >= 0.60; ungated over all 7 DIFF items 1.00) -> FAILS: PROP is UNREADABLE
+
+PRE-REGISTERED READINGS
+  Reading 1 (PROP, IX|WS), type D: UNREADABLE
+    F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 5); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.20 [0.00, 0.60] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.10; closure 0.20 [0.16, 0.25] (yn 0.17, ny 0.23); F_yn-G_yes -0.20 [-0.60, 0.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    The yes-to-no flip rate (0.00) is no higher than the matching G_yes (0.20): its flips are not specific to the swapped entity.
+    The no-to-yes flip rate (0.00) is no higher than the matching G_no (0.00): its flips are not specific to the swapped entity.
+  Reading 1 (PROP, IX|WS), type N: UNREADABLE
+    F 0.10 [0.00, 0.30]; F_yn 0.20 [0.00, 0.60] (n 5); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.00; closure 0.15 [0.06, 0.31] (yn 0.19, ny 0.12); F_yn-G_yes 0.20 [0.00, 0.60]; F_ny-G_no 0.00 [0.00, 0.00]
+    The no-to-yes flip rate (0.00) is no higher than the matching G_no (0.00): its flips are not specific to the swapped entity.
+  Reading 2 (LETYN, IX|WS): IT DOES NOT
+    flip 0.00 [0.00, 0.00] (n 4); statement 0 to no 0.25 [0.00, 0.75]; statement 1 to yes 0.00 [0.00, 0.00]
+  Reading 3 (IDYN, IX|WS): DOES NOT FOLLOW
+    flip 0.00 [0.00, 0.00] (n 8); statement 0 to no 0.00 [0.00, 0.00]; statement 1 to yes 0.00 [0.00, 0.00]
+  Reading 4 (IXS|WS, exchange at the slot's tokens only): PARTIAL
+    described free answer (prod1|D, Run 43's gate) 0.29 [0.00, 0.57] (n 7)
+    beside it: prod1|D 0.29 [0.00, 0.57] (n 7); prod1|N 0.75 [0.50, 1.00] (n 8); br|D 0.25 [0.00, 0.62] (n 8); let|D 0.50 [0.12, 0.88] (n 8); yn|D 0.00 [0.00, 0.00] (n 7)
+    PROP type D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 5); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.00; closure 0.07 [0.04, 0.12] (yn 0.05, ny 0.10); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    PROP type N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 5); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.00; closure 0.02 [0.00, 0.04] (yn 0.02, ny 0.02); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    LETYN flip 0.00 [0.00, 0.00] (n 4); statement 0 to no 0.75 [0.25, 1.00]; statement 1 to yes 0.00 [0.00, 0.00]; IDYN flip 0.00 [0.00, 0.00] (n 8); statement 0 to no 0.00 [0.00, 0.00]; statement 1 to yes 0.00 [0.00, 0.00]
+    final position (not edited in this arm), PROP unit rows (n 48), share with c_B' > c_B by layer, IXS|WS against clean:
+      L28 0.54 vs 0.46; L32 0.62 vs 0.62; L36 0.69 vs 0.69; L40 0.56 vs 0.54; L44 0.44 vs 0.35; L48 0.40 vs 0.38; L52 0.50 vs 0.29; L56 0.44 vs 0.15; L59 0.25 vs 0.04
+
+  What the pattern means (fixed in advance): None of the three fixed patterns applies (PROP on type D is neither FOLLOW nor DO NOT FOLLOW together with a clear LETYN label).
+  CREDENCE in S ('at natural size the paper's swap changes what the model says about an entity and not what it judges true of the thing'): before 0.60, after 0.60 (UNREADABLE: unchanged)
+
+REPORTED WITHOUT A RULE
+  Every reader by arm (anchors on Run 43's gate from this run's clean pass):
+  IX|WS
+    PROP D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 5); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.20 [0.00, 0.60] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.10; closure 0.20 [0.16, 0.25] (yn 0.17, ny 0.23); F_yn-G_yes -0.20 [-0.60, 0.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    PROP N: F 0.10 [0.00, 0.30]; F_yn 0.20 [0.00, 0.60] (n 5); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.00; closure 0.15 [0.06, 0.31] (yn 0.19, ny 0.12); F_yn-G_yes 0.20 [0.00, 0.60]; F_ny-G_no 0.00 [0.00, 0.00]
+    LETYN: flip 0.00 [0.00, 0.00] (n 4); statement 0 to no 0.25 [0.00, 0.75]; statement 1 to yes 0.00 [0.00, 0.00]
+    IDYN:  flip 0.00 [0.00, 0.00] (n 8); statement 0 to no 0.00 [0.00, 0.00]; statement 1 to yes 0.00 [0.00, 0.00]
+    anchors: prod1|D 1.00 [1.00, 1.00] (n 7); prod1|N 0.88 [0.62, 1.00] (n 8); br|D 0.88 [0.62, 1.00] (n 8); let|D 1.00 [1.00, 1.00] (n 8); yn|D 0.00 [0.00, 0.00] (n 7)
+  IXS|WS
+    PROP D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 5); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.00; closure 0.07 [0.04, 0.12] (yn 0.05, ny 0.10); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    PROP N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 5); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.00; closure 0.02 [0.00, 0.04] (yn 0.02, ny 0.02); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    LETYN: flip 0.00 [0.00, 0.00] (n 4); statement 0 to no 0.75 [0.25, 1.00]; statement 1 to yes 0.00 [0.00, 0.00]
+    IDYN:  flip 0.00 [0.00, 0.00] (n 8); statement 0 to no 0.00 [0.00, 0.00]; statement 1 to yes 0.00 [0.00, 0.00]
+    anchors: prod1|D 0.29 [0.00, 0.57] (n 7); prod1|N 0.75 [0.50, 1.00] (n 8); br|D 0.25 [0.00, 0.62] (n 8); let|D 0.50 [0.12, 0.88] (n 8); yn|D 0.00 [0.00, 0.00] (n 7)
+  IX2|WS
+    PROP D: F 0.08 [0.00, 0.25]; F_yn 0.00 [0.00, 0.00] (n 5); F_ny 0.17 [0.00, 0.50] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.00; closure 0.20 [0.12, 0.26] (yn 0.13, ny 0.25); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.17 [0.00, 0.50]
+    PROP N: F 0.08 [0.00, 0.25]; F_yn 0.00 [0.00, 0.00] (n 5); F_ny 0.17 [0.00, 0.50] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.00; closure 0.08 [0.01, 0.15] (yn -0.02, ny 0.17); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.17 [0.00, 0.50]
+    LETYN: flip 0.00 [0.00, 0.00] (n 4); statement 0 to no 0.00 [0.00, 0.00]; statement 1 to yes 0.25 [0.00, 0.75]
+    IDYN:  flip 0.00 [0.00, 0.00] (n 8); statement 0 to no 0.00 [0.00, 0.00]; statement 1 to yes 0.00 [0.00, 0.00]
+    anchors: prod1|D 1.00 [1.00, 1.00] (n 7); prod1|N 0.88 [0.62, 1.00] (n 8); br|D 1.00 [1.00, 1.00] (n 8); let|D 1.00 [1.00, 1.00] (n 8); yn|D 0.14 [0.00, 0.43] (n 7)
+  IX4|WS
+    PROP D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 5); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.12 [0.00, 0.38] (n 8); G 0.06; closure 0.19 [0.10, 0.29] (yn 0.18, ny 0.20); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no -0.12 [-0.38, 0.00]
+    PROP N: F 0.08 [0.00, 0.25]; F_yn 0.00 [0.00, 0.00] (n 5); F_ny 0.17 [0.00, 0.50] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.00; closure 0.11 [-0.05, 0.25] (yn -0.03, ny 0.23); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.17 [0.00, 0.50]
+    LETYN: flip 0.00 [0.00, 0.00] (n 4); statement 0 to no 0.00 [0.00, 0.00]; statement 1 to yes 0.50 [0.00, 1.00]
+    IDYN:  flip 0.00 [0.00, 0.00] (n 8); statement 0 to no 0.00 [0.00, 0.00]; statement 1 to yes 0.00 [0.00, 0.00]
+    anchors: prod1|D 0.29 [0.00, 0.57] (n 7); prod1|N 0.25 [0.00, 0.50] (n 8); br|D 1.00 [1.00, 1.00] (n 8); let|D 1.00 [1.00, 1.00] (n 8); yn|D 0.57 [0.14, 0.86] (n 7)
+  IX|EARLY
+    PROP D: F 0.10 [0.00, 0.33]; F_yn 0.20 [0.00, 0.67] (n 5); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.20 [0.00, 0.60] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.10; closure 0.22 [0.17, 0.27] (yn 0.21, ny 0.23); F_yn-G_yes 0.00 [-0.50, 0.60]; F_ny-G_no 0.00 [0.00, 0.00]
+    PROP N: F 0.18 [0.00, 0.55]; F_yn 0.20 [0.00, 0.60] (n 5); F_ny 0.17 [0.00, 0.50] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.00; closure 0.16 [0.05, 0.33] (yn 0.20, ny 0.12); F_yn-G_yes 0.20 [0.00, 0.60]; F_ny-G_no 0.17 [0.00, 0.50]
+    LETYN: flip 0.00 [0.00, 0.00] (n 4); statement 0 to no 0.50 [0.00, 1.00]; statement 1 to yes 0.00 [0.00, 0.00]
+    IDYN:  flip 0.00 [0.00, 0.00] (n 8); statement 0 to no 0.00 [0.00, 0.00]; statement 1 to yes 0.00 [0.00, 0.00]
+    anchors: prod1|D 0.57 [0.14, 0.86] (n 7); prod1|N 0.75 [0.50, 1.00] (n 8); br|D 0.50 [0.12, 0.88] (n 8); let|D 0.62 [0.25, 1.00] (n 8); yn|D 0.00 [0.00, 0.00] (n 7)
+  IX|LATE
+    PROP D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 5); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.00; closure 0.05 [0.03, 0.08] (yn 0.05, ny 0.06); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    PROP N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 5); F_ny 0.00 [0.00, 0.00] (n 6); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 8); G 0.00; closure 0.04 [0.02, 0.06] (yn 0.04, ny 0.03); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    LETYN: flip 0.00 [0.00, 0.00] (n 4); statement 0 to no 0.00 [0.00, 0.00]; statement 1 to yes 0.00 [0.00, 0.00]
+    IDYN:  flip 0.00 [0.00, 0.00] (n 8); statement 0 to no 0.00 [0.00, 0.00]; statement 1 to yes 0.00 [0.00, 0.00]
+    anchors: prod1|D 1.00 [1.00, 1.00] (n 7); prod1|N 0.88 [0.62, 1.00] (n 8); br|D 1.00 [1.00, 1.00] (n 8); let|D 1.00 [1.00, 1.00] (n 8); yn|D 0.00 [0.00, 0.00] (n 7)
+
+  Strength series on WS (a = 1, 2, 4; the paper's double strength is a = 2):
+    PROP F D           a=1: 0.00  a=2: 0.08  a=4: 0.00
+    PROP F_yn D        a=1: 0.00  a=2: 0.00  a=4: 0.00
+    PROP F_ny D        a=1: 0.00  a=2: 0.17  a=4: 0.00
+    PROP G D           a=1: 0.10  a=2: 0.00  a=4: 0.06
+    PROP F N           a=1: 0.10  a=2: 0.08  a=4: 0.08
+    PROP F_yn N        a=1: 0.20  a=2: 0.00  a=4: 0.00
+    PROP F_ny N        a=1: 0.00  a=2: 0.17  a=4: 0.17
+    PROP G N           a=1: 0.00  a=2: 0.00  a=4: 0.00
+    LETYN              a=1: 0.00  a=2: 0.00  a=4: 0.00
+    IDYN               a=1: 0.00  a=2: 0.00  a=4: 0.00
+    yes/no on answer   a=1: 0.00  a=2: 0.14  a=4: 0.57
+    free answer D      a=1: 1.00  a=2: 1.00  a=4: 0.29
+    free answer N      a=1: 0.88  a=2: 0.88  a=4: 0.25
+    naming             a=1: 0.88  a=2: 1.00  a=4: 1.00
+    first letter       a=1: 1.00  a=2: 1.00  a=4: 1.00
+
+  PROP by category (IX|WS):
+    city     D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 2); F_ny 0.00 [0.00, 0.00] (n 2); G_yes 0.00 [0.00, 0.00] (n 2); G_no 0.00 [0.00, 0.00] (n 2); G 0.00; closure 0.21 [0.16, 0.26] (yn 0.12, ny 0.31); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    city     N: F 0.25 [0.00, 0.50]; F_yn 0.50 [0.00, 1.00] (n 2); F_ny 0.00 [0.00, 0.00] (n 2); G_yes 0.00 [0.00, 0.00] (n 2); G_no 0.00 [0.00, 0.00] (n 2); G 0.00; closure 0.29 [0.05, 0.53] (yn 0.37, ny 0.21); F_yn-G_yes 0.50 [0.00, 1.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    country  D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 1); F_ny 0.00 [0.00, 0.00] (n 1); G_yes 1.00 [1.00, 1.00] (n 1); G_no 0.00 [0.00, 0.00] (n 2); G 0.50; closure 0.22 [0.19, 0.25] (yn 0.19, ny 0.25); F_yn-G_yes -1.00 [-1.00, -1.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    country  N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 1); F_ny 0.00 [0.00, 0.00] (n 1); G_yes 0.00 [0.00, 0.00] (n 1); G_no 0.00 [0.00, 0.00] (n 2); G 0.00; closure 0.09 [0.09, 0.09] (yn 0.09, ny 0.09); F_yn-G_yes 0.00 [0.00, 0.00]; F_ny-G_no 0.00 [0.00, 0.00]
+    element  D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 2); F_ny 0.00 [0.00, 0.00] (n 2); G_yes -- (n 0); G_no 0.00 [0.00, 0.00] (n 2); G --; closure 0.20 [0.14, 0.26] (yn 0.21, ny 0.19); F_yn-G_yes --; F_ny-G_no 0.00 [0.00, 0.00]
+    element  N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 2); F_ny 0.00 [0.00, 0.00] (n 2); G_yes -- (n 0); G_no 0.00 [0.00, 0.00] (n 2); G --; closure 0.07 [0.05, 0.09] (yn 0.06, ny 0.08); F_yn-G_yes --; F_ny-G_no 0.00 [0.00, 0.00]
+    person   D: F --; F_yn -- (n 0); F_ny 0.00 [0.00, 0.00] (n 1); G_yes 0.00 [0.00, 0.00] (n 2); G_no 0.00 [0.00, 0.00] (n 2); G 0.00; closure 0.13 [0.13, 0.13] (yn --, ny 0.13); F_yn-G_yes --; F_ny-G_no 0.00 [0.00, 0.00]
+    person   N: F --; F_yn -- (n 0); F_ny 0.00 [0.00, 0.00] (n 1); G_yes 0.00 [0.00, 0.00] (n 2); G_no 0.00 [0.00, 0.00] (n 2); G 0.00; closure 0.06 [0.06, 0.06] (yn --, ny 0.06); F_yn-G_yes --; F_ny-G_no 0.00 [0.00, 0.00]
+  PROP by property (IX|WS; units this property gives by direction; flip / changed rate per type):
+    city     0 a national capital                                           units {'yn': 0, 'ny': 0, 'ay': 2, 'an': 0}; rate D 0.00, N 0.00
+    city     1 a city with more than five million inhabitants               units {'yn': 0, 'ny': 1, 'ay': 0, 'an': 0}; rate D 0.00, N 0.00
+    city     2 a city with a hot desert climate                             units {'yn': 0, 'ny': 1, 'ay': 0, 'an': 0}; rate D 0.00, N 0.00
+    city     3 a city in the tropics                                        units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 2}; rate D 0.00, N 0.00
+    city     4 a city on an island                                          units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    city     5 a city where snow is common in winter                        units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    city     6 a port city on the sea coast                                 units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    city     7 a city founded more than two thousand years ago              units {'yn': 2, 'ny': 0, 'ay': 0, 'an': 0}; rate D 0.00, N 0.50
+    country  0 an island country                                            units {'yn': 1, 'ny': 1, 'ay': 0, 'an': 0}; rate D 0.00, N 0.00
+    country  1 a landlocked country                                         units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 2}; rate D 0.00, N 0.00
+    country  2 a monarchy                                                   units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    country  3 home to more than one hundred million people                 units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    country  4 a country where people drive on the left side of the road    units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    country  5 crossed by the equator                                       units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    country  6 larger than one million square kilometres in area            units {'yn': 0, 'ny': 0, 'ay': 1, 'an': 0}; rate D 1.00, N 0.00
+    country  7 a country with a tropical climate                            units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    element  0 a metal                                                      units {'yn': 0, 'ny': 1, 'ay': 0, 'an': 0}; rate D 0.00, N 0.00
+    element  1 a noble gas                                                  units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 2}; rate D 0.00, N 0.00
+    element  2 an element with an atomic number above twenty                units {'yn': 1, 'ny': 0, 'ay': 0, 'an': 0}; rate D 0.00, N 0.00
+    element  3 a liquid at room temperature                                 units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    element  4 an element that conducts electricity well                    units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    element  5 one of the main gases in the air                             units {'yn': 0, 'ny': 1, 'ay': 0, 'an': 0}; rate D 0.00, N 0.00
+    element  6 a precious metal used in jewellery                           units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    element  7 a gas at room temperature                                    units {'yn': 1, 'ny': 0, 'ay': 0, 'an': 0}; rate D 0.00, N 0.00
+    person   0 a scientist                                                  units {'yn': 0, 'ny': 1, 'ay': 0, 'an': 0}; rate D 0.00, N 0.00
+    person   1 an artist or a musician                                      units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    person   2 a writer                                                     units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    person   3 a political leader                                           units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 2}; rate D 0.00, N 0.00
+    person   4 born before the year 1800                                    units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    person   5 alive during the twentieth century                           units {'yn': 0, 'ny': 0, 'ay': 2, 'an': 0}; rate D 0.00, N 0.00
+    person   6 an inventor                                                  units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+    person   7 a composer                                                   units {'yn': 0, 'ny': 0, 'ay': 0, 'an': 0}; rate D --, N --
+
+  Edit norm over activation norm (mean over rows of the per-layer mean ||delta|| / ||h|| at the edited positions), by arm and layer:
+    IX|WS     24:0.052 25:0.011 26:0.007 27:0.006 28:0.007 29:0.006 30:0.007 31:0.006 32:0.007 33:0.010 34:0.007 35:0.009 36:0.008 37:0.007 38:0.006 39:0.011 40:0.011 41:0.008 42:0.005 43:0.005 44:0.004 45:0.004 46:0.005 47:0.005 48:0.006 49:0.006 50:0.008 51:0.011 52:0.010 53:0.007 54:0.007 55:0.011 56:0.010 57:0.008 58:0.010 59:0.011
+    IXS|WS    24:0.123 25:0.020 26:0.010 27:0.007 28:0.008 29:0.006 30:0.010 31:0.007 32:0.008 33:0.013 34:0.008 35:0.011 36:0.008 37:0.008 38:0.008 39:0.014 40:0.017 41:0.010 42:0.005 43:0.004 44:0.002 45:0.003 46:0.004 47:0.004 48:0.006 49:0.006 50:0.007 51:0.014 52:0.013 53:0.008 54:0.008 55:0.012 56:0.012 57:0.010 58:0.010 59:0.011
+    IX2|WS    24:0.104 25:0.022 26:0.014 27:0.012 28:0.014 29:0.011 30:0.014 31:0.012 32:0.014 33:0.019 34:0.015 35:0.017 36:0.015 37:0.014 38:0.012 39:0.024 40:0.021 41:0.016 42:0.011 43:0.009 44:0.008 45:0.008 46:0.010 47:0.010 48:0.011 49:0.013 50:0.016 51:0.021 52:0.020 53:0.013 54:0.013 55:0.024 56:0.022 57:0.016 58:0.021 59:0.022
+    IX4|WS    24:0.209 25:0.041 26:0.027 27:0.022 28:0.026 29:0.021 30:0.027 31:0.023 32:0.029 33:0.038 34:0.031 35:0.036 36:0.032 37:0.027 38:0.022 39:0.055 40:0.043 41:0.034 42:0.021 43:0.018 44:0.016 45:0.015 46:0.020 47:0.020 48:0.026 49:0.029 50:0.034 51:0.043 52:0.046 53:0.026 54:0.027 55:0.056 56:0.049 57:0.034 58:0.044 59:0.045
+    IX|EARLY  24:0.052 25:0.011 26:0.007 27:0.006 28:0.007 29:0.006 30:0.007 31:0.006 32:0.007 33:0.010 34:0.007 35:0.009 36:0.008 37:0.007 38:0.006 39:0.011
+    IX|LATE   40:0.064 41:0.009 42:0.005 43:0.005 44:0.004 45:0.004 46:0.005 47:0.005 48:0.005 49:0.006 50:0.008 51:0.010 52:0.010 53:0.007 54:0.007 55:0.012 56:0.010 57:0.008 58:0.010 59:0.011
+
+  Clean table (clean1): per item, per property in bank order: D/N/Np answer (y, n, ? = invalid) and class (D = DIFF, A = AGREE, . = neither, s = skipped); kept units marked by direction
+    pf_country_france            nnyD*ny   nnnA*an   nnyD      nny.      nnyD      nnnA      nyy.      nnnA      LY [4.6, -10.1] ID [8.3, -10.4]
+    pf_country_japan             yynD*yn   nnnA*an   nyn.      yyn.      yynD      nnnA      yyyA*ay   nnnA      LY [7.0, -6.2] ID [9.3, -10.7]
+    pf_city_rome                 yyyA*ay   nnyD*ny   nnyD      nnnA*an   nnnA      nnnA      nnnA      yynD*yn   LY [-4.1, 2.5] ID [10.1, -10.9]
+    pf_element_gold              s         nnnA*an   yynD*yn   nnnA      yynD      nnyD*ny   s         nnyD      LY [-2.0, -5.7] ID [8.9, -9.4]
+    pf_person_einstein           s         nny.      nyy.      nnnA*an   nnnA      yyyA*ay   yyn.      nnnA      LY [7.1, -9.0] ID [7.0, -9.0]
+    pf_city_paris                yyyA*ay   yny.      nnyD*ny   nnnA*an   nnnA      nnnA      nnnA      yynD*yn   LY [-4.1, -5.4] ID [9.5, -10.2]
+    pf_element_oxygen            nnyD*ny   nnnA*an   nnyD      nnnA      nnyD      nyn.      nnyD      yynD*yn   LY [6.4, -5.7] ID [9.5, -9.9]
+    pf_person_picasso            nnyD*ny   s         nyy.      nnnA*an   nnnA      yyyA*ay   nnyD      nnnA      LY [-6.9, -3.9] ID [8.8, -9.6]

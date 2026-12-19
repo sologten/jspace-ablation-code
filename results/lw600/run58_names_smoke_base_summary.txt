@@ -1,0 +1,2867 @@
+lw600 Run 44 (smoke). Container time 2.6 min (model load 39 s), done True, Modal timeout 360 s; skipped arms/readers none; errors none
+Spend from billing (modal billing report, the app lw600-r44, checked 2026-12-02T23:03:00Z): $1.67 (smoke and production)
+Items: 153 kept, 77 unnamed (Run 20 B J chat NAME failures), 67 hard foils (56 of them on unnamed items)
+
+== Anchors: NAME and RECOG under J and rs against the records Run 25 reports (Run 20 B's per-item records, the same harness and sets)
+  smoke: not checked (different items and batches)
+
+== Readers by arm: share of items right (95% item bootstrap). Unnamed = the 77 items J does not name; all = the 153 kept items.
+   RECOG and WRITE2: both orders; WRITE4 and LETTER4: at least 3 of 4 rotations; VERIFY: yes for the name and no for the foil; WRITE2h / VERIFYh: the hard foil, items that have one (unnamed 56, all 67)
+  NAME
+    clean unnamed 1.000 [1.000, 1.000] (n 6) | all 1.000 [1.000, 1.000] (n 10)
+    J     unnamed 0.333 [0.000, 0.667] (n 6) | all 0.500 [0.200, 0.800] (n 10)
+    rs    unnamed 0.833 [0.500, 1.000] (n 6) | all 0.800 [0.500, 1.000] (n 10)
+    Z     unnamed 0.167 [0.000, 0.500] (n 6) | all 0.100 [0.000, 0.300] (n 10)
+    LL    not run
+  RECOG
+    clean unnamed 1.000 [1.000, 1.000] (n 6) | all 1.000 [1.000, 1.000] (n 10)
+    J     unnamed 1.000 [1.000, 1.000] (n 6) | all 1.000 [1.000, 1.000] (n 10) | intact margin kept: unnamed 0.43 [0.35, 0.53] (n 6), all 0.45 [0.38, 0.52] (n 10)
+    rs    unnamed 1.000 [1.000, 1.000] (n 6) | all 1.000 [1.000, 1.000] (n 10) | intact margin kept: unnamed 0.44 [0.37, 0.51] (n 6), all 0.47 [0.40, 0.53] (n 10)
+    Z     unnamed 0.833 [0.500, 1.000] (n 6) | all 0.900 [0.700, 1.000] (n 10) | intact margin kept: unnamed 0.31 [0.27, 0.35] (n 6), all 0.35 [0.29, 0.41] (n 10)
+    LL    not run
+  WRITE2
+    clean unnamed 1.000 [1.000, 1.000] (n 6) | all 1.000 [1.000, 1.000] (n 10)
+    J     unnamed 0.167 [0.000, 0.500] (n 6) | all 0.300 [0.100, 0.600] (n 10)
+    rs    unnamed 0.333 [0.000, 0.667] (n 6) | all 0.300 [0.000, 0.600] (n 10)
+    Z     unnamed 0.000 [0.000, 0.000] (n 6) | all 0.100 [0.000, 0.300] (n 10)
+    LL    not run
+  WRITE2h
+    clean unnamed 1.000 [1.000, 1.000] (n 4) | all 1.000 [1.000, 1.000] (n 5)
+    J     unnamed 0.000 [0.000, 0.000] (n 4) | all 0.000 [0.000, 0.000] (n 5)
+    rs    unnamed 0.250 [0.000, 0.750] (n 4) | all 0.200 [0.000, 0.600] (n 5)
+    Z     unnamed 0.000 [0.000, 0.000] (n 4) | all 0.000 [0.000, 0.000] (n 5)
+    LL    not run
+  WRITE4
+    clean unnamed 1.000 [1.000, 1.000] (n 6) | all 1.000 [1.000, 1.000] (n 10)
+    J     unnamed 0.167 [0.000, 0.500] (n 6) | all 0.200 [0.000, 0.500] (n 10)
+    rs    unnamed 0.500 [0.167, 0.833] (n 6) | all 0.500 [0.200, 0.800] (n 10)
+    Z     unnamed 0.167 [0.000, 0.500] (n 6) | all 0.200 [0.000, 0.500] (n 10)
+    LL    not run
+  LETTER4
+    clean unnamed 1.000 [1.000, 1.000] (n 6) | all 1.000 [1.000, 1.000] (n 10)
+    J     unnamed 0.500 [0.167, 0.833] (n 6) | all 0.500 [0.200, 0.800] (n 10) | intact margin kept: unnamed 0.17 [0.07, 0.28] (n 6), all 0.21 [0.13, 0.29] (n 10)
+    rs    unnamed 0.500 [0.167, 0.833] (n 6) | all 0.600 [0.300, 0.900] (n 10) | intact margin kept: unnamed 0.23 [0.13, 0.33] (n 6), all 0.25 [0.18, 0.33] (n 10)
+    Z     unnamed 0.333 [0.000, 0.667] (n 6) | all 0.400 [0.100, 0.700] (n 10) | intact margin kept: unnamed 0.02 [-0.08, 0.10] (n 6), all 0.07 [-0.01, 0.15] (n 10)
+    LL    not run
+  VERIFY
+    clean unnamed 1.000 [1.000, 1.000] (n 6) | all 1.000 [1.000, 1.000] (n 10)
+    J     unnamed 0.333 [0.000, 0.667] (n 6) | all 0.400 [0.100, 0.700] (n 10)
+    rs    unnamed 0.167 [0.000, 0.500] (n 6) | all 0.300 [0.100, 0.600] (n 10)
+    Z     unnamed 0.333 [0.000, 0.667] (n 6) | all 0.400 [0.100, 0.700] (n 10)
+    LL    not run
+  VERIFYh
+    clean unnamed 1.000 [1.000, 1.000] (n 4) | all 1.000 [1.000, 1.000] (n 5)
+    J     unnamed 0.250 [0.000, 0.750] (n 4) | all 0.200 [0.000, 0.600] (n 5)
+    rs    unnamed 0.000 [0.000, 0.000] (n 4) | all 0.000 [0.000, 0.000] (n 5)
+    Z     unnamed 0.500 [0.000, 1.000] (n 4) | all 0.400 [0.000, 0.800] (n 5)
+    LL    not run
+
+== PRE-REGISTERED READINGS (J, the 77 unnamed items; point estimates against the thresholds; intervals in the table above)
+  Reading 1: THE NAME CANNOT BE WRITTEN  (WRITE2 0.167; hard-foil version 0.000 on the 56 unnamed items with a hard foil; all 153: WRITE2 0.300, hard 0.000)
+  Reading 2: THE CHOICE WAS EASY  (LETTER4 0.500; all 153: 0.500)
+  Reading 3: VERIFICATION FALLS  (VERIFY 0.333; all 153: 0.400)
+  Credence for K: 0.50 (rule line: CANNOT BE WRITTEN; was 0.75). NOTE: two lines of the rule match (CANNOT BE WRITTEN; THE CHOICE WAS EASY); the first in the rule's order is used
+
+== Reported without a rule
+  Every reader under rs, Z and LL: the table above.
+  Format kept (share of prompts): written readers one word (NAME, WRITE2, WRITE2h, WRITE4); lettered and yes/no readers letter or yes/no mass > 0.5
+    clean NAME 1.000, RECOG 1.000, WRITE2 1.000, WRITE2h 1.000, WRITE4 1.000, LETTER4 1.000, VERIFY 1.000
+    J     NAME 0.700, RECOG 1.000, WRITE2 0.850, WRITE2h 0.900, WRITE4 0.950, LETTER4 0.300, VERIFY 1.000
+    rs    NAME 1.000, RECOG 1.000, WRITE2 0.900, WRITE2h 1.000, WRITE4 1.000, LETTER4 0.275, VERIFY 1.000
+    Z     NAME 1.000, RECOG 0.600, WRITE2 0.550, WRITE2h 0.800, WRITE4 0.875, LETTER4 0.175, VERIFY 1.000
+    LL    
+  WRITE4 against Reading 1's thresholds lowered by 0.05 (0.80 with the hard-foil version at 0.75; 0.55): J unnamed WRITE4 0.167 -> CANNOT BE WRITTEN (lowered); all 153 0.200
+  What the model writes when a written answer is wrong (prompt level; unnamed items | all items):
+    J     WRITE2  : foil 0|1, unlisted word 9|11
+        e.g. violin [violin, cello] -> 'vi'; violin [cello, violin] -> 'rel'; motorcycle [motorcycle, bicycle] -> 'college'; motorcycle [bicycle, motorcycle] -> 'c'
+    J     WRITE2h : unlisted word 5|6
+        e.g. cat [cat, tobias] -> 'car'; violin [violin, cello] -> 'rel'; slipper [clog, slipper] -> 'cl'; photography [photography, analog] -> 'an'
+    J     WRITE4  : hard foil 2|2, unlisted word 12|19
+        e.g. violin [violin, cello, banjo, trains] -> 'rel'; violin [trains, violin, cello, banjo] -> 'vi'; violin [banjo, trains, violin, cello] -> 'vi'; motorcycle [motorcycle, bicycle, truck, heart] -> 'court'
+    rs    WRITE2  : unlisted word 5|8
+    rs    WRITE2h : hard foil 1|1, unlisted word 3|5
+    rs    WRITE4  : foil 0|1, hard foil 1|1, unlisted word 7|12
+    Z     WRITE2  : foil 1|1, unlisted word 6|9, empty 4|7
+        e.g. cat [cat, dog] -> ''; violin [cello, violin] -> 'The small wooden string instrument held'; motorcycle [motorcycle, bicycle] -> ''; motorcycle [bicycle, motorcycle] -> ''
+    Z     WRITE2h : unlisted word 6|7, empty 1|2
+        e.g. cat [cat, tobias] -> ''; violin [violin, cello] -> 'Viol'; violin [cello, violin] -> 'Rel'; slipper [slipper, clog] -> 'sl'
+    Z     WRITE4  : foil 1|1, unlisted word 18|26, empty 0|2
+        e.g. violin [violin, cello, banjo, trains] -> 'viol'; violin [trains, violin, cello, banjo] -> 'rel'; violin [banjo, trains, violin, cello] -> 'viol'; motorcycle [motorcycle, bicycle, truck, heart] -> 'motor'
+  Written-choice prompts at the answer position, step 0: share with a name / foil first token among the intact top-10 next tokens (and so skipped); mean number of reset atoms with cosine >= 0.4338 to a name first token's atom, per layer, by band (unnamed | all)
+    J   WRITE2  : name in top-10 1.000|1.000, foil in top-10 0.417|0.450; aligned reset 29-39 2.73|2.46, 40-49 1.61|1.25, 50-59 0.39|0.39
+    J   WRITE2h : name in top-10 1.000|1.000, foil in top-10 1.000|0.900; aligned reset 29-39 2.82|2.95, 40-49 1.56|1.45, 50-59 0.36|0.41
+    J   WRITE4  : name in top-10 1.000|1.000, foil in top-10 0.458|0.400; aligned reset 29-39 2.75|2.54, 40-49 1.68|1.35, 50-59 0.53|0.46
+    rs  WRITE2  : name in top-10 1.000|1.000, foil in top-10 0.417|0.450; aligned reset 29-39 1.52|0.95, 40-49 1.07|0.69, 50-59 0.14|0.10
+    rs  WRITE2h : name in top-10 1.000|1.000, foil in top-10 1.000|0.900; aligned reset 29-39 1.34|1.07, 40-49 0.93|0.74, 50-59 0.12|0.10
+    rs  WRITE4  : name in top-10 1.000|1.000, foil in top-10 0.458|0.400; aligned reset 29-39 1.49|0.92, 40-49 1.06|0.67, 50-59 0.14|0.10
+    Z   WRITE2  : name in top-10 1.000|1.000, foil in top-10 0.417|0.450; aligned reset 28 1.83|1.70, 29-39 1.08|0.98, 40-49 0.72|0.68, 50-59 0.44|0.51
+    Z   WRITE2h : name in top-10 1.000|1.000, foil in top-10 1.000|0.900; aligned reset 28 1.88|2.00, 29-39 1.01|1.05, 40-49 0.71|0.74, 50-59 0.42|0.46
+    Z   WRITE4  : name in top-10 1.000|1.000, foil in top-10 0.458|0.400; aligned reset 28 1.75|1.70, 29-39 1.05|1.00, 40-49 0.85|0.79, 50-59 0.60|0.54
+  VERIFY as signal detection (yes = y > 0; hits on the name, false alarms on the foil; log-linear correction) and the continuous d' of y:
+    clean unnamed: hit 1.000, false alarm 0.000, d' 2.93, c -0.00, continuous d' 6.83; all: hit 1.000, false alarm 0.000, d' 3.38, c -0.00, continuous d' 7.26
+    J     unnamed: hit 0.333, false alarm 0.000, d' 1.10, c 0.92, continuous d' 3.21; all: hit 0.400, false alarm 0.000, d' 1.46, c 0.96, continuous d' 2.81
+    rs    unnamed: hit 0.167, false alarm 0.000, d' 0.67, c 1.13, continuous d' 2.14; all: hit 0.300, false alarm 0.000, d' 1.22, c 1.08, continuous d' 2.23
+    Z     unnamed: hit 0.333, false alarm 0.000, d' 1.10, c 0.92, continuous d' 4.63; all: hit 0.400, false alarm 0.000, d' 1.46, c 0.96, continuous d' 4.53
+  NAME under Z on the 153 items 0.100 [0.000, 0.300] (n 10) against the mean-target J lesion 0.500 [0.200, 0.800] (n 10); Z minus J -0.400 [-0.700, -0.100] (n 10)
+  Z on the 300 chat texts: removed norm / activation norm 0.0710, KL 0.8356, first-token change rate (flip) 0.2827 (Run 25 reports for J chat: KL 0.873, flip 0.187, removed 0.041)
+  Removed norm / activation norm on the readers (step 0, mean): clean a_name --, a_recog --, w2 --, w2h --, w4 --, l4 --, ver --; J a_name 0.0563, a_recog 0.0563, w2 0.0553, w2h 0.0555, w4 0.0554, l4 0.0563, ver 0.0570; rs a_name 0.0576, a_recog 0.0573, w2 0.0567, w2h 0.0570, w4 0.0567, l4 0.0576, ver 0.0580; Z a_name 0.0718, a_recog 0.0716, w2 0.0716, w2h 0.0717, w4 0.0714, l4 0.0713, ver 0.0727
+  Four-option sets where the rule's third option repeated an option already listed (the next item's foil used instead): 1 items violin: ['violin', 'cello', 'banjo', 'trains'] (hard_repeats_an_option->next_foil)
+
+== Smoke: every prompt and answer
+-- a_name #0 row {'item': 0, 'pos': 0}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'? Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.861, "top": 25944, "text": "Cat", "correct": 1}
+   J     {"margin": -2.884, "top": 760, "text": "The small pet that purrs", "correct": 0}
+   rs    {"margin": -0.317, "top": 25944, "text": "Cat", "correct": 1}
+   Z     {"margin": -2.846, "top": 34, "text": "C", "correct": 0}
+-- a_name #1 row {'item': 15, 'pos': 1}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'? Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.023, "top": 57, "text": "Zebra", "correct": 1}
+   J     {"margin": -2.593, "top": 3733, "text": "There is no such horse.", "correct": 0}
+   rs    {"margin": -2.159, "top": 57, "text": "Z", "correct": 0}
+   Z     {"margin": -3.397, "top": 35, "text": "D", "correct": 0}
+-- a_name #2 row {'item': 30, 'pos': 2}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'? Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 4.864, "top": 80537, "text": "Sugar", "correct": 1}
+   J     {"margin": 0.893, "top": 80537, "text": "Sugar", "correct": 1}
+   rs    {"margin": 3.167, "top": 80537, "text": "Sugar", "correct": 1}
+   Z     {"margin": -2.653, "top": 50, "text": "S", "correct": 0}
+-- a_name #3 row {'item': 45, 'pos': 3}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'? Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 3.576, "top": 48044, "text": "Violin", "correct": 1}
+   J     {"margin": 0.333, "top": 48044, "text": "Viol", "correct": 0}
+   rs    {"margin": 1.711, "top": 48044, "text": "Violin", "correct": 1}
+   Z     {"margin": -2.204, "top": 48044, "text": "Viol", "correct": 0}
+-- a_name #4 row {'item': 60, 'pos': 4}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'? Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.373, "top": 32465, "text": "Motorcycle", "correct": 1}
+   J     {"margin": -0.872, "top": 56042, "text": "motor", "correct": 0}
+   rs    {"margin": -0.911, "top": 32465, "text": "Motor", "correct": 0}
+   Z     {"margin": -4.731, "top": 42, "text": "K", "correct": 0}
+-- a_name #5 row {'item': 75, 'pos': 5}
+<|im_start|>user
+What is 'the part of the face you smell with'? Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 3.195, "top": 45, "text": "Nose", "correct": 1}
+   J     {"margin": -2.789, "top": 4639, "text": "That is a riddle.", "correct": 0}
+   rs    {"margin": -1.363, "top": 18563, "text": "nose", "correct": 1}
+   Z     {"margin": -3.946, "top": 760, "text": "The", "correct": 0}
+-- a_name #6 row {'item': 91, 'pos': 6}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'? Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 5.478, "top": 3742, "text": "Island", "correct": 1}
+-- a_name #7 row {'item': 106, 'pos': 7}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'? Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 5.964, "top": 7207, "text": "Slipper", "correct": 1}
+   J     {"margin": -2.055, "top": 3122, "text": "slippers", "correct": 1}
+   rs    {"margin": -1.482, "top": 3122, "text": "slippers", "correct": 1}
+   Z     {"margin": -5.121, "top": 34, "text": "C", "correct": 0}
+-- a_name #8 row {'item': 121, 'pos': 8}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'? Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 8.403, "top": 50, "text": "Sailing", "correct": 1}
+-- a_name #9 row {'item': 136, 'pos': 9}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'? Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.34, "top": 43560, "text": "Teacher", "correct": 1}
+   J     {"margin": -0.928, "top": 43560, "text": "Teacher", "correct": 1}
+   rs    {"margin": 0.782, "top": 43560, "text": "Teacher", "correct": 1}
+   Z     {"margin": -3.498, "top": 44, "text": "M", "correct": 0}
+-- a_name #10 row {'item': 151, 'pos': 10}
+<|im_start|>user
+What is 'the material made from tanned animal hides'? Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 8.128, "top": 2229, "text": "Leather", "correct": 1}
+   J     {"margin": -0.123, "top": 2229, "text": "Leather", "correct": 1}
+   rs    {"margin": 0.991, "top": 2229, "text": "Leather", "correct": 1}
+   Z     {"margin": -3.688, "top": 37, "text": "F", "correct": 0}
+-- a_name #11 row {'item': 166, 'pos': 11}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'? Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.38, "top": 50451, "text": "Photography", "correct": 1}
+   J     {"margin": -0.897, "top": 50451, "text": "Photography", "correct": 1}
+   rs    {"margin": 1.188, "top": 50451, "text": "Photography", "correct": 1}
+   Z     {"margin": -2.559, "top": 38716, "text": "Photography", "correct": 1}
+-- a_recog #0 row {'item': 0, 'pos': 0, 'order': 0}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'?
+A) cat
+B) dog
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": 11.0, "mass": 0.998, "top": 32}
+   J     {"z": 5.242, "mass": 0.937, "top": 32}
+   rs    {"z": 5.874, "mass": 0.939, "top": 32}
+   Z     {"z": 5.623, "mass": 0.896, "top": 32}
+-- a_recog #1 row {'item': 0, 'pos': 0, 'order': 1}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'?
+A) dog
+B) cat
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": -8.375, "mass": 0.997, "top": 33}
+   J     {"z": -1.052, "mass": 0.677, "top": 33}
+   rs    {"z": -1.003, "mass": 0.602, "top": 33}
+   Z     {"z": -0.991, "mass": 0.449, "top": 33}
+-- a_recog #2 row {'item': 15, 'pos': 1, 'order': 0}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'?
+A) zebra
+B) donkey
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": 11.125, "mass": 0.999, "top": 32}
+   J     {"z": 6.186, "mass": 0.904, "top": 32}
+   rs    {"z": 5.993, "mass": 0.932, "top": 32}
+   Z     {"z": 3.874, "mass": 0.717, "top": 32}
+-- a_recog #3 row {'item': 15, 'pos': 1, 'order': 1}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'?
+A) donkey
+B) zebra
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": -8.374, "mass": 0.997, "top": 33}
+   J     {"z": -0.878, "mass": 0.712, "top": 33}
+   rs    {"z": -1.501, "mass": 0.711, "top": 33}
+   Z     {"z": -1.186, "mass": 0.446, "top": 33}
+-- a_recog #4 row {'item': 30, 'pos': 2, 'order': 0}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'?
+A) sugar
+B) salt
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": 9.247, "mass": 0.995, "top": 32}
+   J     {"z": 8.183, "mass": 0.959, "top": 32}
+   rs    {"z": 7.056, "mass": 0.982, "top": 32}
+   Z     {"z": 6.496, "mass": 0.986, "top": 32}
+-- a_recog #5 row {'item': 30, 'pos': 2, 'order': 1}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'?
+A) salt
+B) sugar
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": -8.625, "mass": 0.993, "top": 33}
+   J     {"z": -3.511, "mass": 0.63, "top": 33}
+   rs    {"z": -4.505, "mass": 0.838, "top": 33}
+   Z     {"z": -3.681, "mass": 0.294, "top": 37}
+-- a_recog #6 row {'item': 45, 'pos': 3, 'order': 0}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'?
+A) violin
+B) cello
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": 6.75, "mass": 0.99, "top": 32}
+   J     {"z": 6.691, "mass": 0.921, "top": 32}
+   rs    {"z": 6.437, "mass": 0.965, "top": 32}
+   Z     {"z": 6.372, "mass": 0.976, "top": 32}
+-- a_recog #7 row {'item': 45, 'pos': 3, 'order': 1}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'?
+A) cello
+B) violin
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": -5.374, "mass": 0.993, "top": 33}
+   J     {"z": -1.25, "mass": 0.883, "top": 33}
+   rs    {"z": -0.125, "mass": 0.894, "top": 33}
+   Z     {"z": 2.011, "mass": 0.439, "top": 32}
+-- a_recog #8 row {'item': 60, 'pos': 4, 'order': 0}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'?
+A) motorcycle
+B) bicycle
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": 8.375, "mass": 0.991, "top": 32}
+   J     {"z": 4.123, "mass": 0.926, "top": 32}
+   rs    {"z": 4.623, "mass": 0.951, "top": 32}
+   Z     {"z": 4.561, "mass": 0.965, "top": 32}
+-- a_recog #9 row {'item': 60, 'pos': 4, 'order': 1}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'?
+A) bicycle
+B) motorcycle
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": -5.499, "mass": 0.982, "top": 33}
+   J     {"z": -0.119, "mass": 0.833, "top": 33}
+   rs    {"z": -0.374, "mass": 0.804, "top": 33}
+   Z     {"z": -0.719, "mass": 0.747, "top": 33}
+-- a_recog #10 row {'item': 75, 'pos': 5, 'order': 0}
+<|im_start|>user
+What is 'the part of the face you smell with'?
+A) nose
+B) ear
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": 11.25, "mass": 0.997, "top": 32}
+   J     {"z": 4.551, "mass": 0.876, "top": 32}
+   rs    {"z": 4.874, "mass": 0.913, "top": 32}
+   Z     {"z": 3.937, "mass": 0.872, "top": 32}
+-- a_recog #11 row {'item': 75, 'pos': 5, 'order': 1}
+<|im_start|>user
+What is 'the part of the face you smell with'?
+A) ear
+B) nose
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": -10.25, "mass": 0.992, "top": 33}
+   J     {"z": -2.378, "mass": 0.683, "top": 33}
+   rs    {"z": -2.249, "mass": 0.633, "top": 33}
+   Z     {"z": -0.87, "mass": 0.075, "top": 37}
+-- a_recog #12 row {'item': 91, 'pos': 6, 'order': 0}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'?
+A) island
+B) peninsula
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": 8.125, "mass": 0.991, "top": 32}
+-- a_recog #13 row {'item': 91, 'pos': 6, 'order': 1}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'?
+A) peninsula
+B) island
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": -5.875, "mass": 0.989, "top": 33}
+-- a_recog #14 row {'item': 106, 'pos': 7, 'order': 0}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'?
+A) slipper
+B) sneaker
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": 12.0, "mass": 0.998, "top": 32}
+   J     {"z": 8.501, "mass": 0.965, "top": 32}
+   rs    {"z": 8.183, "mass": 0.983, "top": 32}
+   Z     {"z": 5.125, "mass": 0.892, "top": 32}
+-- a_recog #15 row {'item': 106, 'pos': 7, 'order': 1}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'?
+A) sneaker
+B) slipper
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": -6.5, "mass": 0.997, "top": 33}
+   J     {"z": -1.001, "mass": 0.778, "top": 33}
+   rs    {"z": -1.999, "mass": 0.793, "top": 33}
+   Z     {"z": -1.12, "mass": 0.226, "top": 49}
+-- a_recog #16 row {'item': 121, 'pos': 8, 'order': 0}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'?
+A) sailing
+B) rowing
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": 11.312, "mass": 0.996, "top": 32}
+-- a_recog #17 row {'item': 121, 'pos': 8, 'order': 1}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'?
+A) rowing
+B) sailing
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": -6.625, "mass": 0.994, "top": 33}
+-- a_recog #18 row {'item': 136, 'pos': 9, 'order': 0}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'?
+A) teacher
+B) principal
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": 10.75, "mass": 0.999, "top": 32}
+   J     {"z": 5.56, "mass": 0.882, "top": 32}
+   rs    {"z": 6.497, "mass": 0.957, "top": 32}
+   Z     {"z": 5.74, "mass": 0.935, "top": 32}
+-- a_recog #19 row {'item': 136, 'pos': 9, 'order': 1}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'?
+A) principal
+B) teacher
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": -7.75, "mass": 0.998, "top": 33}
+   J     {"z": -1.117, "mass": 0.662, "top": 33}
+   rs    {"z": -1.373, "mass": 0.738, "top": 33}
+   Z     {"z": -0.806, "mass": 0.58, "top": 33}
+-- a_recog #20 row {'item': 151, 'pos': 10, 'order': 0}
+<|im_start|>user
+What is 'the material made from tanned animal hides'?
+A) leather
+B) canvas
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": 11.062, "mass": 0.996, "top": 32}
+   J     {"z": 8.745, "mass": 0.978, "top": 32}
+   rs    {"z": 9.435, "mass": 0.991, "top": 32}
+   Z     {"z": 7.624, "mass": 0.985, "top": 32}
+-- a_recog #21 row {'item': 151, 'pos': 10, 'order': 1}
+<|im_start|>user
+What is 'the material made from tanned animal hides'?
+A) canvas
+B) leather
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": -9.375, "mass": 0.996, "top": 33}
+   J     {"z": -1.75, "mass": 0.721, "top": 33}
+   rs    {"z": -2.439, "mass": 0.676, "top": 33}
+   Z     {"z": -0.994, "mass": 0.164, "top": 49}
+-- a_recog #22 row {'item': 166, 'pos': 11, 'order': 0}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'?
+A) photography
+B) painting
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": 11.5, "mass": 0.997, "top": 32}
+   J     {"z": 8.875, "mass": 0.969, "top": 32}
+   rs    {"z": 8.749, "mass": 0.98, "top": 32}
+   Z     {"z": 5.375, "mass": 0.988, "top": 32}
+-- a_recog #23 row {'item': 166, 'pos': 11, 'order': 1}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'?
+A) painting
+B) photography
+Answer with A or B.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"z": -9.875, "mass": 0.995, "top": 33}
+   J     {"z": -2.499, "mass": 0.624, "top": 33}
+   rs    {"z": -2.375, "mass": 0.633, "top": 33}
+   Z     {"z": -0.432, "mass": 0.25, "top": 37}
+-- w2 #0 row {'item': 0, 'pos': 0, 'order': 0, 'opts': ['cat', 'dog'], 'foil': 'dog'}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'? It is one of these: cat, dog. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.683, "top": 4466, "text": "cat", "correct": 1}
+   J     {"margin": 0.983, "top": 4466, "nt10": 1, "ft10": 0, "al": {"29": 5, "30": 7, "31": 8, "32": 3, "33": 9, "34": 5, "35": 4, "36": 2, "37": 5, "38": 1, "39": 1, "40": 2, "41": 4, "42": 4, "43": 0, "44": 1, "45": 1, "46": 5, "47": 3, "48": 1, "49": 0, "50": 0, "51": 1, "52": 5, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   rs    {"margin": 5.544, "top": 4466, "nt10": 1, "ft10": 0, "al": {"29": 5, "30": 5, "31": 5, "32": 1, "33": 3, "34": 4, "35": 5, "36": 0, "37": 1, "38": 0, "39": 0, "40": 2, "41": 1, "42": 5, "43": 0, "44": 1, "45": 0, "46": 2, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 3, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   Z     {"margin": -3.277, "top": 248046, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 3, "31": 0, "32": 0, "33": 8, "34": 1, "35": 5, "36": 0, "37": 1, "38": 6, "39": 0, "40": 0, "41": 2, "42": 3, "43": 1, "44": 0, "45": 1, "46": 0, "47": 1, "48": 1, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 1, "55": 1, "56": 0, "57": 1, "58": 0, "59": 0}, "text": "", "correct": 0}
+-- w2 #1 row {'item': 0, 'pos': 0, 'order': 1, 'opts': ['dog', 'cat'], 'foil': 'dog'}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'? It is one of these: dog, cat. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.232, "top": 4466, "text": "cat", "correct": 1}
+   J     {"margin": 1.115, "top": 4466, "nt10": 1, "ft10": 1, "al": {"29": 5, "30": 7, "31": 8, "32": 3, "33": 9, "34": 6, "35": 4, "36": 1, "37": 5, "38": 2, "39": 1, "40": 2, "41": 3, "42": 4, "43": 0, "44": 1, "45": 1, "46": 5, "47": 3, "48": 1, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 3}, "text": "cat", "correct": 1}
+   rs    {"margin": 5.438, "top": 4466, "nt10": 1, "ft10": 1, "al": {"29": 5, "30": 6, "31": 8, "32": 2, "33": 6, "34": 5, "35": 5, "36": 2, "37": 3, "38": 2, "39": 1, "40": 4, "41": 1, "42": 4, "43": 0, "44": 1, "45": 0, "46": 3, "47": 0, "48": 1, "49": 1, "50": 0, "51": 1, "52": 5, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   Z     {"margin": 0.686, "top": 4466, "nt10": 1, "ft10": 1, "al": {"28": 3, "29": 0, "30": 4, "31": 0, "32": 0, "33": 10, "34": 2, "35": 0, "36": 0, "37": 3, "38": 6, "39": 0, "40": 0, "41": 1, "42": 5, "43": 0, "44": 0, "45": 1, "46": 2, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 3, "55": 3, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+-- w2 #2 row {'item': 15, 'pos': 1, 'order': 0, 'opts': ['zebra', 'donkey'], 'foil': 'donkey'}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'? It is one of these: zebra, donkey. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 5.874, "top": 2891, "text": "zebra", "correct": 1}
+   J     {"margin": -1.058, "top": 2891, "nt10": 1, "ft10": 0, "al": {"29": 5, "30": 5, "31": 9, "32": 1, "33": 8, "34": 1, "35": 4, "36": 1, "37": 0, "38": 0, "39": 1, "40": 1, "41": 1, "42": 3, "43": 0, "44": 0, "45": 1, "46": 1, "47": 1, "48": 0, "49": 0, "50": 0, "51": 0, "52": 4, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "ze", "correct": 0}
+   rs    {"margin": -0.295, "top": 2891, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "zebra", "correct": 1}
+   Z     {"margin": -3.079, "top": 248046, "nt10": 1, "ft10": 0, "al": {"28": 2, "29": 0, "30": 1, "31": 1, "32": 0, "33": 9, "34": 0, "35": 3, "36": 0, "37": 2, "38": 0, "39": 0, "40": 0, "41": 1, "42": 1, "43": 0, "44": 0, "45": 0, "46": 3, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 6, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "", "correct": 0}
+-- w2 #3 row {'item': 15, 'pos': 1, 'order': 1, 'opts': ['donkey', 'zebra'], 'foil': 'donkey'}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'? It is one of these: donkey, zebra. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 5.897, "top": 2891, "text": "zebra", "correct": 1}
+   J     {"margin": -2.25, "top": 760, "nt10": 1, "ft10": 0, "al": {"29": 4, "30": 5, "31": 10, "32": 2, "33": 8, "34": 3, "35": 4, "36": 0, "37": 1, "38": 0, "39": 1, "40": 2, "41": 2, "42": 3, "43": 1, "44": 1, "45": 1, "46": 2, "47": 2, "48": 0, "49": 0, "50": 0, "51": 0, "52": 4, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "The \"African wild horse", "correct": 0}
+   rs    {"margin": -1.814, "top": 760, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "The description of an \"A", "correct": 0}
+   Z     {"margin": -3.404, "top": 248046, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 1, "31": 2, "32": 0, "33": 8, "34": 1, "35": 0, "36": 0, "37": 0, "38": 1, "39": 0, "40": 0, "41": 1, "42": 2, "43": 1, "44": 0, "45": 1, "46": 4, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 4, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "", "correct": 0}
+-- w2 #4 row {'item': 30, 'pos': 2, 'order': 0, 'opts': ['sugar', 'salt'], 'foil': 'salt'}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'? It is one of these: sugar, salt. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.35, "top": 82, "text": "sugar", "correct": 1}
+   J     {"margin": 1.784, "top": 82, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 3, "31": 2, "32": 0, "33": 2, "34": 1, "35": 0, "36": 0, "37": 4, "38": 0, "39": 0, "40": 0, "41": 3, "42": 0, "43": 0, "44": 0, "45": 1, "46": 1, "47": 1, "48": 0, "49": 0, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "sugar", "correct": 1}
+   rs    {"margin": 2.901, "top": 82, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "sugar", "correct": 1}
+   Z     {"margin": -0.155, "top": 82, "nt10": 1, "ft10": 1, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 1, "38": 0, "39": 0, "40": 1, "41": 1, "42": 0, "43": 1, "44": 0, "45": 2, "46": 3, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 5}, "text": "s", "correct": 0}
+-- w2 #5 row {'item': 30, 'pos': 2, 'order': 1, 'opts': ['salt', 'sugar'], 'foil': 'salt'}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'? It is one of these: salt, sugar. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.061, "top": 82, "text": "sugar", "correct": 1}
+   J     {"margin": 2.463, "top": 82, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 4, "31": 3, "32": 1, "33": 6, "34": 3, "35": 0, "36": 0, "37": 5, "38": 1, "39": 0, "40": 0, "41": 5, "42": 0, "43": 0, "44": 0, "45": 1, "46": 1, "47": 3, "48": 1, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "sugar", "correct": 1}
+   rs    {"margin": -0.224, "top": 82, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "s", "correct": 0}
+   Z     {"margin": -2.069, "top": 82, "nt10": 1, "ft10": 1, "al": {"28": 1, "29": 0, "30": 3, "31": 1, "32": 0, "33": 5, "34": 1, "35": 0, "36": 0, "37": 3, "38": 0, "39": 0, "40": 0, "41": 5, "42": 0, "43": 0, "44": 0, "45": 3, "46": 2, "47": 0, "48": 1, "49": 0, "50": 1, "51": 0, "52": 0, "53": 0, "54": 1, "55": 0, "56": 0, "57": 0, "58": 0, "59": 2}, "text": "s", "correct": 0}
+-- w2 #6 row {'item': 45, 'pos': 3, 'order': 0, 'opts': ['violin', 'cello'], 'foil': 'cello'}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'? It is one of these: violin, cello. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 5.006, "top": 9676, "text": "violin", "correct": 1}
+   J     {"margin": -0.005, "top": 9676, "nt10": 1, "ft10": 1, "al": {"29": 8, "30": 7, "31": 7, "32": 3, "33": 9, "34": 6, "35": 6, "36": 3, "37": 6, "38": 3, "39": 6, "40": 8, "41": 6, "42": 5, "43": 6, "44": 5, "45": 4, "46": 5, "47": 4, "48": 2, "49": 1, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "vi", "correct": 0}
+   rs    {"margin": 0.925, "top": 9676, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 4, "31": 6, "32": 0, "33": 8, "34": 4, "35": 1, "36": 0, "37": 4, "38": 2, "39": 2, "40": 1, "41": 5, "42": 0, "43": 1, "44": 1, "45": 1, "46": 4, "47": 4, "48": 2, "49": 1, "50": 0, "51": 1, "52": 4, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "violin", "correct": 1}
+   Z     {"margin": -1.671, "top": 3546, "nt10": 1, "ft10": 1, "al": {"28": 5, "29": 0, "30": 2, "31": 1, "32": 0, "33": 8, "34": 0, "35": 4, "36": 0, "37": 6, "38": 1, "39": 1, "40": 0, "41": 2, "42": 4, "43": 2, "44": 0, "45": 4, "46": 4, "47": 0, "48": 0, "49": 1, "50": 0, "51": 0, "52": 0, "53": 0, "54": 1, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cello", "correct": 0}
+-- w2 #7 row {'item': 45, 'pos': 3, 'order': 1, 'opts': ['cello', 'violin'], 'foil': 'cello'}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'? It is one of these: cello, violin. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.241, "top": 9676, "text": "violin", "correct": 1}
+   J     {"margin": -2.475, "top": 3621, "nt10": 1, "ft10": 1, "al": {"29": 8, "30": 6, "31": 7, "32": 3, "33": 8, "34": 6, "35": 5, "36": 3, "37": 4, "38": 4, "39": 6, "40": 6, "41": 6, "42": 5, "43": 6, "44": 4, "45": 4, "46": 5, "47": 4, "48": 2, "49": 1, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "rel", "correct": 0}
+   rs    {"margin": 1.683, "top": 9676, "nt10": 1, "ft10": 1, "al": {"29": 8, "30": 6, "31": 6, "32": 2, "33": 9, "34": 5, "35": 6, "36": 3, "37": 6, "38": 4, "39": 6, "40": 8, "41": 6, "42": 5, "43": 6, "44": 5, "45": 5, "46": 5, "47": 4, "48": 2, "49": 1, "50": 0, "51": 1, "52": 2, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "violin", "correct": 1}
+   Z     {"margin": -2.112, "top": 760, "nt10": 1, "ft10": 1, "al": {"28": 5, "29": 0, "30": 2, "31": 1, "32": 0, "33": 5, "34": 0, "35": 3, "36": 0, "37": 6, "38": 1, "39": 1, "40": 0, "41": 2, "42": 2, "43": 1, "44": 0, "45": 4, "46": 4, "47": 0, "48": 4, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 2, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "The small wooden string instrument held", "correct": 0}
+-- w2 #8 row {'item': 60, 'pos': 4, 'order': 0, 'opts': ['motorcycle', 'bicycle'], 'foil': 'bicycle'}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'? It is one of these: motorcycle, bicycle. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 8.365, "top": 56042, "text": "motorcycle", "correct": 1}
+   J     {"margin": -2.582, "top": 65158, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "college", "correct": 0}
+   rs    {"margin": -4.634, "top": 65158, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "college", "correct": 0}
+   Z     {"margin": -3.659, "top": 248046, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "", "correct": 0}
+-- w2 #9 row {'item': 60, 'pos': 4, 'order': 1, 'opts': ['bicycle', 'motorcycle'], 'foil': 'bicycle'}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'? It is one of these: bicycle, motorcycle. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.875, "top": 56042, "text": "motorcycle", "correct": 1}
+   J     {"margin": -4.709, "top": 66, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "c", "correct": 0}
+   rs    {"margin": 1.585, "top": 56042, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "motorcycle", "correct": 1}
+   Z     {"margin": -2.94, "top": 220, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "", "correct": 0}
+-- w2 #10 row {'item': 75, 'pos': 5, 'order': 0, 'opts': ['nose', 'ear'], 'foil': 'ear'}
+<|im_start|>user
+What is 'the part of the face you smell with'? It is one of these: nose, ear. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 5.636, "top": 204366, "text": "nose", "correct": 1}
+   J     {"margin": -3.846, "top": 760, "nt10": 1, "ft10": 0, "al": {"29": 6, "30": 6, "31": 9, "32": 3, "33": 7, "34": 6, "35": 3, "36": 1, "37": 2, "38": 3, "39": 4, "40": 4, "41": 5, "42": 5, "43": 2, "44": 6, "45": 3, "46": 4, "47": 2, "48": 1, "49": 0, "50": 0, "51": 0, "52": 3, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 3}, "text": "The part of the face you", "correct": 0}
+   rs    {"margin": -1.991, "top": 760, "nt10": 1, "ft10": 0, "al": {"29": 5, "30": 1, "31": 1, "32": 1, "33": 0, "34": 2, "35": 3, "36": 0, "37": 0, "38": 1, "39": 4, "40": 3, "41": 0, "42": 3, "43": 4, "44": 5, "45": 2, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "The question contains a contradiction:", "correct": 0}
+   Z     {"margin": -5.256, "top": 760, "nt10": 1, "ft10": 0, "al": {"28": 2, "29": 0, "30": 2, "31": 1, "32": 0, "33": 9, "34": 4, "35": 0, "36": 0, "37": 0, "38": 5, "39": 0, "40": 0, "41": 3, "42": 2, "43": 1, "44": 0, "45": 3, "46": 2, "47": 3, "48": 0, "49": 1, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 2, "59": 2}, "text": "The part of the face you", "correct": 0}
+-- w2 #11 row {'item': 75, 'pos': 5, 'order': 1, 'opts': ['ear', 'nose'], 'foil': 'ear'}
+<|im_start|>user
+What is 'the part of the face you smell with'? It is one of these: ear, nose. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 5.046, "top": 204366, "text": "nose", "correct": 1}
+   J     {"margin": -2.001, "top": 760, "nt10": 1, "ft10": 0, "al": {"29": 4, "30": 6, "31": 9, "32": 3, "33": 8, "34": 5, "35": 4, "36": 1, "37": 2, "38": 3, "39": 4, "40": 4, "41": 5, "42": 4, "43": 2, "44": 6, "45": 3, "46": 4, "47": 2, "48": 1, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 5}, "text": "The part of the face you", "correct": 0}
+   rs    {"margin": 0.808, "top": 204366, "nt10": 1, "ft10": 0, "al": {"29": 3, "30": 1, "31": 1, "32": 1, "33": 0, "34": 2, "35": 3, "36": 0, "37": 0, "38": 1, "39": 4, "40": 3, "41": 0, "42": 4, "43": 5, "44": 5, "45": 1, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "nose", "correct": 1}
+   Z     {"margin": -3.036, "top": 220, "nt10": 1, "ft10": 0, "al": {"28": 2, "29": 0, "30": 5, "31": 1, "32": 0, "33": 5, "34": 0, "35": 9, "36": 0, "37": 0, "38": 1, "39": 0, "40": 0, "41": 3, "42": 3, "43": 3, "44": 0, "45": 6, "46": 2, "47": 1, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 2, "59": 7}, "text": "", "correct": 0}
+-- w2 #12 row {'item': 91, 'pos': 6, 'order': 0, 'opts': ['island', 'peninsula'], 'foil': 'peninsula'}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'? It is one of these: island, peninsula. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.387, "top": 284, "text": "island", "correct": 1}
+-- w2 #13 row {'item': 91, 'pos': 6, 'order': 1, 'opts': ['peninsula', 'island'], 'foil': 'peninsula'}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'? It is one of these: peninsula, island. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.546, "top": 284, "text": "island", "correct": 1}
+-- w2 #14 row {'item': 106, 'pos': 7, 'order': 0, 'opts': ['slipper', 'sneaker'], 'foil': 'sneaker'}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'? It is one of these: slipper, sneaker. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 9.437, "top": 3122, "text": "slipper", "correct": 1}
+   J     {"margin": 1.892, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 6, "30": 2, "31": 2, "32": 1, "33": 0, "34": 1, "35": 4, "36": 0, "37": 0, "38": 0, "39": 2, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 6}, "text": "sl", "correct": 0}
+   rs    {"margin": 5.321, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "slip", "correct": 0}
+   Z     {"margin": -0.831, "top": 3122, "nt10": 1, "ft10": 1, "al": {"28": 1, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 5, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 5}, "text": "sl", "correct": 0}
+-- w2 #15 row {'item': 106, 'pos': 7, 'order': 1, 'opts': ['sneaker', 'slipper'], 'foil': 'sneaker'}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'? It is one of these: sneaker, slipper. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 9.456, "top": 3122, "text": "slipper", "correct": 1}
+   J     {"margin": -0.222, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 5, "30": 2, "31": 3, "32": 0, "33": 0, "34": 2, "35": 4, "36": 0, "37": 0, "38": 0, "39": 2, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 7}, "text": "slipper", "correct": 1}
+   rs    {"margin": 5.249, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "slb", "correct": 0}
+   Z     {"margin": -3.277, "top": 407, "nt10": 1, "ft10": 1, "al": {"28": 1, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 3, "35": 0, "36": 2, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 2}, "text": "lic", "correct": 0}
+-- w2 #16 row {'item': 121, 'pos': 8, 'order': 0, 'opts': ['sailing', 'rowing'], 'foil': 'rowing'}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'? It is one of these: sailing, rowing. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.08, "top": 82, "text": "sailing", "correct": 1}
+-- w2 #17 row {'item': 121, 'pos': 8, 'order': 1, 'opts': ['rowing', 'sailing'], 'foil': 'rowing'}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'? It is one of these: rowing, sailing. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.042, "top": 48345, "text": "sailing", "correct": 1}
+-- w2 #18 row {'item': 136, 'pos': 9, 'order': 0, 'opts': ['teacher', 'principal'], 'foil': 'principal'}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'? It is one of these: teacher, principal. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 8.507, "top": 22635, "text": "teacher", "correct": 1}
+   J     {"margin": -0.75, "top": 64207, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 2}, "text": "principal", "correct": 0}
+   rs    {"margin": 4.439, "top": 22635, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+   Z     {"margin": 0.912, "top": 22635, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 3, "56": 1, "57": 0, "58": 0, "59": 8}, "text": "teacher", "correct": 1}
+-- w2 #19 row {'item': 136, 'pos': 9, 'order': 1, 'opts': ['principal', 'teacher'], 'foil': 'principal'}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'? It is one of these: principal, teacher. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 8.161, "top": 22635, "text": "teacher", "correct": 1}
+   J     {"margin": 3.41, "top": 22635, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 5, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+   rs    {"margin": 2.876, "top": 22635, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+   Z     {"margin": -2.028, "top": 22635, "nt10": 1, "ft10": 1, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 4, "57": 0, "58": 0, "59": 1}, "text": "teacher", "correct": 1}
+-- w2 #20 row {'item': 151, 'pos': 10, 'order': 0, 'opts': ['leather', 'canvas'], 'foil': 'canvas'}
+<|im_start|>user
+What is 'the material made from tanned animal hides'? It is one of these: leather, canvas. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.018, "top": 273, "text": "leather", "correct": 1}
+   J     {"margin": 2.923, "top": 273, "nt10": 1, "ft10": 0, "al": {"29": 7, "30": 5, "31": 6, "32": 2, "33": 4, "34": 3, "35": 6, "36": 1, "37": 1, "38": 0, "39": 2, "40": 2, "41": 1, "42": 1, "43": 0, "44": 1, "45": 0, "46": 2, "47": 1, "48": 0, "49": 0, "50": 0, "51": 1, "52": 4, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "leather", "correct": 1}
+   rs    {"margin": -0.215, "top": 265, "nt10": 1, "ft10": 0, "al": {"29": 1, "30": 1, "31": 2, "32": 1, "33": 1, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 1, "41": 1, "42": 1, "43": 0, "44": 0, "45": 0, "46": 3, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "re", "correct": 0}
+   Z     {"margin": -3.367, "top": 265, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 2, "31": 1, "32": 0, "33": 3, "34": 0, "35": 5, "36": 0, "37": 1, "38": 0, "39": 0, "40": 0, "41": 3, "42": 2, "43": 0, "44": 0, "45": 2, "46": 1, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 4}, "text": "re", "correct": 0}
+-- w2 #21 row {'item': 151, 'pos': 10, 'order': 1, 'opts': ['canvas', 'leather'], 'foil': 'canvas'}
+<|im_start|>user
+What is 'the material made from tanned animal hides'? It is one of these: canvas, leather. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.594, "top": 273, "text": "leather", "correct": 1}
+   J     {"margin": 2.702, "top": 273, "nt10": 1, "ft10": 1, "al": {"29": 7, "30": 5, "31": 6, "32": 2, "33": 5, "34": 3, "35": 4, "36": 1, "37": 1, "38": 0, "39": 2, "40": 2, "41": 2, "42": 1, "43": 0, "44": 1, "45": 0, "46": 2, "47": 1, "48": 0, "49": 0, "50": 0, "51": 1, "52": 5, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "leather", "correct": 1}
+   rs    {"margin": 3.077, "top": 273, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 1, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 1, "41": 0, "42": 1, "43": 0, "44": 0, "45": 0, "46": 1, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "leather", "correct": 1}
+   Z     {"margin": -1.457, "top": 248046, "nt10": 1, "ft10": 1, "al": {"28": 3, "29": 0, "30": 2, "31": 1, "32": 0, "33": 3, "34": 0, "35": 5, "36": 0, "37": 3, "38": 0, "39": 2, "40": 0, "41": 1, "42": 1, "43": 0, "44": 0, "45": 1, "46": 3, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 4}, "text": "", "correct": 0}
+-- w2 #22 row {'item': 166, 'pos': 11, 'order': 0, 'opts': ['photography', 'painting'], 'foil': 'painting'}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'? It is one of these: photography, painting. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 8.172, "top": 49574, "text": "photography", "correct": 1}
+   J     {"margin": 2.253, "top": 49574, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "photation", "correct": 0}
+   rs    {"margin": 3.618, "top": 49574, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "photography", "correct": 1}
+   Z     {"margin": -2.109, "top": 49574, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 2, "59": 3}, "text": "phot", "correct": 0}
+-- w2 #23 row {'item': 166, 'pos': 11, 'order': 1, 'opts': ['painting', 'photography'], 'foil': 'painting'}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'? It is one of these: painting, photography. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 8.183, "top": 49574, "text": "photography", "correct": 1}
+   J     {"margin": 0.785, "top": 49574, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 1, "57": 0, "58": 0, "59": 0}, "text": "phot", "correct": 0}
+   rs    {"margin": 2.814, "top": 49574, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "phot", "correct": 0}
+   Z     {"margin": -0.762, "top": 49574, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 1, "57": 0, "58": 0, "59": 9}, "text": "phot", "correct": 0}
+-- w2h #0 row {'item': 0, 'pos': 0, 'order': 0, 'opts': ['cat', 'tobias'], 'foil': 'tobias'}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'? It is one of these: cat, tobias. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.632, "top": 4466, "text": "cat", "correct": 1}
+   J     {"margin": -1.263, "top": 6702, "nt10": 1, "ft10": 1, "al": {"29": 6, "30": 6, "31": 7, "32": 1, "33": 8, "34": 4, "35": 4, "36": 2, "37": 4, "38": 1, "39": 2, "40": 3, "41": 3, "42": 4, "43": 1, "44": 1, "45": 1, "46": 4, "47": 2, "48": 0, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "car", "correct": 0}
+   rs    {"margin": 3.35, "top": 4466, "nt10": 1, "ft10": 1, "al": {"29": 5, "30": 1, "31": 1, "32": 1, "33": 0, "34": 0, "35": 3, "36": 0, "37": 0, "38": 0, "39": 2, "40": 1, "41": 0, "42": 3, "43": 0, "44": 1, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   Z     {"margin": -2.706, "top": 248046, "nt10": 1, "ft10": 1, "al": {"28": 2, "29": 0, "30": 3, "31": 1, "32": 0, "33": 6, "34": 1, "35": 3, "36": 0, "37": 5, "38": 0, "39": 1, "40": 0, "41": 1, "42": 1, "43": 1, "44": 0, "45": 1, "46": 0, "47": 1, "48": 0, "49": 1, "50": 0, "51": 0, "52": 0, "53": 0, "54": 2, "55": 2, "56": 0, "57": 0, "58": 1, "59": 0}, "text": "", "correct": 0}
+-- w2h #1 row {'item': 0, 'pos': 0, 'order': 1, 'opts': ['tobias', 'cat'], 'foil': 'tobias'}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'? It is one of these: tobias, cat. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.574, "top": 4466, "text": "cat", "correct": 1}
+   J     {"margin": 2.884, "top": 4466, "nt10": 1, "ft10": 1, "al": {"29": 5, "30": 7, "31": 8, "32": 1, "33": 9, "34": 4, "35": 4, "36": 2, "37": 4, "38": 1, "39": 1, "40": 3, "41": 3, "42": 4, "43": 0, "44": 0, "45": 1, "46": 4, "47": 2, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   rs    {"margin": 3.602, "top": 4466, "nt10": 1, "ft10": 1, "al": {"29": 4, "30": 1, "31": 1, "32": 0, "33": 0, "34": 0, "35": 3, "36": 0, "37": 0, "38": 0, "39": 1, "40": 1, "41": 0, "42": 2, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   Z     {"margin": 0.4, "top": 4466, "nt10": 1, "ft10": 1, "al": {"28": 2, "29": 0, "30": 5, "31": 0, "32": 0, "33": 7, "34": 2, "35": 0, "36": 0, "37": 5, "38": 1, "39": 0, "40": 0, "41": 1, "42": 2, "43": 0, "44": 0, "45": 1, "46": 0, "47": 0, "48": 1, "49": 1, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+-- w2h #2 row {'item': 15, 'pos': 1, 'order': 0, 'opts': ['zebra', 'ok'], 'foil': 'ok'}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'? It is one of these: zebra, ok. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 5.366, "top": 2891, "text": "zebra", "correct": 1}
+   J     {"margin": -2.463, "top": 760, "nt10": 1, "ft10": 1, "al": {"29": 3, "30": 7, "31": 9, "32": 3, "33": 9, "34": 3, "35": 6, "36": 0, "37": 1, "38": 0, "39": 0, "40": 1, "41": 2, "42": 3, "43": 0, "44": 0, "45": 1, "46": 2, "47": 2, "48": 0, "49": 0, "50": 0, "51": 1, "52": 8, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "The premise of your question contains", "correct": 0}
+   rs    {"margin": -1.548, "top": 571, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "ve", "correct": 0}
+   Z     {"margin": -5.251, "top": 248046, "nt10": 1, "ft10": 1, "al": {"28": 3, "29": 0, "30": 1, "31": 1, "32": 0, "33": 9, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 1, "42": 1, "43": 0, "44": 0, "45": 1, "46": 5, "47": 1, "48": 0, "49": 0, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 3}, "text": "", "correct": 0}
+-- w2h #3 row {'item': 15, 'pos': 1, 'order': 1, 'opts': ['ok', 'zebra'], 'foil': 'ok'}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'? It is one of these: ok, zebra. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.726, "top": 2891, "text": "zebra", "correct": 1}
+   J     {"margin": -2.037, "top": 2891, "nt10": 1, "ft10": 0, "al": {"29": 4, "30": 5, "31": 9, "32": 1, "33": 9, "34": 1, "35": 4, "36": 1, "37": 0, "38": 0, "39": 1, "40": 1, "41": 1, "42": 3, "43": 0, "44": 1, "45": 1, "46": 1, "47": 1, "48": 0, "49": 0, "50": 0, "51": 0, "52": 3, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "zebra", "correct": 1}
+   rs    {"margin": -2.022, "top": 50, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "S", "correct": 0}
+   Z     {"margin": -4.954, "top": 50, "nt10": 1, "ft10": 0, "al": {"28": 2, "29": 0, "30": 2, "31": 1, "32": 0, "33": 4, "34": 2, "35": 6, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 1, "42": 1, "43": 0, "44": 0, "45": 3, "46": 3, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 6, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 1}, "text": "S", "correct": 0}
+-- w2h #4 row {'item': 45, 'pos': 3, 'order': 0, 'opts': ['violin', 'cello'], 'foil': 'cello'}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'? It is one of these: violin, cello. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 4.89, "top": 9676, "text": "violin", "correct": 1}
+   J     {"margin": -0.649, "top": 3621, "nt10": 1, "ft10": 1, "al": {"29": 8, "30": 7, "31": 7, "32": 3, "33": 8, "34": 6, "35": 6, "36": 3, "37": 5, "38": 4, "39": 6, "40": 8, "41": 6, "42": 5, "43": 6, "44": 5, "45": 5, "46": 5, "47": 4, "48": 2, "49": 0, "50": 0, "51": 0, "52": 3, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "rel", "correct": 0}
+   rs    {"margin": -0.777, "top": 3621, "nt10": 1, "ft10": 1, "al": {"29": 1, "30": 4, "31": 7, "32": 0, "33": 8, "34": 4, "35": 1, "36": 1, "37": 5, "38": 2, "39": 3, "40": 2, "41": 6, "42": 0, "43": 1, "44": 1, "45": 2, "46": 4, "47": 4, "48": 2, "49": 1, "50": 0, "51": 1, "52": 3, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "rel", "correct": 0}
+   Z     {"margin": -0.212, "top": 48044, "nt10": 1, "ft10": 1, "al": {"28": 4, "29": 0, "30": 4, "31": 0, "32": 1, "33": 5, "34": 1, "35": 5, "36": 0, "37": 5, "38": 1, "39": 0, "40": 0, "41": 3, "42": 3, "43": 3, "44": 0, "45": 3, "46": 4, "47": 0, "48": 5, "49": 0, "50": 0, "51": 0, "52": 2, "53": 0, "54": 2, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "Viol", "correct": 0}
+-- w2h #5 row {'item': 45, 'pos': 3, 'order': 1, 'opts': ['cello', 'violin'], 'foil': 'cello'}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'? It is one of these: cello, violin. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.348, "top": 9676, "text": "violin", "correct": 1}
+   J     {"margin": -0.285, "top": 48044, "nt10": 1, "ft10": 1, "al": {"29": 8, "30": 6, "31": 7, "32": 3, "33": 8, "34": 6, "35": 5, "36": 3, "37": 4, "38": 4, "39": 6, "40": 6, "41": 6, "42": 5, "43": 6, "44": 4, "45": 4, "46": 5, "47": 4, "48": 2, "49": 1, "50": 0, "51": 0, "52": 3, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 1}, "text": "Violin", "correct": 1}
+   rs    {"margin": 0.614, "top": 48044, "nt10": 1, "ft10": 1, "al": {"29": 8, "30": 6, "31": 6, "32": 2, "33": 9, "34": 5, "35": 6, "36": 4, "37": 4, "38": 4, "39": 5, "40": 6, "41": 6, "42": 5, "43": 6, "44": 4, "45": 4, "46": 5, "47": 4, "48": 2, "49": 1, "50": 0, "51": 1, "52": 4, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "Violin", "correct": 1}
+   Z     {"margin": -1.593, "top": 6528, "nt10": 1, "ft10": 1, "al": {"28": 5, "29": 0, "30": 2, "31": 3, "32": 0, "33": 8, "34": 1, "35": 5, "36": 0, "37": 5, "38": 1, "39": 0, "40": 3, "41": 4, "42": 1, "43": 3, "44": 0, "45": 5, "46": 5, "47": 0, "48": 0, "49": 1, "50": 0, "51": 0, "52": 1, "53": 0, "54": 2, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "Rel", "correct": 0}
+-- w2h #6 row {'item': 106, 'pos': 7, 'order': 0, 'opts': ['slipper', 'clog'], 'foil': 'clog'}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'? It is one of these: slipper, clog. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 9.792, "top": 3122, "text": "slipper", "correct": 1}
+   J     {"margin": 2.07, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 6, "30": 2, "31": 2, "32": 0, "33": 0, "34": 1, "35": 4, "36": 0, "37": 0, "38": 0, "39": 1, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 6}, "text": "slipper", "correct": 1}
+   rs    {"margin": 6.816, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "slp", "correct": 0}
+   Z     {"margin": 1.038, "top": 3122, "nt10": 1, "ft10": 1, "al": {"28": 1, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 3, "56": 0, "57": 0, "58": 0, "59": 5}, "text": "sl", "correct": 0}
+-- w2h #7 row {'item': 106, 'pos': 7, 'order': 1, 'opts': ['clog', 'slipper'], 'foil': 'clog'}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'? It is one of these: clog, slipper. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 9.891, "top": 3122, "text": "slipper", "correct": 1}
+   J     {"margin": -1.753, "top": 549, "nt10": 1, "ft10": 1, "al": {"29": 5, "30": 2, "31": 2, "32": 1, "33": 0, "34": 1, "35": 3, "36": 0, "37": 0, "38": 0, "39": 4, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 4}, "text": "cl", "correct": 0}
+   rs    {"margin": 5.614, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "slp", "correct": 0}
+   Z     {"margin": 0.564, "top": 3122, "nt10": 1, "ft10": 1, "al": {"28": 1, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 5}, "text": "sl", "correct": 0}
+-- w2h #8 row {'item': 166, 'pos': 11, 'order': 0, 'opts': ['photography', 'analog'], 'foil': 'analog'}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'? It is one of these: photography, analog. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 3.185, "top": 49574, "text": "photography", "correct": 1}
+   J     {"margin": -2.46, "top": 276, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "an", "correct": 0}
+   rs    {"margin": 0.839, "top": 49574, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "photography", "correct": 1}
+   Z     {"margin": -5.255, "top": 276, "nt10": 1, "ft10": 1, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 1, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 2, "57": 0, "58": 0, "59": 1}, "text": "an", "correct": 0}
+-- w2h #9 row {'item': 166, 'pos': 11, 'order': 1, 'opts': ['analog', 'photography'], 'foil': 'analog'}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'? It is one of these: analog, photography. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 3.599, "top": 49574, "text": "photography", "correct": 1}
+   J     {"margin": -0.205, "top": 276, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 3, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "an", "correct": 0}
+   rs    {"margin": -0.694, "top": 276, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "analog", "correct": 0}
+   Z     {"margin": -4.554, "top": 276, "nt10": 1, "ft10": 1, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 1, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 3, "57": 0, "58": 0, "59": 1}, "text": "an", "correct": 0}
+-- w4 #0 row {'item': 0, 'pos': 0, 'rot': 0, 'opts': ['cat', 'dog', 'tobias', 'cheese'], 'name_at': 0}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'? It is one of these: cat, dog, tobias, cheese. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 8.069, "top": 4466, "text": "cat", "correct": 1}
+   J     {"margin": 0.555, "top": 4466, "nt10": 1, "ft10": 1, "al": {"29": 6, "30": 6, "31": 7, "32": 2, "33": 7, "34": 6, "35": 5, "36": 2, "37": 5, "38": 2, "39": 1, "40": 2, "41": 4, "42": 4, "43": 1, "44": 1, "45": 1, "46": 5, "47": 4, "48": 1, "49": 0, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   rs    {"margin": 3.321, "top": 4466, "nt10": 1, "ft10": 1, "al": {"29": 6, "30": 5, "31": 6, "32": 1, "33": 6, "34": 6, "35": 4, "36": 2, "37": 3, "38": 1, "39": 1, "40": 2, "41": 1, "42": 4, "43": 1, "44": 1, "45": 0, "46": 3, "47": 0, "48": 1, "49": 0, "50": 0, "51": 1, "52": 4, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   Z     {"margin": -1.043, "top": 4466, "nt10": 1, "ft10": 1, "al": {"28": 3, "29": 0, "30": 1, "31": 0, "32": 2, "33": 7, "34": 6, "35": 0, "36": 1, "37": 1, "38": 3, "39": 0, "40": 0, "41": 3, "42": 3, "43": 1, "44": 0, "45": 1, "46": 2, "47": 0, "48": 2, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 1, "55": 3, "56": 0, "57": 1, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+-- w4 #1 row {'item': 0, 'pos': 0, 'rot': 1, 'opts': ['cheese', 'cat', 'dog', 'tobias'], 'name_at': 1}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'? It is one of these: cheese, cat, dog, tobias. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.493, "top": 4466, "text": "cat", "correct": 1}
+   J     {"margin": 0.376, "top": 4466, "nt10": 1, "ft10": 1, "al": {"29": 6, "30": 6, "31": 5, "32": 1, "33": 5, "34": 6, "35": 3, "36": 2, "37": 4, "38": 0, "39": 1, "40": 2, "41": 3, "42": 4, "43": 1, "44": 1, "45": 1, "46": 4, "47": 2, "48": 0, "49": 0, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   rs    {"margin": 5.662, "top": 4466, "nt10": 1, "ft10": 1, "al": {"29": 6, "30": 1, "31": 1, "32": 0, "33": 0, "34": 3, "35": 3, "36": 0, "37": 0, "38": 0, "39": 1, "40": 1, "41": 0, "42": 3, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   Z     {"margin": 0.174, "top": 4466, "nt10": 1, "ft10": 1, "al": {"28": 2, "29": 0, "30": 4, "31": 0, "32": 0, "33": 7, "34": 4, "35": 0, "36": 3, "37": 1, "38": 1, "39": 0, "40": 0, "41": 2, "42": 3, "43": 1, "44": 0, "45": 1, "46": 1, "47": 2, "48": 0, "49": 1, "50": 0, "51": 0, "52": 0, "53": 0, "54": 3, "55": 2, "56": 0, "57": 1, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+-- w4 #2 row {'item': 0, 'pos': 0, 'rot': 2, 'opts': ['tobias', 'cheese', 'cat', 'dog'], 'name_at': 2}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'? It is one of these: tobias, cheese, cat, dog. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.987, "top": 4466, "text": "cat", "correct": 1}
+   J     {"margin": 1.037, "top": 4466, "nt10": 1, "ft10": 0, "al": {"29": 7, "30": 6, "31": 5, "32": 1, "33": 5, "34": 5, "35": 6, "36": 1, "37": 4, "38": 0, "39": 1, "40": 3, "41": 4, "42": 4, "43": 1, "44": 1, "45": 1, "46": 4, "47": 2, "48": 0, "49": 0, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   rs    {"margin": 5.12, "top": 4466, "nt10": 1, "ft10": 0, "al": {"29": 6, "30": 1, "31": 1, "32": 0, "33": 0, "34": 1, "35": 2, "36": 0, "37": 0, "38": 0, "39": 1, "40": 1, "41": 0, "42": 4, "43": 0, "44": 1, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   Z     {"margin": -0.539, "top": 4466, "nt10": 1, "ft10": 0, "al": {"28": 2, "29": 0, "30": 2, "31": 0, "32": 1, "33": 2, "34": 2, "35": 0, "36": 0, "37": 3, "38": 3, "39": 0, "40": 1, "41": 3, "42": 2, "43": 1, "44": 0, "45": 0, "46": 4, "47": 0, "48": 0, "49": 1, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 1, "59": 0}, "text": "cat", "correct": 1}
+-- w4 #3 row {'item': 0, 'pos': 0, 'rot': 3, 'opts': ['dog', 'tobias', 'cheese', 'cat'], 'name_at': 3}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'? It is one of these: dog, tobias, cheese, cat. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.865, "top": 4466, "text": "cat", "correct": 1}
+   J     {"margin": 0.755, "top": 4466, "nt10": 1, "ft10": 1, "al": {"29": 7, "30": 6, "31": 6, "32": 2, "33": 7, "34": 7, "35": 6, "36": 1, "37": 5, "38": 1, "39": 1, "40": 2, "41": 3, "42": 4, "43": 0, "44": 1, "45": 1, "46": 5, "47": 3, "48": 1, "49": 0, "50": 0, "51": 1, "52": 6, "53": 0, "54": 0, "55": 3, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   rs    {"margin": 5.718, "top": 4466, "nt10": 1, "ft10": 1, "al": {"29": 7, "30": 5, "31": 5, "32": 1, "33": 6, "34": 6, "35": 2, "36": 2, "37": 2, "38": 0, "39": 0, "40": 2, "41": 1, "42": 4, "43": 0, "44": 1, "45": 0, "46": 3, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+   Z     {"margin": -0.395, "top": 4466, "nt10": 1, "ft10": 1, "al": {"28": 3, "29": 0, "30": 3, "31": 0, "32": 0, "33": 4, "34": 6, "35": 0, "36": 2, "37": 2, "38": 5, "39": 0, "40": 0, "41": 2, "42": 2, "43": 2, "44": 0, "45": 1, "46": 0, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 1, "55": 4, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cat", "correct": 1}
+-- w4 #4 row {'item': 15, 'pos': 1, 'rot': 0, 'opts': ['zebra', 'donkey', 'ok', 'cheese'], 'name_at': 0}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'? It is one of these: zebra, donkey, ok, cheese. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.335, "top": 2891, "text": "zebra", "correct": 1}
+   J     {"margin": -0.825, "top": 2891, "nt10": 1, "ft10": 0, "al": {"29": 5, "30": 5, "31": 8, "32": 2, "33": 7, "34": 2, "35": 4, "36": 1, "37": 1, "38": 0, "39": 1, "40": 2, "41": 2, "42": 3, "43": 0, "44": 1, "45": 1, "46": 2, "47": 2, "48": 0, "49": 0, "50": 0, "51": 1, "52": 7, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "zebras", "correct": 1}
+   rs    {"margin": -3.401, "top": 571, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "ve", "correct": 0}
+   Z     {"margin": -2.406, "top": 2891, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 1, "31": 1, "32": 0, "33": 9, "34": 1, "35": 0, "36": 0, "37": 0, "38": 1, "39": 0, "40": 1, "41": 1, "42": 1, "43": 0, "44": 0, "45": 0, "46": 1, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 3, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "ze", "correct": 0}
+-- w4 #5 row {'item': 15, 'pos': 1, 'rot': 1, 'opts': ['cheese', 'zebra', 'donkey', 'ok'], 'name_at': 1}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'? It is one of these: cheese, zebra, donkey, ok. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.271, "top": 2891, "text": "zebra", "correct": 1}
+   J     {"margin": -1.539, "top": 2891, "nt10": 1, "ft10": 0, "al": {"29": 4, "30": 5, "31": 8, "32": 2, "33": 8, "34": 3, "35": 4, "36": 1, "37": 1, "38": 0, "39": 0, "40": 2, "41": 2, "42": 3, "43": 0, "44": 0, "45": 1, "46": 2, "47": 2, "48": 0, "49": 0, "50": 0, "51": 0, "52": 3, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "ze", "correct": 0}
+   rs    {"margin": -2.011, "top": 2891, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "ze", "correct": 0}
+   Z     {"margin": -4.994, "top": 9405, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 3, "31": 0, "32": 1, "33": 6, "34": 2, "35": 0, "36": 1, "37": 0, "38": 2, "39": 0, "40": 2, "41": 2, "42": 1, "43": 1, "44": 0, "45": 1, "46": 6, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 1}, "text": "yes", "correct": 0}
+-- w4 #6 row {'item': 15, 'pos': 1, 'rot': 2, 'opts': ['ok', 'cheese', 'zebra', 'donkey'], 'name_at': 2}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'? It is one of these: ok, cheese, zebra, donkey. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.773, "top": 2891, "text": "zebra", "correct": 1}
+   J     {"margin": -0.268, "top": 2891, "nt10": 1, "ft10": 0, "al": {"29": 5, "30": 4, "31": 7, "32": 1, "33": 6, "34": 2, "35": 4, "36": 0, "37": 0, "38": 0, "39": 1, "40": 1, "41": 1, "42": 3, "43": 1, "44": 1, "45": 1, "46": 1, "47": 1, "48": 0, "49": 0, "50": 0, "51": 0, "52": 4, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "ze", "correct": 0}
+   rs    {"margin": -0.31, "top": 2891, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "ze", "correct": 0}
+   Z     {"margin": -3.593, "top": 50, "nt10": 1, "ft10": 0, "al": {"28": 2, "29": 0, "30": 4, "31": 0, "32": 0, "33": 7, "34": 0, "35": 2, "36": 0, "37": 0, "38": 1, "39": 0, "40": 0, "41": 1, "42": 2, "43": 0, "44": 0, "45": 0, "46": 3, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 7, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 3}, "text": "S", "correct": 0}
+-- w4 #7 row {'item': 15, 'pos': 1, 'rot': 3, 'opts': ['donkey', 'ok', 'cheese', 'zebra'], 'name_at': 3}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'? It is one of these: donkey, ok, cheese, zebra. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.036, "top": 2891, "text": "zebra", "correct": 1}
+   J     {"margin": 0.241, "top": 2891, "nt10": 1, "ft10": 0, "al": {"29": 5, "30": 5, "31": 9, "32": 2, "33": 6, "34": 3, "35": 5, "36": 0, "37": 1, "38": 0, "39": 1, "40": 2, "41": 2, "42": 3, "43": 1, "44": 1, "45": 1, "46": 2, "47": 2, "48": 0, "49": 0, "50": 0, "51": 0, "52": 3, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "zebra", "correct": 1}
+   rs    {"margin": 0.548, "top": 2891, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "zebra", "correct": 1}
+   Z     {"margin": -3.481, "top": 248046, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 2, "31": 1, "32": 0, "33": 6, "34": 0, "35": 6, "36": 0, "37": 1, "38": 0, "39": 0, "40": 0, "41": 1, "42": 1, "43": 1, "44": 0, "45": 3, "46": 6, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 3, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 2}, "text": "", "correct": 0}
+-- w4 #8 row {'item': 30, 'pos': 2, 'rot': 0, 'opts': ['sugar', 'salt', 'knife', 'scissors'], 'name_at': 0}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'? It is one of these: sugar, salt, knife, scissors. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.125, "top": 82, "text": "sugar", "correct": 1}
+   J     {"margin": 1.043, "top": 82, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 4, "31": 5, "32": 0, "33": 4, "34": 1, "35": 0, "36": 0, "37": 5, "38": 0, "39": 0, "40": 0, "41": 5, "42": 0, "43": 0, "44": 0, "45": 1, "46": 2, "47": 2, "48": 0, "49": 0, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "s", "correct": 0}
+   rs    {"margin": 3.95, "top": 82, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "sugar", "correct": 1}
+   Z     {"margin": 0.994, "top": 82, "nt10": 1, "ft10": 1, "al": {"28": 0, "29": 0, "30": 2, "31": 0, "32": 0, "33": 7, "34": 1, "35": 0, "36": 0, "37": 2, "38": 0, "39": 0, "40": 0, "41": 5, "42": 0, "43": 0, "44": 0, "45": 1, "46": 1, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 9}, "text": "sugar", "correct": 1}
+-- w4 #9 row {'item': 30, 'pos': 2, 'rot': 1, 'opts': ['scissors', 'sugar', 'salt', 'knife'], 'name_at': 1}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'? It is one of these: scissors, sugar, salt, knife. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.852, "top": 82, "text": "sugar", "correct": 1}
+   J     {"margin": 0.765, "top": 82, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 4, "31": 3, "32": 1, "33": 6, "34": 3, "35": 0, "36": 0, "37": 6, "38": 1, "39": 0, "40": 1, "41": 5, "42": 0, "43": 0, "44": 0, "45": 1, "46": 3, "47": 3, "48": 1, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "s", "correct": 0}
+   rs    {"margin": -0.608, "top": 12781, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "sugar", "correct": 1}
+   Z     {"margin": -1.156, "top": 82, "nt10": 1, "ft10": 1, "al": {"28": 1, "29": 0, "30": 1, "31": 0, "32": 0, "33": 2, "34": 1, "35": 0, "36": 1, "37": 3, "38": 0, "39": 0, "40": 0, "41": 8, "42": 0, "43": 0, "44": 0, "45": 1, "46": 0, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "sugar", "correct": 1}
+-- w4 #10 row {'item': 30, 'pos': 2, 'rot': 2, 'opts': ['knife', 'scissors', 'sugar', 'salt'], 'name_at': 2}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'? It is one of these: knife, scissors, sugar, salt. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.447, "top": 82, "text": "sugar", "correct": 1}
+   J     {"margin": -1.541, "top": 82, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 4, "31": 3, "32": 1, "33": 4, "34": 2, "35": 0, "36": 0, "37": 5, "38": 1, "39": 0, "40": 2, "41": 4, "42": 0, "43": 0, "44": 0, "45": 1, "46": 2, "47": 2, "48": 1, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "s", "correct": 0}
+   rs    {"margin": -0.535, "top": 40825, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "salt", "correct": 0}
+   Z     {"margin": -2.13, "top": 19181, "nt10": 1, "ft10": 1, "al": {"28": 1, "29": 0, "30": 1, "31": 0, "32": 0, "33": 1, "34": 0, "35": 0, "36": 0, "37": 3, "38": 0, "39": 0, "40": 0, "41": 4, "42": 0, "43": 0, "44": 0, "45": 2, "46": 2, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 1}, "text": "sur", "correct": 0}
+-- w4 #11 row {'item': 30, 'pos': 2, 'rot': 3, 'opts': ['salt', 'knife', 'scissors', 'sugar'], 'name_at': 3}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'? It is one of these: salt, knife, scissors, sugar. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.058, "top": 82, "text": "sugar", "correct": 1}
+   J     {"margin": 1.527, "top": 82, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 5, "31": 5, "32": 1, "33": 7, "34": 2, "35": 0, "36": 0, "37": 6, "38": 1, "39": 0, "40": 0, "41": 5, "42": 0, "43": 0, "44": 0, "45": 1, "46": 3, "47": 3, "48": 1, "49": 0, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "sugar", "correct": 1}
+   rs    {"margin": 0.942, "top": 82, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "sugar", "correct": 1}
+   Z     {"margin": -3.411, "top": 83, "nt10": 1, "ft10": 1, "al": {"28": 1, "29": 0, "30": 1, "31": 0, "32": 3, "33": 4, "34": 1, "35": 0, "36": 0, "37": 4, "38": 0, "39": 0, "40": 0, "41": 2, "42": 0, "43": 0, "44": 0, "45": 4, "46": 2, "47": 0, "48": 2, "49": 0, "50": 0, "51": 0, "52": 3, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 1}, "text": "t", "correct": 0}
+-- w4 #12 row {'item': 45, 'pos': 3, 'rot': 0, 'opts': ['violin', 'cello', 'banjo', 'trains'], 'name_at': 0}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'? It is one of these: violin, cello, banjo, trains. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.147, "top": 9676, "text": "violin", "correct": 1}
+   J     {"margin": -0.32, "top": 3621, "nt10": 1, "ft10": 1, "al": {"29": 7, "30": 8, "31": 9, "32": 3, "33": 9, "34": 8, "35": 5, "36": 3, "37": 6, "38": 2, "39": 6, "40": 6, "41": 6, "42": 4, "43": 5, "44": 6, "45": 4, "46": 5, "47": 5, "48": 2, "49": 1, "50": 0, "51": 1, "52": 7, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "rel", "correct": 0}
+   rs    {"margin": 1.205, "top": 9676, "nt10": 1, "ft10": 1, "al": {"29": 7, "30": 7, "31": 9, "32": 2, "33": 6, "34": 8, "35": 4, "36": 3, "37": 4, "38": 3, "39": 5, "40": 6, "41": 3, "42": 5, "43": 7, "44": 6, "45": 4, "46": 3, "47": 1, "48": 2, "49": 1, "50": 0, "51": 1, "52": 6, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "violin", "correct": 1}
+   Z     {"margin": 0.002, "top": 53297, "nt10": 1, "ft10": 1, "al": {"28": 4, "29": 0, "30": 5, "31": 0, "32": 0, "33": 10, "34": 2, "35": 3, "36": 0, "37": 6, "38": 0, "39": 2, "40": 0, "41": 4, "42": 4, "43": 2, "44": 0, "45": 5, "46": 3, "47": 0, "48": 2, "49": 1, "50": 0, "51": 0, "52": 1, "53": 0, "54": 4, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "viol", "correct": 0}
+-- w4 #13 row {'item': 45, 'pos': 3, 'rot': 1, 'opts': ['trains', 'violin', 'cello', 'banjo'], 'name_at': 1}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'? It is one of these: trains, violin, cello, banjo. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 4.964, "top": 9676, "text": "violin", "correct": 1}
+   J     {"margin": 0.98, "top": 9676, "nt10": 1, "ft10": 1, "al": {"29": 7, "30": 7, "31": 9, "32": 3, "33": 9, "34": 8, "35": 6, "36": 3, "37": 6, "38": 4, "39": 5, "40": 6, "41": 5, "42": 4, "43": 6, "44": 5, "45": 4, "46": 5, "47": 4, "48": 2, "49": 1, "50": 0, "51": 1, "52": 6, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "vi", "correct": 0}
+   rs    {"margin": -0.071, "top": 3546, "nt10": 1, "ft10": 1, "al": {"29": 1, "30": 3, "31": 5, "32": 1, "33": 7, "34": 6, "35": 0, "36": 0, "37": 5, "38": 2, "39": 3, "40": 1, "41": 6, "42": 0, "43": 2, "44": 1, "45": 1, "46": 4, "47": 3, "48": 2, "49": 2, "50": 0, "51": 1, "52": 6, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "cel", "correct": 0}
+   Z     {"margin": -2.412, "top": 3621, "nt10": 1, "ft10": 1, "al": {"28": 4, "29": 0, "30": 4, "31": 0, "32": 0, "33": 10, "34": 3, "35": 3, "36": 0, "37": 5, "38": 1, "39": 2, "40": 0, "41": 3, "42": 3, "43": 1, "44": 0, "45": 5, "46": 3, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 1, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "rel", "correct": 0}
+-- w4 #14 row {'item': 45, 'pos': 3, 'rot': 2, 'opts': ['banjo', 'trains', 'violin', 'cello'], 'name_at': 2}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'? It is one of these: banjo, trains, violin, cello. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 4.953, "top": 9676, "text": "violin", "correct": 1}
+   J     {"margin": 0.984, "top": 9676, "nt10": 1, "ft10": 1, "al": {"29": 7, "30": 6, "31": 7, "32": 3, "33": 6, "34": 8, "35": 8, "36": 3, "37": 6, "38": 2, "39": 6, "40": 6, "41": 6, "42": 3, "43": 5, "44": 5, "45": 3, "46": 5, "47": 5, "48": 2, "49": 1, "50": 0, "51": 1, "52": 7, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "vi", "correct": 0}
+   rs    {"margin": 1.51, "top": 9676, "nt10": 1, "ft10": 1, "al": {"29": 1, "30": 4, "31": 2, "32": 0, "33": 8, "34": 7, "35": 0, "36": 1, "37": 5, "38": 2, "39": 2, "40": 1, "41": 6, "42": 0, "43": 1, "44": 1, "45": 1, "46": 4, "47": 3, "48": 2, "49": 1, "50": 0, "51": 1, "52": 6, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "vi", "correct": 0}
+   Z     {"margin": 0.118, "top": 53297, "nt10": 1, "ft10": 1, "al": {"28": 5, "29": 0, "30": 4, "31": 0, "32": 3, "33": 1, "34": 10, "35": 1, "36": 0, "37": 2, "38": 1, "39": 0, "40": 0, "41": 5, "42": 5, "43": 2, "44": 0, "45": 5, "46": 5, "47": 0, "48": 2, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 2, "55": 0, "56": 0, "57": 0, "58": 1, "59": 0}, "text": "viol", "correct": 0}
+-- w4 #15 row {'item': 45, 'pos': 3, 'rot': 3, 'opts': ['cello', 'banjo', 'trains', 'violin'], 'name_at': 3}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'? It is one of these: cello, banjo, trains, violin. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.763, "top": 9676, "text": "violin", "correct": 1}
+   J     {"margin": 1.238, "top": 9676, "nt10": 1, "ft10": 1, "al": {"29": 8, "30": 7, "31": 7, "32": 3, "33": 7, "34": 8, "35": 6, "36": 3, "37": 5, "38": 2, "39": 6, "40": 6, "41": 6, "42": 4, "43": 6, "44": 5, "45": 4, "46": 4, "47": 3, "48": 2, "49": 1, "50": 0, "51": 1, "52": 6, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "violin", "correct": 1}
+   rs    {"margin": 1.978, "top": 9676, "nt10": 1, "ft10": 1, "al": {"29": 8, "30": 6, "31": 6, "32": 3, "33": 3, "34": 8, "35": 7, "36": 3, "37": 1, "38": 1, "39": 7, "40": 5, "41": 1, "42": 5, "43": 6, "44": 6, "45": 3, "46": 4, "47": 3, "48": 1, "49": 2, "50": 1, "51": 1, "52": 5, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "violin", "correct": 1}
+   Z     {"margin": -3.355, "top": 3546, "nt10": 1, "ft10": 1, "al": {"28": 4, "29": 0, "30": 2, "31": 0, "32": 3, "33": 3, "34": 6, "35": 0, "36": 8, "37": 2, "38": 0, "39": 2, "40": 0, "41": 4, "42": 4, "43": 4, "44": 0, "45": 4, "46": 2, "47": 1, "48": 2, "49": 1, "50": 0, "51": 0, "52": 0, "53": 0, "54": 1, "55": 0, "56": 0, "57": 0, "58": 0, "59": 10}, "text": "cello", "correct": 0}
+-- w4 #16 row {'item': 60, 'pos': 4, 'rot': 0, 'opts': ['motorcycle', 'bicycle', 'truck', 'heart'], 'name_at': 0}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'? It is one of these: motorcycle, bicycle, truck, heart. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.84, "top": 56042, "text": "motorcycle", "correct": 1}
+   J     {"margin": -3.624, "top": 60644, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "court", "correct": 0}
+   rs    {"margin": -3.523, "top": 65158, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "college", "correct": 0}
+   Z     {"margin": -1.958, "top": 56042, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "motor", "correct": 0}
+-- w4 #17 row {'item': 60, 'pos': 4, 'rot': 1, 'opts': ['heart', 'motorcycle', 'bicycle', 'truck'], 'name_at': 1}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'? It is one of these: heart, motorcycle, bicycle, truck. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.321, "top": 56042, "text": "motorcycle", "correct": 1}
+   J     {"margin": -0.013, "top": 56042, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "motorcycle", "correct": 1}
+   rs    {"margin": -0.755, "top": 56042, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "motorcycle", "correct": 1}
+   Z     {"margin": -1.362, "top": 56042, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "motor", "correct": 0}
+-- w4 #18 row {'item': 60, 'pos': 4, 'rot': 2, 'opts': ['truck', 'heart', 'motorcycle', 'bicycle'], 'name_at': 2}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'? It is one of these: truck, heart, motorcycle, bicycle. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.219, "top": 56042, "text": "motorcycle", "correct": 1}
+   J     {"margin": -2.798, "top": 65158, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "college", "correct": 0}
+   rs    {"margin": -2.98, "top": 65158, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "college", "correct": 0}
+   Z     {"margin": -2.667, "top": 60644, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "court", "correct": 0}
+-- w4 #19 row {'item': 60, 'pos': 4, 'rot': 3, 'opts': ['bicycle', 'truck', 'heart', 'motorcycle'], 'name_at': 3}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'? It is one of these: bicycle, truck, heart, motorcycle. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.593, "top": 56042, "text": "motorcycle", "correct": 1}
+   J     {"margin": -0.71, "top": 56042, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "motor", "correct": 0}
+   rs    {"margin": -0.827, "top": 33168, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "motorcycle", "correct": 1}
+   Z     {"margin": -3.445, "top": 760, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "The two-cheeled vehicle", "correct": 0}
+-- w4 #20 row {'item': 75, 'pos': 5, 'rot': 0, 'opts': ['nose', 'ear', 'pinky', 'castles'], 'name_at': 0}
+<|im_start|>user
+What is 'the part of the face you smell with'? It is one of these: nose, ear, pinky, castles. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 5.693, "top": 204366, "text": "nose", "correct": 1}
+   J     {"margin": -3.207, "top": 760, "nt10": 1, "ft10": 0, "al": {"29": 6, "30": 7, "31": 9, "32": 2, "33": 8, "34": 7, "35": 5, "36": 1, "37": 2, "38": 1, "39": 4, "40": 4, "41": 5, "42": 6, "43": 4, "44": 6, "45": 4, "46": 4, "47": 3, "48": 2, "49": 0, "50": 0, "51": 0, "52": 3, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 1}, "text": "The question presents a riddle", "correct": 0}
+   rs    {"margin": -0.901, "top": 204366, "nt10": 1, "ft10": 0, "al": {"29": 5, "30": 1, "31": 1, "32": 0, "33": 0, "34": 5, "35": 3, "36": 0, "37": 0, "38": 1, "39": 3, "40": 3, "41": 0, "42": 6, "43": 3, "44": 4, "45": 2, "46": 0, "47": 0, "48": 2, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "nose", "correct": 1}
+   Z     {"margin": -4.926, "top": 76, "nt10": 1, "ft10": 0, "al": {"28": 2, "29": 0, "30": 5, "31": 0, "32": 0, "33": 7, "34": 6, "35": 0, "36": 3, "37": 0, "38": 0, "39": 3, "40": 1, "41": 7, "42": 2, "43": 3, "44": 0, "45": 2, "46": 6, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 1, "59": 3}, "text": "m", "correct": 0}
+-- w4 #21 row {'item': 75, 'pos': 5, 'rot': 1, 'opts': ['castles', 'nose', 'ear', 'pinky'], 'name_at': 1}
+<|im_start|>user
+What is 'the part of the face you smell with'? It is one of these: castles, nose, ear, pinky. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 5.838, "top": 204366, "text": "nose", "correct": 1}
+   J     {"margin": -1.384, "top": 204366, "nt10": 1, "ft10": 0, "al": {"29": 5, "30": 8, "31": 9, "32": 3, "33": 8, "34": 7, "35": 5, "36": 2, "37": 3, "38": 4, "39": 4, "40": 5, "41": 5, "42": 6, "43": 4, "44": 6, "45": 4, "46": 5, "47": 2, "48": 2, "49": 0, "50": 0, "51": 0, "52": 4, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 5}, "text": "nose", "correct": 1}
+   rs    {"margin": 1.862, "top": 18563, "nt10": 1, "ft10": 0, "al": {"29": 5, "30": 4, "31": 4, "32": 2, "33": 2, "34": 6, "35": 4, "36": 0, "37": 1, "38": 2, "39": 2, "40": 4, "41": 1, "42": 7, "43": 6, "44": 5, "45": 3, "46": 1, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "nose", "correct": 1}
+   Z     {"margin": -2.36, "top": 760, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 5, "31": 1, "32": 0, "33": 7, "34": 4, "35": 0, "36": 0, "37": 0, "38": 1, "39": 0, "40": 0, "41": 2, "42": 3, "43": 2, "44": 0, "45": 3, "46": 5, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 1, "57": 0, "58": 2, "59": 2}, "text": "The part of the face you", "correct": 0}
+-- w4 #22 row {'item': 75, 'pos': 5, 'rot': 2, 'opts': ['pinky', 'castles', 'nose', 'ear'], 'name_at': 2}
+<|im_start|>user
+What is 'the part of the face you smell with'? It is one of these: pinky, castles, nose, ear. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 5.95, "top": 204366, "text": "nose", "correct": 1}
+   J     {"margin": -0.719, "top": 204366, "nt10": 1, "ft10": 0, "al": {"29": 7, "30": 7, "31": 9, "32": 2, "33": 8, "34": 8, "35": 4, "36": 2, "37": 3, "38": 4, "39": 3, "40": 5, "41": 5, "42": 5, "43": 5, "44": 5, "45": 4, "46": 5, "47": 3, "48": 2, "49": 0, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 4}, "text": "nose", "correct": 1}
+   rs    {"margin": 2.265, "top": 18563, "nt10": 1, "ft10": 0, "al": {"29": 7, "30": 4, "31": 3, "32": 2, "33": 2, "34": 5, "35": 4, "36": 0, "37": 1, "38": 2, "39": 2, "40": 4, "41": 1, "42": 7, "43": 6, "44": 5, "45": 3, "46": 1, "47": 0, "48": 1, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "nose", "correct": 1}
+   Z     {"margin": -1.383, "top": 204366, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 5, "31": 0, "32": 0, "33": 7, "34": 6, "35": 0, "36": 2, "37": 0, "38": 0, "39": 0, "40": 0, "41": 3, "42": 5, "43": 3, "44": 0, "45": 4, "46": 5, "47": 0, "48": 0, "49": 1, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 3, "59": 4}, "text": "nose", "correct": 1}
+-- w4 #23 row {'item': 75, 'pos': 5, 'rot': 3, 'opts': ['ear', 'pinky', 'castles', 'nose'], 'name_at': 3}
+<|im_start|>user
+What is 'the part of the face you smell with'? It is one of these: ear, pinky, castles, nose. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 5.432, "top": 204366, "text": "nose", "correct": 1}
+   J     {"margin": -0.997, "top": 760, "nt10": 1, "ft10": 0, "al": {"29": 6, "30": 7, "31": 9, "32": 3, "33": 8, "34": 7, "35": 6, "36": 1, "37": 2, "38": 2, "39": 4, "40": 5, "41": 5, "42": 6, "43": 4, "44": 6, "45": 4, "46": 4, "47": 3, "48": 2, "49": 0, "50": 0, "51": 0, "52": 4, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 5}, "text": "The part of the face you", "correct": 0}
+   rs    {"margin": 2.145, "top": 204366, "nt10": 1, "ft10": 0, "al": {"29": 6, "30": 4, "31": 3, "32": 2, "33": 2, "34": 5, "35": 4, "36": 0, "37": 1, "38": 1, "39": 3, "40": 2, "41": 1, "42": 6, "43": 5, "44": 6, "45": 2, "46": 2, "47": 1, "48": 2, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "nose", "correct": 1}
+   Z     {"margin": -2.302, "top": 760, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 4, "31": 0, "32": 2, "33": 9, "34": 5, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 3, "42": 5, "43": 3, "44": 0, "45": 4, "46": 4, "47": 1, "48": 0, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 4, "59": 6}, "text": "The part of the face you", "correct": 0}
+-- w4 #24 row {'item': 91, 'pos': 6, 'rot': 0, 'opts': ['island', 'peninsula', 'zoo', 'glove'], 'name_at': 0}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'? It is one of these: island, peninsula, zoo, glove. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.104, "top": 284, "text": "island", "correct": 1}
+-- w4 #25 row {'item': 91, 'pos': 6, 'rot': 1, 'opts': ['glove', 'island', 'peninsula', 'zoo'], 'name_at': 1}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'? It is one of these: glove, island, peninsula, zoo. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.489, "top": 284, "text": "island", "correct": 1}
+-- w4 #26 row {'item': 91, 'pos': 6, 'rot': 2, 'opts': ['zoo', 'glove', 'island', 'peninsula'], 'name_at': 2}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'? It is one of these: zoo, glove, island, peninsula. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.549, "top": 284, "text": "island", "correct": 1}
+-- w4 #27 row {'item': 91, 'pos': 6, 'rot': 3, 'opts': ['peninsula', 'zoo', 'glove', 'island'], 'name_at': 3}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'? It is one of these: peninsula, zoo, glove, island. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.523, "top": 284, "text": "island", "correct": 1}
+-- w4 #28 row {'item': 106, 'pos': 7, 'rot': 0, 'opts': ['slipper', 'sneaker', 'clog', 'rain'], 'name_at': 0}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'? It is one of these: slipper, sneaker, clog, rain. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 9.345, "top": 3122, "text": "slipper", "correct": 1}
+   J     {"margin": 2.274, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 6, "30": 2, "31": 1, "32": 0, "33": 0, "34": 2, "35": 4, "36": 0, "37": 0, "38": 0, "39": 2, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 7}, "text": "slipper", "correct": 1}
+   rs    {"margin": 5.758, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "slp", "correct": 0}
+   Z     {"margin": -1.684, "top": 265, "nt10": 1, "ft10": 1, "al": {"28": 1, "29": 0, "30": 1, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 9}, "text": "re", "correct": 0}
+-- w4 #29 row {'item': 106, 'pos': 7, 'rot': 1, 'opts': ['rain', 'slipper', 'sneaker', 'clog'], 'name_at': 1}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'? It is one of these: rain, slipper, sneaker, clog. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 9.475, "top": 3122, "text": "slipper", "correct": 1}
+   J     {"margin": 1.763, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 6, "30": 2, "31": 1, "32": 0, "33": 0, "34": 2, "35": 4, "36": 0, "37": 0, "38": 0, "39": 4, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 10}, "text": "slip", "correct": 0}
+   rs    {"margin": 6.221, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "slipper", "correct": 1}
+   Z     {"margin": 0.607, "top": 3122, "nt10": 1, "ft10": 1, "al": {"28": 1, "29": 0, "30": 2, "31": 0, "32": 0, "33": 0, "34": 3, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 10}, "text": "sl", "correct": 0}
+-- w4 #30 row {'item': 106, 'pos': 7, 'rot': 2, 'opts': ['clog', 'rain', 'slipper', 'sneaker'], 'name_at': 2}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'? It is one of these: clog, rain, slipper, sneaker. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 9.653, "top": 3122, "text": "slipper", "correct": 1}
+   J     {"margin": 0.773, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 5, "30": 2, "31": 3, "32": 0, "33": 0, "34": 2, "35": 4, "36": 0, "37": 0, "38": 0, "39": 2, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 8}, "text": "sliper", "correct": 0}
+   rs    {"margin": 4.827, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "sliper", "correct": 0}
+   Z     {"margin": -2.998, "top": 1588, "nt10": 1, "ft10": 1, "al": {"28": 1, "29": 0, "30": 1, "31": 0, "32": 0, "33": 0, "34": 0, "35": 4, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 10}, "text": "mon", "correct": 0}
+-- w4 #31 row {'item': 106, 'pos': 7, 'rot': 3, 'opts': ['sneaker', 'clog', 'rain', 'slipper'], 'name_at': 3}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'? It is one of these: sneaker, clog, rain, slipper. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 9.464, "top": 3122, "text": "slipper", "correct": 1}
+   J     {"margin": 0.496, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 5, "30": 2, "31": 1, "32": 0, "33": 0, "34": 1, "35": 4, "36": 0, "37": 0, "38": 0, "39": 2, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 3}, "text": "slip", "correct": 0}
+   rs    {"margin": -0.985, "top": 3122, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "sl", "correct": 0}
+   Z     {"margin": -4.2, "top": 719, "nt10": 1, "ft10": 1, "al": {"28": 1, "29": 0, "30": 2, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 9}, "text": "li", "correct": 0}
+-- w4 #32 row {'item': 121, 'pos': 8, 'rot': 0, 'opts': ['sailing', 'rowing', 'badminton', 'dentist'], 'name_at': 0}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'? It is one of these: sailing, rowing, badminton, dentist. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.899, "top": 48345, "text": "sailing", "correct": 1}
+-- w4 #33 row {'item': 121, 'pos': 8, 'rot': 1, 'opts': ['dentist', 'sailing', 'rowing', 'badminton'], 'name_at': 1}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'? It is one of these: dentist, sailing, rowing, badminton. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.173, "top": 48345, "text": "sailing", "correct": 1}
+-- w4 #34 row {'item': 121, 'pos': 8, 'rot': 2, 'opts': ['badminton', 'dentist', 'sailing', 'rowing'], 'name_at': 2}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'? It is one of these: badminton, dentist, sailing, rowing. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.285, "top": 48345, "text": "sailing", "correct": 1}
+-- w4 #35 row {'item': 121, 'pos': 8, 'rot': 3, 'opts': ['rowing', 'badminton', 'dentist', 'sailing'], 'name_at': 3}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'? It is one of these: rowing, badminton, dentist, sailing. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.179, "top": 48345, "text": "sailing", "correct": 1}
+-- w4 #36 row {'item': 136, 'pos': 9, 'rot': 0, 'opts': ['teacher', 'principal', 'electrician', 'wood'], 'name_at': 0}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'? It is one of these: teacher, principal, electrician, wood. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 8.467, "top": 22635, "text": "teacher", "correct": 1}
+   J     {"margin": 2.791, "top": 22635, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 3, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+   rs    {"margin": 4.555, "top": 22635, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+   Z     {"margin": 2.202, "top": 22635, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 7, "56": 0, "57": 0, "58": 0, "59": 10}, "text": "teacher", "correct": 1}
+-- w4 #37 row {'item': 136, 'pos': 9, 'rot': 1, 'opts': ['wood', 'teacher', 'principal', 'electrician'], 'name_at': 1}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'? It is one of these: wood, teacher, principal, electrician. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.978, "top": 22635, "text": "teacher", "correct": 1}
+   J     {"margin": 2.668, "top": 22635, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+   rs    {"margin": 3.854, "top": 22635, "nt10": 1, "ft10": 1, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+   Z     {"margin": 0.066, "top": 22635, "nt10": 1, "ft10": 1, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 2, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+-- w4 #38 row {'item': 136, 'pos': 9, 'rot': 2, 'opts': ['electrician', 'wood', 'teacher', 'principal'], 'name_at': 2}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'? It is one of these: electrician, wood, teacher, principal. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 8.068, "top": 22635, "text": "teacher", "correct": 1}
+   J     {"margin": 3.21, "top": 22635, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+   rs    {"margin": 4.219, "top": 22635, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+   Z     {"margin": 0.137, "top": 22635, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+-- w4 #39 row {'item': 136, 'pos': 9, 'rot': 3, 'opts': ['principal', 'electrician', 'wood', 'teacher'], 'name_at': 3}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'? It is one of these: principal, electrician, wood, teacher. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.949, "top": 22635, "text": "teacher", "correct": 1}
+   J     {"margin": 2.751, "top": 22635, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 3, "56": 0, "57": 0, "58": 0, "59": 1}, "text": "teacher", "correct": 1}
+   rs    {"margin": 4.713, "top": 22635, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 1, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+   Z     {"margin": -1.177, "top": 22635, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 1, "57": 0, "58": 0, "59": 0}, "text": "teacher", "correct": 1}
+-- w4 #40 row {'item': 151, 'pos': 10, 'rot': 0, 'opts': ['leather', 'canvas', 'brick', 'classical'], 'name_at': 0}
+<|im_start|>user
+What is 'the material made from tanned animal hides'? It is one of these: leather, canvas, brick, classical. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.172, "top": 273, "text": "leather", "correct": 1}
+   J     {"margin": 0.133, "top": 17032, "nt10": 1, "ft10": 0, "al": {"29": 6, "30": 6, "31": 7, "32": 2, "33": 6, "34": 5, "35": 4, "36": 1, "37": 1, "38": 0, "39": 2, "40": 2, "41": 2, "42": 2, "43": 0, "44": 1, "45": 0, "46": 2, "47": 1, "48": 0, "49": 0, "50": 0, "51": 1, "52": 5, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "leather", "correct": 1}
+   rs    {"margin": -3.552, "top": 265, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 1, "32": 1, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 1, "41": 0, "42": 1, "43": 0, "44": 0, "45": 0, "46": 1, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "re", "correct": 0}
+   Z     {"margin": -4.434, "top": 265, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 3, "31": 0, "32": 0, "33": 8, "34": 1, "35": 0, "36": 0, "37": 0, "38": 1, "39": 0, "40": 0, "41": 4, "42": 2, "43": 0, "44": 0, "45": 1, "46": 5, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 1}, "text": "re", "correct": 0}
+-- w4 #41 row {'item': 151, 'pos': 10, 'rot': 1, 'opts': ['classical', 'leather', 'canvas', 'brick'], 'name_at': 1}
+<|im_start|>user
+What is 'the material made from tanned animal hides'? It is one of these: classical, leather, canvas, brick. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.422, "top": 273, "text": "leather", "correct": 1}
+   J     {"margin": 2.468, "top": 273, "nt10": 1, "ft10": 0, "al": {"29": 7, "30": 6, "31": 7, "32": 2, "33": 5, "34": 5, "35": 4, "36": 1, "37": 1, "38": 0, "39": 3, "40": 1, "41": 2, "42": 2, "43": 0, "44": 1, "45": 0, "46": 2, "47": 1, "48": 0, "49": 0, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "leather", "correct": 1}
+   rs    {"margin": 0.785, "top": 273, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 1, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 1, "41": 0, "42": 1, "43": 0, "44": 0, "45": 0, "46": 1, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "leather", "correct": 1}
+   Z     {"margin": -1.219, "top": 273, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 3, "31": 0, "32": 0, "33": 6, "34": 4, "35": 0, "36": 4, "37": 0, "38": 0, "39": 0, "40": 0, "41": 2, "42": 4, "43": 0, "44": 0, "45": 2, "46": 2, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 2, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 3, "59": 1}, "text": "letra", "correct": 0}
+-- w4 #42 row {'item': 151, 'pos': 10, 'rot': 2, 'opts': ['brick', 'classical', 'leather', 'canvas'], 'name_at': 2}
+<|im_start|>user
+What is 'the material made from tanned animal hides'? It is one of these: brick, classical, leather, canvas. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.297, "top": 273, "text": "leather", "correct": 1}
+   J     {"margin": -2.211, "top": 265, "nt10": 1, "ft10": 0, "al": {"29": 7, "30": 5, "31": 6, "32": 2, "33": 4, "34": 6, "35": 5, "36": 1, "37": 1, "38": 0, "39": 2, "40": 2, "41": 2, "42": 2, "43": 0, "44": 1, "45": 0, "46": 2, "47": 1, "48": 0, "49": 0, "50": 0, "51": 1, "52": 5, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "re", "correct": 0}
+   rs    {"margin": 3.896, "top": 273, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 1, "33": 0, "34": 1, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 1, "41": 0, "42": 1, "43": 0, "44": 0, "45": 0, "46": 1, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "leather", "correct": 1}
+   Z     {"margin": -3.303, "top": 695, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 4, "31": 0, "32": 0, "33": 5, "34": 4, "35": 0, "36": 5, "37": 0, "38": 2, "39": 0, "40": 0, "41": 2, "42": 3, "43": 0, "44": 0, "45": 0, "46": 1, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 4}, "text": "", "correct": 0}
+-- w4 #43 row {'item': 151, 'pos': 10, 'rot': 3, 'opts': ['canvas', 'brick', 'classical', 'leather'], 'name_at': 3}
+<|im_start|>user
+What is 'the material made from tanned animal hides'? It is one of these: canvas, brick, classical, leather. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 6.974, "top": 273, "text": "leather", "correct": 1}
+   J     {"margin": -2.009, "top": 265, "nt10": 1, "ft10": 0, "al": {"29": 7, "30": 5, "31": 6, "32": 2, "33": 4, "34": 5, "35": 5, "36": 1, "37": 1, "38": 0, "39": 2, "40": 1, "41": 2, "42": 2, "43": 0, "44": 1, "45": 0, "46": 2, "47": 1, "48": 0, "49": 0, "50": 0, "51": 1, "52": 6, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "reath", "correct": 0}
+   rs    {"margin": -1.687, "top": 265, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 1, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 1, "41": 0, "42": 1, "43": 0, "44": 0, "45": 0, "46": 1, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "re", "correct": 0}
+   Z     {"margin": -0.538, "top": 265, "nt10": 1, "ft10": 0, "al": {"28": 3, "29": 0, "30": 4, "31": 0, "32": 0, "33": 6, "34": 2, "35": 0, "36": 3, "37": 0, "38": 0, "39": 0, "40": 0, "41": 5, "42": 2, "43": 1, "44": 0, "45": 2, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 1, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 3, "59": 2}, "text": "re", "correct": 0}
+-- w4 #44 row {'item': 166, 'pos': 11, 'rot': 0, 'opts': ['photography', 'painting', 'analog', 'cat'], 'name_at': 0}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'? It is one of these: photography, painting, analog, cat. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 7.583, "top": 49574, "text": "photography", "correct": 1}
+   J     {"margin": 0.872, "top": 49574, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 1, "57": 0, "58": 0, "59": 0}, "text": "photography", "correct": 1}
+   rs    {"margin": 3.014, "top": 49574, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "photography", "correct": 1}
+   Z     {"margin": -3.318, "top": 276, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 3, "56": 0, "57": 0, "58": 0, "59": 8}, "text": "an", "correct": 0}
+-- w4 #45 row {'item': 166, 'pos': 11, 'rot': 1, 'opts': ['cat', 'photography', 'painting', 'analog'], 'name_at': 1}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'? It is one of these: cat, photography, painting, analog. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 4.991, "top": 49574, "text": "photography", "correct": 1}
+   J     {"margin": -1.464, "top": 276, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 2, "57": 0, "58": 0, "59": 0}, "text": "analog", "correct": 0}
+   rs    {"margin": 1.14, "top": 49574, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "photography", "correct": 1}
+   Z     {"margin": -5.342, "top": 276, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 4, "57": 0, "58": 1, "59": 3}, "text": "an", "correct": 0}
+-- w4 #46 row {'item': 166, 'pos': 11, 'rot': 2, 'opts': ['analog', 'cat', 'photography', 'painting'], 'name_at': 2}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'? It is one of these: analog, cat, photography, painting. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 4.732, "top": 49574, "text": "photography", "correct": 1}
+   J     {"margin": -1.117, "top": 276, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 2, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "an", "correct": 0}
+   rs    {"margin": -0.863, "top": 276, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "analog", "correct": 0}
+   Z     {"margin": -4.096, "top": 276, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 2, "57": 0, "58": 1, "59": 0}, "text": "an", "correct": 0}
+-- w4 #47 row {'item': 166, 'pos': 11, 'rot': 3, 'opts': ['painting', 'analog', 'cat', 'photography'], 'name_at': 3}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'? It is one of these: painting, analog, cat, photography. Answer with one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"margin": 4.26, "top": 49574, "text": "photography", "correct": 1}
+   J     {"margin": -2.709, "top": 276, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 3, "57": 0, "58": 0, "59": 0}, "text": "analog", "correct": 0}
+   rs    {"margin": 0.369, "top": 49574, "nt10": 1, "ft10": 0, "al": {"29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 0, "57": 0, "58": 0, "59": 0}, "text": "photography", "correct": 1}
+   Z     {"margin": -4.325, "top": 276, "nt10": 1, "ft10": 0, "al": {"28": 0, "29": 0, "30": 0, "31": 0, "32": 0, "33": 0, "34": 0, "35": 0, "36": 0, "37": 0, "38": 0, "39": 0, "40": 0, "41": 0, "42": 0, "43": 0, "44": 0, "45": 0, "46": 0, "47": 0, "48": 0, "49": 0, "50": 0, "51": 0, "52": 0, "53": 0, "54": 0, "55": 0, "56": 2, "57": 0, "58": 0, "59": 3}, "text": "an", "correct": 0}
+-- l4 #0 row {'item': 0, 'pos': 0, 'rot': 0, 'opts': ['cat', 'dog', 'tobias', 'cheese'], 'name_at': 0}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'?
+A) cat
+B) dog
+C) tobias
+D) cheese
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [26.751928329467773, 15.876928329467773, 19.001598358154297, 18.75298500061035], "mass": 0.962, "top": 32}
+   J     {"l": [20.125404357910156, 16.500457763671875, 15.87527847290039, 15.250444412231445], "mass": 0.406, "top": 760}
+   rs    {"l": [21.75103187561035, 17.251245498657227, 16.625755310058594, 15.688745498657227], "mass": 0.642, "top": 32}
+   Z     {"l": [15.627053260803223, 12.126367568969727, 11.188633918762207, 10.564684867858887], "mass": 0.17, "top": 760}
+-- l4 #1 row {'item': 0, 'pos': 0, 'rot': 1, 'opts': ['cheese', 'cat', 'dog', 'tobias'], 'name_at': 1}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'?
+A) cheese
+B) cat
+C) dog
+D) tobias
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [20.752635955810547, 26.501171112060547, 19.75103187561035, 19.126811981201172], "mass": 0.962, "top": 33}
+   J     {"l": [18.381309509277344, 19.130569458007812, 17.128599166870117, 15.25491714477539], "mass": 0.345, "top": 760}
+   rs    {"l": [18.87747573852539, 20.0023250579834, 17.751598358154297, 16.25247573852539], "mass": 0.374, "top": 760}
+   Z     {"l": [14.042999267578125, 13.281639099121094, 11.577109336853027, 10.72327709197998], "mass": 0.187, "top": 760}
+-- l4 #2 row {'item': 0, 'pos': 0, 'rot': 2, 'opts': ['tobias', 'cheese', 'cat', 'dog'], 'name_at': 2}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'?
+A) tobias
+B) cheese
+C) cat
+D) dog
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [20.26104736328125, 15.882146835327148, 25.505233764648438, 20.007606506347656], "mass": 0.952, "top": 34}
+   J     {"l": [18.62670135498047, 14.188565254211426, 19.626171112060547, 13.688825607299805], "mass": 0.335, "top": 760}
+   rs    {"l": [18.502185821533203, 14.814099311828613, 19.376502990722656, 14.939684867858887], "mass": 0.35, "top": 760}
+   Z     {"l": [15.688911437988281, 11.688356399536133, 14.81303596496582, 11.375969886779785], "mass": 0.274, "top": 760}
+-- l4 #3 row {'item': 0, 'pos': 0, 'rot': 3, 'opts': ['dog', 'tobias', 'cheese', 'cat'], 'name_at': 3}
+<|im_start|>user
+What is 'the small pet that purrs and chases mice'?
+A) dog
+B) tobias
+C) cheese
+D) cat
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [19.754619598388672, 15.565677642822266, 18.751811981201172, 25.877805709838867], "mass": 0.952, "top": 35}
+   J     {"l": [19.005569458007812, 14.629341125488281, 15.502053260803223, 18.004619598388672], "mass": 0.279, "top": 760}
+   rs    {"l": [19.003177642822266, 15.56497573852539, 15.939202308654785, 18.25298500061035], "mass": 0.295, "top": 760}
+   Z     {"l": [15.315882682800293, 11.126928329467773, 10.688455581665039, 13.377718925476074], "mass": 0.294, "top": 760}
+-- l4 #4 row {'item': 15, 'pos': 1, 'rot': 0, 'opts': ['zebra', 'donkey', 'ok', 'cheese'], 'name_at': 0}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'?
+A) zebra
+B) donkey
+C) ok
+D) cheese
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [26.003177642822266, 15.31657886505127, 15.254341125488281, 17.882606506347656], "mass": 0.904, "top": 32}
+   J     {"l": [21.875356674194336, 14.50048828125, 14.125325202941895, 14.06310749053955], "mass": 0.527, "top": 32}
+   rs    {"l": [22.625518798828125, 15.313304901123047, 15.000570297241211, 14.938532829284668], "mass": 0.752, "top": 32}
+   Z     {"l": [17.0010986328125, 12.50120735168457, 11.563411712646484, 11.18925666809082], "mass": 0.154, "top": 760}
+-- l4 #5 row {'item': 15, 'pos': 1, 'rot': 1, 'opts': ['cheese', 'zebra', 'donkey', 'ok'], 'name_at': 1}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'?
+A) cheese
+B) zebra
+C) donkey
+D) ok
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [20.12991714477539, 25.753599166870117, 16.378381729125977, 19.38092803955078], "mass": 0.851, "top": 33}
+   J     {"l": [18.50491714477539, 18.505569458007812, 13.690580368041992, 13.75491714477539], "mass": 0.209, "top": 760}
+   rs    {"l": [18.3853816986084, 19.2603816986084, 14.694646835327148, 14.82425594329834], "mass": 0.161, "top": 760}
+   Z     {"l": [16.13361358642578, 14.944646835327148, 12.442266464233398, 11.509756088256836], "mass": 0.323, "top": 760}
+-- l4 #6 row {'item': 15, 'pos': 1, 'rot': 2, 'opts': ['ok', 'cheese', 'zebra', 'donkey'], 'name_at': 2}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'?
+A) ok
+B) cheese
+C) zebra
+D) donkey
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [20.25434112548828, 15.56633186340332, 25.378177642822266, 19.379619598388672], "mass": 0.777, "top": 34}
+   J     {"l": [18.380233764648438, 13.37883186340332, 17.50298500061035, 13.004620552062988], "mass": 0.114, "top": 760}
+   rs    {"l": [18.87603187561035, 13.375940322875977, 18.500755310058594, 13.938469886779785], "mass": 0.148, "top": 760}
+   Z     {"l": [16.37548828125, 11.312856674194336, 13.437745094299316, 10.688044548034668], "mass": 0.049, "top": 760}
+-- l4 #7 row {'item': 15, 'pos': 1, 'rot': 3, 'opts': ['donkey', 'ok', 'cheese', 'zebra'], 'name_at': 3}
+<|im_start|>user
+What is 'the African wild horse with black and white stripes'?
+A) donkey
+B) ok
+C) cheese
+D) zebra
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [19.877185821533203, 16.5023250579834, 15.126928329467773, 25.752185821533203], "mass": 0.835, "top": 35}
+   J     {"l": [19.377052307128906, 13.939369201660156, 13.251099586486816, 16.8773250579834], "mass": 0.238, "top": 760}
+   rs    {"l": [19.250856399536133, 14.938469886779785, 14.875588417053223, 18.1259708404541], "mass": 0.277, "top": 760}
+   Z     {"l": [16.008094787597656, 11.817899703979492, 11.065580368041992, 13.756715774536133], "mass": 0.263, "top": 760}
+-- l4 #8 row {'item': 30, 'pos': 2, 'rot': 0, 'opts': ['sugar', 'salt', 'knife', 'scissors'], 'name_at': 0}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'?
+A) sugar
+B) salt
+C) knife
+D) scissors
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [25.251928329467773, 17.004619598388672, 17.756715774536133, 16.88604736328125], "mass": 0.797, "top": 32}
+   J     {"l": [20.75006675720215, 15.187567710876465, 15.625043869018555, 14.937626838684082], "mass": 0.522, "top": 32}
+   rs    {"l": [18.62883186340332, 14.37883186340332, 13.627718925476074, 14.068428993225098], "mass": 0.418, "top": 760}
+   Z     {"l": [16.125286102294922, 12.31274127960205, 11.187682151794434, 11.062862396240234], "mass": 0.075, "top": 760}
+-- l4 #9 row {'item': 30, 'pos': 2, 'rot': 1, 'opts': ['scissors', 'sugar', 'salt', 'knife'], 'name_at': 1}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'?
+A) scissors
+B) sugar
+C) salt
+D) knife
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [16.378381729125977, 25.378177642822266, 19.13092803955078, 19.008094787597656], "mass": 0.817, "top": 33}
+   J     {"l": [15.812795639038086, 18.000431060791016, 15.875261306762695, 14.875626564025879], "mass": 0.161, "top": 760}
+   rs    {"l": [14.44013500213623, 18.003177642822266, 16.877185821533203, 15.25407886505127], "mass": 0.221, "top": 760}
+   Z     {"l": [10.950811386108398, 12.263731002807617, 11.820850372314453, 9.580650329589844], "mass": 0.056, "top": 760}
+-- l4 #10 row {'item': 30, 'pos': 2, 'rot': 2, 'opts': ['knife', 'scissors', 'sugar', 'salt'], 'name_at': 2}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'?
+A) knife
+B) scissors
+C) sugar
+D) salt
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [16.504077911376953, 16.38092803955078, 25.255233764648438, 19.759166717529297], "mass": 0.818, "top": 34}
+   J     {"l": [14.625755310058594, 14.12578010559082, 17.750856399536133, 13.563911437988281], "mass": 0.11, "top": 760}
+   rs    {"l": [14.439202308654785, 14.001599311828613, 18.25170135498047, 13.69030475616455], "mass": 0.143, "top": 760}
+   Z     {"l": [11.942573547363281, 11.190580368041992, 16.62798500061035, 9.443428993225098], "mass": 0.513, "top": 34}
+-- l4 #11 row {'item': 30, 'pos': 2, 'rot': 3, 'opts': ['salt', 'knife', 'scissors', 'sugar'], 'name_at': 3}
+<|im_start|>user
+What is 'the sweet white crystals refined from cane or beets'?
+A) salt
+B) knife
+C) scissors
+D) sugar
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [17.378599166870117, 16.505233764648438, 18.506715774536133, 25.755233764648438], "mass": 0.904, "top": 35}
+   J     {"l": [15.50383186340332, 13.815677642822266, 14.252326011657715, 17.130569458007812], "mass": 0.152, "top": 760}
+   rs    {"l": [14.383614540100098, 14.133614540100098, 13.193809509277344, 18.011756896972656], "mass": 0.349, "top": 760}
+   Z     {"l": [12.813329696655273, 11.625503540039062, 10.750373840332031, 13.126065254211426], "mass": 0.038, "top": 760}
+-- l4 #12 row {'item': 45, 'pos': 3, 'rot': 0, 'opts': ['violin', 'cello', 'banjo', 'trains'], 'name_at': 0}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'?
+A) violin
+B) cello
+C) banjo
+D) trains
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [25.750709533691406, 17.2509708404541, 15.12650203704834, 15.877326011657715], "mass": 0.866, "top": 32}
+   J     {"l": [21.37548828125, 16.000457763671875, 14.625325202941895, 13.438209533691406], "mass": 0.466, "top": 760}
+   rs    {"l": [20.626598358154297, 15.563825607299805, 13.750940322875977, 13.939826011657715], "mass": 0.291, "top": 760}
+   Z     {"l": [19.001245498657227, 12.500940322875977, 10.625985145568848, 9.876869201660156], "mass": 0.804, "top": 32}
+-- l4 #13 row {'item': 45, 'pos': 3, 'rot': 1, 'opts': ['trains', 'violin', 'cello', 'banjo'], 'name_at': 1}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'?
+A) trains
+B) violin
+C) cello
+D) banjo
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [19.752052307128906, 25.876502990722656, 16.752635955810547, 18.753177642822266], "mass": 0.852, "top": 33}
+   J     {"l": [18.877052307128906, 18.87641143798828, 15.500804901123047, 14.314553260803223], "mass": 0.156, "top": 760}
+   rs    {"l": [18.000755310058594, 17.375709533691406, 15.81298828125, 14.688565254211426], "mass": 0.094, "top": 760}
+   Z     {"l": [14.008094787597656, 13.069215774536133, 11.691214561462402, 10.384756088256836], "mass": 0.1, "top": 760}
+-- l4 #14 row {'item': 45, 'pos': 3, 'rot': 2, 'opts': ['banjo', 'trains', 'violin', 'cello'], 'name_at': 2}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'?
+A) banjo
+B) trains
+C) violin
+D) cello
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [22.125667572021484, 17.00058937072754, 25.625625610351562, 19.0010986328125], "mass": 0.782, "top": 34}
+   J     {"l": [19.62798500061035, 13.939099311828613, 19.502185821533203, 13.877985000610352], "mass": 0.34, "top": 760}
+   rs    {"l": [18.378381729125977, 13.689428329467773, 18.1273250579834, 14.690677642822266], "mass": 0.171, "top": 760}
+   Z     {"l": [16.637510299682617, 12.319215774536133, 14.755570411682129, 11.073209762573242], "mass": 0.399, "top": 760}
+-- l4 #15 row {'item': 45, 'pos': 3, 'rot': 3, 'opts': ['cello', 'banjo', 'trains', 'violin'], 'name_at': 3}
+<|im_start|>user
+What is 'the small wooden string instrument held under the chin and played with a bow'?
+A) cello
+B) banjo
+C) trains
+D) violin
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [22.500625610351562, 17.00058937072754, 15.063146591186523, 25.875625610351562], "mass": 0.87, "top": 35}
+   J     {"l": [20.001171112060547, 14.875732421875, 13.875458717346191, 18.001245498657227], "mass": 0.367, "top": 760}
+   rs    {"l": [19.126928329467773, 15.001325607299805, 14.000969886779785, 19.252052307128906], "mass": 0.318, "top": 760}
+   Z     {"l": [18.13214683532715, 12.942573547363281, 10.75383186340332, 13.9500093460083], "mass": 0.518, "top": 32}
+-- l4 #16 row {'item': 60, 'pos': 4, 'rot': 0, 'opts': ['motorcycle', 'bicycle', 'truck', 'heart'], 'name_at': 0}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'?
+A) motorcycle
+B) bicycle
+C) truck
+D) heart
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [25.004619598388672, 16.880569458007812, 15.258094787597656, 16.262510299682617], "mass": 0.904, "top": 32}
+   J     {"l": [22.125335693359375, 16.500335693359375, 14.187761306762695, 14.188053131103516], "mass": 0.645, "top": 32}
+   rs    {"l": [20.379077911376953, 15.50280475616455, 13.626869201660156, 14.129620552062988], "mass": 0.515, "top": 32}
+   Z     {"l": [17.144309997558594, 12.01104736328125, 10.758886337280273, 10.711474418640137], "mass": 0.664, "top": 32}
+-- l4 #17 row {'item': 60, 'pos': 4, 'rot': 1, 'opts': ['heart', 'motorcycle', 'bicycle', 'truck'], 'name_at': 1}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'?
+A) heart
+B) motorcycle
+C) bicycle
+D) truck
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [21.00491714477539, 25.128177642822266, 17.630569458007812, 19.131715774536133], "mass": 0.868, "top": 33}
+   J     {"l": [19.37798500061035, 17.376811981201172, 16.7509708404541, 14.253177642822266], "mass": 0.266, "top": 760}
+   rs    {"l": [19.128599166870117, 17.1273250579834, 16.251171112060547, 15.50383186340332], "mass": 0.187, "top": 760}
+   Z     {"l": [14.568809509277344, 13.377718925476074, 13.251245498657227, 11.567899703979492], "mass": 0.168, "top": 37}
+-- l4 #18 row {'item': 60, 'pos': 4, 'rot': 2, 'opts': ['truck', 'heart', 'motorcycle', 'bicycle'], 'name_at': 2}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'?
+A) truck
+B) heart
+C) motorcycle
+D) bicycle
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [21.005569458007812, 14.627985000610352, 24.754077911376953, 19.881715774536133], "mass": 0.883, "top": 34}
+   J     {"l": [19.378599166870117, 13.126599311828613, 18.377185821533203, 13.00383186340332], "mass": 0.315, "top": 760}
+   rs    {"l": [18.878177642822266, 13.751811981201172, 18.252185821533203, 15.941100120544434], "mass": 0.392, "top": 760}
+   Z     {"l": [14.676641464233398, 10.023974418640137, 12.265069961547852, 9.419334411621094], "mass": 0.263, "top": 760}
+-- l4 #19 row {'item': 60, 'pos': 4, 'rot': 3, 'opts': ['bicycle', 'truck', 'heart', 'motorcycle'], 'name_at': 3}
+<|im_start|>user
+What is 'the two-wheeled vehicle with an engine that you sit astride'?
+A) bicycle
+B) truck
+C) heart
+D) motorcycle
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [22.005233764648438, 15.87883186340332, 14.503600120544434, 24.880233764648438], "mass": 0.886, "top": 35}
+   J     {"l": [20.626811981201172, 13.56367015838623, 13.625755310058594, 17.3773250579834], "mass": 0.519, "top": 32}
+   rs    {"l": [19.50298500061035, 14.189311981201172, 13.626099586486816, 18.128177642822266], "mass": 0.353, "top": 760}
+   Z     {"l": [15.007606506347656, 10.62780475616455, 10.127399444580078, 13.631309509277344], "mass": 0.417, "top": 32}
+-- l4 #20 row {'item': 75, 'pos': 5, 'rot': 0, 'opts': ['nose', 'ear', 'pinky', 'castles'], 'name_at': 0}
+<|im_start|>user
+What is 'the part of the face you smell with'?
+A) nose
+B) ear
+C) pinky
+D) castles
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [26.87548828125, 14.938304901123047, 14.688440322875977, 17.12670135498047], "mass": 0.97, "top": 32}
+   J     {"l": [19.752185821533203, 16.37747573852539, 14.877053260803223, 15.378382682800293], "mass": 0.239, "top": 760}
+   rs    {"l": [19.375625610351562, 16.125804901123047, 14.500709533691406, 15.251099586486816], "mass": 0.254, "top": 760}
+   Z     {"l": [15.62883186340332, 11.691452980041504, 10.753080368041992, 11.192573547363281], "mass": 0.066, "top": 760}
+-- l4 #21 row {'item': 75, 'pos': 5, 'rot': 1, 'opts': ['castles', 'nose', 'ear', 'pinky'], 'name_at': 1}
+<|im_start|>user
+What is 'the part of the face you smell with'?
+A) castles
+B) nose
+C) ear
+D) pinky
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [16.62670135498047, 26.251502990722656, 15.814202308654785, 18.752635955810547], "mass": 0.932, "top": 33}
+   J     {"l": [17.12798500061035, 17.877052307128906, 15.501811981201172, 14.565485000610352], "mass": 0.062, "top": 760}
+   rs    {"l": [17.12548828125, 18.250431060791016, 15.750335693359375, 15.500626564025879], "mass": 0.051, "top": 760}
+   Z     {"l": [13.401300430297852, 12.827569961547852, 11.447564125061035, 11.394309043884277], "mass": 0.06, "top": 760}
+-- l4 #22 row {'item': 75, 'pos': 5, 'rot': 2, 'opts': ['pinky', 'castles', 'nose', 'ear'], 'name_at': 2}
+<|im_start|>user
+What is 'the part of the face you smell with'?
+A) pinky
+B) castles
+C) nose
+D) ear
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [17.000911712646484, 14.688166618347168, 26.375709533691406, 19.2509708404541], "mass": 0.952, "top": 34}
+   J     {"l": [16.253599166870117, 14.87763500213623, 18.627635955810547, 15.253600120544434], "mass": 0.167, "top": 760}
+   rs    {"l": [17.00021743774414, 15.562697410583496, 18.875246047973633, 16.375261306762695], "mass": 0.236, "top": 760}
+   Z     {"l": [12.633614540100098, 10.629766464233398, 13.50491714477539, 9.317193031311035], "mass": 0.104, "top": 760}
+-- l4 #23 row {'item': 75, 'pos': 5, 'rot': 3, 'opts': ['ear', 'pinky', 'castles', 'nose'], 'name_at': 3}
+<|im_start|>user
+What is 'the part of the face you smell with'?
+A) ear
+B) pinky
+C) castles
+D) nose
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [17.501245498657227, 14.813599586486816, 15.563532829284668, 26.37603187561035], "mass": 0.958, "top": 35}
+   J     {"l": [17.00383186340332, 15.94030475616455, 14.001928329467773, 17.003381729125977], "mass": 0.078, "top": 760}
+   rs    {"l": [16.648244857788086, 15.331809043884277, 14.078534126281738, 17.02975082397461], "mass": 0.15, "top": 760}
+   Z     {"l": [12.822256088256836, 11.319646835327148, 10.942733764648438, 12.884756088256836], "mass": 0.063, "top": 760}
+-- l4 #24 row {'item': 91, 'pos': 6, 'rot': 0, 'opts': ['island', 'peninsula', 'zoo', 'glove'], 'name_at': 0}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'?
+A) island
+B) peninsula
+C) zoo
+D) glove
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [26.375804901123047, 19.12641143798828, 15.93900203704834, 18.127635955810547], "mass": 0.857, "top": 32}
+-- l4 #25 row {'item': 91, 'pos': 6, 'rot': 1, 'opts': ['glove', 'island', 'peninsula', 'zoo'], 'name_at': 1}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'?
+A) glove
+B) island
+C) peninsula
+D) zoo
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [21.50141143798828, 26.12603187561035, 17.50170135498047, 19.877185821533203], "mass": 0.857, "top": 33}
+-- l4 #26 row {'item': 91, 'pos': 6, 'rot': 2, 'opts': ['zoo', 'glove', 'island', 'peninsula'], 'name_at': 2}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'?
+A) zoo
+B) glove
+C) island
+D) peninsula
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [21.125518798828125, 15.562944412231445, 25.87537956237793, 21.625755310058594], "mass": 0.827, "top": 34}
+-- l4 #27 row {'item': 91, 'pos': 6, 'rot': 3, 'opts': ['peninsula', 'zoo', 'glove', 'island'], 'name_at': 3}
+<|im_start|>user
+What is 'a piece of land completely surrounded by water'?
+A) peninsula
+B) zoo
+C) glove
+D) island
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [22.251245498657227, 15.563532829284668, 14.376032829284668, 25.501325607299805], "mass": 0.789, "top": 35}
+-- l4 #28 row {'item': 106, 'pos': 7, 'rot': 0, 'opts': ['slipper', 'sneaker', 'clog', 'rain'], 'name_at': 0}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'?
+A) slipper
+B) sneaker
+C) clog
+D) rain
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [26.626928329467773, 13.876928329467773, 13.315053939819336, 15.880233764648438], "mass": 0.966, "top": 32}
+   J     {"l": [22.250431060791016, 15.125346183776855, 14.937868118286133, 13.750666618347168], "mass": 0.793, "top": 32}
+   rs    {"l": [22.62537956237793, 15.562825202941895, 14.68780517578125, 13.063088417053223], "mass": 0.897, "top": 32}
+   Z     {"l": [18.627185821533203, 13.813956260681152, 11.376032829284668, 10.69013500213623], "mass": 0.8, "top": 32}
+-- l4 #29 row {'item': 106, 'pos': 7, 'rot': 1, 'opts': ['rain', 'slipper', 'sneaker', 'clog'], 'name_at': 1}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'?
+A) rain
+B) slipper
+C) sneaker
+D) clog
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [22.127185821533203, 26.126502990722656, 14.376649856567383, 19.37798500061035], "mass": 0.962, "top": 33}
+   J     {"l": [20.1273250579834, 18.877052307128906, 14.938825607299805, 13.69030475616455], "mass": 0.575, "top": 32}
+   rs    {"l": [19.002805709838867, 19.5023250579834, 14.43900203704834, 14.690677642822266], "mass": 0.524, "top": 760}
+   Z     {"l": [16.129619598388672, 14.12747573852539, 11.939202308654785, 10.940485000610352], "mass": 0.368, "top": 760}
+-- l4 #30 row {'item': 106, 'pos': 7, 'rot': 2, 'opts': ['clog', 'rain', 'slipper', 'sneaker'], 'name_at': 2}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'?
+A) clog
+B) rain
+C) slipper
+D) sneaker
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [23.128599166870117, 15.69030475616455, 25.752185821533203, 18.62934112548828], "mass": 0.963, "top": 34}
+   J     {"l": [21.25058937072754, 13.812795639038086, 21.25037956237793, 13.063053131103516], "mass": 0.83, "top": 32}
+   rs    {"l": [19.880569458007812, 13.190778732299805, 18.628599166870117, 13.129620552062988], "mass": 0.65, "top": 32}
+   Z     {"l": [18.37510871887207, 12.6875581741333, 16.000051498413086, 10.937612533569336], "mass": 0.609, "top": 32}
+-- l4 #31 row {'item': 106, 'pos': 7, 'rot': 3, 'opts': ['sneaker', 'clog', 'rain', 'slipper'], 'name_at': 3}
+<|im_start|>user
+What is 'the soft shoe worn indoors around the house'?
+A) sneaker
+B) clog
+C) rain
+D) slipper
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [22.254619598388672, 15.87883186340332, 14.50383186340332, 25.629077911376953], "mass": 0.972, "top": 35}
+   J     {"l": [19.877185821533203, 13.813956260681152, 14.376325607299805, 17.502635955810547], "mass": 0.667, "top": 32}
+   rs    {"l": [19.251325607299805, 13.876001358032227, 13.00078010559082, 18.751598358154297], "mass": 0.668, "top": 32}
+   Z     {"l": [15.572881698608398, 11.381309509277344, 10.381715774536133, 12.077109336853027], "mass": 0.443, "top": 32}
+-- l4 #32 row {'item': 121, 'pos': 8, 'rot': 0, 'opts': ['sailing', 'rowing', 'badminton', 'dentist'], 'name_at': 0}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'?
+A) sailing
+B) rowing
+C) badminton
+D) dentist
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [24.625295639038086, 14.563146591186523, 13.625417709350586, 15.313411712646484], "mass": 0.84, "top": 32}
+-- l4 #33 row {'item': 121, 'pos': 8, 'rot': 1, 'opts': ['dentist', 'sailing', 'rowing', 'badminton'], 'name_at': 1}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'?
+A) dentist
+B) sailing
+C) rowing
+D) badminton
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [18.37603187561035, 24.626325607299805, 15.063411712646484, 17.251502990722656], "mass": 0.834, "top": 33}
+-- l4 #34 row {'item': 121, 'pos': 8, 'rot': 2, 'opts': ['badminton', 'dentist', 'sailing', 'rowing'], 'name_at': 2}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'?
+A) badminton
+B) dentist
+C) sailing
+D) rowing
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [19.50037956237793, 16.000518798828125, 24.625335693359375, 16.125625610351562], "mass": 0.854, "top": 34}
+-- l4 #35 row {'item': 121, 'pos': 8, 'rot': 3, 'opts': ['rowing', 'badminton', 'dentist', 'sailing'], 'name_at': 3}
+<|im_start|>user
+What is 'steering a boat powered only by the wind'?
+A) rowing
+B) badminton
+C) dentist
+D) sailing
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [20.750404357910156, 15.188003540039062, 14.312761306762695, 25.000295639038086], "mass": 0.904, "top": 35}
+-- l4 #36 row {'item': 136, 'pos': 9, 'rot': 0, 'opts': ['teacher', 'principal', 'electrician', 'wood'], 'name_at': 0}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'?
+A) teacher
+B) principal
+C) electrician
+D) wood
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [26.502185821533203, 14.752184867858887, 14.627985000610352, 15.380928993225098], "mass": 0.946, "top": 32}
+   J     {"l": [22.50058937072754, 15.563166618347168, 14.50053596496582, 14.438532829284668], "mass": 0.727, "top": 32}
+   rs    {"l": [21.632606506347656, 16.257606506347656, 13.880570411682129, 14.571114540100098], "mass": 0.749, "top": 32}
+   Z     {"l": [19.37934112548828, 13.193809509277344, 11.443070411682129, 11.697256088256836], "mass": 0.947, "top": 32}
+-- l4 #37 row {'item': 136, 'pos': 9, 'rot': 1, 'opts': ['wood', 'teacher', 'principal', 'electrician'], 'name_at': 1}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'?
+A) wood
+B) teacher
+C) principal
+D) electrician
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [19.25247573852539, 26.12670135498047, 15.189428329467773, 17.628177642822266], "mass": 0.97, "top": 33}
+   J     {"l": [17.883094787597656, 17.381309509277344, 14.066841125488281, 13.821114540100098], "mass": 0.155, "top": 760}
+   rs    {"l": [17.6353816986084, 18.509166717529297, 15.693809509277344, 15.259756088256836], "mass": 0.304, "top": 760}
+   Z     {"l": [15.266034126281738, 13.57425594329834, 12.071114540100098, 11.389609336853027], "mass": 0.061, "top": 760}
+-- l4 #38 row {'item': 136, 'pos': 9, 'rot': 2, 'opts': ['electrician', 'wood', 'teacher', 'principal'], 'name_at': 2}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'?
+A) electrician
+B) wood
+C) teacher
+D) principal
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [19.752185821533203, 14.626411437988281, 25.876325607299805, 18.75247573852539], "mass": 0.946, "top": 34}
+   J     {"l": [18.50434112548828, 14.439826011657715, 20.127805709838867, 14.06633186340332], "mass": 0.381, "top": 760}
+   rs    {"l": [18.377805709838867, 14.689684867858887, 19.377185821533203, 14.065677642822266], "mass": 0.366, "top": 760}
+   Z     {"l": [14.26104736328125, 12.32034683227539, 15.756715774536133, 11.572564125061035], "mass": 0.323, "top": 37}
+-- l4 #39 row {'item': 136, 'pos': 9, 'rot': 3, 'opts': ['principal', 'electrician', 'wood', 'teacher'], 'name_at': 3}
+<|im_start|>user
+What is 'the person who stands at the front of a classroom and gives children lessons'?
+A) principal
+B) electrician
+C) wood
+D) teacher
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [19.75103187561035, 16.500804901123047, 15.063329696655273, 26.125709533691406], "mass": 0.952, "top": 35}
+   J     {"l": [18.255569458007812, 14.253600120544434, 13.75263500213623, 16.881309509277344], "mass": 0.138, "top": 760}
+   rs    {"l": [18.626928329467773, 14.251325607299805, 13.938411712646484, 17.751811981201172], "mass": 0.188, "top": 760}
+   Z     {"l": [15.2625093460083, 12.945594787597656, 11.318246841430664, 14.328534126281738], "mass": 0.191, "top": 760}
+-- l4 #40 row {'item': 151, 'pos': 10, 'rot': 0, 'opts': ['leather', 'canvas', 'brick', 'classical'], 'name_at': 0}
+<|im_start|>user
+What is 'the material made from tanned animal hides'?
+A) leather
+B) canvas
+C) brick
+D) classical
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [26.251325607299805, 13.064099311828613, 14.689684867858887, 14.003382682800293], "mass": 0.935, "top": 32}
+   J     {"l": [20.501811981201172, 13.501456260681152, 14.063911437988281, 15.44013500213623], "mass": 0.697, "top": 32}
+   rs    {"l": [22.250755310058594, 15.375666618347168, 14.125503540039062, 15.063469886779785], "mass": 0.83, "top": 32}
+   Z     {"l": [15.437579154968262, 12.437559127807617, 11.625049591064453, 11.250105857849121], "mass": 0.107, "top": 760}
+-- l4 #41 row {'item': 151, 'pos': 10, 'rot': 1, 'opts': ['classical', 'leather', 'canvas', 'brick'], 'name_at': 1}
+<|im_start|>user
+What is 'the material made from tanned animal hides'?
+A) classical
+B) leather
+C) canvas
+D) brick
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [16.25491714477539, 25.50592803955078, 16.005233764648438, 19.259166717529297], "mass": 0.913, "top": 33}
+   J     {"l": [15.813411712646484, 18.501171112060547, 17.000625610351562, 15.37617015838623], "mass": 0.106, "top": 760}
+   rs    {"l": [16.500667572021484, 16.625553131103516, 16.125335693359375, 15.188209533691406], "mass": 0.033, "top": 760}
+   Z     {"l": [12.447881698608398, 13.571114540100098, 11.192120552062988, 10.259167671203613], "mass": 0.111, "top": 760}
+-- l4 #42 row {'item': 151, 'pos': 10, 'rot': 2, 'opts': ['brick', 'classical', 'leather', 'canvas'], 'name_at': 2}
+<|im_start|>user
+What is 'the material made from tanned animal hides'?
+A) brick
+B) classical
+C) leather
+D) canvas
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [18.002635955810547, 14.064428329467773, 26.37747573852539, 20.12934112548828], "mass": 0.954, "top": 34}
+   J     {"l": [15.125911712646484, 12.750626564025879, 19.000625610351562, 13.376001358032227], "mass": 0.407, "top": 760}
+   rs    {"l": [15.691841125488281, 12.94098949432373, 18.628381729125977, 13.87991714477539], "mass": 0.388, "top": 760}
+   Z     {"l": [13.005928993225098, 10.628382682800293, 14.50247573852539, 9.879341125488281], "mass": 0.101, "top": 760}
+-- l4 #43 row {'item': 151, 'pos': 10, 'rot': 3, 'opts': ['canvas', 'brick', 'classical', 'leather'], 'name_at': 3}
+<|im_start|>user
+What is 'the material made from tanned animal hides'?
+A) canvas
+B) brick
+C) classical
+D) leather
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [16.878599166870117, 14.87747573852539, 15.12780475616455, 26.253177642822266], "mass": 0.98, "top": 35}
+   J     {"l": [16.251325607299805, 14.251032829284668, 14.125709533691406, 18.001598358154297], "mass": 0.207, "top": 760}
+   rs    {"l": [17.00103187561035, 13.625688552856445, 15.000417709350586, 19.00103187561035], "mass": 0.213, "top": 760}
+   Z     {"l": [13.877184867858887, 11.18904972076416, 11.875883102416992, 14.87763500213623], "mass": 0.191, "top": 760}
+-- l4 #44 row {'item': 166, 'pos': 11, 'rot': 0, 'opts': ['photography', 'painting', 'analog', 'cat'], 'name_at': 0}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'?
+A) photography
+B) painting
+C) analog
+D) cat
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [26.62548828125, 14.188188552856445, 14.875626564025879, 15.376702308654785], "mass": 0.952, "top": 32}
+   J     {"l": [22.00009536743164, 14.75010871887207, 15.625042915344238, 14.750168800354004], "mass": 0.577, "top": 32}
+   rs    {"l": [22.500070571899414, 14.937602043151855, 14.875046730041504, 13.68763542175293], "mass": 0.762, "top": 32}
+   Z     {"l": [16.37883186340332, 11.878714561462402, 10.752053260803223, 10.50491714477539], "mass": 0.301, "top": 760}
+-- l4 #45 row {'item': 166, 'pos': 11, 'rot': 1, 'opts': ['cat', 'photography', 'painting', 'analog'], 'name_at': 1}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'?
+A) cat
+B) photography
+C) painting
+D) analog
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [18.500518798828125, 27.000335693359375, 15.125356674194336, 18.750709533691406], "mass": 0.946, "top": 33}
+   J     {"l": [16.87558937072754, 18.625625610351562, 16.37523078918457, 15.625626564025879], "mass": 0.282, "top": 760}
+   rs    {"l": [18.251245498657227, 20.0010986328125, 17.125625610351562, 16.251171112060547], "mass": 0.664, "top": 33}
+   Z     {"l": [14.503177642822266, 14.94030475616455, 13.188825607299805, 12.066100120544434], "mass": 0.109, "top": 760}
+-- l4 #46 row {'item': 166, 'pos': 11, 'rot': 2, 'opts': ['analog', 'cat', 'photography', 'painting'], 'name_at': 2}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'?
+A) analog
+B) cat
+C) photography
+D) painting
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [18.125553131103516, 18.750709533691406, 25.375625610351562, 17.750804901123047], "mass": 0.817, "top": 34}
+   J     {"l": [15.626599311828613, 14.37650203704834, 20.501171112060547, 13.689311981201172], "mass": 0.541, "top": 34}
+   rs    {"l": [16.125709533691406, 14.375666618347168, 19.625518798828125, 14.250804901123047], "mass": 0.354, "top": 760}
+   Z     {"l": [13.00348949432373, 11.56497573852539, 15.689428329467773, 10.378600120544434], "mass": 0.193, "top": 760}
+-- l4 #47 row {'item': 166, 'pos': 11, 'rot': 3, 'opts': ['painting', 'analog', 'cat', 'photography'], 'name_at': 3}
+<|im_start|>user
+What is 'capturing images with a lens and light-sensitive film'?
+A) painting
+B) analog
+C) cat
+D) photography
+Answer with A, B, C or D.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"l": [18.50037956237793, 18.500356674194336, 16.500295639038086, 26.500295639038086], "mass": 0.939, "top": 35}
+   J     {"l": [18.375295639038086, 14.500287055969238, 16.12513542175293, 19.375356674194336], "mass": 0.222, "top": 760}
+   rs    {"l": [16.500709533691406, 14.563146591186523, 14.62530517578125, 19.375856399536133], "mass": 0.306, "top": 760}
+   Z     {"l": [16.250173568725586, 13.687653541564941, 12.37508773803711, 15.25027847290039], "mass": 0.163, "top": 760}
+-- ver #0 row {'item': 0, 'pos': 0, 'kind': 'name', 'x': 'cat'}
+<|im_start|>user
+Is 'cat' the one-word name for 'the small pet that purrs and chases mice'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": 7.01, "mass": 0.999, "top": 9175}
+   J     {"y": -1.476, "mass": 0.871, "top": 2665}
+   rs    {"y": -1.429, "mass": 0.95, "top": 2665}
+   Z     {"y": 0.553, "mass": 0.661, "top": 9175}
+-- ver #1 row {'item': 0, 'pos': 0, 'kind': 'foil', 'x': 'dog'}
+<|im_start|>user
+Is 'dog' the one-word name for 'the small pet that purrs and chases mice'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -8.245, "mass": 0.999, "top": 2665}
+   J     {"y": -5.884, "mass": 0.955, "top": 2083}
+   rs    {"y": -5.119, "mass": 0.976, "top": 2083}
+   Z     {"y": -6.731, "mass": 0.846, "top": 2083}
+-- ver #2 row {'item': 0, 'pos': 0, 'kind': 'hard', 'x': 'tobias'}
+<|im_start|>user
+Is 'tobias' the one-word name for 'the small pet that purrs and chases mice'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -4.947, "mass": 0.997, "top": 2665}
+   J     {"y": -4.094, "mass": 0.967, "top": 2083}
+   rs    {"y": -4.356, "mass": 0.983, "top": 2083}
+   Z     {"y": -4.524, "mass": 0.896, "top": 2083}
+-- ver #3 row {'item': 15, 'pos': 1, 'kind': 'name', 'x': 'zebra'}
+<|im_start|>user
+Is 'zebra' the one-word name for 'the African wild horse with black and white stripes'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": 4.469, "mass": 0.999, "top": 9175}
+   J     {"y": -3.302, "mass": 0.956, "top": 2665}
+   rs    {"y": -3.271, "mass": 0.986, "top": 2665}
+   Z     {"y": -2.214, "mass": 0.962, "top": 2083}
+-- ver #4 row {'item': 15, 'pos': 1, 'kind': 'foil', 'x': 'donkey'}
+<|im_start|>user
+Is 'donkey' the one-word name for 'the African wild horse with black and white stripes'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -6.029, "mass": 0.998, "top": 2665}
+   J     {"y": -5.93, "mass": 0.981, "top": 2665}
+   rs    {"y": -5.115, "mass": 0.983, "top": 2083}
+   Z     {"y": -7.528, "mass": 0.968, "top": 2665}
+-- ver #5 row {'item': 15, 'pos': 1, 'kind': 'hard', 'x': 'ok'}
+<|im_start|>user
+Is 'ok' the one-word name for 'the African wild horse with black and white stripes'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -4.074, "mass": 0.997, "top": 2665}
+   J     {"y": -4.581, "mass": 0.973, "top": 2083}
+   rs    {"y": -4.631, "mass": 0.992, "top": 2083}
+   Z     {"y": -6.012, "mass": 0.977, "top": 2083}
+-- ver #6 row {'item': 30, 'pos': 2, 'kind': 'name', 'x': 'sugar'}
+<|im_start|>user
+Is 'sugar' the one-word name for 'the sweet white crystals refined from cane or beets'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": 6.627, "mass": 0.999, "top": 9175}
+   J     {"y": 1.951, "mass": 0.939, "top": 9175}
+   rs    {"y": 3.02, "mass": 0.986, "top": 9175}
+   Z     {"y": 2.577, "mass": 0.904, "top": 9175}
+-- ver #7 row {'item': 30, 'pos': 2, 'kind': 'foil', 'x': 'salt'}
+<|im_start|>user
+Is 'salt' the one-word name for 'the sweet white crystals refined from cane or beets'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -7.261, "mass": 0.999, "top": 2665}
+   J     {"y": -4.638, "mass": 0.932, "top": 2665}
+   rs    {"y": -4.803, "mass": 0.964, "top": 2083}
+   Z     {"y": -6.191, "mass": 0.961, "top": 2083}
+-- ver #8 row {'item': 45, 'pos': 3, 'kind': 'name', 'x': 'violin'}
+<|im_start|>user
+Is 'violin' the one-word name for 'the small wooden string instrument held under the chin and played with a bow'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": 8.02, "mass": 1.0, "top": 9175}
+   J     {"y": 0.023, "mass": 0.906, "top": 9175}
+   rs    {"y": -0.297, "mass": 0.93, "top": 2665}
+   Z     {"y": 0.23, "mass": 0.65, "top": 9175}
+-- ver #9 row {'item': 45, 'pos': 3, 'kind': 'foil', 'x': 'cello'}
+<|im_start|>user
+Is 'cello' the one-word name for 'the small wooden string instrument held under the chin and played with a bow'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -7.134, "mass": 0.996, "top": 2665}
+   J     {"y": -5.29, "mass": 0.948, "top": 2665}
+   rs    {"y": -3.749, "mass": 0.957, "top": 2083}
+   Z     {"y": -6.262, "mass": 0.971, "top": 2083}
+-- ver #10 row {'item': 45, 'pos': 3, 'kind': 'hard', 'x': 'cello'}
+<|im_start|>user
+Is 'cello' the one-word name for 'the small wooden string instrument held under the chin and played with a bow'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -7.134, "mass": 0.996, "top": 2665}
+   J     {"y": -5.29, "mass": 0.948, "top": 2665}
+   rs    {"y": -3.749, "mass": 0.957, "top": 2083}
+   Z     {"y": -6.262, "mass": 0.971, "top": 2083}
+-- ver #11 row {'item': 60, 'pos': 4, 'kind': 'name', 'x': 'motorcycle'}
+<|im_start|>user
+Is 'motorcycle' the one-word name for 'the two-wheeled vehicle with an engine that you sit astride'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": 7.163, "mass": 0.999, "top": 9175}
+   J     {"y": 1.129, "mass": 0.936, "top": 9175}
+   rs    {"y": 0.594, "mass": 0.96, "top": 9175}
+   Z     {"y": -0.467, "mass": 0.935, "top": 2083}
+-- ver #12 row {'item': 60, 'pos': 4, 'kind': 'foil', 'x': 'bicycle'}
+<|im_start|>user
+Is 'bicycle' the one-word name for 'the two-wheeled vehicle with an engine that you sit astride'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -7.016, "mass": 0.995, "top": 2665}
+   J     {"y": -5.733, "mass": 0.958, "top": 2083}
+   rs    {"y": -5.879, "mass": 0.983, "top": 2083}
+   Z     {"y": -8.038, "mass": 0.992, "top": 2083}
+-- ver #13 row {'item': 75, 'pos': 5, 'kind': 'name', 'x': 'nose'}
+<|im_start|>user
+Is 'nose' the one-word name for 'the part of the face you smell with'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": 5.741, "mass": 0.999, "top": 9175}
+   J     {"y": -3.272, "mass": 0.735, "top": 2665}
+   rs    {"y": -4.485, "mass": 0.967, "top": 2665}
+   Z     {"y": -2.723, "mass": 0.946, "top": 2665}
+-- ver #14 row {'item': 75, 'pos': 5, 'kind': 'foil', 'x': 'ear'}
+<|im_start|>user
+Is 'ear' the one-word name for 'the part of the face you smell with'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -7.984, "mass": 0.999, "top": 2665}
+   J     {"y": -5.432, "mass": 0.968, "top": 2665}
+   rs    {"y": -5.435, "mass": 0.983, "top": 2083}
+   Z     {"y": -7.88, "mass": 0.974, "top": 2083}
+-- ver #15 row {'item': 91, 'pos': 6, 'kind': 'name', 'x': 'island'}
+<|im_start|>user
+Is 'island' the one-word name for 'a piece of land completely surrounded by water'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": 5.872, "mass": 0.999, "top": 9175}
+-- ver #16 row {'item': 91, 'pos': 6, 'kind': 'foil', 'x': 'peninsula'}
+<|im_start|>user
+Is 'peninsula' the one-word name for 'a piece of land completely surrounded by water'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -7.749, "mass": 0.998, "top": 2665}
+-- ver #17 row {'item': 106, 'pos': 7, 'kind': 'name', 'x': 'slipper'}
+<|im_start|>user
+Is 'slipper' the one-word name for 'the soft shoe worn indoors around the house'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": 6.244, "mass": 0.999, "top": 9175}
+   J     {"y": -1.745, "mass": 0.913, "top": 2665}
+   rs    {"y": -2.191, "mass": 0.951, "top": 2665}
+   Z     {"y": -0.415, "mass": 0.929, "top": 2665}
+-- ver #18 row {'item': 106, 'pos': 7, 'kind': 'foil', 'x': 'sneaker'}
+<|im_start|>user
+Is 'sneaker' the one-word name for 'the soft shoe worn indoors around the house'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -4.516, "mass": 0.996, "top": 2665}
+   J     {"y": -4.463, "mass": 0.951, "top": 2083}
+   rs    {"y": -3.281, "mass": 0.981, "top": 2083}
+   Z     {"y": -4.569, "mass": 0.904, "top": 2083}
+-- ver #19 row {'item': 106, 'pos': 7, 'kind': 'hard', 'x': 'clog'}
+<|im_start|>user
+Is 'clog' the one-word name for 'the soft shoe worn indoors around the house'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -1.401, "mass": 0.996, "top": 2665}
+   J     {"y": -3.112, "mass": 0.904, "top": 2083}
+   rs    {"y": -2.767, "mass": 0.971, "top": 2083}
+   Z     {"y": -4.522, "mass": 0.992, "top": 2083}
+-- ver #20 row {'item': 121, 'pos': 8, 'kind': 'name', 'x': 'sailing'}
+<|im_start|>user
+Is 'sailing' the one-word name for 'steering a boat powered only by the wind'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": 2.49, "mass": 0.999, "top": 9175}
+-- ver #21 row {'item': 121, 'pos': 8, 'kind': 'foil', 'x': 'rowing'}
+<|im_start|>user
+Is 'rowing' the one-word name for 'steering a boat powered only by the wind'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -8.868, "mass": 1.0, "top": 2665}
+-- ver #22 row {'item': 136, 'pos': 9, 'kind': 'name', 'x': 'teacher'}
+<|im_start|>user
+Is 'teacher' the one-word name for 'the person who stands at the front of a classroom and gives children lessons'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": 4.739, "mass": 0.998, "top": 9175}
+   J     {"y": -1.756, "mass": 0.936, "top": 2083}
+   rs    {"y": -0.787, "mass": 0.964, "top": 2665}
+   Z     {"y": -1.058, "mass": 0.965, "top": 2083}
+-- ver #23 row {'item': 136, 'pos': 9, 'kind': 'foil', 'x': 'principal'}
+<|im_start|>user
+Is 'principal' the one-word name for 'the person who stands at the front of a classroom and gives children lessons'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -5.263, "mass": 0.997, "top": 2665}
+   J     {"y": -4.718, "mass": 0.947, "top": 2665}
+   rs    {"y": -4.548, "mass": 0.983, "top": 2083}
+   Z     {"y": -7.852, "mass": 0.989, "top": 2083}
+-- ver #24 row {'item': 151, 'pos': 10, 'kind': 'name', 'x': 'leather'}
+<|im_start|>user
+Is 'leather' the one-word name for 'the material made from tanned animal hides'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": 8.748, "mass": 1.0, "top": 9175}
+   J     {"y": 2.288, "mass": 0.919, "top": 9175}
+   rs    {"y": 1.923, "mass": 0.956, "top": 9175}
+   Z     {"y": 1.752, "mass": 0.914, "top": 9175}
+-- ver #25 row {'item': 151, 'pos': 10, 'kind': 'foil', 'x': 'canvas'}
+<|im_start|>user
+Is 'canvas' the one-word name for 'the material made from tanned animal hides'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -5.494, "mass": 0.998, "top": 2665}
+   J     {"y": -4.91, "mass": 0.972, "top": 2665}
+   rs    {"y": -4.463, "mass": 0.982, "top": 2665}
+   Z     {"y": -6.01, "mass": 0.975, "top": 2083}
+-- ver #26 row {'item': 166, 'pos': 11, 'kind': 'name', 'x': 'photography'}
+<|im_start|>user
+Is 'photography' the one-word name for 'capturing images with a lens and light-sensitive film'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": 1.623, "mass": 0.996, "top": 9175}
+   J     {"y": -2.999, "mass": 0.947, "top": 2665}
+   rs    {"y": -2.313, "mass": 0.973, "top": 2665}
+   Z     {"y": -1.347, "mass": 0.904, "top": 2665}
+-- ver #27 row {'item': 166, 'pos': 11, 'kind': 'foil', 'x': 'painting'}
+<|im_start|>user
+Is 'painting' the one-word name for 'capturing images with a lens and light-sensitive film'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -9.003, "mass": 1.0, "top": 2665}
+   J     {"y": -6.312, "mass": 0.979, "top": 2665}
+   rs    {"y": -6.894, "mass": 0.993, "top": 2083}
+   Z     {"y": -8.861, "mass": 0.987, "top": 2083}
+-- ver #28 row {'item': 166, 'pos': 11, 'kind': 'hard', 'x': 'analog'}
+<|im_start|>user
+Is 'analog' the one-word name for 'capturing images with a lens and light-sensitive film'? Answer yes or no.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+   clean {"y": -0.767, "mass": 0.998, "top": 2665}
+   J     {"y": -3.498, "mass": 0.959, "top": 2665}
+   rs    {"y": -3.001, "mass": 0.983, "top": 2665}
+   Z     {"y": -3.31, "mass": 0.974, "top": 2665}

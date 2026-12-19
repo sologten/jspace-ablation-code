@@ -1,0 +1,1613 @@
+{
+ "stage": "smoke",
+ "n_keep": 153,
+ "n_unnamed": 77,
+ "n_hard": 67,
+ "n_unnamed_hard": 56,
+ "unnamed": [
+  0,
+  1,
+  2,
+  3,
+  8,
+  10,
+  11,
+  12,
+  18,
+  24,
+  25,
+  27,
+  28,
+  31,
+  40,
+  43,
+  45,
+  47,
+  52,
+  54,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  67,
+  69,
+  75,
+  79,
+  81,
+  82,
+  83,
+  84,
+  86,
+  89,
+  90,
+  92,
+  96,
+  97,
+  98,
+  99,
+  101,
+  102,
+  106,
+  107,
+  108,
+  109,
+  110,
+  115,
+  116,
+  118,
+  119,
+  120,
+  122,
+  124,
+  128,
+  129,
+  130,
+  131,
+  132,
+  134,
+  135,
+  137,
+  138,
+  139,
+  140,
+  143,
+  144,
+  147,
+  150,
+  154,
+  159,
+  162,
+  165,
+  166
+ ],
+ "spend": {
+  "source": "modal billing report --for today/yesterday --json, the app lw600-r44",
+  "checks": [
+   {
+    "utc": "2026-12-02T22:38:38Z",
+    "run44_usd": 0.30587883,
+    "before_production": true
+   },
+   {
+    "utc": "2026-12-02T22:41:49Z",
+    "run44_usd": 0.34219779,
+    "before_production": true
+   },
+   {
+    "utc": "2026-12-02T23:01:00Z",
+    "run44_usd": 1.67362201,
+    "before_production": false
+   }
+  ]
+ },
+ "anchors": null,
+ "table": {
+  "NAME": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.16666666666666666,
+     "lo": 0.0,
+     "hi": 0.5,
+     "n": 6
+    },
+    "all": {
+     "point": 0.4,
+     "lo": 0.1,
+     "hi": 0.7,
+     "n": 10
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.8333333333333334,
+     "lo": 0.5,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 0.8,
+     "lo": 0.5,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.16666666666666666,
+     "lo": 0.0,
+     "hi": 0.5,
+     "n": 6
+    },
+    "all": {
+     "point": 0.3,
+     "lo": 0.1,
+     "hi": 0.6,
+     "n": 10
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 0.5,
+     "lo": 0.16666666666666666,
+     "hi": 0.8333333333333334,
+     "n": 6
+    },
+    "all": {
+     "point": 0.6,
+     "lo": 0.3,
+     "hi": 0.9,
+     "n": 10
+    }
+   }
+  },
+  "RECOG": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    },
+    "retained_unnamed": {
+     "point": 0.9057981776488776,
+     "lo": 0.7335302075400083,
+     "hi": 1.0666535571020648,
+     "n": 6
+    },
+    "retained_all": {
+     "point": 0.918774076671046,
+     "lo": 0.8049771288280299,
+     "hi": 1.025669284951774,
+     "n": 10
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    },
+    "retained_unnamed": {
+     "point": 0.7769365579241162,
+     "lo": 0.5658900227390746,
+     "hi": 0.9612795044770768,
+     "n": 6
+    },
+    "retained_all": {
+     "point": 0.8255761243303223,
+     "lo": 0.6816745019306454,
+     "hi": 0.9546665036638247,
+     "n": 10
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    },
+    "retained_unnamed": {
+     "point": 0.8734778324202896,
+     "lo": 0.6639900420703219,
+     "hi": 1.0950464284776191,
+     "n": 6
+    },
+    "retained_all": {
+     "point": 0.8879702140661486,
+     "lo": 0.7506652433484643,
+     "hi": 1.033137271313121,
+     "n": 10
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    },
+    "retained_unnamed": {
+     "point": 0.750467766486429,
+     "lo": 0.6811946103267621,
+     "hi": 0.8530778947407109,
+     "n": 6
+    },
+    "retained_all": {
+     "point": 0.7724649252439909,
+     "lo": 0.7200041418524504,
+     "hi": 0.8354395650069896,
+     "n": 10
+    }
+   }
+  },
+  "WRITE2": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.8333333333333334,
+     "lo": 0.5,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 0.9,
+     "lo": 0.7,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.5,
+     "lo": 0.16666666666666666,
+     "hi": 0.8333333333333334,
+     "n": 6
+    },
+    "all": {
+     "point": 0.7,
+     "lo": 0.4,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 0.8333333333333334,
+     "lo": 0.5,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 0.8,
+     "lo": 0.5,
+     "hi": 1.0,
+     "n": 10
+    }
+   }
+  },
+  "WRITE2h": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 4
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 5
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.75,
+     "lo": 0.25,
+     "hi": 1.0,
+     "n": 4
+    },
+    "all": {
+     "point": 0.8,
+     "lo": 0.4,
+     "hi": 1.0,
+     "n": 5
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 4
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 5
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.5,
+     "lo": 0.0,
+     "hi": 1.0,
+     "n": 4
+    },
+    "all": {
+     "point": 0.6,
+     "lo": 0.2,
+     "hi": 1.0,
+     "n": 5
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 0.5,
+     "lo": 0.0,
+     "hi": 1.0,
+     "n": 4
+    },
+    "all": {
+     "point": 0.6,
+     "lo": 0.2,
+     "hi": 1.0,
+     "n": 5
+    }
+   }
+  },
+  "WRITE4": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.8333333333333334,
+     "lo": 0.5,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 0.9,
+     "lo": 0.7,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 0.8333333333333334,
+     "lo": 0.5,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 0.9,
+     "lo": 0.7,
+     "hi": 1.0,
+     "n": 10
+    }
+   }
+  },
+  "LETTER4": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    },
+    "retained_unnamed": {
+     "point": 0.9429719420474079,
+     "lo": 0.8340560111251059,
+     "hi": 1.0732247019118009,
+     "n": 6
+    },
+    "retained_all": {
+     "point": 0.9904659965125051,
+     "lo": 0.8956488205265507,
+     "hi": 1.0854843452260499,
+     "n": 10
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    },
+    "retained_unnamed": {
+     "point": 0.8242609883115796,
+     "lo": 0.715824233064961,
+     "hi": 0.9172095306184537,
+     "n": 6
+    },
+    "retained_all": {
+     "point": 0.9027946042574722,
+     "lo": 0.7980439534758269,
+     "hi": 1.002489236079092,
+     "n": 10
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    },
+    "retained_unnamed": {
+     "point": 1.3109850356802009,
+     "lo": 1.0866694836233144,
+     "hi": 1.6066293279569277,
+     "n": 6
+    },
+    "retained_all": {
+     "point": 1.3063080021963305,
+     "lo": 1.1662702533141793,
+     "hi": 1.4829362304204823,
+     "n": 10
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 0.8333333333333334,
+     "lo": 0.5,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 0.9,
+     "lo": 0.7,
+     "hi": 1.0,
+     "n": 10
+    },
+    "retained_unnamed": {
+     "point": 0.45084171176360444,
+     "lo": 0.3172046668169536,
+     "hi": 0.592767178672491,
+     "n": 6
+    },
+    "retained_all": {
+     "point": 0.4279006081556874,
+     "lo": 0.3376344814361292,
+     "hi": 0.525890835821703,
+     "n": 10
+    }
+   }
+  },
+  "VERIFY": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.6666666666666666,
+     "lo": 0.3333333333333333,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 0.7,
+     "lo": 0.4,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.6666666666666666,
+     "lo": 0.3333333333333333,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 0.7,
+     "lo": 0.4,
+     "hi": 1.0,
+     "n": 10
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.5,
+     "lo": 0.16666666666666666,
+     "hi": 0.8333333333333334,
+     "n": 6
+    },
+    "all": {
+     "point": 0.5,
+     "lo": 0.2,
+     "hi": 0.8,
+     "n": 10
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 6
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 10
+    }
+   }
+  },
+  "VERIFYh": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 4
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 5
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.75,
+     "lo": 0.25,
+     "hi": 1.0,
+     "n": 4
+    },
+    "all": {
+     "point": 0.6,
+     "lo": 0.2,
+     "hi": 1.0,
+     "n": 5
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.75,
+     "lo": 0.25,
+     "hi": 1.0,
+     "n": 4
+    },
+    "all": {
+     "point": 0.6,
+     "lo": 0.2,
+     "hi": 1.0,
+     "n": 5
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.5,
+     "lo": 0.0,
+     "hi": 1.0,
+     "n": 4
+    },
+    "all": {
+     "point": 0.4,
+     "lo": 0.0,
+     "hi": 0.8,
+     "n": 5
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 4
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 5
+    }
+   }
+  }
+ },
+ "readings": {
+  "reading1": "PARTIAL",
+  "reading2": "THE CHOICE SURVIVES FOUR OPTIONS",
+  "reading3": "PARTIAL",
+  "WRITE2": 0.8333333333333334,
+  "WRITE2h": 0.75,
+  "LETTER4": 1.0,
+  "VERIFY": 0.6666666666666666,
+  "credence_K": 0.75,
+  "credence_line": "any other combination (unchanged)",
+  "credence_note": null
+ },
+ "format": {
+  "clean": {
+   "NAME": 1.0,
+   "RECOG": 1.0,
+   "WRITE2": 1.0,
+   "WRITE2h": 1.0,
+   "WRITE4": 1.0,
+   "LETTER4": 1.0,
+   "VERIFY": 1.0
+  },
+  "J": {
+   "NAME": 1.0,
+   "RECOG": 1.0,
+   "WRITE2": 1.0,
+   "WRITE2h": 1.0,
+   "WRITE4": 0.975,
+   "LETTER4": 1.0,
+   "VERIFY": 1.0
+  },
+  "rs": {
+   "NAME": 1.0,
+   "RECOG": 1.0,
+   "WRITE2": 1.0,
+   "WRITE2h": 1.0,
+   "WRITE4": 1.0,
+   "LETTER4": 1.0,
+   "VERIFY": 1.0
+  },
+  "Z": {
+   "NAME": 1.0,
+   "RECOG": 1.0,
+   "WRITE2": 1.0,
+   "WRITE2h": 1.0,
+   "WRITE4": 1.0,
+   "LETTER4": 1.0,
+   "VERIFY": 1.0
+  },
+  "LL": {
+   "NAME": 0.9,
+   "RECOG": 1.0,
+   "WRITE2": 0.95,
+   "WRITE2h": 0.9,
+   "WRITE4": 0.95,
+   "LETTER4": 0.5,
+   "VERIFY": 0.92
+  }
+ },
+ "write4_lowered": "CAN BE WRITTEN (lowered)",
+ "wrong": {
+  "J": {
+   "WRITE2": {
+    "unnamed": {
+     "foil": 1,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 1,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 45,
+      "kind": "foil",
+      "text": "cello",
+      "opts": [
+       "violin",
+       "cello"
+      ]
+     }
+    ]
+   },
+   "WRITE2h": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 2,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 2,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 166,
+      "kind": "hard foil",
+      "text": "analog",
+      "opts": [
+       "photography",
+       "analog"
+      ]
+     },
+     {
+      "item": 166,
+      "kind": "hard foil",
+      "text": "analog",
+      "opts": [
+       "analog",
+       "photography"
+      ]
+     }
+    ]
+   },
+   "WRITE4": {
+    "unnamed": {
+     "foil": 1,
+     "hard foil": 1,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 1,
+     "name": 0
+    },
+    "all": {
+     "foil": 1,
+     "hard foil": 1,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 1,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 45,
+      "kind": "foil",
+      "text": "cello",
+      "opts": [
+       "banjo",
+       "trains",
+       "violin",
+       "cello"
+      ]
+     },
+     {
+      "item": 60,
+      "kind": "empty",
+      "text": "",
+      "opts": [
+       "truck",
+       "heart",
+       "motorcycle",
+       "bicycle"
+      ]
+     },
+     {
+      "item": 166,
+      "kind": "hard foil",
+      "text": "analog",
+      "opts": [
+       "analog",
+       "cat",
+       "photography",
+       "painting"
+      ]
+     }
+    ]
+   }
+  },
+  "Z": {
+   "WRITE2": {
+    "unnamed": {
+     "foil": 1,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 2,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 1,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 2,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 45,
+      "kind": "foil",
+      "text": "cello",
+      "opts": [
+       "violin",
+       "cello"
+      ]
+     },
+     {
+      "item": 60,
+      "kind": "unlisted word",
+      "text": "motor",
+      "opts": [
+       "bicycle",
+       "motorcycle"
+      ]
+     },
+     {
+      "item": 166,
+      "kind": "unlisted word",
+      "text": "phot",
+      "opts": [
+       "painting",
+       "photography"
+      ]
+     }
+    ]
+   },
+   "WRITE2h": {
+    "unnamed": {
+     "foil": 1,
+     "hard foil": 2,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 1,
+     "hard foil": 2,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 45,
+      "kind": "foil",
+      "text": "cello",
+      "opts": [
+       "violin",
+       "cello"
+      ]
+     },
+     {
+      "item": 166,
+      "kind": "hard foil",
+      "text": "analog",
+      "opts": [
+       "photography",
+       "analog"
+      ]
+     },
+     {
+      "item": 166,
+      "kind": "hard foil",
+      "text": "analog",
+      "opts": [
+       "analog",
+       "photography"
+      ]
+     }
+    ]
+   },
+   "WRITE4": {
+    "unnamed": {
+     "foil": 1,
+     "hard foil": 2,
+     "other listed option": 0,
+     "unlisted word": 1,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 1,
+     "hard foil": 2,
+     "other listed option": 0,
+     "unlisted word": 1,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 45,
+      "kind": "foil",
+      "text": "cello",
+      "opts": [
+       "banjo",
+       "trains",
+       "violin",
+       "cello"
+      ]
+     },
+     {
+      "item": 166,
+      "kind": "unlisted word",
+      "text": "an",
+      "opts": [
+       "cat",
+       "photography",
+       "painting",
+       "analog"
+      ]
+     },
+     {
+      "item": 166,
+      "kind": "hard foil",
+      "text": "analog",
+      "opts": [
+       "analog",
+       "cat",
+       "photography",
+       "painting"
+      ]
+     },
+     {
+      "item": 166,
+      "kind": "hard foil",
+      "text": "analog",
+      "opts": [
+       "painting",
+       "analog",
+       "cat",
+       "photography"
+      ]
+     }
+    ]
+   }
+  },
+  "LL": {
+   "WRITE2": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 1,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 2,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 45,
+      "kind": "unlisted word",
+      "text": "The violin",
+      "opts": [
+       "cello",
+       "violin"
+      ]
+     }
+    ]
+   },
+   "WRITE2h": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 2,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 2,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 45,
+      "kind": "unlisted word",
+      "text": "The instrument is the **vi",
+      "opts": [
+       "cello",
+       "violin"
+      ]
+     },
+     {
+      "item": 166,
+      "kind": "unlisted word",
+      "text": "an",
+      "opts": [
+       "photography",
+       "analog"
+      ]
+     }
+    ]
+   },
+   "WRITE4": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 3,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 4,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 45,
+      "kind": "unlisted word",
+      "text": "vi",
+      "opts": [
+       "violin",
+       "cello",
+       "banjo",
+       "trains"
+      ]
+     },
+     {
+      "item": 45,
+      "kind": "unlisted word",
+      "text": "The small wooden string instrument is",
+      "opts": [
+       "trains",
+       "violin",
+       "cello",
+       "banjo"
+      ]
+     },
+     {
+      "item": 45,
+      "kind": "unlisted word",
+      "text": "The small wooden string instrument is",
+      "opts": [
+       "banjo",
+       "trains",
+       "violin",
+       "cello"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "top10_log": {
+  "J": {
+   "WRITE2": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.4166666666666667,
+     0.45
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.8863636363636364,
+      0.8363636363636363
+     ],
+     "40-49": [
+      0.4083333333333333,
+      0.42
+     ],
+     "50-59": [
+      0.8833333333333333,
+      0.81
+     ]
+    }
+   },
+   "WRITE2h": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     1.0,
+     0.9
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.8068181818181818,
+      0.8545454545454545
+     ],
+     "40-49": [
+      0.375,
+      0.46
+     ],
+     "50-59": [
+      0.975,
+      0.86
+     ]
+    }
+   },
+   "WRITE4": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.4583333333333333,
+     0.4
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.8181818181818182,
+      0.7863636363636364
+     ],
+     "40-49": [
+      0.4,
+      0.4025
+     ],
+     "50-59": [
+      0.9208333333333333,
+      0.8275
+     ]
+    }
+   }
+  },
+  "rs": {
+   "WRITE2": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.4166666666666667,
+     0.45
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.48484848484848486,
+      0.30454545454545456
+     ],
+     "40-49": [
+      0.13333333333333333,
+      0.08
+     ],
+     "50-59": [
+      0.08333333333333333,
+      0.05
+     ]
+    }
+   },
+   "WRITE2h": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     1.0,
+     0.9
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.5909090909090909,
+      0.4727272727272727
+     ],
+     "40-49": [
+      0.2,
+      0.16
+     ],
+     "50-59": [
+      0.1125,
+      0.1
+     ]
+    }
+   },
+   "WRITE4": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.4583333333333333,
+     0.4
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.3484848484848485,
+      0.2159090909090909
+     ],
+     "40-49": [
+      0.03333333333333333,
+      0.02
+     ],
+     "50-59": [
+      0.05416666666666667,
+      0.0325
+     ]
+    }
+   }
+  },
+  "Z": {
+   "WRITE2": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.4166666666666667,
+     0.45
+    ],
+    "aligned": {
+     "28": [
+      1.3333333333333333,
+      1.25
+     ],
+     "29-39": [
+      3.803030303030303,
+      3.9045454545454548
+     ],
+     "40-49": [
+      1.4416666666666667,
+      1.485
+     ],
+     "50-59": [
+      3.075,
+      2.885
+     ]
+    }
+   },
+   "WRITE2h": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     1.0,
+     0.9
+    ],
+    "aligned": {
+     "28": [
+      1.25,
+      1.4
+     ],
+     "29-39": [
+      3.965909090909091,
+      4.236363636363636
+     ],
+     "40-49": [
+      1.6625,
+      1.89
+     ],
+     "50-59": [
+      2.825,
+      2.75
+     ]
+    }
+   },
+   "WRITE4": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.4583333333333333,
+     0.4
+    ],
+    "aligned": {
+     "28": [
+      1.0,
+      1.1
+     ],
+     "29-39": [
+      3.5492424242424243,
+      3.684090909090909
+     ],
+     "40-49": [
+      1.3416666666666666,
+      1.455
+     ],
+     "50-59": [
+      2.2708333333333335,
+      2.3675
+     ]
+    }
+   }
+  }
+ },
+ "verify_sdt": {
+  "clean": {
+   "unnamed": {
+    "d": 2.9304675853710447,
+    "c": -0.0,
+    "hit": 1.0,
+    "fa": 0.0,
+    "d_cont": 6.827450693442143
+   },
+   "all": {
+    "d": 3.3812432591697963,
+    "c": -3.3306690738754696e-16,
+    "hit": 1.0,
+    "fa": 0.0,
+    "d_cont": 7.262431892693906
+   }
+  },
+  "J": {
+   "unnamed": {
+    "d": 1.831340149486092,
+    "c": 0.5495637179424764,
+    "hit": 0.6666666666666666,
+    "fa": 0.0,
+    "d_cont": 2.748192543781126
+   },
+   "all": {
+    "d": 2.1634107505771647,
+    "c": 0.6089162542963152,
+    "hit": 0.7,
+    "fa": 0.0,
+    "d_cont": 3.238056765754574
+   }
+  },
+  "rs": {
+   "unnamed": {
+    "d": 1.831340149486092,
+    "c": 0.5495637179424764,
+    "hit": 0.6666666666666666,
+    "fa": 0.0,
+    "d_cont": 3.070113780293803
+   },
+   "all": {
+    "d": 2.1634107505771647,
+    "c": 0.6089162542963152,
+    "hit": 0.7,
+    "fa": 0.0,
+    "d_cont": 3.1650216385619254
+   }
+  },
+  "Z": {
+   "unnamed": {
+    "d": 1.4652337926855223,
+    "c": 0.7326168963427612,
+    "hit": 0.5,
+    "fa": 0.0,
+    "d_cont": 2.5850440300628055
+   },
+   "all": {
+    "d": 1.6906216295848977,
+    "c": 0.8453108147924489,
+    "hit": 0.5,
+    "fa": 0.0,
+    "d_cont": 2.4372841527363023
+   }
+  },
+  "LL": {
+   "unnamed": {
+    "d": 2.9304675853710447,
+    "c": -0.0,
+    "hit": 1.0,
+    "fa": 0.0,
+    "d_cont": 5.785361694923845
+   },
+   "all": {
+    "d": 3.3812432591697963,
+    "c": -3.3306690738754696e-16,
+    "hit": 1.0,
+    "fa": 0.0,
+    "d_cont": 5.456721339464342
+   }
+  }
+ },
+ "name_Z_minus_J": {
+  "point": -0.1,
+  "lo": -0.3,
+  "hi": 0.0,
+  "n": 10
+ },
+ "z_text": {
+  "removed": 0.05714771225272367,
+  "kl": 1.547297394524018,
+  "flip": 0.2984275668859482,
+  "sub_flip": 0.22809574753046036,
+  "sub_kl": 1.1066153012216091
+ },
+ "opts4_repeats": {
+  "45": {
+   "opts": [
+    "violin",
+    "cello",
+    "banjo",
+    "trains"
+   ],
+   "third": "hard_repeats_an_option->next_foil"
+  }
+ }
+}

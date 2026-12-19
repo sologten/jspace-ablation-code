@@ -1,0 +1,242 @@
+Run 57b summary (LW600_prereg_run57b.md). Every label for the mean target and the zero target side by side.
+
+=== Gemma-3-27B-it (gemma27); band of record FULL 24-57, second band EARLY 24-38; wall 27.0 min; GPU NVIDIA H100 80GB HBM3
+[check] item_hash: PASS
+[check] all_rows: PASS
+[check] same_half: PASS
+[check] streams_all_rows: PASS
+[check] no_errors: PASS
+[check] clean: PASS
+[check] both_spared: PASS
+[check] w2bs: PASS
+  clean D 0.823, median letter mass 0.919; BOTH-SPARED removals 0 of 1550672; W2-BS {"FULL|W2BSmean": {"cells": 6528, "removed_t": 0, "removed_n": 0, "ex_check": true}, "FULL|W2BSzero": {"cells": 6528, "removed_t": 0, "removed_n": 0, "ex_check": true}}
+  skipped: none; prefix (addendum 4's lines): ok FULL|L0mean median 0.000 p99 0.000; FULL|L0zero median 0.000 p99 0.000; EARLY|L0mean median 0.000 p99 0.000; EARLY|L0zero median 0.000 p99 0.000
+pairs 96; C2 39; subsets {"CUE favours X": 58, "CUE favours Y": 37, "NO COUNTRY SPARED": 72, "NO CAPITAL TIE": 73, "WRITTEN BY THE CLEAN MODEL": 13}; both answers in the clean top ten for both questions 4; MASK D 0.500
+clean D: {"production": 0.8229166666666666, "r57_smoke": 0.8229166666666666, "r57_smoke_sign_changes_vs_production": 0, "r57b_smoke": 0.8229166666666666, "r57b_smoke_sign_changes_vs_production": 0}
+
+scores on all pairs (control = rand_raw of the band); intervals: the one that decides (pair / cluster, wider), set-aside count
+  band   arm        N  | D     Dc    d      [CI]          s      [CI]         | D_B   d_b   | DR    DRc   dr     [CI]          sr     [CI]         rank | w     [CI]          lost | C2 PC pc [CI] | P1 p1 | C c CE ce | lean strict mass(arm/ctrl) W-share first said8
+  FULL   L0mean      96 | 0.771 0.771 1.000 [+0.636, +1.667](0) 1.041 [+0.833, +1.321] | 0.875 0.947 | 0.823 0.885 0.838 [+0.622, +1.083](0) 0.621 [+0.501, +0.756] 3.000 | 0.563 [+0.443, +0.681] 31/71 | 39 0.872 1.260 [+1.047, +1.653] | 1.000 1.000 | 0.682 1.250 0.880 0.986 | +5.065 0.417 0.447/0.899 0.312 0.224 0.318
+  FULL   W2BSmean    96 | 0.771 0.771 1.000 [+0.636, +1.667](0) 1.041 [+0.833, +1.321] | 0.875 0.947 | 0.844 0.885 0.892 [+0.690, +1.129](0) 0.641 [+0.521, +0.778] 3.000 | 0.563 [+0.443, +0.681] 31/71 | None n/a n/a n/a | 1.000 1.000 | 0.682 1.250 0.880 0.986 | +5.065 0.417 0.447/0.899 0.312 0.224 0.318
+  FULL   L0zero      96 | 0.792 0.771 1.077 [+0.759, +1.550](0) 1.492 [+1.148, +1.920] | 0.833 0.842 | 0.646 0.885 0.378 [+0.132, +0.634](0) 0.271 [+0.125, +0.418] 22040.000 | 0.000 [+0.000, +0.000] 71/71 | 39 0.667 0.844 [+0.525, +1.308] | 1.000 1.000 | 0.646 1.000 0.859 0.932 | +7.008 0.307 0.011/0.899 0.000 0.000 0.000
+  FULL   W2BSzero    96 | 0.792 0.771 1.077 [+0.759, +1.550](0) 1.492 [+1.148, +1.920] | 0.833 0.842 | 0.677 0.885 0.459 [+0.216, +0.711](0) 0.279 [+0.128, +0.427] 21608.500 | 0.000 [+0.000, +0.000] 71/71 | None n/a n/a n/a | 1.000 1.000 | 0.646 1.000 0.859 0.932 | +7.008 0.307 0.011/0.899 0.000 0.000 0.000
+  FULL   rand_raw    96 | 0.771 0.771 1.000 [+1.000, +1.000](0) 1.000 [+1.000, +1.000] | 0.896 1.000 | 0.885 0.885 1.000 [+1.000, +1.000](0) 1.000 [+1.000, +1.000] n/a | 1.000 [+1.000, +1.000] 0/71 | 39 0.744 1.000 [+1.000, +1.000] | 1.000 1.000 | 0.646 1.000 0.885 1.000 | +5.820 0.526 0.899/0.899 0.370 0.354 0.370
+  FULL   L0meanBS    96 | 0.750 0.771 0.923 [+0.583, +1.345](0) 0.959 [+0.747, +1.190] | 0.896 1.000 | 0.823 0.885 0.838 [+0.622, +1.083](0) 0.621 [+0.501, +0.756] n/a | 0.563 [+0.443, +0.681] 31/71 | 39 0.795 1.104 [+0.680, +1.509] | 1.000 1.000 | 0.682 1.250 0.865 0.946 | +4.421 0.344 0.506/0.899 0.312 0.224 0.318
+  FULL   L0zeroBS    96 | 0.802 0.771 1.115 [+0.679, +2.231](0) 1.575 [+1.159, +2.349] | 0.844 0.868 | 0.646 0.885 0.378 [+0.132, +0.634](0) 0.271 [+0.125, +0.418] n/a | 0.000 [+0.000, +0.000] 71/71 | 39 0.692 0.896 [+0.525, +1.393] | 1.000 1.000 | 0.693 1.321 0.812 0.811 | +5.104 0.245 0.021/0.899 0.000 0.000 0.000
+  FULL   MEANP       96 | 0.750 0.771 0.923 [+0.692, +1.455](0) 1.214 [+0.984, +1.575] | 0.917 1.053 | 0.750 0.885 0.649 [+0.419, +0.895](0) 0.455 [+0.328, +0.568] n/a | 0.028 [+0.000, +0.078] 69/71 | 39 0.795 1.104 [+0.710, +1.651] | 1.000 1.000 | 0.677 1.214 0.896 1.027 | +6.183 0.438 0.339/0.899 0.026 0.000 0.026
+  FULL   noise2      96 | 0.646 0.771 0.538 [+0.045, +1.000](0) 0.449 [+0.184, +0.691] | 0.802 0.763 | 0.750 0.885 0.649 [+0.432, +0.853](0) 0.428 [+0.296, +0.550] n/a | 0.183 [+0.094, +0.284] 58/71 | 39 0.462 0.429 [+0.156, +0.837] | 0.990 0.986 | 0.594 0.643 0.760 0.676 | +2.818 0.339 0.224/0.899 0.089 0.047 0.089
+  FULL   noise1.5    96 | 0.729 0.771 0.846 [+0.571, +1.174](0) 0.706 [+0.520, +0.852] | 0.844 0.868 | 0.844 0.885 0.892 [+0.757, +1.000](0) 0.714 [+0.633, +0.791] n/a | 0.592 [+0.477, +0.703] 29/71 | 39 0.590 0.688 [+0.463, +1.000] | 1.000 1.000 | 0.604 0.714 0.844 0.892 | +4.308 0.458 0.694/0.899 0.245 0.193 0.245
+  FULL   noise3      96 | 0.562 0.771 0.231 [-0.147, +0.619](0) 0.076 [-0.147, +0.278] | 0.510 0.026 | 0.469 0.885 -0.081 [-0.417, +0.152](0) 0.032 [-0.189, +0.187] n/a | 0.042 [+0.000, +0.097] 68/71 | 39 0.205 -0.091 [-0.362, +0.265] | 0.573 0.431 | 0.505 0.036 0.536 0.095 | +1.012 0.245 0.009/0.899 0.016 0.005 0.016
+  FULL   basis32     96 | 0.562 0.771 0.231 [-0.095, +0.813](0) 0.076 [+0.006, +0.179] | 0.438 -0.158 | 0.500 0.885 0.000 [-0.266, +0.280](0) 0.017 [-0.076, +0.099] n/a | 0.408 [+0.297, +0.522] 42/71 | 39 0.205 -0.091 [-0.350, +0.312] | 0.438 0.250 | 0.536 0.250 0.510 0.027 | +0.326 0.271 0.003/0.899 0.281 0.208 0.297
+  FULL   basis24     96 | 0.542 0.771 0.154 [-0.412, +0.525](0) 0.033 [-0.063, +0.095] | 0.583 0.211 | 0.583 0.885 0.216 [-0.057, +0.486](0) 0.070 [-0.020, +0.140] n/a | 0.493 [+0.349, +0.614] 36/71 | 39 0.308 0.117 [-0.169, +0.435] | 0.781 0.708 | 0.516 0.107 0.578 0.203 | +0.511 0.198 0.018/0.899 0.281 0.266 0.292
+  FULL   basis48     96 | 0.458 0.771 -0.154 [-0.550, +0.217](0) -0.028 [-0.077, +0.023] | 0.500 0.000 | 0.510 0.885 0.027 [-0.231, +0.289](0) 0.056 [-0.009, +0.125] n/a | 0.310 [+0.209, +0.417] 49/71 | 39 0.179 -0.143 [-0.391, +0.123] | 0.177 -0.097 | 0.432 -0.464 0.474 -0.068 | -0.049 0.177 0.001/0.899 0.224 0.135 0.224
+  EARLY  L0mean      96 | 0.781 0.812 0.900 [+0.676, +1.154](0) 0.610 [+0.533, +0.695] | 0.896 1.027 | 0.844 0.906 0.846 [+0.636, +1.000](0) 0.738 [+0.642, +0.849] 1.000 | 0.597 [+0.489, +0.704] 31/77 | 39 0.897 1.188 [+0.957, +1.554] | 1.000 1.000 | 0.693 1.156 0.885 0.949 | +3.701 0.583 0.889/0.963 0.323 0.323 0.323
+  EARLY  L0zero      96 | 0.781 0.812 0.900 [+0.510, +1.235](0) 0.643 [+0.457, +0.822] | 0.844 0.892 | 0.750 0.906 0.615 [+0.308, +0.937](0) 0.385 [+0.229, +0.555] 726.500 | 0.013 [+0.000, +0.044] 76/77 | 39 0.692 0.812 [+0.532, +1.156] | 0.979 0.972 | 0.661 0.969 0.880 0.936 | +3.736 0.266 0.990/0.963 0.005 0.005 0.005
+  EARLY  rand_raw    96 | 0.812 0.812 1.000 [+1.000, +1.000](0) 1.000 [+1.000, +1.000] | 0.885 1.000 | 0.906 0.906 1.000 [+1.000, +1.000](0) 1.000 [+1.000, +1.000] n/a | 1.000 [+1.000, +1.000] 0/77 | 39 0.795 1.000 [+1.000, +1.000] | 1.000 1.000 | 0.667 1.000 0.906 1.000 | +6.230 0.542 0.963/0.963 0.401 0.396 0.401
+
+READINGS (mean target | zero target)
+  FULL   damage                 mean: DAMAGE | zero: DAMAGE
+  FULL   w                      mean: 0.563 | zero: 0.000
+  FULL   w_iv                   mean: [0.4430379746835443, 0.6811594202898551] | zero: [0.0, 0.0]
+  FULL   readable_by_choice     mean: True | zero: False
+  FULL   r1                     mean: PARTLY | zero: UNREADABLE BY CHOICE
+  FULL   r1_notes               mean: [] | zero: None
+  FULL   r1_plain               mean: THE WORD STILL DECIDES | zero: None
+  FULL   r1_bs                  mean: THE WORD STILL DECIDES | zero: None
+  FULL   r1_no_country_spared   mean: PARTLY | zero: None
+  FULL   r2                     mean: PAIRS STILL PICKED | zero: UNREADABLE BY CHOICE
+  FULL   r2_plain               mean: PAIRS STILL PICKED | zero: None
+  FULL   r2_bs                  mean: PAIRS STILL PICKED | zero: None
+  FULL   notes_r2               mean: [] | zero: None
+  FULL   r3                     mean: AHEAD | zero: BETWEEN
+  FULL   r3_notes               mean: [] | zero: []
+  FULL   r3_w2bs                mean: AHEAD | zero: BETWEEN
+  FULL   r3_plain               mean: AHEAD | zero: BETWEEN
+  FULL   r3_no_country_spared   mean: AHEAD | zero: BETWEEN
+  FULL   r5                     mean: NOT SPECIFIC | zero: None
+  FULL   r6                     mean: {"MEANP": "THE WORD STILL DECIDES", "mean (plain)": "THE WORD STILL DECIDES", "differ": false} | zero: None
+  FULL   r7                     mean: not made (C under the control below 0.75) | zero: None
+  FULL   notes                  mean: [] | zero: []
+  FULL   mean r5_detail: {"plain|noise": {"matched": "noise1.5", "w": 0.5915492957746479, "d": 0.8461538461538459, "s": 0.7061919157989027, "ci_target_minus_dose": [-0.24242424242424215, 0.7500000000000002], "label": "UNCLEAR"}, "plain|removal": {"matched": null}, "bs|noise": {"matched": "noise1.5", "w": 0.5915492957746479, "d": 0.8461538461538459, "s": 0.7061919157989027, "ci_target_minus_dose": [-0.4499999999999999, 0.5416666666666665], "label": "NOT SPECIFIC"}, "bs|removal": {"matched": null}}
+  FULL   mean r3_protected_no_rule: {"n": 4, "DR": 0.75, "dr": 0.5, "sr": 0.31736526946107785}
+  FULL   zero r3_protected_no_rule: {"n": 4, "DR": 0.75, "dr": 0.5, "sr": -0.11475486526946108}
+  EARLY  damage                 mean: DAMAGE | zero: DAMAGE
+  EARLY  w                      mean: 0.597 | zero: 0.013
+  EARLY  w_iv                   mean: [0.4888888888888889, 0.7042253521126761] | zero: [0.0, 0.04411764705882353]
+  EARLY  readable_by_choice     mean: True | zero: True
+  EARLY  r1                     mean: THE WORD STILL DECIDES | zero: THE WORD STILL DECIDES
+  EARLY  r1_notes               mean: [] | zero: []
+  EARLY  r1_plain               mean: THE WORD STILL DECIDES | zero: THE WORD STILL DECIDES
+  EARLY  r1_no_country_spared   mean: THE WORD STILL DECIDES | zero: THE WORD STILL DECIDES
+  EARLY  r2                     mean: PAIRS STILL PICKED | zero: PARTLY
+  EARLY  r2_plain               mean: PAIRS STILL PICKED | zero: PARTLY
+  EARLY  notes_r2               mean: [] | zero: []
+  EARLY  r3                     mean: AHEAD | zero: BETWEEN
+  EARLY  r3_notes               mean: [] | zero: []
+  EARLY  r3_plain               mean: AHEAD | zero: BETWEEN
+  EARLY  r3_no_country_spared   mean: AHEAD | zero: BETWEEN
+  EARLY  notes                  mean: ["NOT CHECKED WITH BOTH SPARED", "DAMAGE UNCERTAIN"] | zero: ["NOT CHECKED WITH BOTH SPARED"]
+  EARLY  mean r3_protected_no_rule: {"n": 4, "DR": 0.75, "dr": 0.5, "sr": 0.1964735516372796}
+  EARLY  zero r3_protected_no_rule: {"n": 4, "DR": 0.25, "dr": -0.5, "sr": 0.0163727959697733}
+
+reported without a rule (subsets: N, D, D_c, d, s, DR, dr, sr):
+  FULL L0mean: CUE favours X 58 0.759 0.741 1.071 1.195 0.862 0.913 0.603; CUE favours Y 37 0.784 0.811 0.913 0.915 0.757 0.704 0.643; NO COUNTRY SPARED 72 0.736 0.764 0.895 0.995 0.819 0.852 0.608; NO CAPITAL TIE 73 0.753 0.781 0.902 0.995 0.795 0.782 0.644; WRITTEN BY THE CLEAN MODEL 13 0.923 0.846 1.222 1.213 0.846 0.692 0.511
+      counts: lost questions 31 of 71; pairs holding a lost question 28, with Delta > 0 22, right on both 14; removed norm W2 0.008
+  FULL W2BSmean: CUE favours X 58 0.759 0.741 1.071 1.195 0.879 0.957 0.621; CUE favours Y 37 0.784 0.811 0.913 0.915 0.784 0.778 0.669; NO COUNTRY SPARED 72 0.736 0.764 0.895 0.995 0.833 0.889 0.654; NO CAPITAL TIE 73 0.753 0.781 0.902 0.995 0.822 0.855 0.684; WRITTEN BY THE CLEAN MODEL 13 0.923 0.846 1.222 1.213 0.846 0.692 0.496
+      counts: lost questions 31 of 71; pairs holding a lost question 28, with Delta > 0 22, right on both 14; removed norm W2 n/a
+  FULL L0zero: CUE favours X 58 0.776 0.741 1.143 1.826 0.621 0.304 0.221; CUE favours Y 37 0.811 0.811 1.000 1.248 0.703 0.556 0.377; NO COUNTRY SPARED 72 0.806 0.764 1.158 1.683 0.639 0.370 0.254; NO CAPITAL TIE 73 0.753 0.781 0.902 1.435 0.630 0.345 0.278; WRITTEN BY THE CLEAN MODEL 13 0.846 0.846 1.000 1.387 0.846 0.692 0.448
+      counts: lost questions 71 of 71; pairs holding a lost question 66, with Delta > 0 55, right on both 28; removed norm W2 0.012
+  FULL W2BSzero: CUE favours X 58 0.776 0.741 1.143 1.826 0.690 0.478 0.237; CUE favours Y 37 0.811 0.811 1.000 1.248 0.676 0.481 0.370; NO COUNTRY SPARED 72 0.806 0.764 1.158 1.683 0.667 0.444 0.258; NO CAPITAL TIE 73 0.753 0.781 0.902 1.435 0.644 0.382 0.280; WRITTEN BY THE CLEAN MODEL 13 0.846 0.846 1.000 1.387 0.769 0.538 0.424
+      counts: lost questions 71 of 71; pairs holding a lost question 66, with Delta > 0 55, right on both 28; removed norm W2 n/a
+  FULL rand_raw: CUE favours X 58 0.741 0.741 1.000 1.000 0.897 1.000 1.000; CUE favours Y 37 0.811 0.811 1.000 1.000 0.865 1.000 1.000; NO COUNTRY SPARED 72 0.764 0.764 1.000 1.000 0.875 1.000 1.000; NO CAPITAL TIE 73 0.781 0.781 1.000 1.000 0.877 1.000 1.000; WRITTEN BY THE CLEAN MODEL 13 0.846 0.846 1.000 1.000 1.000 1.000 1.000
+      counts: lost questions 0 of 71; pairs holding a lost question 0, with Delta > 0 0, right on both 0; removed norm W2 0.023
+  FULL L0meanBS: CUE favours X 58 0.707 0.741 0.857 0.874 0.862 0.913 0.603; CUE favours Y 37 0.811 0.811 1.000 1.010 0.757 0.704 0.643; NO COUNTRY SPARED 72 0.722 0.764 0.842 0.872 0.819 0.852 0.608; NO CAPITAL TIE 73 0.781 0.781 1.000 0.989 0.795 0.782 0.644; WRITTEN BY THE CLEAN MODEL 13 0.923 0.846 1.222 1.076 0.846 0.692 0.511
+      counts: lost questions 31 of 71; pairs holding a lost question 28, with Delta > 0 21, right on both 16; removed norm W2 n/a
+  FULL L0zeroBS: CUE favours X 58 0.793 0.741 1.214 2.049 0.621 0.304 0.221; CUE favours Y 37 0.811 0.811 1.000 1.195 0.703 0.556 0.377; NO COUNTRY SPARED 72 0.778 0.764 1.053 1.564 0.639 0.370 0.254; NO CAPITAL TIE 73 0.808 0.781 1.098 1.645 0.630 0.345 0.278; WRITTEN BY THE CLEAN MODEL 13 0.846 0.846 1.000 1.184 0.846 0.692 0.448
+      counts: lost questions 71 of 71; pairs holding a lost question 66, with Delta > 0 57, right on both 28; removed norm W2 n/a
+  FULL MEANP: CUE favours X 58 0.690 0.741 0.786 1.416 0.776 0.696 0.477; CUE favours Y 37 0.838 0.811 1.087 1.021 0.703 0.556 0.431; NO COUNTRY SPARED 72 0.736 0.764 0.895 1.213 0.736 0.630 0.452; NO CAPITAL TIE 73 0.767 0.781 0.951 1.162 0.740 0.636 0.448; WRITTEN BY THE CLEAN MODEL 13 0.846 0.846 1.000 1.276 0.923 0.846 0.527
+      counts: lost questions 69 of 71; pairs holding a lost question 64, with Delta > 0 49, right on both 25; removed norm W2 0.010
+  FULL noise2: CUE favours X 58 0.621 0.741 0.500 0.445 0.759 0.652 0.485; CUE favours Y 37 0.703 0.811 0.652 0.491 0.730 0.630 0.325; NO COUNTRY SPARED 72 0.611 0.764 0.421 0.348 0.750 0.667 0.476; NO CAPITAL TIE 73 0.630 0.781 0.463 0.383 0.726 0.600 0.403; WRITTEN BY THE CLEAN MODEL 13 0.615 0.846 0.333 0.395 0.923 0.846 0.551
+      counts: lost questions 58 of 71; pairs holding a lost question 54, with Delta > 0 35, right on both 14; removed norm W2 0.040
+  FULL noise1.5: CUE favours X 58 0.707 0.741 0.857 0.708 0.862 0.913 0.741; CUE favours Y 37 0.784 0.811 0.913 0.732 0.811 0.852 0.666; NO COUNTRY SPARED 72 0.708 0.764 0.789 0.633 0.819 0.852 0.720; NO CAPITAL TIE 73 0.712 0.781 0.756 0.684 0.822 0.855 0.685; WRITTEN BY THE CLEAN MODEL 13 0.769 0.846 0.778 0.696 1.000 1.000 0.736
+      counts: lost questions 29 of 71; pairs holding a lost question 28, with Delta > 0 23, right on both 10; removed norm W2 0.032
+  FULL noise3: CUE favours X 58 0.500 0.741 0.000 -0.039 0.517 0.043 0.088; CUE favours Y 37 0.676 0.811 0.565 0.204 0.405 -0.259 -0.055; NO COUNTRY SPARED 72 0.556 0.764 0.211 0.051 0.472 -0.074 0.045; NO CAPITAL TIE 73 0.548 0.781 0.171 0.042 0.425 -0.200 0.029; WRITTEN BY THE CLEAN MODEL 13 0.462 0.846 -0.111 -0.037 0.692 0.385 0.161
+      counts: lost questions 68 of 71; pairs holding a lost question 63, with Delta > 0 33, right on both 16; removed norm W2 0.049
+  FULL basis32: CUE favours X 58 0.534 0.741 0.143 0.079 0.534 0.087 0.033; CUE favours Y 37 0.622 0.811 0.391 0.078 0.459 -0.111 -0.007; NO COUNTRY SPARED 72 0.542 0.764 0.158 0.070 0.486 -0.037 0.025; NO CAPITAL TIE 73 0.548 0.781 0.171 0.064 0.493 -0.018 0.018; WRITTEN BY THE CLEAN MODEL 13 0.769 0.846 0.778 0.103 0.538 0.077 -0.070
+      counts: lost questions 42 of 71; pairs holding a lost question 40, with Delta > 0 21, right on both 11; removed norm W2 0.064
+  FULL basis24: CUE favours X 58 0.517 0.741 0.071 -0.006 0.586 0.217 0.086; CUE favours Y 37 0.568 0.811 0.217 0.061 0.595 0.259 0.065; NO COUNTRY SPARED 72 0.486 0.764 -0.053 -0.021 0.542 0.111 0.042; NO CAPITAL TIE 73 0.575 0.781 0.268 0.047 0.562 0.164 0.065; WRITTEN BY THE CLEAN MODEL 13 0.692 0.846 0.556 0.117 0.385 -0.231 0.021
+      counts: lost questions 36 of 71; pairs holding a lost question 34, with Delta > 0 18, right on both 9; removed norm W2 0.055
+  FULL basis48: CUE favours X 58 0.517 0.741 0.071 0.023 0.517 0.043 0.069; CUE favours Y 37 0.351 0.811 -0.478 -0.072 0.514 0.037 0.044; NO COUNTRY SPARED 72 0.472 0.764 -0.105 -0.020 0.444 -0.148 0.026; NO CAPITAL TIE 73 0.452 0.781 -0.171 -0.024 0.521 0.055 0.064; WRITTEN BY THE CLEAN MODEL 13 0.538 0.846 0.111 0.015 0.538 0.077 0.029
+      counts: lost questions 49 of 71; pairs holding a lost question 47, with Delta > 0 23, right on both 8; removed norm W2 0.076
+  EARLY L0mean: CUE favours X 58 0.741 0.793 0.824 0.591 0.879 0.917 0.808; CUE favours Y 37 0.838 0.838 1.000 0.639 0.784 0.724 0.652; NO COUNTRY SPARED 72 0.750 0.778 0.900 0.637 0.847 0.862 0.800; NO CAPITAL TIE 73 0.808 0.836 0.918 0.619 0.863 0.898 0.737; WRITTEN BY THE CLEAN MODEL 13 0.923 0.923 1.000 0.717 0.846 0.692 0.743
+      counts: lost questions 31 of 77; pairs holding a lost question 28, with Delta > 0 26, right on both 19; removed norm W2 0.006
+  EARLY L0zero: CUE favours X 58 0.793 0.793 1.000 0.776 0.776 0.667 0.402; CUE favours Y 37 0.757 0.838 0.760 0.541 0.703 0.517 0.378; NO COUNTRY SPARED 72 0.792 0.778 1.050 0.755 0.792 0.724 0.435; NO CAPITAL TIE 73 0.781 0.836 0.837 0.667 0.740 0.593 0.395; WRITTEN BY THE CLEAN MODEL 13 0.923 0.923 1.000 0.635 0.769 0.538 0.459
+      counts: lost questions 76 of 77; pairs holding a lost question 65, with Delta > 0 54, right on both 26; removed norm W2 0.012
+  EARLY rand_raw: CUE favours X 58 0.793 0.793 1.000 1.000 0.914 1.000 1.000; CUE favours Y 37 0.838 0.838 1.000 1.000 0.892 1.000 1.000; NO COUNTRY SPARED 72 0.778 0.778 1.000 1.000 0.903 1.000 1.000; NO CAPITAL TIE 73 0.836 0.836 1.000 1.000 0.904 1.000 1.000; WRITTEN BY THE CLEAN MODEL 13 0.923 0.923 1.000 1.000 1.000 1.000 1.000
+      counts: lost questions 0 of 77; pairs holding a lost question 0, with Delta > 0 0, right on both 0; removed norm W2 0.017
+  letter / option vectors at appended positions: {"FULL|L0mean": {"CH2": {"cells": 196928, "top": [1427, 4540, 14312, 13212], "removed": [377, 543, 10814, 6723]}, "CH2SB": {"cells": 193528, "top": [1401, 4578, 11875, 10087], "removed": [377, 495, 9633, 5782]}, "CH1": {"cells": 196928, "top": [1978, 5449, 17515, 18425], "removed": [438, 589, 12690, 8479]}, "CHB": {"cells": 187952, "top": [1215, 4625, 23702, 24285], "removed": [450, 1003, 17850, 11967]}}, "FULL|L0zero": {"CH2": {"cells": 196928, "top": [577, 1560, 4731, 3948], "removed": [417, 307, 3630, 2050]}, "CH2SB": {"cells": 193528, "top": [642, 1698, 3894, 3237], "removed": [466, 298, 3108, 1887]}, "CH1": {"cells": 196928, "top": [941, 1325, 4069, 4102], "removed": [548, 171, 2790, 1433]}, "CHB": {"cells": 187952, "top": [575, 1455, 4951, 4852], "removed": [397, 347, 3568, 1907]}}, "FULL|L0meanBS": {"CH2": {"cells": 196928, "top": [1520, 5329, 19542, 16262], "removed": [0, 0, 0, 0]}, "CH2SB": {"cells": 193528, "top": [1517, 5151, 16791, 13001], "removed": [0, 0, 0, 0]}, "CH1": {"cells": 196928, "top": [2186, 6405, 22278, 21394], "removed": [0, 0, 0, 0]}, "CHB": {"cells": 187952, "top": [1625, 5797, 25599, 25241], "removed": [0, 0, 0, 0]}}, "FULL|L0zeroBS": {"CH2": {"cells": 196928, "top": [666, 1638, 5981, 4652], "removed": [0, 0, 0, 0]}, "CH2SB": {"cells": 193528, "top": [746, 1810, 5025, 3906], "removed": [0, 0, 0, 0]}, "CH1": {"cells": 196928, "top": [1117, 1786, 4977, 4642], "removed": [0, 0, 0, 0]}, "CHB": {"cells": 187952, "top": [626, 1574, 5520, 5219], "removed": [0, 0, 0, 0]}}}
+  the two answers at the last position (cells; among the ten most active; removed): {"FULL|W2BSmean:W2BS": {"cells": 6528, "t_top": 2277, "t_removed": 0, "n_top": 1475, "n_removed": 0}, "FULL|W2BSmean:W2plain": {"cells": 6528, "t_top": 2230, "t_removed": 272, "n_top": 1510, "n_removed": 623}, "FULL|W2BSzero:W2BS": {"cells": 6528, "t_top": 246, "t_removed": 0, "n_top": 124, "n_removed": 0}, "FULL|W2BSzero:W2plain": {"cells": 6528, "t_top": 243, "t_removed": 11, "n_top": 119, "n_removed": 31}, "EARLY|W2ranks:W2plain_mean": {"cells": 2880, "t_top": 161, "t_removed": 14, "n_top": 97, "n_removed": 19}, "EARLY|W2ranks:W2plain_zero": {"cells": 2880, "t_top": 84, "t_removed": 6, "n_top": 48, "n_removed": 18}}
+  median rank of the higher answer token, W2clean: 1.500
+  median rank of the higher answer token, W2ctrl: 1.000
+  W2-8 in the shuffled layout (FULL, mean target): {"written_shuffled": 0.3177083333333333, "written_record": 0.3125, "rows_differ": 27}
+
+=== Qwen3.6-27B (qwen27); band of record HEAVY 28-59, second band LATE-P 48-59; wall 28.7 min; GPU NVIDIA H100 80GB HBM3
+[check] item_hash: PASS
+[check] all_rows: PASS
+[check] same_half: PASS
+[check] streams_all_rows: PASS
+[check] no_errors: PASS
+[check] clean: PASS
+[check] both_spared: PASS
+[check] w2bs: PASS
+  clean D 0.948, median letter mass 0.405; BOTH-SPARED removals 0 of 1452160; W2-BS {"HEAVY|W2BSmean": {"cells": 6144, "removed_t": 0, "removed_n": 0, "ex_check": true}, "HEAVY|W2BSzero": {"cells": 6144, "removed_t": 0, "removed_n": 0, "ex_check": true}}
+  skipped: none; prefix (addendum 4's lines): ok HEAVY|L0mean median 0.000 p99 0.028; HEAVY|L0zero median 0.000 p99 0.030; LATE-P|L0mean median 0.000 p99 0.044; LATE-P|L0zero median 0.000 p99 0.051
+pairs 96; C2 52; subsets {"CUE favours X": 56, "CUE favours Y": 40, "NO COUNTRY SPARED": 95, "NO CAPITAL TIE": 73, "WRITTEN BY THE CLEAN MODEL": 19}; both answers in the clean top ten for both questions 25; MASK D 0.469
+clean D: {"production": 0.9479166666666666, "r57_smoke": 0.9479166666666666, "r57_smoke_sign_changes_vs_production": 0, "r57b_smoke": 0.9479166666666666, "r57b_smoke_sign_changes_vs_production": 0}
+
+scores on all pairs (control = rand_raw of the band); intervals: the one that decides (pair / cluster, wider), set-aside count
+  band   arm        N  | D     Dc    d      [CI]          s      [CI]         | D_B   d_b   | DR    DRc   dr     [CI]          sr     [CI]         rank | w     [CI]          lost | C2 PC pc [CI] | P1 p1 | C c CE ce | lean strict mass(arm/ctrl) W-share first said8
+  HEAVY  L0mean      96 | 0.875 0.927 0.878 [+0.700, +1.029](0) 0.407 [+0.353, +0.472] | 0.917 0.909 | 0.750 0.885 0.649 [+0.333, +0.871](0) 0.475 [+0.295, +0.617] 2.500 | 0.325 [+0.224, +0.431] 54/80 | 52 0.308 0.115 [-0.209, +0.357] | 1.000 1.000 | 0.583 0.364 0.859 0.802 | +1.567 0.469 0.663/0.441 0.214 0.198 0.214
+  HEAVY  W2BSmean    96 | 0.875 0.927 0.878 [+0.700, +1.029](0) 0.407 [+0.353, +0.472] | 0.917 0.909 | 0.812 0.885 0.811 [+0.545, +1.000](0) 0.562 [+0.421, +0.681] 2.500 | 0.325 [+0.224, +0.431] 54/80 | None n/a n/a n/a | 1.000 1.000 | 0.583 0.364 0.859 0.802 | +1.567 0.469 0.663/0.441 0.214 0.198 0.214
+  HEAVY  L0zero      96 | 0.760 0.927 0.610 [+0.364, +0.879](0) 0.326 [+0.241, +0.435] | 0.885 0.841 | 0.823 0.885 0.838 [+0.474, +1.257](0) 0.672 [+0.453, +0.862] 66.000 | 0.000 [+0.000, +0.000] 80/80 | 52 0.212 -0.077 [-0.296, +0.156] | 1.000 1.000 | 0.562 0.273 0.839 0.756 | +1.469 0.188 0.999/0.441 0.000 0.000 0.000
+  HEAVY  W2BSzero    96 | 0.760 0.927 0.610 [+0.364, +0.879](0) 0.326 [+0.241, +0.435] | 0.885 0.841 | 0.781 0.885 0.730 [+0.390, +1.157](0) 0.625 [+0.409, +0.828] 62.500 | 0.000 [+0.000, +0.000] 80/80 | None n/a n/a n/a | 1.000 1.000 | 0.562 0.273 0.839 0.756 | +1.469 0.188 0.999/0.441 0.000 0.000 0.000
+  HEAVY  rand_raw    96 | 0.927 0.927 1.000 [+1.000, +1.000](0) 1.000 [+1.000, +1.000] | 0.958 1.000 | 0.885 0.885 1.000 [+1.000, +1.000](0) 1.000 [+1.000, +1.000] n/a | 1.000 [+1.000, +1.000] 0/80 | 52 0.750 1.000 [+1.000, +1.000] | 1.000 1.000 | 0.729 1.000 0.948 1.000 | +2.471 0.604 0.441/0.441 0.417 0.380 0.417
+  HEAVY  L0meanBS    96 | 0.865 0.927 0.854 [+0.643, +1.037](0) 0.410 [+0.355, +0.476] | 0.906 0.886 | 0.750 0.885 0.649 [+0.333, +0.871](0) 0.475 [+0.295, +0.617] n/a | 0.325 [+0.224, +0.431] 54/80 | 52 0.346 0.192 [-0.195, +0.459] | 1.000 1.000 | 0.583 0.364 0.870 0.826 | +1.563 0.448 0.668/0.441 0.214 0.198 0.214
+  HEAVY  L0zeroBS    96 | 0.781 0.927 0.659 [+0.483, +0.917](0) 0.327 [+0.261, +0.437] | 0.906 0.886 | 0.823 0.885 0.838 [+0.474, +1.257](0) 0.672 [+0.453, +0.862] n/a | 0.000 [+0.000, +0.000] 80/80 | 52 0.212 -0.077 [-0.308, +0.152] | 1.000 1.000 | 0.536 0.159 0.833 0.744 | +1.404 0.208 0.999/0.441 0.000 0.000 0.000
+  HEAVY  MEANP       96 | 0.875 0.927 0.878 [+0.688, +1.053](0) 0.478 [+0.417, +0.549] | 0.938 0.955 | 0.823 0.885 0.838 [+0.614, +1.094](0) 0.623 [+0.499, +0.765] n/a | 0.175 [+0.096, +0.266] 66/80 | 52 0.327 0.154 [-0.188, +0.462] | 1.000 1.000 | 0.589 0.386 0.875 0.837 | +1.643 0.464 0.689/0.441 0.104 0.052 0.115
+  HEAVY  noise2      96 | 0.698 0.927 0.463 [+0.250, +0.667](0) 0.273 [+0.184, +0.353] | 0.802 0.659 | 0.583 0.885 0.216 [-0.139, +0.512](0) 0.226 [+0.056, +0.370] n/a | 0.250 [+0.152, +0.367] 60/80 | 52 0.346 0.192 [-0.069, +0.462] | 1.000 1.000 | 0.599 0.432 0.807 0.686 | +0.917 0.318 0.487/0.441 0.130 0.078 0.130
+  HEAVY  noise1.5    96 | 0.812 0.927 0.732 [+0.568, +0.868](0) 0.553 [+0.483, +0.613] | 0.906 0.886 | 0.750 0.885 0.649 [+0.444, +0.821](0) 0.588 [+0.475, +0.677] n/a | 0.613 [+0.512, +0.723] 31/80 | 52 0.462 0.423 [+0.156, +0.661] | 1.000 1.000 | 0.661 0.705 0.901 0.895 | +1.690 0.464 0.487/0.441 0.286 0.245 0.286
+  HEAVY  noise3      96 | 0.458 0.927 -0.098 [-0.341, +0.143](0) -0.053 [-0.242, +0.124] | 0.604 0.227 | 0.448 0.885 -0.135 [-0.477, +0.148](0) -0.142 [-0.382, +0.031] n/a | 0.000 [+0.000, +0.000] 80/80 | 52 0.269 0.038 [-0.200, +0.296] | 0.531 0.375 | 0.474 -0.114 0.552 0.116 | -0.043 0.172 0.196/0.441 0.000 0.000 0.000
+  HEAVY  basis32     96 | 0.469 0.927 -0.073 [-0.349, +0.191](0) 0.007 [-0.050, +0.058] | 0.823 0.705 | 0.760 0.885 0.676 [+0.455, +0.897](0) 0.198 [+0.152, +0.246] n/a | 0.388 [+0.246, +0.492] 49/80 | 52 0.308 0.115 [-0.130, +0.389] | 0.531 0.375 | 0.505 0.023 0.615 0.256 | +0.121 0.224 0.017/0.441 0.203 0.203 0.208
+  HEAVY  basis24     96 | 0.760 0.927 0.610 [+0.410, +0.805](0) 0.192 [+0.139, +0.242] | 0.917 0.909 | 0.844 0.885 0.892 [+0.676, +1.061](0) 0.336 [+0.263, +0.404] n/a | 0.613 [+0.459, +0.733] 31/80 | 52 0.404 0.308 [-0.012, +0.600] | 1.000 1.000 | 0.630 0.568 0.901 0.895 | +0.666 0.422 0.086/0.441 0.333 0.328 0.333
+  HEAVY  basis48     96 | 0.583 0.927 0.195 [-0.028, +0.533](0) 0.016 [-0.025, +0.077] | 0.552 0.114 | 0.688 0.885 0.486 [+0.176, +0.774](0) 0.070 [+0.029, +0.107] n/a | 0.175 [+0.047, +0.295] 66/80 | 52 0.308 0.115 [-0.112, +0.600] | 0.167 -0.111 | 0.531 0.136 0.464 -0.081 | -0.005 0.234 0.004/0.441 0.099 0.099 0.099
+  LATE-P L0mean      96 | 0.948 0.948 1.000 [+0.942, +1.088](0) 0.928 [+0.896, +0.967] | 0.958 1.000 | 0.885 0.896 0.974 [+0.781, +1.164](0) 0.607 [+0.520, +0.684] 1.000 | 0.652 [+0.556, +0.750] 31/89 | 52 0.981 1.000 [+0.923, +1.083] | 1.000 1.000 | 0.771 1.000 0.984 1.033 | +2.872 0.677 0.680/0.409 0.375 0.375 0.375
+  LATE-P L0zero      96 | 0.948 0.948 1.000 [+0.942, +1.088](0) 1.573 [+1.505, +1.650] | 0.948 0.977 | 0.740 0.896 0.605 [+0.355, +0.863](0) 0.480 [+0.343, +0.610] 9.000 | 0.101 [+0.044, +0.167] 80/89 | 52 0.981 1.000 [+0.915, +1.085] | 1.000 1.000 | 0.776 1.019 0.990 1.044 | +4.880 0.604 0.987/0.409 0.052 0.042 0.052
+  LATE-P rand_raw    96 | 0.948 0.948 1.000 [+1.000, +1.000](0) 1.000 [+1.000, +1.000] | 0.958 1.000 | 0.896 0.896 1.000 [+1.000, +1.000](0) 1.000 [+1.000, +1.000] n/a | 1.000 [+1.000, +1.000] 0/89 | 52 0.981 1.000 [+1.000, +1.000] | 1.000 1.000 | 0.771 1.000 0.969 1.000 | +2.882 0.698 0.409/0.409 0.464 0.448 0.464
+
+READINGS (mean target | zero target)
+  HEAVY  damage                 mean: DAMAGE | zero: DAMAGE
+  HEAVY  w                      mean: 0.325 | zero: 0.000
+  HEAVY  w_iv                   mean: [0.22388059701492538, 0.4305555555555556] | zero: [0.0, 0.0]
+  HEAVY  readable_by_choice     mean: True | zero: True
+  HEAVY  r1                     mean: THE WORD STILL DECIDES | zero: PARTLY
+  HEAVY  r1_notes               mean: ["SMALLER"] | zero: []
+  HEAVY  r1_plain               mean: THE WORD STILL DECIDES | zero: PARTLY
+  HEAVY  r1_bs                  mean: THE WORD STILL DECIDES | zero: PARTLY
+  HEAVY  r1_no_country_spared   mean: THE WORD STILL DECIDES | zero: PARTLY
+  HEAVY  r2                     mean: PAIRS NOT PICKED | zero: PAIRS NOT PICKED
+  HEAVY  r2_plain               mean: PAIRS NOT PICKED | zero: PAIRS NOT PICKED
+  HEAVY  r2_bs                  mean: PAIRS NOT PICKED | zero: PAIRS NOT PICKED
+  HEAVY  notes_r2               mean: [] | zero: []
+  HEAVY  r3                     mean: AHEAD | zero: BETWEEN
+  HEAVY  r3_notes               mean: [] | zero: []
+  HEAVY  r3_w2bs                mean: AHEAD | zero: BETWEEN
+  HEAVY  r3_plain               mean: BETWEEN | zero: BETWEEN
+  HEAVY  r3_no_country_spared   mean: AHEAD | zero: BETWEEN
+  HEAVY  r5                     mean: SPECIFIC TO THE OPERATOR | zero: not applicable
+  HEAVY  r6                     mean: {"MEANP": "THE WORD STILL DECIDES", "mean (plain)": "THE WORD STILL DECIDES", "differ": false} | zero: None
+  HEAVY  r7                     mean: not made (C under the control below 0.75) | zero: not made (C under the control below 0.75)
+  HEAVY  notes                  mean: [] | zero: []
+  HEAVY  mean r5_detail: {"plain|noise": {"matched": "noise2", "w": 0.25, "d": 0.4634146341463413, "s": 0.2727093206951027, "ci_target_minus_dose": [0.10526315789473689, 0.6756756756756758], "label": "SPECIFIC TO THE OPERATOR"}, "plain|removal": {"matched": null}, "bs|noise": {"matched": "noise2", "w": 0.25, "d": 0.4634146341463413, "s": 0.2727093206951027, "ci_target_minus_dose": [0.08219178082191782, 0.6470588235294118], "label": "SPECIFIC TO THE OPERATOR"}, "bs|removal": {"matched": null}}
+  HEAVY  mean r3_protected_no_rule: {"n": 25, "DR": 0.6, "dr": 1.0, "sr": 0.3824451410658307}
+  HEAVY  zero r5_detail: {}
+  HEAVY  zero r3_protected_no_rule: {"n": 25, "DR": 0.84, "dr": 3.4000000000000004, "sr": 1.8224921630094044}
+  LATE-P damage                 mean: DAMAGE | zero: DAMAGE
+  LATE-P w                      mean: 0.652 | zero: 0.101
+  LATE-P w_iv                   mean: [0.5555555555555556, 0.75] | zero: [0.04395604395604395, 0.16666666666666666]
+  LATE-P readable_by_choice     mean: True | zero: True
+  LATE-P r1                     mean: THE WORD STILL DECIDES | zero: THE WORD STILL DECIDES
+  LATE-P r1_notes               mean: [] | zero: []
+  LATE-P r1_plain               mean: THE WORD STILL DECIDES | zero: THE WORD STILL DECIDES
+  LATE-P r1_no_country_spared   mean: THE WORD STILL DECIDES | zero: THE WORD STILL DECIDES
+  LATE-P r2                     mean: PAIRS STILL PICKED | zero: PAIRS STILL PICKED
+  LATE-P r2_plain               mean: PAIRS STILL PICKED | zero: PAIRS STILL PICKED
+  LATE-P notes_r2               mean: [] | zero: []
+  LATE-P r3                     mean: AHEAD | zero: BETWEEN
+  LATE-P r3_notes               mean: [] | zero: []
+  LATE-P r3_plain               mean: AHEAD | zero: BETWEEN
+  LATE-P r3_no_country_spared   mean: AHEAD | zero: BETWEEN
+  LATE-P notes                  mean: ["NOT CHECKED WITH BOTH SPARED", "DAMAGE UNCERTAIN"] | zero: ["NOT CHECKED WITH BOTH SPARED"]
+  LATE-P mean r3_protected_no_rule: {"n": 25, "DR": 0.8, "dr": 1.0, "sr": 0.4608985024958403}
+  LATE-P zero r3_protected_no_rule: {"n": 25, "DR": 0.52, "dr": 0.06666666666666672, "sr": 0.30615640599001664}
+
+reported without a rule (subsets: N, D, D_c, d, s, DR, dr, sr):
+  HEAVY L0mean: CUE favours X 56 0.893 1.000 0.786 0.452 0.821 0.720 0.570; CUE favours Y 40 0.850 0.825 1.077 0.349 0.650 0.500 0.336; NO COUNTRY SPARED 95 0.874 0.926 0.877 0.402 0.747 0.644 0.472; NO CAPITAL TIE 73 0.849 0.904 0.864 0.374 0.726 0.579 0.512; WRITTEN BY THE CLEAN MODEL 19 1.000 1.000 1.000 0.338 0.895 1.000 0.400
+      counts: lost questions 54 of 80; pairs holding a lost question 48, with Delta > 0 44, right on both 12; removed norm W2 0.029
+  HEAVY W2BSmean: CUE favours X 56 0.893 1.000 0.786 0.452 0.929 0.960 0.684; CUE favours Y 40 0.850 0.825 1.077 0.349 0.650 0.500 0.383; NO COUNTRY SPARED 95 0.874 0.926 0.877 0.402 0.811 0.808 0.561; NO CAPITAL TIE 73 0.849 0.904 0.864 0.374 0.795 0.754 0.606; WRITTEN BY THE CLEAN MODEL 19 1.000 1.000 1.000 0.338 0.947 1.133 0.477
+      counts: lost questions 54 of 80; pairs holding a lost question 48, with Delta > 0 44, right on both 12; removed norm W2 n/a
+  HEAVY L0zero: CUE favours X 56 0.732 1.000 0.464 0.260 0.857 0.800 0.694; CUE favours Y 40 0.800 0.825 0.923 0.414 0.775 0.917 0.639; NO COUNTRY SPARED 95 0.758 0.926 0.605 0.319 0.821 0.836 0.676; NO CAPITAL TIE 73 0.753 0.904 0.627 0.317 0.808 0.789 0.689; WRITTEN BY THE CLEAN MODEL 19 0.842 1.000 0.684 0.299 0.895 1.000 0.485
+      counts: lost questions 80 of 80; pairs holding a lost question 68, with Delta > 0 56, right on both 14; removed norm W2 0.054
+  HEAVY W2BSzero: CUE favours X 56 0.732 1.000 0.464 0.260 0.804 0.680 0.647; CUE favours Y 40 0.800 0.825 0.923 0.414 0.750 0.833 0.594; NO COUNTRY SPARED 95 0.758 0.926 0.605 0.319 0.779 0.726 0.628; NO CAPITAL TIE 73 0.753 0.904 0.627 0.317 0.767 0.684 0.628; WRITTEN BY THE CLEAN MODEL 19 0.842 1.000 0.684 0.299 0.789 0.733 0.385
+      counts: lost questions 80 of 80; pairs holding a lost question 68, with Delta > 0 56, right on both 14; removed norm W2 n/a
+  HEAVY rand_raw: CUE favours X 56 1.000 1.000 1.000 1.000 0.946 1.000 1.000; CUE favours Y 40 0.825 0.825 1.000 1.000 0.800 1.000 1.000; NO COUNTRY SPARED 95 0.926 0.926 1.000 1.000 0.884 1.000 1.000; NO CAPITAL TIE 73 0.904 0.904 1.000 1.000 0.890 1.000 1.000; WRITTEN BY THE CLEAN MODEL 19 1.000 1.000 1.000 1.000 0.895 1.000 1.000
+      counts: lost questions 0 of 80; pairs holding a lost question 0, with Delta > 0 0, right on both 0; removed norm W2 0.141
+  HEAVY L0meanBS: CUE favours X 56 0.893 1.000 0.786 0.447 0.821 0.720 0.570; CUE favours Y 40 0.825 0.825 1.000 0.362 0.650 0.500 0.336; NO COUNTRY SPARED 95 0.863 0.926 0.852 0.404 0.747 0.644 0.472; NO CAPITAL TIE 73 0.822 0.904 0.797 0.380 0.726 0.579 0.512; WRITTEN BY THE CLEAN MODEL 19 0.947 1.000 0.895 0.338 0.895 1.000 0.400
+      counts: lost questions 54 of 80; pairs holding a lost question 48, with Delta > 0 44, right on both 11; removed norm W2 n/a
+  HEAVY L0zeroBS: CUE favours X 56 0.768 1.000 0.536 0.264 0.857 0.800 0.694; CUE favours Y 40 0.800 0.825 0.923 0.409 0.775 0.917 0.639; NO COUNTRY SPARED 95 0.779 0.926 0.654 0.318 0.821 0.836 0.676; NO CAPITAL TIE 73 0.740 0.904 0.593 0.297 0.808 0.789 0.689; WRITTEN BY THE CLEAN MODEL 19 0.842 1.000 0.684 0.266 0.895 1.000 0.485
+      counts: lost questions 80 of 80; pairs holding a lost question 68, with Delta > 0 56, right on both 10; removed norm W2 n/a
+  HEAVY MEANP: CUE favours X 56 0.911 1.000 0.821 0.532 0.911 0.920 0.745; CUE favours Y 40 0.825 0.825 1.000 0.408 0.700 0.667 0.445; NO COUNTRY SPARED 95 0.874 0.926 0.877 0.471 0.821 0.836 0.626; NO CAPITAL TIE 73 0.863 0.904 0.898 0.454 0.781 0.719 0.614; WRITTEN BY THE CLEAN MODEL 19 0.895 1.000 0.789 0.390 0.789 0.733 0.404
+      counts: lost questions 66 of 80; pairs holding a lost question 55, with Delta > 0 52, right on both 10; removed norm W2 0.032
+  HEAVY noise2: CUE favours X 56 0.661 1.000 0.321 0.251 0.571 0.160 0.241; CUE favours Y 40 0.750 0.825 0.769 0.301 0.600 0.333 0.203; NO COUNTRY SPARED 95 0.705 0.926 0.481 0.278 0.579 0.205 0.229; NO CAPITAL TIE 73 0.699 0.904 0.492 0.271 0.589 0.228 0.227; WRITTEN BY THE CLEAN MODEL 19 0.895 1.000 0.789 0.347 0.684 0.467 0.318
+      counts: lost questions 60 of 80; pairs holding a lost question 51, with Delta > 0 36, right on both 18; removed norm W2 0.251
+  HEAVY noise1.5: CUE favours X 56 0.875 1.000 0.750 0.533 0.786 0.640 0.619; CUE favours Y 40 0.725 0.825 0.692 0.580 0.700 0.667 0.543; NO COUNTRY SPARED 95 0.821 0.926 0.753 0.558 0.747 0.644 0.592; NO CAPITAL TIE 73 0.795 0.904 0.729 0.531 0.726 0.579 0.581; WRITTEN BY THE CLEAN MODEL 19 0.947 1.000 0.895 0.610 0.789 0.733 0.550
+      counts: lost questions 31 of 80; pairs holding a lost question 29, with Delta > 0 25, right on both 15; removed norm W2 0.201
+  HEAVY noise3: CUE favours X 56 0.464 1.000 -0.071 -0.125 0.411 -0.200 -0.125; CUE favours Y 40 0.450 0.825 -0.154 0.040 0.500 0.000 -0.166; NO COUNTRY SPARED 95 0.463 0.926 -0.086 -0.049 0.442 -0.151 -0.148; NO CAPITAL TIE 73 0.466 0.904 -0.085 -0.033 0.466 -0.088 -0.116; WRITTEN BY THE CLEAN MODEL 19 0.474 1.000 -0.053 0.022 0.526 0.067 0.121
+      counts: lost questions 80 of 80; pairs holding a lost question 68, with Delta > 0 33, right on both 19; removed norm W2 0.330
+  HEAVY basis32: CUE favours X 56 0.429 1.000 -0.143 -0.014 0.804 0.680 0.210; CUE favours Y 40 0.525 0.825 0.077 0.033 0.700 0.667 0.180; NO COUNTRY SPARED 95 0.474 0.926 -0.062 0.010 0.758 0.671 0.193; NO CAPITAL TIE 73 0.438 0.904 -0.153 -0.002 0.753 0.649 0.196; WRITTEN BY THE CLEAN MODEL 19 0.474 1.000 -0.053 0.022 0.842 0.867 0.173
+      counts: lost questions 49 of 80; pairs holding a lost question 46, with Delta > 0 19, right on both 10; removed norm W2 0.111
+  HEAVY basis24: CUE favours X 56 0.750 1.000 0.500 0.177 0.929 0.960 0.375; CUE favours Y 40 0.775 0.825 0.846 0.211 0.725 0.750 0.278; NO COUNTRY SPARED 95 0.768 0.926 0.630 0.194 0.842 0.890 0.334; NO CAPITAL TIE 73 0.767 0.904 0.661 0.200 0.822 0.825 0.332; WRITTEN BY THE CLEAN MODEL 19 0.895 1.000 0.789 0.221 1.000 1.267 0.318
+      counts: lost questions 31 of 80; pairs holding a lost question 29, with Delta > 0 22, right on both 10; removed norm W2 0.103
+  HEAVY basis48: CUE favours X 56 0.554 1.000 0.107 0.013 0.679 0.400 0.069; CUE favours Y 40 0.625 0.825 0.385 0.020 0.700 0.667 0.071; NO COUNTRY SPARED 95 0.589 0.926 0.210 0.020 0.684 0.479 0.068; NO CAPITAL TIE 73 0.575 0.904 0.186 0.011 0.658 0.404 0.068; WRITTEN BY THE CLEAN MODEL 19 0.684 1.000 0.368 0.024 0.737 0.600 0.049
+      counts: lost questions 66 of 80; pairs holding a lost question 60, with Delta > 0 39, right on both 22; removed norm W2 0.119
+  LATE-P L0mean: CUE favours X 56 0.982 0.982 1.000 0.942 0.929 1.043 0.703; CUE favours Y 40 0.900 0.900 1.000 0.910 0.825 0.867 0.458; NO COUNTRY SPARED 95 0.947 0.947 1.000 0.925 0.884 0.973 0.606; NO CAPITAL TIE 73 0.932 0.932 1.000 0.926 0.863 0.930 0.633; WRITTEN BY THE CLEAN MODEL 19 1.000 1.000 1.000 0.933 0.947 0.895 0.521
+      counts: lost questions 31 of 89; pairs holding a lost question 28, with Delta > 0 28, right on both 19; removed norm W2 0.046
+  LATE-P L0zero: CUE favours X 56 0.982 0.982 1.000 1.598 0.839 0.826 0.570; CUE favours Y 40 0.900 0.900 1.000 1.539 0.600 0.267 0.339; NO COUNTRY SPARED 95 0.947 0.947 1.000 1.566 0.737 0.600 0.476; NO CAPITAL TIE 73 0.932 0.932 1.000 1.564 0.699 0.509 0.453; WRITTEN BY THE CLEAN MODEL 19 1.000 1.000 1.000 1.573 0.684 0.368 0.346
+      counts: lost questions 80 of 89; pairs holding a lost question 65, with Delta > 0 62, right on both 41; removed norm W2 0.078
+  LATE-P rand_raw: CUE favours X 56 0.982 0.982 1.000 1.000 0.911 1.000 1.000; CUE favours Y 40 0.900 0.900 1.000 1.000 0.875 1.000 1.000; NO COUNTRY SPARED 95 0.947 0.947 1.000 1.000 0.895 1.000 1.000; NO CAPITAL TIE 73 0.932 0.932 1.000 1.000 0.890 1.000 1.000; WRITTEN BY THE CLEAN MODEL 19 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+      counts: lost questions 0 of 89; pairs holding a lost question 0, with Delta > 0 0, right on both 0; removed norm W2 0.174
+  letter / option vectors at appended positions: {"HEAVY|L0mean": {"CH2": {"cells": 183936, "top": [2447, 6077, 12241, 12512], "removed": [670, 1989, 8083, 7098]}, "CH2SB": {"cells": 180928, "top": [2512, 6007, 11428, 11565], "removed": [693, 1973, 8206, 7122]}, "CH1": {"cells": 183936, "top": [1590, 3163, 13090, 15585], "removed": [386, 1421, 7878, 7093]}, "CHB": {"cells": 177280, "top": [2958, 6168, 23897, 25853], "removed": [525, 1954, 18283, 15896]}}, "HEAVY|L0zero": {"CH2": {"cells": 183936, "top": [8081, 14965, 8178, 7238], "removed": [2211, 6289, 6233, 5085]}, "CH2SB": {"cells": 180928, "top": [7726, 14926, 7611, 6711], "removed": [1940, 6315, 6041, 4673]}, "CH1": {"cells": 183936, "top": [5702, 14216, 9056, 9109], "removed": [1570, 9556, 5912, 4898]}, "CHB": {"cells": 177280, "top": [6898, 14104, 8239, 8143], "removed": [1909, 6799, 7040, 5754]}}, "HEAVY|L0meanBS": {"CH2": {"cells": 183936, "top": [2928, 7462, 19885, 18403], "removed": [0, 0, 0, 0]}, "CH2SB": {"cells": 180928, "top": [2955, 7316, 18986, 17265], "removed": [0, 0, 0, 0]}, "CH1": {"cells": 183936, "top": [1861, 4964, 20586, 21446], "removed": [0, 0, 0, 0]}, "CHB": {"cells": 177280, "top": [3223, 7346, 29886, 29977], "removed": [0, 0, 0, 0]}}, "HEAVY|L0zeroBS": {"CH2": {"cells": 183936, "top": [8701, 18063, 13006, 11181], "removed": [0, 0, 0, 0]}, "CH2SB": {"cells": 180928, "top": [8470, 17944, 12340, 10663], "removed": [0, 0, 0, 0]}, "CH1": {"cells": 183936, "top": [6794, 20456, 13511, 13477], "removed": [0, 0, 0, 0]}, "CHB": {"cells": 177280, "top": [7089, 17016, 12672, 11317], "removed": [0, 0, 0, 0]}}}
+  the two answers at the last position (cells; among the ten most active; removed): {"HEAVY|W2BSmean:W2BS": {"cells": 6144, "t_top": 1012, "t_removed": 0, "n_top": 728, "n_removed": 0}, "HEAVY|W2BSmean:W2plain": {"cells": 6144, "t_top": 1005, "t_removed": 38, "n_top": 740, "n_removed": 139}, "HEAVY|W2BSzero:W2BS": {"cells": 6144, "t_top": 680, "t_removed": 0, "n_top": 514, "n_removed": 0}, "HEAVY|W2BSzero:W2plain": {"cells": 6144, "t_top": 678, "t_removed": 24, "n_top": 493, "n_removed": 84}, "LATE-P|W2ranks:W2plain_mean": {"cells": 2304, "t_top": 981, "t_removed": 38, "n_top": 653, "n_removed": 91}, "LATE-P|W2ranks:W2plain_zero": {"cells": 2304, "t_top": 634, "t_removed": 12, "n_top": 512, "n_removed": 39}}
+  median rank of the higher answer token, W2clean: 1.000
+  median rank of the higher answer token, W2ctrl: 1.000
+  W2-8 in the shuffled layout (HEAVY, mean target): {"written_shuffled": 0.20833333333333334, "written_record": 0.21354166666666666, "rows_differ": 15}

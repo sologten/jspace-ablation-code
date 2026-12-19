@@ -1,0 +1,26 @@
+{
+ "model_key": "qwen27",
+ "model_id": "Qwen/Qwen3.6-27B",
+ "n_raw": 40,
+ "n": 8,
+ "n_digit_tokens": 10,
+ "mean_abs_cos_int_ans": 0.061546301632188265,
+ "mean_pdig_vint_sq": 0.06062195900303778,
+ "int_in_ex10": 0.0,
+ "int_any_layer_final_R10": 1.0,
+ "int_peak_layer": 55,
+ "int_peak_final_R10": 0.875,
+ "gen4_norm": {
+  "zero": 0.375,
+  "mean": 1.0,
+  "rand_vec_mean": 0.625,
+  "prot1_mean": 0.875,
+  "rand_vec_prot1_mean": 0.6666666666666666,
+  "prot_digits_mean": 0.5,
+  "rand_vec_protDigits": 0.625,
+  "int_only_prot1_mean": 0.375,
+  "rand1_prot1_mean": 1.0
+ },
+ "wall_s": 127.47271752357483,
+ "usd_est": 0.17137998689280615
+}

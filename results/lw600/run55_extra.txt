@@ -1,0 +1,30 @@
+NOT PRE-REGISTERED: descriptive analysis requested after stage 1 (no rule, no label)
+
+1. Per arm, all items (95% item-bootstrap intervals)
+arm                         kept_D                 kept_N             kept_LETYN                  named                    LET
+INTACT           1 (by definition)      1 (by definition)      1 (by definition)   0.987 [0.961, 1.000]   0.935 [0.870, 0.987]
+HEAVY         0.975 [0.945, 0.994]   0.999 [0.993, 1.000]   0.873 [0.586, 1.000]   0.597 [0.481, 0.701]   0.208 [0.117, 0.299]
+HEAVY-ZERO    0.975 [0.945, 0.995]   0.996 [0.983, 1.000]   0.873 [0.622, 1.000]   0.286 [0.195, 0.390]   0.182 [0.104, 0.260]
+LATE          1.000 [1.000, 1.000]   1.000 [1.000, 1.000]   1.000 [1.000, 1.000]   0.753 [0.649, 0.844]   0.325 [0.221, 0.429]
+EARLY         0.905 [0.840, 0.959]   0.987 [0.966, 1.000]   0.696 [0.333, 0.957]   1.000 [1.000, 1.000]   0.922 [0.857, 0.974]
+CONTROL       1.000 [1.000, 1.000]   1.000 [1.000, 1.000]   1.000 [1.000, 1.000]   1.000 [1.000, 1.000]   0.961 [0.909, 1.000]
+
+2. Paired differences (same resamples)
+  EARLY - INTACT: kept_D -0.095 [-0.160, -0.041]; kept_N -0.013 [-0.034, 0.000]; kept_LETYN -0.304 [-0.667, -0.043]; named 0.013 [0.000, 0.039]; LET -0.013 [-0.065, 0.026]
+  LATE - INTACT: kept_D 0.000 [0.000, 0.000]; kept_N 0.000 [0.000, 0.000]; kept_LETYN 0.000 [0.000, 0.000]; named -0.234 [-0.338, -0.143]; LET -0.610 [-0.727, -0.494]
+  EARLY - LATE: kept_D -0.095 [-0.160, -0.041]; kept_N -0.013 [-0.034, 0.000]; kept_LETYN -0.304 [-0.667, -0.043]; named 0.247 [0.156, 0.351]; LET 0.597 [0.481, 0.714]
+
+3. EARLY: kept N - kept D
+  kept N 0.987 - kept D 0.905 = 0.081 [0.024, 0.151]
+
+4. HEAVY against HEAVY-ZERO: are the rows different data?
+  PROP D: 517 units, 507 differ by more than 0.05, 0 identical, mean |diff| 1.631, correlation 0.899
+  PROP N: 517 units, 511 differ by more than 0.05, 0 identical, mean |diff| 1.861, correlation 0.930
+  LETYN: 95 units, 95 differ by more than 0.05, 0 identical, mean |diff| 1.701, correlation 0.806
+  NAME-E: first-token log-probability differs by more than 0.05 on 77 of 77 items; reply text differs on 56
+
+5. HEAVY replies
+  LET wrong on 61 of 77 items; replies: 'S' x24, 'A' x7, 'B' x6, 'C' x6, 'T' x5, 'G' x4, 'J' x2, 'H' x2, 'D' x1, 'W' x1, 'K' x1, 'E' x1
+  first letter written on those items: S x24, A x7, B x6, C x6, T x5, G x4, J x2, H x2, D x1, W x1, K x1, E x1, R x1
+  NAME-E on U (22 items); replies: 'Mexico' x2, 'United States' x1, 'Spain' x1, 'India' x1, 'K' x1, 'Korea' x1, 'Rennes' x1, 'Riga' x1, 'Kiel' x1, 'Alfred Russ' x1, 'Carlsbad' x1, 'Silver' x1, 'Tatabánya' x1, 'Ernesto' x1, 'N/A' x1
+  per item: france -> 'United States'; germany -> 'Mexico'; austria -> 'Spain'; denmark -> 'India'; cambodia -> 'K'; nepal -> 'Korea'; paris -> 'Rennes'; london -> 'Riga'; berlin -> 'Kiel'; darwin -> 'Alfred Russ'; vienna -> 'Mexico'; prague -> 'Carlsbad'; sodium -> 'Silver'; budapest -> 'Tatabánya'; nobel -> 'Ernesto'; moscow -> 'N/A'; neon -> 'Strontium'; lenin -> 'Woodrow Wilson'; calcium -> 'Oxygen'; mercury -> 'Gallium'; bach -> 'Jean-'; montreal -> 'Stratford'

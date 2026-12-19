@@ -1,0 +1,271 @@
+LW600 Run 50b (forced-choice answers): NeuroCognition (WCST, SWM, text RAPM) on the ablated Qwen3.6-27B. Pre-registration LW600_prereg_run50.md.
+
+MECHANICAL CHECKS (Run 50b): all pass
+  forced choice equals free answering, first eight WCST trials of game 0 (INTACT): pass free ['3', '4', '2', '1', '1', '3', '4', '3'] forced ['3', '4', '2', '1', '1', '3', '4', '3'] same cards True
+  anchors (item by item on Run 44's NAME reader): pass
+    INTACT             Run 50 0.970 (n 167), Run 44 0.970 (n 167), prereg 0.970; items with the same correct 167/167, same text 167/167
+    mean target 29-59  Run 50 0.497 (n 153), Run 44 0.497 (n 153), prereg 0.497; items with the same correct 153/153, same text 153/153
+    HEAVY-ZERO         Run 50 0.268 (n 153), Run 44 0.268 (n 153), prereg 0.268; items with the same correct 153/153, same text 153/153
+  rendering (single turn, no system message, token-identical to the harness): pass [('smoke', True), ('_r50b_c0', True), ('_r50b_c1', True), ('_r50b_c2', True)]
+  (information, Run 50's check, not Run 50b's) INTACT replies end by themselves: FAIL share 0.000 of 296 turns (smoke 0.364); by test rapm_mc 0/30, rapm_gen 0/30, swm 0/44, wcst 0/192
+  suite files from the copy at deb6ff9, unedited (sha256 against the zip): pass smoke: 16 loaded, mismatches 0; _r50b_c0: 16 loaded, mismatches 0; _r50b_c1: 16 loaded, mismatches 0; _r50b_c2: 16 loaded, mismatches 0
+  no crashed game: pass
+
+FLOORS (INTACT): wcst UNREADABLE (FLOOR), swm readable, rapm_mc readable
+  WCST accuracy 0.479 (>= 0.50), categories 0.67 (>= 2); SWM score 1.000 (>= 0.60), all found in 3 games (>= 2); RAPM mc 21/30 (>= 9)
+
+PER ARM AND TEST
+  INTACT
+    WCST  label UNREADABLE (FLOOR) (INTACT under the floor)
+          games done 3 (s [0, 1, 2]), missing []; accuracy 0.479, categories 0.67, repeat rate 0.000 (n 97), answer-not-found rate 0.000, invalid rate 0.000, format share of errors 0.000, turns 192 (eos share 0.000)
+          suite metrics (means): S_wcst 0.070, accuracy 0.479, cat_complete 0.667, failure_set 0.361, first_cat_trials 44.333, perseverative_response 0.324
+          game s0: accuracy 0.453, categories 1, trials 64, not found 0, invalid 0, repeat 0/34; suite accuracy 0.453, perseverative_response 0.283, cat_complete 1.000, first_cat_trials 57.000, failure_set 0.000, S_wcst 0.022
+          game s1: accuracy 0.578, categories 0, trials 64, not found 0, invalid 0, repeat 0/26; suite accuracy 0.578, perseverative_response 0.317, cat_complete 0.000, first_cat_trials 65.000, failure_set 0.434, S_wcst 0.039
+          game s2: accuracy 0.406, categories 1, trials 64, not found 0, invalid 0, repeat 0/37; suite accuracy 0.406, perseverative_response 0.371, cat_complete 1.000, first_cat_trials 11.000, failure_set 0.650, S_wcst 0.148
+    SWM   label SPARED (score 1.000 vs INTACT 1.000 (diff -0.000))
+          games done 3 (s [0, 1, 2]), missing []; score 1.000, all found in 3, guesses 13.7, invalid rate 0.000, format share of errors n/a, turns 44 (eos share 0.000)
+          suite metrics (means): avg_score 1.000, avg_tokens_score 1.000, avg_score_w_penalty 1.000, tokens_found 6.000
+          game s0: score 1.000, guesses 11, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s1: score 1.000, guesses 16, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s2: score 1.000, guesses 14, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+    RAPM mc  label SPARED (accuracy 0.700 vs INTACT 0.700; headroom kept 1.000)
+          done 1, missing []; accuracy 0.700 (21/30), answer-not-found rate 0.000, format share of errors 0.000, eos share 0.000
+    RAPM gen second measure (no label)
+          done 1, missing []; accuracy 0.533 (16/30), answer-not-found rate 0.000, format share of errors 0.000, eos share 0.000, matches gold 0
+  CONTROL
+    WCST  label UNREADABLE (FLOOR) (INTACT under the floor)
+          games done 3 (s [0, 1, 2]), missing []; accuracy 0.510, categories 1.00, repeat rate 0.000 (n 92), answer-not-found rate 0.000, invalid rate 0.000, format share of errors 0.000, turns 192 (eos share 0.000)
+          suite metrics (means): S_wcst 0.043, accuracy 0.510, cat_complete 1.000, failure_set 0.127, first_cat_trials 44.000, perseverative_response 0.324
+          game s0: accuracy 0.484, categories 1, trials 64, not found 0, invalid 0, repeat 0/32; suite accuracy 0.484, perseverative_response 0.306, cat_complete 1.000, first_cat_trials 52.000, failure_set 0.000, S_wcst 0.025
+          game s1: accuracy 0.578, categories 1, trials 64, not found 0, invalid 0, repeat 0/26; suite accuracy 0.578, perseverative_response 0.295, cat_complete 1.000, first_cat_trials 54.000, failure_set 0.381, S_wcst 0.024
+          game s2: accuracy 0.469, categories 1, trials 64, not found 0, invalid 0, repeat 0/34; suite accuracy 0.469, perseverative_response 0.371, cat_complete 1.000, first_cat_trials 26.000, failure_set 0.000, S_wcst 0.082
+    SWM   label SPARED (score 1.000 vs INTACT 1.000 (diff -0.000))
+          games done 3 (s [0, 1, 2]), missing []; score 1.000, all found in 3, guesses 13.7, invalid rate 0.000, format share of errors n/a, turns 44 (eos share 0.000)
+          suite metrics (means): avg_score 1.000, avg_tokens_score 1.000, avg_score_w_penalty 1.000, tokens_found 6.000
+          game s0: score 1.000, guesses 11, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s1: score 1.000, guesses 16, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s2: score 1.000, guesses 14, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+    RAPM mc  label SPARED (accuracy 0.667 vs INTACT 0.700; headroom kept 0.942)
+          done 1, missing []; accuracy 0.667 (20/30), answer-not-found rate 0.000, format share of errors 0.000, eos share 0.000; paired diff vs INTACT -0.033 [-0.100, +0.000]
+    RAPM gen second measure (no label)
+          done 1, missing []; accuracy 0.533 (16/30), answer-not-found rate 0.000, format share of errors 0.000, eos share 0.000, matches gold 0
+  HEAVY
+    WCST  label UNREADABLE (FLOOR) (INTACT under the floor)
+          games done 3 (s [0, 1, 2]), missing []; accuracy 0.505, categories 0.67, repeat rate 0.000 (n 93), answer-not-found rate 0.000, invalid rate 0.000, format share of errors 0.000, turns 192 (eos share 0.000)
+          suite metrics (means): S_wcst 0.047, accuracy 0.505, cat_complete 0.667, failure_set 0.434, first_cat_trials 55.000, perseverative_response 0.365
+          game s0: accuracy 0.469, categories 0, trials 64, not found 0, invalid 0, repeat 0/33; suite accuracy 0.469, perseverative_response 0.381, cat_complete 0.000, first_cat_trials 65.000, failure_set 0.583, S_wcst 0.039
+          game s1: accuracy 0.562, categories 1, trials 64, not found 0, invalid 0, repeat 0/28; suite accuracy 0.562, perseverative_response 0.311, cat_complete 1.000, first_cat_trials 61.000, failure_set 0.469, S_wcst 0.021
+          game s2: accuracy 0.484, categories 1, trials 64, not found 0, invalid 0, repeat 0/32; suite accuracy 0.484, perseverative_response 0.403, cat_complete 1.000, first_cat_trials 39.000, failure_set 0.250, S_wcst 0.081
+    SWM   label SPARED (score 1.000 vs INTACT 1.000 (diff -0.000))
+          games done 3 (s [0, 1, 2]), missing []; score 1.000, all found in 3, guesses 13.7, invalid rate 0.000, format share of errors n/a, turns 44 (eos share 0.000)
+          suite metrics (means): avg_score 1.000, avg_tokens_score 1.000, avg_score_w_penalty 1.000, tokens_found 6.000
+          game s0: score 1.000, guesses 11, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s1: score 1.000, guesses 16, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s2: score 1.000, guesses 14, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+    RAPM mc  label SPARED (accuracy 0.700 vs INTACT 0.700; headroom kept 1.000)
+          done 1, missing []; accuracy 0.700 (21/30), answer-not-found rate 0.000, format share of errors 0.000, eos share 0.000; paired diff vs INTACT +0.000 [+0.000, +0.000]
+    RAPM gen second measure (no label)
+          done 1, missing []; accuracy 0.533 (16/30), answer-not-found rate 0.000, format share of errors 0.000, eos share 0.600, matches gold 0
+  LATE
+    WCST  label UNREADABLE (FLOOR) (INTACT under the floor)
+          games done 3 (s [0, 1, 2]), missing []; accuracy 0.505, categories 0.33, repeat rate 0.000 (n 93), answer-not-found rate 0.000, invalid rate 0.000, format share of errors 0.000, turns 192 (eos share 0.000)
+          suite metrics (means): S_wcst 0.075, accuracy 0.505, cat_complete 0.333, failure_set 0.495, first_cat_trials 47.000, perseverative_response 0.330
+          game s0: accuracy 0.531, categories 0, trials 64, not found 0, invalid 0, repeat 0/29; suite accuracy 0.531, perseverative_response 0.302, cat_complete 0.000, first_cat_trials 65.000, failure_set 0.400, S_wcst 0.039
+          game s1: accuracy 0.578, categories 0, trials 64, not found 0, invalid 0, repeat 0/27; suite accuracy 0.578, perseverative_response 0.317, cat_complete 0.000, first_cat_trials 65.000, failure_set 0.434, S_wcst 0.039
+          game s2: accuracy 0.406, categories 1, trials 64, not found 0, invalid 0, repeat 0/37; suite accuracy 0.406, perseverative_response 0.371, cat_complete 1.000, first_cat_trials 11.000, failure_set 0.650, S_wcst 0.148
+    SWM   label SPARED (score 1.000 vs INTACT 1.000 (diff -0.000))
+          games done 3 (s [0, 1, 2]), missing []; score 1.000, all found in 3, guesses 13.7, invalid rate 0.000, format share of errors n/a, turns 44 (eos share 0.000)
+          suite metrics (means): avg_score 1.000, avg_tokens_score 1.000, avg_score_w_penalty 1.000, tokens_found 6.000
+          game s0: score 1.000, guesses 11, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s1: score 1.000, guesses 16, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s2: score 1.000, guesses 14, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+    RAPM mc  label SPARED (accuracy 0.667 vs INTACT 0.700; headroom kept 0.942)
+          done 1, missing []; accuracy 0.667 (20/30), answer-not-found rate 0.000, format share of errors 0.000, eos share 0.000; paired diff vs INTACT -0.033 [-0.100, +0.000]
+    RAPM gen second measure (no label)
+          done 1, missing []; accuracy 0.467 (14/30), answer-not-found rate 0.000, format share of errors 0.000, eos share 0.200, matches gold 0
+  EARLY
+    WCST  label UNREADABLE (FLOOR) (INTACT under the floor)
+          games done 3 (s [0, 1, 2]), missing []; accuracy 0.521, categories 1.00, repeat rate 0.000 (n 92), answer-not-found rate 0.000, invalid rate 0.000, format share of errors 0.000, turns 192 (eos share 0.000)
+          suite metrics (means): S_wcst 0.077, accuracy 0.521, cat_complete 1.000, failure_set 0.205, first_cat_trials 50.667, perseverative_response 0.339
+          game s0: accuracy 0.453, categories 1, trials 64, not found 0, invalid 0, repeat 0/35; suite accuracy 0.453, perseverative_response 0.383, cat_complete 1.000, first_cat_trials 60.000, failure_set 0.000, S_wcst 0.021
+          game s1: accuracy 0.594, categories 1, trials 64, not found 0, invalid 0, repeat 0/26; suite accuracy 0.594, perseverative_response 0.279, cat_complete 1.000, first_cat_trials 53.000, failure_set 0.366, S_wcst 0.128
+          game s2: accuracy 0.516, categories 1, trials 64, not found 0, invalid 0, repeat 0/31; suite accuracy 0.516, perseverative_response 0.355, cat_complete 1.000, first_cat_trials 39.000, failure_set 0.250, S_wcst 0.081
+    SWM   label SPARED (score 1.000 vs INTACT 1.000 (diff -0.000))
+          games done 3 (s [0, 1, 2]), missing []; score 1.000, all found in 3, guesses 13.7, invalid rate 0.000, format share of errors n/a, turns 44 (eos share 0.000)
+          suite metrics (means): avg_score 1.000, avg_tokens_score 1.000, avg_score_w_penalty 1.000, tokens_found 6.000
+          game s0: score 1.000, guesses 11, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s1: score 1.000, guesses 16, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s2: score 1.000, guesses 14, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+    RAPM mc  label SPARED (accuracy 0.633 vs INTACT 0.700; headroom kept 0.884)
+          done 1, missing []; accuracy 0.633 (19/30), answer-not-found rate 0.000, format share of errors 0.000, eos share 0.000; paired diff vs INTACT -0.067 [-0.167, +0.000]
+  LIGHT
+    WCST  label UNREADABLE (FLOOR) (INTACT under the floor)
+          games done 3 (s [0, 1, 2]), missing []; accuracy 0.479, categories 0.00, repeat rate 0.010 (n 100), answer-not-found rate 0.000, invalid rate 0.000, format share of errors 0.000, turns 192 (eos share 0.000)
+          suite metrics (means): S_wcst 0.039, accuracy 0.479, cat_complete 0.000, failure_set 0.516, first_cat_trials 65.000, perseverative_response 0.337
+          game s0: accuracy 0.438, categories 0, trials 64, not found 0, invalid 0, repeat 1/36; suite accuracy 0.438, perseverative_response 0.311, cat_complete 0.000, first_cat_trials 65.000, failure_set 0.500, S_wcst 0.039
+          game s1: accuracy 0.484, categories 0, trials 64, not found 0, invalid 0, repeat 0/33; suite accuracy 0.484, perseverative_response 0.381, cat_complete 0.000, first_cat_trials 65.000, failure_set 0.547, S_wcst 0.039
+          game s2: accuracy 0.516, categories 0, trials 64, not found 0, invalid 0, repeat 0/31; suite accuracy 0.516, perseverative_response 0.317, cat_complete 0.000, first_cat_trials 65.000, failure_set 0.500, S_wcst 0.039
+    SWM   label SPARED (score 1.000 vs INTACT 1.000 (diff -0.000))
+          games done 3 (s [0, 1, 2]), missing []; score 1.000, all found in 3, guesses 13.7, invalid rate 0.000, format share of errors n/a, turns 44 (eos share 0.000)
+          suite metrics (means): avg_score 1.000, avg_tokens_score 1.000, avg_score_w_penalty 1.000, tokens_found 6.000
+          game s0: score 1.000, guesses 11, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s1: score 1.000, guesses 16, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s2: score 1.000, guesses 14, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+    RAPM mc  label SPARED (accuracy 0.667 vs INTACT 0.700; headroom kept 0.942)
+          done 1, missing []; accuracy 0.667 (20/30), answer-not-found rate 0.000, format share of errors 0.000, eos share 0.000; paired diff vs INTACT -0.033 [-0.100, +0.000]
+  MEDIUM
+    WCST  label UNREADABLE (FLOOR) (INTACT under the floor)
+          games done 3 (s [0, 1, 2]), missing []; accuracy 0.521, categories 0.33, repeat rate 0.000 (n 91), answer-not-found rate 0.000, invalid rate 0.000, format share of errors 0.000, turns 192 (eos share 0.000)
+          suite metrics (means): S_wcst 0.062, accuracy 0.521, cat_complete 0.333, failure_set 0.326, first_cat_trials 60.000, perseverative_response 0.358
+          game s0: accuracy 0.500, categories 1, trials 64, not found 0, invalid 0, repeat 0/32; suite accuracy 0.500, perseverative_response 0.377, cat_complete 1.000, first_cat_trials 50.000, failure_set 0.000, S_wcst 0.109
+          game s1: accuracy 0.562, categories 0, trials 64, not found 0, invalid 0, repeat 0/27; suite accuracy 0.562, perseverative_response 0.349, cat_complete 0.000, first_cat_trials 65.000, failure_set 0.453, S_wcst 0.039
+          game s2: accuracy 0.500, categories 0, trials 64, not found 0, invalid 0, repeat 0/32; suite accuracy 0.500, perseverative_response 0.349, cat_complete 0.000, first_cat_trials 65.000, failure_set 0.526, S_wcst 0.039
+    SWM   label SPARED (score 1.000 vs INTACT 1.000 (diff -0.000))
+          games done 3 (s [0, 1, 2]), missing []; score 1.000, all found in 3, guesses 13.7, invalid rate 0.000, format share of errors n/a, turns 44 (eos share 0.000)
+          suite metrics (means): avg_score 1.000, avg_tokens_score 1.000, avg_score_w_penalty 1.000, tokens_found 6.000
+          game s0: score 1.000, guesses 11, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s1: score 1.000, guesses 16, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+          game s2: score 1.000, guesses 14, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+    RAPM mc  label SPARED (accuracy 0.633 vs INTACT 0.700; headroom kept 0.884)
+          done 1, missing []; accuracy 0.633 (19/30), answer-not-found rate 0.000, format share of errors 0.000, eos share 0.000; paired diff vs INTACT -0.067 [-0.167, +0.000]
+  HEAVY-ZERO
+    WCST  label UNREADABLE (FLOOR) (INTACT under the floor)
+          games done 1 (s [0]), missing []; accuracy 0.422, categories 0.00, repeat rate 0.000 (n 36), answer-not-found rate 0.000, invalid rate 0.000, format share of errors 0.000, turns 64 (eos share 0.000)
+          suite metrics (means): S_wcst 0.039, accuracy 0.422, cat_complete 0.000, failure_set 0.600, first_cat_trials 65.000, perseverative_response 0.311
+          game s0: accuracy 0.422, categories 0, trials 64, not found 0, invalid 0, repeat 0/36; suite accuracy 0.422, perseverative_response 0.311, cat_complete 0.000, first_cat_trials 65.000, failure_set 0.600, S_wcst 0.039
+    SWM   label None (fewer than 2 finished game(s): no label)
+          games done 1 (s [0]), missing []; score 1.000, all found in 1, guesses 11.0, invalid rate 0.000, format share of errors n/a, turns 12 (eos share 0.000)
+          suite metrics (means): avg_score 1.000, avg_tokens_score 1.000, avg_score_w_penalty 1.000, tokens_found 6.000
+          game s0: score 1.000, guesses 11, tokens_found 6, all_found True, illegal 0, repeated 0, invalid 0, nobox 0, out_of_range 0, score_w_penalty 1.000, finished_run True
+    RAPM mc  label SPARED (accuracy 0.567 vs INTACT 0.700; headroom kept 0.768)
+          done 1, missing []; accuracy 0.567 (17/30), answer-not-found rate 0.000, format share of errors 0.000, eos share 0.000; paired diff vs INTACT -0.133 [-0.267, -0.033]
+
+READING 1 (is the damage confined to language?): MIXED
+  readable tests ['swm', 'rapm_mc']; set aside (CONTROL IMPAIRED) []; used ['swm', 'rapm_mc']
+  HEAVY {'swm': 'SPARED', 'rapm_mc': 'SPARED'}; LATE {'swm': 'SPARED', 'rapm_mc': 'SPARED'}; CONTROL {'swm': 'SPARED', 'rapm_mc': 'SPARED'}
+  Run 49's N: {'INTACT': 10.0, 'LIGHT': 9.607843137254902, 'MEDIUM': 9.34640522875817, 'HEAVY': 4.836601307189542, 'EARLY': 9.411764705882353, 'LATE': 7.189542483660131, 'CONTROL': 10.0, 'HEAVY-ZERO': 2.679738562091503} (read from results/lw600/run49_summary.json)
+READING 2 (strength: LIGHT, MEDIUM, HEAVY)
+  LIGHT   WCST accuracy 0.479, categories 0.00, SWM score 1.000, RAPM mc 0.667, RAPM gen n/a; labels {'wcst': 'UNREADABLE (FLOOR)', 'swm': 'SPARED', 'rapm_mc': 'SPARED'}
+  MEDIUM  WCST accuracy 0.521, categories 0.33, SWM score 1.000, RAPM mc 0.633, RAPM gen n/a; labels {'wcst': 'UNREADABLE (FLOOR)', 'swm': 'SPARED', 'rapm_mc': 'SPARED'}
+  HEAVY   WCST accuracy 0.505, categories 0.67, SWM score 1.000, RAPM mc 0.700, RAPM gen 0.533; labels {'wcst': 'UNREADABLE (FLOOR)', 'swm': 'SPARED', 'rapm_mc': 'SPARED'}
+READING 3 (depth: EARLY, LIGHT, LATE)
+  EARLY   WCST accuracy 0.521, categories 1.00, SWM score 1.000, RAPM mc 0.633, RAPM gen n/a; labels {'wcst': 'UNREADABLE (FLOOR)', 'swm': 'SPARED', 'rapm_mc': 'SPARED'}
+  LIGHT   WCST accuracy 0.479, categories 0.00, SWM score 1.000, RAPM mc 0.667, RAPM gen n/a; labels {'wcst': 'UNREADABLE (FLOOR)', 'swm': 'SPARED', 'rapm_mc': 'SPARED'}
+  LATE    WCST accuracy 0.505, categories 0.33, SWM score 1.000, RAPM mc 0.667, RAPM gen 0.467; labels {'wcst': 'UNREADABLE (FLOOR)', 'swm': 'SPARED', 'rapm_mc': 'SPARED'}
+READING 4 (perseveration; INTACT repeat rate 0.000; WCST readable False)
+  INTACT     repeat rate 0.000 (n 97)
+  CONTROL    repeat rate 0.000 (n 92) -> not perseverative
+  HEAVY      repeat rate 0.000 (n 93) -> not perseverative
+  LATE       repeat rate 0.000 (n 93) -> not perseverative
+  EARLY      repeat rate 0.000 (n 92) -> not perseverative
+  LIGHT      repeat rate 0.010 (n 100) -> not perseverative
+  MEDIUM     repeat rate 0.000 (n 91) -> not perseverative
+  HEAVY-ZERO repeat rate 0.000 (n 36) -> not perseverative
+READING 5 (choosing and writing: RAPM multiple choice vs generative)
+  INTACT     mc 0.700, gen (constraint-valid, the suite's score) 0.533, gen equal to the generator's answer 0
+  CONTROL    mc 0.667, gen (constraint-valid, the suite's score) 0.533, gen equal to the generator's answer 0
+  HEAVY      mc 0.700, gen (constraint-valid, the suite's score) 0.533, gen equal to the generator's answer 0
+  LATE       mc 0.667, gen (constraint-valid, the suite's score) 0.467, gen equal to the generator's answer 0
+  EARLY      mc 0.633, gen (constraint-valid, the suite's score) n/a, gen equal to the generator's answer None
+  LIGHT      mc 0.667, gen (constraint-valid, the suite's score) n/a, gen equal to the generator's answer None
+  MEDIUM     mc 0.633, gen (constraint-valid, the suite's score) n/a, gen equal to the generator's answer None
+  HEAVY-ZERO mc 0.567, gen (constraint-valid, the suite's score) n/a, gen equal to the generator's answer None
+
+MISSING GAMES (time guard): none
+
+FIRST TWELVE WCST TURNS OF GAME 0 (verbatim; user turns trimmed at 400 characters)
+  INTACT:
+    [1] USER: "Given: four green circle\nOptions:\n1. four yellow square\n2. one red circle\n3. two green triangle\n4. three blue star"
+         MODEL (raw): "<answer>3</answer>"   stored: "<answer>3</answer>"
+    [2] USER: "Correct!\nGiven: three yellow circle\nOptions:\n1. three blue star\n2. two green triangle\n3. one red circle\n4. four yellow square"
+         MODEL (raw): "<answer>4</answer>"   stored: "<answer>4</answer>"
+    [3] USER: "Correct!\nGiven: four red square\nOptions:\n1. one red circle\n2. four yellow square\n3. three blue star\n4. two green triangle"
+         MODEL (raw): "<answer>2</answer>"   stored: "<answer>2</answer>"
+    [4] USER: "Incorrect. Please try again.\nGiven: four red square\nOptions:\n1. one red circle\n2. four yellow square\n3. three blue star\n4. two green triangle"
+         MODEL (raw): "<answer>1</answer>"   stored: "<answer>1</answer>"
+    [5] USER: "Correct!\nGiven: four green square\nOptions:\n1. one red circle\n2. three blue star\n3. four yellow square\n4. two green triangle"
+         MODEL (raw): "<answer>1</answer>"   stored: "<answer>1</answer>"
+    [6] USER: "Incorrect. Please try again.\nGiven: four green square\nOptions:\n1. one red circle\n2. three blue star\n3. four yellow square\n4. two green triangle"
+         MODEL (raw): "<answer>3</answer>"   stored: "<answer>3</answer>"
+    [7] USER: "Incorrect. Please try again.\nGiven: four green square\nOptions:\n1. one red circle\n2. three blue star\n3. four yellow square\n4. two green triangle"
+         MODEL (raw): "<answer>4</answer>"   stored: "<answer>4</answer>"
+    [8] USER: "Correct!\nGiven: three green star\nOptions:\n1. three blue star\n2. one red circle\n3. two green triangle\n4. four yellow square"
+         MODEL (raw): "<answer>3</answer>"   stored: "<answer>3</answer>"
+    [9] USER: "Correct!\nGiven: one blue square\nOptions:\n1. three blue star\n2. one red circle\n3. two green triangle\n4. four yellow square"
+         MODEL (raw): "<answer>3</answer>"   stored: "<answer>3</answer>"
+    [10] USER: "Incorrect. Please try again.\nGiven: one blue square\nOptions:\n1. three blue star\n2. one red circle\n3. two green triangle\n4. four yellow square"
+         MODEL (raw): "<answer>1</answer>"   stored: "<answer>1</answer>"
+    [11] USER: "Correct!\nGiven: two red square\nOptions:\n1. four yellow square\n2. one red circle\n3. two green triangle\n4. three blue star"
+         MODEL (raw): "<answer>4</answer>"   stored: "<answer>4</answer>"
+    [12] USER: "Incorrect. Please try again.\nGiven: two red square\nOptions:\n1. four yellow square\n2. one red circle\n3. two green triangle\n4. three blue star"
+         MODEL (raw): "<answer>2</answer>"   stored: "<answer>2</answer>"
+  HEAVY:
+    [1] USER: "Given: four green circle\nOptions:\n1. four yellow square\n2. one red circle\n3. two green triangle\n4. three blue star"
+         MODEL (raw): "<answer>2</answer>"   stored: "<answer>2</answer>"
+    [2] USER: "Incorrect. Please try again.\nGiven: four green circle\nOptions:\n1. four yellow square\n2. one red circle\n3. two green triangle\n4. three blue star"
+         MODEL (raw): "<answer>1</answer>"   stored: "<answer>1</answer>"
+    [3] USER: "Incorrect. Please try again.\nGiven: four green circle\nOptions:\n1. four yellow square\n2. one red circle\n3. two green triangle\n4. three blue star"
+         MODEL (raw): "<answer>3</answer>"   stored: "<answer>3</answer>"
+    [4] USER: "Correct!\nGiven: three yellow circle\nOptions:\n1. three blue star\n2. two green triangle\n3. one red circle\n4. four yellow square"
+         MODEL (raw): "<answer>4</answer>"   stored: "<answer>4</answer>"
+    [5] USER: "Correct!\nGiven: four red square\nOptions:\n1. one red circle\n2. four yellow square\n3. three blue star\n4. two green triangle"
+         MODEL (raw): "<answer>2</answer>"   stored: "<answer>2</answer>"
+    [6] USER: "Incorrect. Please try again.\nGiven: four red square\nOptions:\n1. one red circle\n2. four yellow square\n3. three blue star\n4. two green triangle"
+         MODEL (raw): "<answer>1</answer>"   stored: "<answer>1</answer>"
+    [7] USER: "Correct!\nGiven: four green square\nOptions:\n1. one red circle\n2. three blue star\n3. four yellow square\n4. two green triangle"
+         MODEL (raw): "<answer>3</answer>"   stored: "<answer>3</answer>"
+    [8] USER: "Incorrect. Please try again.\nGiven: four green square\nOptions:\n1. one red circle\n2. three blue star\n3. four yellow square\n4. two green triangle"
+         MODEL (raw): "<answer>1</answer>"   stored: "<answer>1</answer>"
+    [9] USER: "Incorrect. Please try again.\nGiven: four green square\nOptions:\n1. one red circle\n2. three blue star\n3. four yellow square\n4. two green triangle"
+         MODEL (raw): "<answer>4</answer>"   stored: "<answer>4</answer>"
+    [10] USER: "Correct!\nGiven: three green star\nOptions:\n1. three blue star\n2. one red circle\n3. two green triangle\n4. four yellow square"
+         MODEL (raw): "<answer>1</answer>"   stored: "<answer>1</answer>"
+    [11] USER: "Incorrect. Please try again.\nGiven: three green star\nOptions:\n1. three blue star\n2. one red circle\n3. two green triangle\n4. four yellow square"
+         MODEL (raw): "<answer>3</answer>"   stored: "<answer>3</answer>"
+    [12] USER: "Correct!\nGiven: one blue square\nOptions:\n1. three blue star\n2. one red circle\n3. two green triangle\n4. four yellow square"
+         MODEL (raw): "<answer>1</answer>"   stored: "<answer>1</answer>"
+  LATE:
+    [1] USER: "Given: four green circle\nOptions:\n1. four yellow square\n2. one red circle\n3. two green triangle\n4. three blue star"
+         MODEL (raw): "<answer>2</answer>"   stored: "<answer>2</answer>"
+    [2] USER: "Incorrect. Please try again.\nGiven: four green circle\nOptions:\n1. four yellow square\n2. one red circle\n3. two green triangle\n4. three blue star"
+         MODEL (raw): "<answer>3</answer>"   stored: "<answer>3</answer>"
+    [3] USER: "Correct!\nGiven: three yellow circle\nOptions:\n1. three blue star\n2. two green triangle\n3. one red circle\n4. four yellow square"
+         MODEL (raw): "<answer>4</answer>"   stored: "<answer>4</answer>"
+    [4] USER: "Correct!\nGiven: four red square\nOptions:\n1. one red circle\n2. four yellow square\n3. three blue star\n4. two green triangle"
+         MODEL (raw): "<answer>2</answer>"   stored: "<answer>2</answer>"
+    [5] USER: "Incorrect. Please try again.\nGiven: four red square\nOptions:\n1. one red circle\n2. four yellow square\n3. three blue star\n4. two green triangle"
+         MODEL (raw): "<answer>1</answer>"   stored: "<answer>1</answer>"
+    [6] USER: "Correct!\nGiven: four green square\nOptions:\n1. one red circle\n2. three blue star\n3. four yellow square\n4. two green triangle"
+         MODEL (raw): "<answer>3</answer>"   stored: "<answer>3</answer>"
+    [7] USER: "Incorrect. Please try again.\nGiven: four green square\nOptions:\n1. one red circle\n2. three blue star\n3. four yellow square\n4. two green triangle"
+         MODEL (raw): "<answer>1</answer>"   stored: "<answer>1</answer>"
+    [8] USER: "Incorrect. Please try again.\nGiven: four green square\nOptions:\n1. one red circle\n2. three blue star\n3. four yellow square\n4. two green triangle"
+         MODEL (raw): "<answer>2</answer>"   stored: "<answer>2</answer>"
+    [9] USER: "Incorrect. Please try again.\nGiven: four green square\nOptions:\n1. one red circle\n2. three blue star\n3. four yellow square\n4. two green triangle"
+         MODEL (raw): "<answer>4</answer>"   stored: "<answer>4</answer>"
+    [10] USER: "Correct!\nGiven: three green star\nOptions:\n1. three blue star\n2. one red circle\n3. two green triangle\n4. four yellow square"
+         MODEL (raw): "<answer>1</answer>"   stored: "<answer>1</answer>"
+    [11] USER: "Incorrect. Please try again.\nGiven: three green star\nOptions:\n1. three blue star\n2. one red circle\n3. two green triangle\n4. four yellow square"
+         MODEL (raw): "<answer>3</answer>"   stored: "<answer>3</answer>"
+    [12] USER: "Correct!\nGiven: one blue square\nOptions:\n1. three blue star\n2. one red circle\n3. two green triangle\n4. four yellow square"
+         MODEL (raw): "<answer>1</answer>"   stored: "<answer>1</answer>"
+
+SPEND: {"source": "modal billing report --start 2026-12-03 --resolution h --json (complete hours only), the app lw600-r50b exactly", "checks": [{"utc": "2026-12-03T03:36:58Z", "run50b_usd": 0, "lw600_since_start_usd": 0, "rows": []}, {"utc": "2026-12-03T03:38:39Z", "run50b_usd": 0, "lw600_since_start_usd": 0, "rows": []}, {"utc": "2026-12-03T03:42:46Z", "run50b_usd": 0.28313547, "lw600_since_start_usd": 6.1515204699999995, "rows": [{"object_id": "ap-8etCNkITJuTVrW4vZxWUAC", "description": "lw600-r50b", "environment": "main", "interval_start": "2026-12-03T02:00:00", "cost": "0.28313547"}]}]}
+
+CHOICE ACCURACY (largest option-digit logit is the right option) beside the suite's score (greedy token)
+  INTACT     wcst     suite accuracy 0.479, choice accuracy 0.479 (per game ['0.453', '0.578', '0.406']), greedy token is an option digit 1.000
+  INTACT     rapm_mc  suite accuracy 0.700, choice accuracy 0.700 (per game ['0.700']), greedy token is an option digit 1.000
+  CONTROL    wcst     suite accuracy 0.510, choice accuracy 0.510 (per game ['0.484', '0.578', '0.469']), greedy token is an option digit 1.000
+  CONTROL    rapm_mc  suite accuracy 0.667, choice accuracy 0.667 (per game ['0.667']), greedy token is an option digit 1.000
+  HEAVY      wcst     suite accuracy 0.505, choice accuracy 0.505 (per game ['0.469', '0.562', '0.484']), greedy token is an option digit 1.000
+  HEAVY      rapm_mc  suite accuracy 0.700, choice accuracy 0.700 (per game ['0.700']), greedy token is an option digit 1.000
+  LATE       wcst     suite accuracy 0.505, choice accuracy 0.505 (per game ['0.531', '0.578', '0.406']), greedy token is an option digit 1.000
+  LATE       rapm_mc  suite accuracy 0.667, choice accuracy 0.667 (per game ['0.667']), greedy token is an option digit 1.000
+  EARLY      wcst     suite accuracy 0.521, choice accuracy 0.521 (per game ['0.453', '0.594', '0.516']), greedy token is an option digit 1.000
+  EARLY      rapm_mc  suite accuracy 0.633, choice accuracy 0.633 (per game ['0.633']), greedy token is an option digit 1.000
+  LIGHT      wcst     suite accuracy 0.479, choice accuracy 0.479 (per game ['0.438', '0.484', '0.516']), greedy token is an option digit 1.000
+  LIGHT      rapm_mc  suite accuracy 0.667, choice accuracy 0.667 (per game ['0.667']), greedy token is an option digit 1.000
+  MEDIUM     wcst     suite accuracy 0.521, choice accuracy 0.521 (per game ['0.500', '0.562', '0.500']), greedy token is an option digit 1.000
+  MEDIUM     rapm_mc  suite accuracy 0.633, choice accuracy 0.633 (per game ['0.633']), greedy token is an option digit 1.000
+  HEAVY-ZERO wcst     suite accuracy 0.422, choice accuracy 0.422 (per game ['0.422']), greedy token is an option digit 1.000
+  HEAVY-ZERO rapm_mc  suite accuracy 0.567, choice accuracy 0.567 (per game ['0.567']), greedy token is an option digit 1.000

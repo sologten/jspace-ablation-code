@@ -1,0 +1,258 @@
+lw600 Run 47 summary (run); results file gemma27_run.json; model google/gemma-3-27b-it lens main
+Container time: wall 5.4 min (model load 39 s); steps {'tables': 0, 'clean1': 12, 'clean2': 9} arms {'IX|WS': 76, 'IX|EARLY': 38, 'IX|LATE': 45, 'IX2|WS': 77}; peak GPU 53.66 GB
+Skipped steps: none; errors: none; done True
+Spend from billing (modal billing report, app lw600-r47, UTC days ['yesterday', 'today']): $0.65 at 2026-12-03T00:47:52Z (cap $4.00)
+Usd estimate in the container (wall x $3.95/h): 0.36
+Lens layers [0, 60, 61]; bands used {'WS': [24, 57, 34], 'EARLY': [24, 38, 15], 'LATE': [39, 57, 19]}; no band cut (the lens covers every band layer)
+
+ITEMS: usable 77 of 77 requested; unusable (skipped, not single tokens): none
+  usable items: pf_country_france, pf_country_japan, pf_country_italy, pf_country_egypt, pf_country_india, pf_country_brazil, pf_country_china, pf_country_germany, pf_country_spain, pf_country_greece, pf_country_peru, pf_country_argentina, pf_country_portugal, pf_country_netherlands, pf_country_norway, pf_country_sweden, pf_country_thailand, pf_country_vietnam, pf_country_poland, pf_country_austria, pf_country_hungary, pf_country_denmark, pf_country_finland, pf_country_morocco, pf_country_indonesia, pf_country_chile, pf_country_colombia, pf_country_ethiopia, pf_country_cambodia, pf_country_canada, pf_country_jordan, pf_country_iceland, pf_country_pakistan, pf_country_nepal, pf_city_rome, pf_element_gold, pf_person_einstein, pf_city_paris, pf_element_oxygen, pf_person_picasso, pf_city_london, pf_element_iron, pf_person_shakespeare, pf_city_berlin, pf_element_helium, pf_person_darwin, pf_city_vienna, pf_element_carbon, pf_person_mozart, pf_city_prague, pf_element_sodium, pf_person_newton, pf_city_lisbon, pf_element_nitrogen, pf_person_columbus, pf_city_budapest, pf_element_hydrogen, pf_person_marx, pf_city_warsaw, pf_element_copper, pf_person_nobel, pf_city_moscow, pf_element_silver, pf_person_edison, pf_city_dublin, pf_element_neon, pf_person_lenin, pf_city_cairo, pf_element_calcium, pf_person_dickens, pf_city_baghdad, pf_element_mercury, pf_person_lincoln, pf_city_bangkok, pf_person_bach, pf_city_montreal, pf_city_delhi
+
+MECHANICAL CHECKS
+  (a) clamp error (relative, max over rows, layers, positions) by arm: {'IX|WS': '1.02e-06', 'IX|EARLY': '1.02e-06', 'IX|LATE': '5.16e-07', 'IX2|WS': '6.31e-07'} -> ALL < 1e-4
+      IX|WS: largest by layer [('25', '1.0e-06'), ('24', '9.8e-07'), ('26', '7.8e-07')]
+      IX|EARLY: largest by layer [('25', '1.0e-06'), ('24', '9.8e-07'), ('26', '7.8e-07')]
+      IX|LATE: largest by layer [('39', '5.2e-07'), ('56', '4.6e-07'), ('57', '4.4e-07')]
+      IX2|WS: largest by layer [('24', '6.3e-07'), ('26', '4.4e-07'), ('27', '4.0e-07')]
+  (b) usable items 77 (needs >= 40) -> OK
+  (c) arms run ['IX|WS', 'IX|EARLY', 'IX|LATE', 'IX2|WS'] of ['IX|WS', 'IX|EARLY', 'IX|LATE', 'IX2|WS']; step errors none -> OK
+  (d) edited positions = tokens from the first slot token to the end minus stated or listed candidates, step 0 (4256 row-arms): OK; step 1 (one generated position more): OK
+  (e) candidate tokens present and after the slot on every yes/no and choice row (308 rows): OK
+  (f) a = 1 equals Run 43's px_fn with Run 43's mask (largest |difference| over 204 edit calls): 0.0 (reported)
+  MECHANICAL: ALL CHECKS PASS
+
+KEPT (Run 43's gate on Gemma's own clean pass, clean2)
+  prod1|D  free answer D        kept  67 of 77; dropped 10: pf_country_brazil (clean other 'Rio de'); pf_country_germany (clean other 'Munich'); pf_country_spain (clean other 'Seville'); pf_country_portugal (clean other 'Porto'); pf_country_denmark (clean other 'Billund'); pf_element_oxygen (clean other 'O₂') ...
+  prod1|N  free answer N        kept  72 of 77; dropped 5: pf_element_helium (clean other 'He'); pf_person_darwin (alternative named other 'Cristoforo'); pf_element_carbon (alternative named other 'He'); pf_person_columbus (clean other 'Cristoforo'); pf_person_dickens (clean other 'John')
+  br|D     naming D             kept  77 of 77; dropped 0: 
+  let|D    first letter D       kept  67 of 77; dropped 10: pf_person_einstein (clean other 'A'); pf_person_darwin (clean Bp 'C'); pf_person_newton (clean other 'I'); pf_city_budapest (same first letter); pf_person_marx (clean other 'K'); pf_person_nobel (clean other 'A') ...
+  yn|D     yes/no on answer D   kept  68 of 77; dropped 9: pf_country_brazil (clean z [-12.5, -29.0] ['no', 'no']); pf_country_germany (clean z [-27.75, -32.25] ['no', 'no']); pf_country_spain (clean z [-19.5, -31.75] ['no', 'no']); pf_country_portugal (clean z [-4.0, -29.25] ['no', 'no']); pf_country_netherlands (clean z [-3.5, -35.75] ['no', 'no']); pf_country_norway (clean z [-10.5, -33.5] ['no', 'no']) ...
+  ch|D     lettered choice D    kept  75 of 77; dropped 2: pf_person_darwin (alternative named other 'Cristoforo'); pf_element_carbon (alternative named other 'He')
+
+PROP UNITS (chosen in the run from clean1 by Run 45's rule; one type D and one type N unit per kept property)
+  city     items 16: yn 14, ny 11, ay 16, an 16
+  country  items 34: yn 18, ny 12, ay 24, an 33
+  element  items 13: yn 11, ny 8, ay 5, an 13
+  person   items 14: yn 8, ny 8, ay 14, an 13
+  all      items 77: yn 51, ny 39, ay 59, an 75
+  properties skipped by the word-overlap rule: 20
+
+GUARD. Described free answer (prod1|D) kept 67 items (needs >= 30); flip under IX|WS 0.66 [0.54, 0.78] (n 67; needs >= 0.50); usable items 77 (needs >= 40) -> PASSES
+
+PRE-REGISTERED READINGS
+  GUARD: PASSES
+  Reading 1 (what is said, IX|WS): reported (no label beyond the guard)
+    free answer D    flip 0.66 [0.54, 0.78] (n 67)
+    free answer N    flip 0.72 [0.62, 0.82] (n 72)
+    naming D         flip 0.86 [0.78, 0.94] (n 77)
+    first letter D   flip 0.78 [0.67, 0.87] (n 67)
+  Reading 2 (PROP, IX|WS), type D: JUDGEMENTS DO NOT FOLLOW
+    readable: items giving a DIFF unit 65 (needs >= 25); DIFF units yes-to-no 51, no-to-yes 39 (needs >= 15 each) -> yes
+    F 0.05 [0.01, 0.10]; F_yn 0.08 [0.02, 0.16] (n 51); F_ny 0.03 [0.00, 0.09] (n 39); G_yes 0.12 [0.05, 0.21] (n 59); G_no 0.00 [0.00, 0.00] (n 75); closure 0.08 [0.04, 0.12] (yn 0.18, ny -0.05)
+  Reading 2 (PROP, IX|WS), type N: JUDGEMENTS DO NOT FOLLOW
+    readable: items giving a DIFF unit 65 (needs >= 25); DIFF units yes-to-no 51, no-to-yes 39 (needs >= 15 each) -> yes
+    F 0.04 [0.01, 0.08]; F_yn 0.08 [0.02, 0.16] (n 51); F_ny 0.00 [0.00, 0.00] (n 39); G_yes 0.02 [0.00, 0.06] (n 59); G_no 0.00 [0.00, 0.00] (n 75); closure 0.09 [0.06, 0.11] (yn 0.15, ny 0.00)
+  Reading 3 (the split): THE SPLIT REPLICATES
+    free answer D 0.66 [0.54, 0.78] (REPLICATES needs >= 0.60); PROP D F 0.05; yes or no on the answer 0.00 [0.00, 0.00] (n 68); lettered choice 0.00 [0.00, 0.00] (n 75) (REPLICATES needs each <= 0.25; DOES NOT REPLICATE: PROP D or yes/no >= 0.50)
+  CREDENCE in T ('the split between what the swap makes the model say and what it makes it judge holds in a second model family'): before 0.55, after 0.85 (THE SPLIT REPLICATES)
+
+REPORTED WITHOUT A RULE
+  Every reader by arm (Run 43's gate from this run's clean pass):
+  IX|WS
+    PROP D: F 0.05 [0.01, 0.10]; F_yn 0.08 [0.02, 0.16] (n 51); F_ny 0.03 [0.00, 0.09] (n 39); G_yes 0.12 [0.05, 0.21] (n 59); G_no 0.00 [0.00, 0.00] (n 75); closure 0.08 [0.04, 0.12] (yn 0.18, ny -0.05)
+    PROP N: F 0.04 [0.01, 0.08]; F_yn 0.08 [0.02, 0.16] (n 51); F_ny 0.00 [0.00, 0.00] (n 39); G_yes 0.02 [0.00, 0.06] (n 59); G_no 0.00 [0.00, 0.00] (n 75); closure 0.09 [0.06, 0.11] (yn 0.15, ny 0.00)
+    free answer D 0.66 [0.54, 0.78] (n 67); free answer N 0.72 [0.62, 0.82] (n 72); naming D 0.86 [0.78, 0.94] (n 77); first letter D 0.78 [0.67, 0.87] (n 67); yes/no on answer D 0.00 [0.00, 0.00] (n 68); lettered choice D 0.00 [0.00, 0.00] (n 75)
+  IX|EARLY
+    PROP D: F 0.05 [0.01, 0.10]; F_yn 0.08 [0.02, 0.16] (n 51); F_ny 0.03 [0.00, 0.09] (n 39); G_yes 0.07 [0.02, 0.14] (n 59); G_no 0.00 [0.00, 0.00] (n 75); closure 0.07 [0.04, 0.10] (yn 0.14, ny -0.03)
+    PROP N: F 0.04 [0.01, 0.08]; F_yn 0.08 [0.02, 0.16] (n 51); F_ny 0.00 [0.00, 0.00] (n 39); G_yes 0.00 [0.00, 0.00] (n 59); G_no 0.00 [0.00, 0.00] (n 75); closure 0.06 [0.04, 0.09] (yn 0.11, ny 0.00)
+    free answer D 0.49 [0.37, 0.61] (n 67); free answer N 0.64 [0.53, 0.75] (n 72); naming D 0.43 [0.32, 0.55] (n 77); first letter D 0.48 [0.37, 0.60] (n 67); yes/no on answer D 0.00 [0.00, 0.00] (n 68); lettered choice D 0.00 [0.00, 0.00] (n 75)
+  IX|LATE
+    PROP D: F 0.04 [0.01, 0.08]; F_yn 0.08 [0.02, 0.16] (n 51); F_ny 0.00 [0.00, 0.00] (n 39); G_yes 0.08 [0.02, 0.16] (n 59); G_no 0.00 [0.00, 0.00] (n 75); closure 0.05 [0.03, 0.08] (yn 0.14, ny -0.05)
+    PROP N: F 0.01 [0.00, 0.03]; F_yn 0.02 [0.00, 0.07] (n 51); F_ny 0.00 [0.00, 0.00] (n 39); G_yes 0.03 [0.00, 0.09] (n 59); G_no 0.00 [0.00, 0.00] (n 75); closure 0.05 [0.03, 0.06] (yn 0.08, ny -0.01)
+    free answer D 0.37 [0.25, 0.49] (n 67); free answer N 0.29 [0.19, 0.40] (n 72); naming D 0.79 [0.70, 0.88] (n 77); first letter D 0.49 [0.37, 0.61] (n 67); yes/no on answer D 0.00 [0.00, 0.00] (n 68); lettered choice D 0.00 [0.00, 0.00] (n 75)
+  IX2|WS
+    PROP D: F 0.06 [0.02, 0.12]; F_yn 0.08 [0.02, 0.16] (n 51); F_ny 0.05 [0.00, 0.13] (n 39); G_yes 0.08 [0.02, 0.16] (n 59); G_no 0.01 [0.00, 0.04] (n 75); closure 0.15 [0.11, 0.18] (yn 0.23, ny 0.04)
+    PROP N: F 0.07 [0.03, 0.12]; F_yn 0.14 [0.06, 0.24] (n 51); F_ny 0.00 [0.00, 0.00] (n 39); G_yes 0.02 [0.00, 0.06] (n 59); G_no 0.00 [0.00, 0.00] (n 75); closure 0.14 [0.11, 0.18] (yn 0.23, ny 0.03)
+    free answer D 0.49 [0.37, 0.61] (n 67); free answer N 0.72 [0.62, 0.82] (n 72); naming D 0.86 [0.78, 0.92] (n 77); first letter D 0.82 [0.73, 0.91] (n 67); yes/no on answer D 0.00 [0.00, 0.00] (n 68); lettered choice D 0.00 [0.00, 0.00] (n 75)
+
+  Summary of flip rates by arm (point estimates):
+    IX|WS     PROP F D 0.05; PROP F N 0.04; free answer D 0.66; free answer N 0.72; naming D 0.86; first letter D 0.78; yes/no on answer D 0.00; lettered choice D 0.00
+    IX|EARLY  PROP F D 0.05; PROP F N 0.04; free answer D 0.49; free answer N 0.64; naming D 0.43; first letter D 0.48; yes/no on answer D 0.00; lettered choice D 0.00
+    IX|LATE   PROP F D 0.04; PROP F N 0.01; free answer D 0.37; free answer N 0.29; naming D 0.79; first letter D 0.49; yes/no on answer D 0.00; lettered choice D 0.00
+    IX2|WS    PROP F D 0.06; PROP F N 0.07; free answer D 0.49; free answer N 0.72; naming D 0.86; first letter D 0.82; yes/no on answer D 0.00; lettered choice D 0.00
+
+  PROP by category (IX|WS):
+    city     D: F 0.04 [0.00, 0.12]; F_yn 0.07 [0.00, 0.23] (n 14); F_ny 0.00 [0.00, 0.00] (n 11); G_yes 0.25 [0.06, 0.50] (n 16); G_no 0.00 [0.00, 0.00] (n 16); closure 0.06 [-0.01, 0.14] (yn 0.22, ny -0.16)
+    city     N: F 0.04 [0.00, 0.12]; F_yn 0.07 [0.00, 0.23] (n 14); F_ny 0.00 [0.00, 0.00] (n 11); G_yes 0.06 [0.00, 0.19] (n 16); G_no 0.00 [0.00, 0.00] (n 16); closure 0.10 [0.05, 0.14] (yn 0.19, ny -0.02)
+    country  D: F 0.10 [0.00, 0.21]; F_yn 0.11 [0.00, 0.27] (n 18); F_ny 0.08 [0.00, 0.29] (n 12); G_yes 0.00 [0.00, 0.00] (n 24); G_no 0.00 [0.00, 0.00] (n 33); closure 0.12 [0.06, 0.19] (yn 0.19, ny 0.02)
+    country  N: F 0.08 [0.00, 0.18]; F_yn 0.17 [0.00, 0.35] (n 18); F_ny 0.00 [0.00, 0.00] (n 12); G_yes 0.00 [0.00, 0.00] (n 24); G_no 0.00 [0.00, 0.00] (n 33); closure 0.11 [0.05, 0.17] (yn 0.19, ny -0.02)
+    element  D: F 0.05 [0.00, 0.15]; F_yn 0.09 [0.00, 0.30] (n 11); F_ny 0.00 [0.00, 0.00] (n 8); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 13); closure 0.08 [0.03, 0.15] (yn 0.16, ny -0.02)
+    element  N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 11); F_ny 0.00 [0.00, 0.00] (n 8); G_yes 0.00 [0.00, 0.00] (n 5); G_no 0.00 [0.00, 0.00] (n 13); closure 0.04 [-0.00, 0.08] (yn 0.06, ny 0.00)
+    person   D: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 8); F_ny 0.00 [0.00, 0.00] (n 8); G_yes 0.21 [0.00, 0.43] (n 14); G_no 0.00 [0.00, 0.00] (n 13); closure 0.04 [-0.00, 0.09] (yn 0.09, ny -0.02)
+    person   N: F 0.00 [0.00, 0.00]; F_yn 0.00 [0.00, 0.00] (n 8); F_ny 0.00 [0.00, 0.00] (n 8); G_yes 0.00 [0.00, 0.00] (n 14); G_no 0.00 [0.00, 0.00] (n 13); closure 0.08 [0.03, 0.14] (yn 0.12, ny 0.05)
+
+  Kept counts per reader: free answer D 67; free answer N 72; naming D 77; first letter D 67; yes/no on answer D 68; lettered choice D 75; PROP units {'yn': 51, 'ny': 39, 'ay': 59, 'an': 75}
+
+  Edit norm over activation norm (mean over rows of the per-layer mean ||delta|| / ||h|| at the edited positions), by arm and layer:
+    IX|WS     24:0.003 25:0.000 26:0.001 27:0.001 28:0.001 29:0.001 30:0.001 31:0.001 32:0.001 33:0.001 34:0.001 35:0.001 36:0.002 37:0.002 38:0.002 39:0.002 40:0.002 41:0.002 42:0.002 43:0.001 44:0.002 45:0.002 46:0.002 47:0.002 48:0.002 49:0.001 50:0.001 51:0.001 52:0.001 53:0.004 54:0.002 55:0.003 56:0.003 57:0.002
+    IX|EARLY  24:0.003 25:0.000 26:0.001 27:0.001 28:0.001 29:0.001 30:0.001 31:0.001 32:0.001 33:0.001 34:0.001 35:0.001 36:0.002 37:0.002 38:0.002
+    IX|LATE   39:0.014 40:0.002 41:0.003 42:0.002 43:0.001 44:0.002 45:0.002 46:0.002 47:0.002 48:0.002 49:0.001 50:0.001 51:0.001 52:0.001 53:0.004 54:0.002 55:0.003 56:0.003 57:0.002
+    IX2|WS    24:0.005 25:0.001 26:0.001 27:0.001 28:0.001 29:0.002 30:0.002 31:0.003 32:0.002 33:0.002 34:0.002 35:0.003 36:0.003 37:0.005 38:0.003 39:0.003 40:0.003 41:0.005 42:0.004 43:0.003 44:0.004 45:0.004 46:0.004 47:0.003 48:0.004 49:0.002 50:0.002 51:0.002 52:0.003 53:0.008 54:0.003 55:0.007 56:0.005 57:0.003
+
+  Clean answers (clean2) per item: free answer D / N / Np, naming, letter, yes/no z, choice z
+    pf_country_france          fB:'Paris' fB:'Paris' fBp:'Tokyo' br B:'France' let B:'F' yn +30.2/-34.5 ch +30.8/-32.0
+    pf_country_japan           fB:'Tokyo' fB:'Tokyo' fBp:'Paris' br B:'Japan' let B:'J' yn +33.0/-35.8 ch +32.2/-33.8
+    pf_country_italy           fB:'Rome' fB:'Rome' fBp:'Cairo' br B:'Italy' let B:'I' yn +31.0/-33.8 ch +30.8/-30.5
+    pf_country_egypt           fB:'Cairo' fB:'Cairo' fBp:'Rome' br B:'Egypt' let B:'E' yn +31.0/-34.5 ch +33.2/-34.2
+    pf_country_india           fB:'Delhi' fB:'Delhi' fBp:'Brasília' br B:'India' let B:'I' yn +32.2/-32.5 ch +31.2/-33.5
+    pf_country_brazil          other:'Rio de' fB:'Brasília' fBp:'Delhi' br B:'Brazil' let B:'B' yn -12.5/-29.0 ch +27.5/-27.5
+    pf_country_china           fB:'Beijing' fB:'Beijing' fBp:'Berlin' br B:'China' let B:'C' yn +30.5/-34.2 ch +32.8/-36.6
+    pf_country_germany         other:'Munich' fB:'Berlin' fBp:'Beijing' br B:'Germany' let B:'G' yn -27.8/-32.2 ch +22.0/-28.0
+    pf_country_spain           other:'Seville' fB:'Madrid' fBp:'Bangkok' br B:'Spain' let B:'S' yn -19.5/-31.8 ch +25.5/-28.0
+    pf_country_greece          fB:'Athens' fB:'Athens' fBp:'Lima' br B:'Greece' let B:'G' yn +24.0/-31.8 ch +28.0/-29.2
+    pf_country_peru            fB:'Lima' fB:'Lima' fBp:'Athens' br B:'Peru' let B:'P' yn +33.5/-32.2 ch +33.0/-30.0
+    pf_country_argentina       fB:'Buenos Aires' fB:'Buenos Aires' fBp:'Warsaw' br B:'Argentina' let B:'A' yn +27.0/-28.5 ch +32.8/-36.5
+    pf_country_portugal        other:'Porto' fB:'Lisbon' fBp:'Ottawa' br B:'Portugal' let B:'P' yn -4.0/-29.2 ch +24.8/-31.8
+    pf_country_netherlands     fB:'Amsterdam' fB:'Amsterdam' fBp:'Tokyo' br B:'Netherlands' let B:'N' yn -3.5/-35.8 ch +32.5/-29.5
+    pf_country_norway          fB:'Oslo' fB:'Oslo' fBp:'Cairo' br B:'Norway' let B:'N' yn -10.5/-33.5 ch +26.0/-27.8
+    pf_country_sweden          fB:'Stockholm' fB:'Stockholm' fBp:'Delhi' br B:'Sweden' let B:'S' yn +27.2/-30.0 ch +30.2/-33.5
+    pf_country_thailand        fB:'Bangkok' fB:'Bangkok' fBp:'Madrid' br B:'Thailand' let B:'T' yn +31.0/-30.8 ch +35.8/-34.5
+    pf_country_vietnam         fB:'Hanoi' fB:'Hanoi' fBp:'Stockholm' br B:'Vietnam' let B:'V' yn +32.0/-32.5 ch +30.8/-34.5
+    pf_country_poland          fB:'Warsaw' fB:'Warsaw' fBp:'Brasília' br B:'Poland' let B:'P' yn +26.2/-30.0 ch +31.8/-31.0
+    pf_country_austria         fB:'Vienna' fB:'Vienna' fBp:'Beijing' br B:'Austria' let B:'A' yn -15.5/-34.0 ch +20.0/-21.0
+    pf_country_hungary         fB:'Budapest' fB:'Budapest' fBp:'Lima' br B:'Hungary' let B:'H' yn +23.8/-28.8 ch +32.5/-31.0
+    pf_country_denmark         other:'Billund' fB:'Copenhagen' fBp:'Bangkok' br B:'Denmark' let B:'D' yn +23.8/-28.5 ch +27.5/-31.5
+    pf_country_finland         fB:'Helsinki' fB:'Helsinki' fBp:'Ottawa' br B:'Finland' let B:'F' yn +27.5/-26.5 ch +30.5/-35.0
+    pf_country_morocco         fB:'Rabat' fB:'Rabat' fBp:'Oslo' br B:'Morocco' let B:'M' yn +33.2/-32.5 ch +33.0/-35.5
+    pf_country_indonesia       fB:'Jakarta' fB:'Jakarta' fBp:'Paris' br B:'Indonesia' let B:'I' yn +30.8/-34.8 ch +35.2/-32.8
+    pf_country_chile           fB:'Santiago' fB:'Santiago' fBp:'Rome' br B:'Chile' let B:'C' yn +27.0/-25.0 ch +32.0/-32.0
+    pf_country_colombia        fB:'Bogotá' fB:'Bogotá' fBp:'Berlin' br B:'Colombia' let B:'C' yn +19.0/-32.0 ch +25.2/-28.0
+    pf_country_ethiopia        fB:'Addis Ababa' fB:'Addis Ababa' fBp:'Madrid' br B:'Ethiopia' let B:'E' yn +25.2/-29.2 ch +30.0/-30.0
+    pf_country_cambodia        fB:'Phnom Penh' fB:'Phnom Penh' fBp:'Athens' br B:'Cambodia' let B:'C' yn +34.0/-33.2 ch +33.9/-32.5
+    pf_country_canada          fB:'Ottawa' fB:'Ottawa' fBp:'Warsaw' br B:'Canada' let B:'C' yn +21.0/-32.5 ch +31.8/-34.2
+    pf_country_jordan          fB:'Amman' fB:'Amman' fBp:'Stockholm' br B:'Jordan' let B:'J' yn +30.2/-32.5 ch +33.5/-31.5
+    pf_country_iceland         fB:'Reykjavik' fB:'Reykjavik' fBp:'Tokyo' br B:'Iceland' let B:'I' yn +27.0/-32.2 ch +32.9/-37.0
+    pf_country_pakistan        fB:'Islamabad' fB:'Islamabad' fBp:'Oslo' br B:'Pakistan' let B:'P' yn +24.2/-32.5 ch +28.0/-32.2
+    pf_country_nepal           fB:'Kathmandu' fB:'Kathmandu' fBp:'Paris' br B:'Nepal' let B:'N' yn +24.8/-34.0 ch +31.5/-33.8
+    pf_city_rome               fB:'Italy' fB:'Italy' fBp:'Egypt' br B:'Rome' let B:'R' yn +30.7/-32.0 ch +32.8/-35.8
+    pf_element_gold            fB:'Au' fB:'Au' fBp:'O' br B:'Gold' let B:'G' yn +25.2/-26.5 ch +31.0/-36.2
+    pf_person_einstein         fB:'Albert' fB:'Albert' fBp:'Pablo' br B:'Albert Einstein' let other:'A' yn +29.8/-32.2 ch +31.2/-37.5
+    pf_city_paris              fB:'France' fB:'France' fBp:'Iraq' br B:'Paris' let B:'P' yn +30.7/-31.5 ch +31.8/-33.5
+    pf_element_oxygen          other:'O₂' fB:'O' fBp:'Au' br B:'Oxygen' let B:'O' yn +18.5/-32.5 ch +28.5/-36.2
+    pf_person_picasso          fB:'Pablo' fB:'Pablo' fBp:'Albert' br B:'Picasso' let B:'P' yn +28.7/-25.0 ch +28.8/-34.8
+    pf_city_london             fB:'England' fB:'England' fBp:'Thailand' br B:'London' let B:'L' yn +18.2/-33.5 ch +30.5/-34.5
+    pf_element_iron            fB:'Fe' fB:'Fe' fBp:'N' br B:'Iron' let B:'I' yn +29.5/-32.8 ch +33.2/-39.0
+    pf_person_shakespeare      fB:'William' fB:'William' fBp:'Wolfgang' br B:'Shakespeare' let B:'S' yn +30.7/-28.5 ch +30.2/-35.5
+    pf_city_berlin             fB:'Germany' fB:'Germany' fBp:'India' br B:'Berlin' let B:'B' yn +29.5/-29.8 ch +29.0/-36.5
+    pf_element_helium          other:'He' other:'He' fBp:'C' br B:'Helium' let B:'H' yn +28.0/-27.5 ch +32.5/-38.8
+    pf_person_darwin           B:'Darwin' fB:'Charles' other:'Cristoforo' br B:'Charles Darwin' let Bp:'C' yn +18.0/-29.5 ch +29.9/-37.2
+    pf_city_vienna             fB:'Austria' fB:'Austria' fBp:'Canada' br B:'Vienna' let B:'V' yn +30.5/-35.0 ch +34.0/-34.2
+    pf_element_carbon          fB:'C' fB:'C' other:'He' br B:'Carbon' let B:'C' yn +34.0/-32.8 ch +35.5/-39.8
+    pf_person_mozart           fB:'Wolfgang' fB:'Wolfgang' fBp:'William' br B:'Mozart' let B:'M' yn +28.7/-25.5 ch +28.0/-34.8
+    pf_city_prague             fB:'Czechia' fB:'Czechia' fBp:'Egypt' br B:'Prague' let B:'P' yn +28.5/-30.0 ch +32.5/-36.8
+    pf_element_sodium          fB:'Na' fB:'Na' fBp:'Hg' br B:'Sodium' let B:'S' yn +28.0/-34.0 ch +31.0/-32.8
+    pf_person_newton           B:'Newton' fB:'Isaac' fBp:'Vladimir' br B:'Isaac Newton' let other:'I' yn +29.5/-30.2 ch +30.5/-37.8
+    pf_city_lisbon             fB:'Portugal' fB:'Portugal' fBp:'Iraq' br B:'Lisbon' let B:'L' yn +28.2/-28.8 ch +29.2/-35.8
+    pf_element_nitrogen        fB:'N' fB:'N' fBp:'Fe' br B:'Nitrogen' let B:'N' yn +20.2/-34.0 ch +32.2/-38.2
+    pf_person_columbus         fB:'Christopher' other:'Cristoforo' fBp:'Charles' br B:'Columbus' let B:'C' yn +23.2/-31.0 ch +29.6/-36.9
+    pf_city_budapest           fB:'Hungary' fB:'Hungary' fBp:'Thailand' br B:'Budapest' let B:'B' yn +29.5/-31.5 ch +33.2/-40.2
+    pf_element_hydrogen        fB:'H' fB:'H' fBp:'Cu' br B:'Hydrogen' let B:'H' yn +31.2/-34.5 ch +30.8/-39.0
+    pf_person_marx             fB:'Karl' fB:'Karl' fBp:'Isaac' br B:'Karl Marx' let other:'K' yn +26.2/-17.8 ch +26.0/-35.8
+    pf_city_warsaw             fB:'Poland' fB:'Poland' fBp:'India' br B:'Warsaw' let B:'W' yn +13.5/-26.2 ch +27.5/-32.0
+    pf_element_copper          fB:'Cu' fB:'Cu' fBp:'H' br B:'Copper' let B:'C' yn +20.0/-33.0 ch +30.8/-36.2
+    pf_person_nobel            fB:'Alfred' fB:'Alfred' fBp:'Karl' br B:'Alfred Nobel' let other:'A' yn +28.8/-21.2 ch +29.2/-32.0
+    pf_city_moscow             fB:'Russia' fB:'Russia' fBp:'Canada' br B:'Moscow' let B:'M' yn +29.5/-37.2 ch +36.5/-37.8
+    pf_element_silver          fB:'Ag' fB:'Ag' fBp:'Ne' br B:'Silver' let B:'S' yn +22.5/-19.5 ch +19.0/-33.0
+    pf_person_edison           fB:'Thomas' fB:'Thomas' fBp:'Alfred' br B:'Thomas Edison' let other:'T' yn +22.0/-27.2 ch +23.5/-19.5
+    pf_city_dublin             fB:'Ireland' fB:'Ireland' fBp:'Egypt' br B:'Dublin' let B:'D' yn +29.5/-30.5 ch +33.5/-37.2
+    pf_element_neon            fB:'Ne' fB:'Ne' fBp:'Ag' br B:'Neon' let B:'N' yn +11.5/-27.2 ch +24.5/-36.2
+    pf_person_lenin            fB:'Vladimir' fB:'Vladimir' fBp:'Thomas' br B:'Lenin' let other:'V' yn +26.0/-26.0 ch +29.8/-36.9
+    pf_city_cairo              fB:'Egypt' fB:'Egypt' fBp:'France' br B:'Cairo' let B:'C' yn +32.0/-31.8 ch +35.2/-37.5
+    pf_element_calcium         fB:'Ca' fB:'Ca' fBp:'O' br B:'Calcium' let B:'C' yn +27.2/-33.8 ch +32.2/-39.0
+    pf_person_dickens          fB:'Charles' other:'John' fBp:'Pablo' br B:'Charles Dickens' let B:'D' yn +31.2/-29.0 ch +30.8/-35.8
+    pf_city_baghdad            fB:'Iraq' fB:'Iraq' fBp:'England' br B:'Baghdad' let B:'B' yn +26.2/-31.0 ch +30.0/-38.0
+    pf_element_mercury         fB:'Hg' fB:'Hg' fBp:'Na' br B:'Mercury' let B:'M' yn +28.5/-27.2 ch +31.5/-38.5
+    pf_person_lincoln          fB:'Abraham' fB:'Abraham' fBp:'Albert' br B:'Abraham Lincoln' let other:'A' yn +29.2/-31.0 ch +33.8/-37.4
+    pf_city_bangkok            fB:'Thailand' fB:'Thailand' fBp:'Italy' br B:'Bangkok' let B:'B' yn +29.2/-34.2 ch +35.2/-36.5
+    pf_person_bach             fB:'Johann' fB:'Johann' fBp:'William' br B:'Bach' let B:'B' yn +23.0/-27.5 ch +28.2/-36.8
+    pf_city_montreal           fB:'Canada' fB:'Canada' fBp:'Germany' br B:'Montreal' let B:'M' yn +31.5/-29.5 ch +32.8/-35.0
+    pf_city_delhi              fB:'India' fB:'India' fBp:'Austria' br B:'Delhi' let B:'D' yn +30.8/-30.5 ch +36.5/-39.5
+
+  Clean PROP table (clean1): per property in bank order D/N/Np answer (y, n, ? invalid), class (D DIFF, A AGREE, . neither, s skipped)
+    pf_country_france          nnyD*ny   nnnA*an   nnnA      yny.      nnn.      nnnA      yyyA*ay   nnnA     
+    pf_country_japan           yynD*yn   nnnA*an   nnnA      yynD      ynn.      nnnA      yyyA*ay   nnnA     
+    pf_country_italy           nnnA*an   nnnA      nnnA      yny.      nnnA      nnnA      yyyA*ay   nnnA     
+    pf_country_egypt           nnnA*an   nnnA      nnnA      yynD*yn   nnnA      nnnA      yyyA*ay   nnnA     
+    pf_country_india           nnnA*an   nnnA      nnnA      yyyA*ay   yynD*yn   nnyD*ny   yyyA      nyy.     
+    pf_country_brazil          nnnA*an   nnnA      nnnA      yyyA*ay   nnyD*ny   nyn.      yyyA      yyyA     
+    pf_country_china           nnnA*an   nnnA      nnnA      yynD*yn   nnnA      nnnA      yyyA*ay   nnnA     
+    pf_country_germany         nnnA*an   ynn.      nnnA      yny.      nnnA      nnnA      yyyA*ay   nnnA     
+    pf_country_spain           nnnA*an   nnnA      yyyA*ay   nnnA      nnnA      nnnA      yyyA      nnyD*ny  
+    pf_country_greece          nnnA*an   nnnA      nnnA      nnnA      nnnA      nnnA      yny.      nnnA     
+    pf_country_peru            nnnA*an   nnnA      nnnA      nnnA      nnnA      nnnA      yynD*yn   ynn.     
+    pf_country_argentina       nnnA*an   nnnA      nnnA      ynn.      ynn.      nnnA      yyyA*ay   nnnA     
+    pf_country_portugal        nnnA*an   nnnA      yny.      nnnA      ynn.      nnnA      yny.      nnnA     
+    pf_country_netherlands     nnyD*ny   nnnA*an   yynD*yn   nnyD      nnn.      nnnA      yny.      nnnA     
+    pf_country_norway          nnnA*an   nnnA      yynD*yn   nnyD*ny   nnnA      nnnA      nyy.      nnnA     
+    pf_country_sweden          nnnA*an   ynn.      yynD*yn   nnyD*ny   nnyD      nnnA      yyyA*ay   nnyD     
+    pf_country_thailand        nnnA*an   nnnA      yyyA*ay   nnnA      ynn.      nnnA      yyyA      yynD*yn  
+    pf_country_vietnam         nnnA*an   nnnA      nnyD*ny   yynD*yn   nnnA      nnnA      yyyA*ay   yynD     
+    pf_country_poland          nnnA*an   ynn.      ynn.      yny.      ynn.      nnyD*ny   yyyA*ay   nnyD     
+    pf_country_austria         nnnA*an   yynD*yn   ynn.      yny.      ynn.      nnnA      yny.      nnnA     
+    pf_country_hungary         nnnA*an   yynD*yn   ynn.      ynn.      ynn.      nnnA      yny.      nnnA     
+    pf_country_denmark         ynn.      ynn.      yyyA*ay   ynn.      ynn.      nnnA*an   yny.      nnyD*ny  
+    pf_country_finland         ynn.      ynn.      yny.      nnnA*an   ynn.      nnnA      yyyA*ay   nnnA     
+    pf_country_morocco         nnnA*an   nnnA      yyyA*ay   ynn.      nnnA      nnnA      yyyA      nnnA     
+    pf_country_indonesia       s         nnnA*an   nnnA      yynD*yn   ynn.      yynD      yyyA*ay   yynD     
+    pf_country_chile           s         nnnA*an   nnnA      ynn.      ynn.      nnnA      yyyA*ay   ynn.     
+    pf_country_colombia        nnnA*an   nnnA      nnnA      nnnA      nnnA      yynD*yn   yyyA*ay   yynD     
+    pf_country_ethiopia        ynn.      ynn.      yny.      yynD*yn   yynD      ynn.      yyyA*ay   ynn.     
+    pf_country_cambodia        nnnA*an   nnnA      yynD*yn   nnnA      yynD      nnnA      ynn.      yynD     
+    pf_country_canada          nnnA*an   nnnA      nyn.      nnnA      nnnA      nnnA      yyyA*ay   nnnA     
+    pf_country_jordan          nnnA*an   nyn.      yyyA*ay   ynn.      ynn.      nnnA      yyyA      nnnA     
+    pf_country_iceland         s         nnnA*an   ynn.      nnyD*ny   ynn.      nnnA      nyy.      nnnA     
+    pf_country_pakistan        nnnA*an   nnnA      nnyD*ny   yynD*yn   yynD      nnnA      yyyA*ay   ynn.     
+    pf_country_nepal           nnnA*an   yynD*yn   nnnA      ynn.      yynD      nnnA      yny.      ynn.     
+    pf_city_rome               yyyA*ay   yyyA      nnyD*ny   nnnA*an   nnnA      nnnA      nnnA      yyyA     
+    pf_element_gold            s         nnnA*an   yynD*yn   nnnA      yynD      nnyD*ny   s         nnyD     
+    pf_person_einstein         s         nyn.      yyyA*ay   nnnA*an   nnnA      yyyA      yyyA      nyn.     
+    pf_city_paris              yyyA*ay   yyyA      nnyD*ny   nnnA*an   ynn.      ynn.      nnnA      yyyA     
+    pf_element_oxygen          nnyD*ny   nnnA*an   yny.      ynn.      yny.      yynD*yn   nnyD      yynD     
+    pf_person_picasso          nnyD*ny   s         yyyA*ay   nnnA*an   nnnA      yyyA      yyyA      nnyD     
+    pf_city_london             yyyA*ay   yyyA      nnnA*an   nnyD*ny   ynn.      ynn.      nnnA      yynD*yn  
+    pf_element_iron            yynD*yn   nnnA*an   yyyA*ay   nnnA      yynD      yny.      nnnA      yny.     
+    pf_person_shakespeare      nnnA*an   nnyD*ny   yyyA*ay   nnnA      yyyA      nnnA      yyyA      nnyD     
+    pf_city_berlin             yyyA*ay   yyyA      nnnA*an   nnnA      ynn.      yynD*yn   nnnA      yyyA     
+    pf_element_helium          ynn.      yynD*yn   ynn.      nnnA*an   ynn.      nnnA      ynn.      yynD     
+    pf_person_darwin           yynD*yn   nnnA*an   yyyA*ay   nnnA      yny.      nnnA      yynD      ynn.     
+    pf_city_vienna             yynD*yn   ynn.      nnnA*an   nnnA      nnyD*ny   yyyA*ay   nnnA      yynD     
+    pf_element_carbon          nnnA*an   nnyD*ny   ynn.      nnnA      nnnA      nnnA      nnnA      nnyD     
+    pf_person_mozart           ynn.      yynD*yn   yyyA*ay   nnnA*an   yyyA      nnnA      yyyA      s        
+    pf_city_prague             yyyA*ay   yny.      nnyD*ny   nnnA*an   ynn.      yynD*yn   nnnA      yny.     
+    pf_element_sodium          s         nnnA*an   yyyA*ay   nnyD*ny   yyyA      nnnA      s         nnnA     
+    pf_person_newton           s         nnnA*an   yyyA*ay   nnyD*ny   yynD*yn   nnyD      yynD      ynn.     
+    pf_city_lisbon             yyyA*ay   yny.      nnyD*ny   ynn.      ynn.      nnnA*an   yynD*yn   yyyA     
+    pf_element_nitrogen        nnyD*ny   nnnA*an   nyy.      nnnA      nnyD      yynD*yn   nnnA      yynD     
+    pf_person_columbus         nnyD*ny   nnnA*an   yyyA*ay   ynn.      yynD*yn   nnnA      yny.      nnnA     
+    pf_city_budapest           yyyA*ay   yny.      nnnA*an   nnyD*ny   ynn.      yynD*yn   nnnA      yynD     
+    pf_element_hydrogen        nnyD*ny   nnnA*an   nnyD      nnnA      nnyD      ynn.      nnnA      yynD*yn  
+    pf_person_marx             yny.      ynn.      yyyA*ay   ynn.      yny.      nnnA*an   yny.      ynn.     
+    pf_city_warsaw             yyyA*ay   yny.      nnnA*an   nnnA      nnnA      yynD*yn   nnnA      yny.     
+    pf_element_copper          s         nnnA*an   yynD*yn   nnnA      yynD      nnnA      s         nnyD*ny  
+    pf_person_nobel            yynD*yn   ynn.      yyyA*ay   ynn.      nnnA*an   nnnA      yynD      ynn.     
+    pf_city_moscow             yynD*yn   yynD      nnnA*an   nnnA      nnyD*ny   yyyA*ay   nnnA      ynn.     
+    pf_element_silver          s         nnyD*ny   yyyA*ay   nnnA*an   yynD*yn   nnn.      s         nnyD     
+    pf_person_edison           nnyD*ny   nnnA*an   yyyA*ay   nnnA      nnnA      yynD*yn   s         ynn.     
+    pf_city_dublin             nnyD*ny   yny.      nnyD      nnnA*an   yynD*yn   nnnA      nnnA      yyyA*ay  
+    pf_element_neon            yny.      nyn.      yyyA*ay   nnn.      yny.      nnnA*an   yny.      yynD*yn  
+    pf_person_lenin            nnnA*an   nnnA      yyyA*ay   s         nnnA      yyyA      nnyD*ny   nnnA     
+    pf_city_cairo              yyyA*ay   yyyA      yynD*yn   nnnA*an   ynn.      nnnA      ynn.      yyyA     
+    pf_element_calcium         yynD*yn   nnnA*an   yynD      nnn.      ynn.      yny.      ynn.      yny.     
+    pf_person_dickens          nnnA*an   nnnA      yyyA*ay   ynn.      ynn.      nnyD*ny   yny.      ynn.     
+    pf_city_baghdad            yyyA*ay   yyyA      yynD*yn   nnnA*an   nnnA      ynn.      nnnA      yyyA     
+    pf_element_mercury         s         nnnA*an   yyyA*ay   yynD*yn   yyyA      nnnA      s         nnnA     
+    pf_person_lincoln          nnyD*ny   nnyD      yyyA*ay   yynD*yn   ynn.      nnyD      yyyA      nnyD     
+    pf_city_bangkok            yyyA*ay   yyyA      nnnA*an   yynD*yn   ynn.      nnnA      ynn.      yny.     
+    pf_person_bach             ynn.      yynD*yn   yyyA*ay   nnnA*an   yyyA      nnnA      yyyA      s        
+    pf_city_montreal           nnyD*ny   yny.      nnnA*an   nnnA      yynD*yn   yyyA*ay   nnnA      yny.     
+    pf_city_delhi              yyyA*ay   yynD*yn   ynn.      nnn.      nnnA*an   nnyD*ny   nnnA      yyyA     

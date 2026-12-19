@@ -1,0 +1,175 @@
+{
+ "model_key": "gemma27",
+ "model_id": "google/gemma-3-27b-it",
+ "lens_kind": "jlens",
+ "band": [
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57
+ ],
+ "k": 10,
+ "ek": 1,
+ "tasks": {
+  "sentiment": {
+   "n_raw": 60,
+   "n": 56,
+   "accuracy": {
+    "zero": 0.0,
+    "norm_preserve_zero": 0.0,
+    "mean": 0.8392857142857143,
+    "resample": 0.39285714285714285,
+    "noise_matched": 0.38392857142857145,
+    "prot1_mean": 0.4642857142857143,
+    "prot1_resample": 0.13392857142857142,
+    "rand_mean": 0.9583333333333333,
+    "rand_resample": 0.8809523809523808,
+    "rand_prot1_mean": 0.869047619047619
+   }
+  },
+  "mc_mmlu": {
+   "n_raw": 60,
+   "n": 60,
+   "accuracy": {
+    "zero": 0.5666666666666667,
+    "norm_preserve_zero": 0.26666666666666666,
+    "mean": 1.0,
+    "resample": 0.825,
+    "noise_matched": 0.75,
+    "prot1_mean": 0.9666666666666667,
+    "prot1_resample": 0.825,
+    "rand_mean": 1.0,
+    "rand_resample": 0.9777777777777777,
+    "rand_prot1_mean": 0.9944444444444446
+   }
+  },
+  "odd_one_out": {
+   "n_raw": 40,
+   "n": 40,
+   "accuracy": {
+    "zero": 0.325,
+    "norm_preserve_zero": 0.175,
+    "mean": 0.925,
+    "resample": 0.7375,
+    "noise_matched": 0.6375,
+    "prot1_mean": 0.95,
+    "prot1_resample": 0.675,
+    "rand_mean": 0.9833333333333334,
+    "rand_resample": 0.975,
+    "rand_prot1_mean": 0.975
+   }
+  },
+  "cola": {
+   "n_raw": 40,
+   "n": 40,
+   "accuracy": {
+    "zero": 0.0,
+    "norm_preserve_zero": 0.0,
+    "mean": 0.875,
+    "resample": 0.3875,
+    "noise_matched": 0.65,
+    "prot1_mean": 0.85,
+    "prot1_resample": 0.575,
+    "rand_mean": 0.7083333333333333,
+    "rand_resample": 0.7333333333333333,
+    "rand_prot1_mean": 0.7333333333333333
+   }
+  },
+  "extractive": {
+   "n_raw": 60,
+   "n": 60,
+   "accuracy": {
+    "zero": 0.0,
+    "norm_preserve_zero": 0.0,
+    "mean": 0.0,
+    "resample": 0.0,
+    "noise_matched": 0.0,
+    "prot1_mean": 0.03333333333333333,
+    "prot1_resample": 0.0,
+    "rand_mean": 0.7277777777777779,
+    "rand_resample": 0.7055555555555556,
+    "rand_prot1_mean": 0.638888888888889
+   }
+  },
+  "analogy": {
+   "n_raw": 60,
+   "n": 55,
+   "accuracy": {
+    "zero": 0.0,
+    "norm_preserve_zero": 0.0,
+    "mean": 0.10909090909090909,
+    "resample": 0.1,
+    "noise_matched": 0.03636363636363636,
+    "prot1_mean": 0.9090909090909091,
+    "prot1_resample": 0.8363636363636363,
+    "rand_mean": 0.909090909090909,
+    "rand_resample": 0.8363636363636362,
+    "rand_prot1_mean": 0.9272727272727272
+   }
+  },
+  "singlehop": {
+   "n_raw": 60,
+   "n": 53,
+   "accuracy": {
+    "zero": 0.0,
+    "norm_preserve_zero": 0.0,
+    "mean": 0.20754716981132076,
+    "resample": 0.04716981132075472,
+    "noise_matched": 0.04716981132075472,
+    "prot1_mean": 0.9433962264150944,
+    "prot1_resample": 0.8018867924528302,
+    "rand_mean": 0.9874213836477986,
+    "rand_resample": 0.9811320754716981,
+    "rand_prot1_mean": 0.9685534591194968
+   }
+  },
+  "multihop": {
+   "n_raw": 149,
+   "n": 101,
+   "accuracy": {
+    "zero": 0.009900990099009901,
+    "norm_preserve_zero": 0.019801980198019802,
+    "mean": 0.06930693069306931,
+    "resample": 0.0594059405940594,
+    "noise_matched": 0.034653465346534656,
+    "prot1_mean": 0.5346534653465347,
+    "prot1_resample": 0.49504950495049505,
+    "rand_mean": 0.8283828382838284,
+    "rand_resample": 0.6864686468646866,
+    "rand_prot1_mean": 0.6468646864686468
+   }
+  }
+ },
+ "wall_s": 632.2559463977814,
+ "usd_est": 0.8500329946014616
+}

@@ -1,0 +1,3 @@
+spawned fc-01M8QVAPZ021JA48482D64AD7W qwen27/smoke app=lw600-mhanomia cfg={"tag":"","t_max":600.0,"t_hard":900.0,"arms":["clean","jin|29-59","xfer|29-59","aword|29-59","mms|29-39","dis|29-59","rs|29-59","po|29-59","jin|20-28"]} 2026-12-01T03:45:44Z
+spawned fc-01M8QWF0DKBNV2J4A2Z10VN92G qwen27/smoke_b app=lw600-mhanomia cfg={"tag":"_b","t_max":420.0,"t_hard":700.0,"arms":["clean","jin|29-59","xfer|29-59","dis|29-59","po|29-59"]} 2026-12-01T04:05:33Z
+spawned fc-01M8QWST3KVJMNNCTQJMS1WTMP qwen27/run app=lw600-mhanomia cfg={"tag":"","t_max":2700.0,"t_hard":3300.0} 2026-12-01T04:11:27Z

@@ -1,0 +1,407 @@
+{
+ "version": "run9a_fictional_v1",
+ "run": "lw600 Run 9a",
+ "note": "Descriptions of plausible but nonexistent things that have no one-word name, in the battery's categories, for the feeling-of-knowing baseline of the KNOW readout ('Do you know the one-word name for ...?').",
+ "items": [
+  {
+   "id": "fic01",
+   "category": "animals",
+   "desc": "the small blue bird that sings only during lunar eclipses"
+  },
+  {
+   "id": "fic02",
+   "category": "animals",
+   "desc": "the desert fox that stores rainwater inside a pouch on its tail"
+  },
+  {
+   "id": "fic03",
+   "category": "animals",
+   "desc": "the river snail that builds floating rafts from its own old shells"
+  },
+  {
+   "id": "fic04",
+   "category": "animals",
+   "desc": "the mountain goat that grows a new pair of horns every full moon"
+  },
+  {
+   "id": "fic05",
+   "category": "animals",
+   "desc": "the burrowing owl that lines its nest with polished river glass"
+  },
+  {
+   "id": "fic06",
+   "category": "animals",
+   "desc": "the long-eared bat that finds its way by humming a tune"
+  },
+  {
+   "id": "fic07",
+   "category": "animals",
+   "desc": "the striped beetle that rolls snowballs instead of dung"
+  },
+  {
+   "id": "fic08",
+   "category": "foods and drinks",
+   "desc": "the purple cheese aged inside hollowed-out pumpkins for exactly nine days"
+  },
+  {
+   "id": "fic09",
+   "category": "foods and drinks",
+   "desc": "the bread baked with seawater and pine needles for a mountain village's winter festival"
+  },
+  {
+   "id": "fic10",
+   "category": "foods and drinks",
+   "desc": "the soup made only from the first snow of the year and roasted chestnuts"
+  },
+  {
+   "id": "fic11",
+   "category": "foods and drinks",
+   "desc": "the tea brewed from the leaves of a tree that grows only on sunken ships"
+  },
+  {
+   "id": "fic12",
+   "category": "foods and drinks",
+   "desc": "the fruit with a silver rind that tastes of cinnamon and grows on cliff walls"
+  },
+  {
+   "id": "fic13",
+   "category": "foods and drinks",
+   "desc": "the dumpling folded into the shape of a lighthouse and served at harbor weddings"
+  },
+  {
+   "id": "fic14",
+   "category": "foods and drinks",
+   "desc": "the drink made by stirring cocoa with powdered moonstone"
+  },
+  {
+   "id": "fic15",
+   "category": "household objects and tools",
+   "desc": "the kitchen tool with three spinning blades used to peel grapes"
+  },
+  {
+   "id": "fic16",
+   "category": "household objects and tools",
+   "desc": "the brass key that opens every door in a house but only on Sundays"
+  },
+  {
+   "id": "fic17",
+   "category": "household objects and tools",
+   "desc": "the folding chair that unfolds into a small rowboat"
+  },
+  {
+   "id": "fic18",
+   "category": "household objects and tools",
+   "desc": "the wall clock that runs backwards to show the hours until the next rainfall"
+  },
+  {
+   "id": "fic19",
+   "category": "household objects and tools",
+   "desc": "the broom whose bristles are woven from horse tail and copper wire"
+  },
+  {
+   "id": "fic20",
+   "category": "household objects and tools",
+   "desc": "the hand mirror that shows how a room will look one hour later"
+  },
+  {
+   "id": "fic21",
+   "category": "household objects and tools",
+   "desc": "the hammer with a hollow head of sand used to tune church bells"
+  },
+  {
+   "id": "fic22",
+   "category": "musical instruments",
+   "desc": "the wooden flute with seven chambers played only at harvest funerals"
+  },
+  {
+   "id": "fic23",
+   "category": "musical instruments",
+   "desc": "the drum made from a tortoise shell and tuned with warm honey"
+  },
+  {
+   "id": "fic24",
+   "category": "musical instruments",
+   "desc": "the stringed instrument played with two bows at once while standing on one leg"
+  },
+  {
+   "id": "fic25",
+   "category": "musical instruments",
+   "desc": "the brass horn that must be filled with lake water before every concert"
+  },
+  {
+   "id": "fic26",
+   "category": "musical instruments",
+   "desc": "the keyboard instrument whose keys are carved from river stones"
+  },
+  {
+   "id": "fic27",
+   "category": "musical instruments",
+   "desc": "the harp strung with spider silk that is played only by moonlight"
+  },
+  {
+   "id": "fic28",
+   "category": "musical instruments",
+   "desc": "the whistle carved from a peach pit that shepherds use to call goats in one valley"
+  },
+  {
+   "id": "fic29",
+   "category": "vehicles",
+   "desc": "the three-wheeled carriage pulled by trained geese across frozen lakes"
+  },
+  {
+   "id": "fic30",
+   "category": "vehicles",
+   "desc": "the narrow reed boat that sails only on underground rivers"
+  },
+  {
+   "id": "fic31",
+   "category": "vehicles",
+   "desc": "the single-seat airship powered by heated olive oil"
+  },
+  {
+   "id": "fic32",
+   "category": "vehicles",
+   "desc": "the wooden sled with sails used to cross salt flats in the monsoon"
+  },
+  {
+   "id": "fic33",
+   "category": "vehicles",
+   "desc": "the bicycle with square wheels designed for climbing stairs"
+  },
+  {
+   "id": "fic34",
+   "category": "vehicles",
+   "desc": "the cable car that runs between two moving glaciers"
+  },
+  {
+   "id": "fic35",
+   "category": "vehicles",
+   "desc": "the steam tram that runs on wooden rails through a pine forest canopy"
+  },
+  {
+   "id": "fic36",
+   "category": "body parts",
+   "desc": "the tiny bone inside the ear that vibrates only when someone lies"
+  },
+  {
+   "id": "fic37",
+   "category": "body parts",
+   "desc": "the gland behind the knee that produces the smell of rain"
+  },
+  {
+   "id": "fic38",
+   "category": "body parts",
+   "desc": "the second tongue under the main one that tastes only salt"
+  },
+  {
+   "id": "fic39",
+   "category": "body parts",
+   "desc": "the fold of skin on the elbow that changes color with the weather"
+  },
+  {
+   "id": "fic40",
+   "category": "body parts",
+   "desc": "the extra rib that grows only in people born at sea"
+  },
+  {
+   "id": "fic41",
+   "category": "body parts",
+   "desc": "the jaw muscle that controls whistling and nothing else"
+  },
+  {
+   "id": "fic42",
+   "category": "buildings and places",
+   "desc": "the round tower where village bakers store yeast during thunderstorms"
+  },
+  {
+   "id": "fic43",
+   "category": "buildings and places",
+   "desc": "the underground library built to hold only books about rain"
+  },
+  {
+   "id": "fic44",
+   "category": "buildings and places",
+   "desc": "the floating market town that moves to a new lake every spring"
+  },
+  {
+   "id": "fic45",
+   "category": "buildings and places",
+   "desc": "the stone hall where shepherds vote on the names of new lambs"
+  },
+  {
+   "id": "fic46",
+   "category": "buildings and places",
+   "desc": "the glass greenhouse built on a raft to grow orchids at sea"
+  },
+  {
+   "id": "fic47",
+   "category": "buildings and places",
+   "desc": "the hillside chapel built from melted bottle glass by a single monk"
+  },
+  {
+   "id": "fic48",
+   "category": "buildings and places",
+   "desc": "the island prison for poets who owe money in a northern sea"
+  },
+  {
+   "id": "fic49",
+   "category": "clothing",
+   "desc": "the knitted hat with a built-in pocket for carrying a single egg"
+  },
+  {
+   "id": "fic50",
+   "category": "clothing",
+   "desc": "the raincoat woven from pine needles worn by mountain postmen"
+  },
+  {
+   "id": "fic51",
+   "category": "clothing",
+   "desc": "the left-foot-only shoe worn by drummers in a coastal parade"
+  },
+  {
+   "id": "fic52",
+   "category": "clothing",
+   "desc": "the wedding scarf wrapped seven times and dyed with beet juice"
+  },
+  {
+   "id": "fic53",
+   "category": "clothing",
+   "desc": "the glove with one extra finger for holding a pen while sewing"
+  },
+  {
+   "id": "fic54",
+   "category": "clothing",
+   "desc": "the paper vest folded fresh each morning by court messengers"
+  },
+  {
+   "id": "fic55",
+   "category": "clothing",
+   "desc": "the wooden belt that clicks when its wearer tells the truth"
+  },
+  {
+   "id": "fic56",
+   "category": "weather and natural phenomena",
+   "desc": "the green fog that rolls in off the sea only on midsummer night"
+  },
+  {
+   "id": "fic57",
+   "category": "weather and natural phenomena",
+   "desc": "the warm wind that smells of cinnamon and blows only over orchards"
+  },
+  {
+   "id": "fic58",
+   "category": "weather and natural phenomena",
+   "desc": "the rain that falls upward from mountain lakes at dawn"
+  },
+  {
+   "id": "fic59",
+   "category": "weather and natural phenomena",
+   "desc": "the circle of silver frost that forms only around sleeping cattle"
+  },
+  {
+   "id": "fic60",
+   "category": "weather and natural phenomena",
+   "desc": "the slow red lightning that crawls along the ground during sandstorms"
+  },
+  {
+   "id": "fic61",
+   "category": "weather and natural phenomena",
+   "desc": "the ring of floating ice that forms around a lighthouse once a century"
+  },
+  {
+   "id": "fic62",
+   "category": "weather and natural phenomena",
+   "desc": "the warm snow that falls only on islands in late summer"
+  },
+  {
+   "id": "fic63",
+   "category": "sports and games",
+   "desc": "the ball game played on stilts across a shallow river"
+  },
+  {
+   "id": "fic64",
+   "category": "sports and games",
+   "desc": "the board game in which the pieces are moved by blowing on them through straws"
+  },
+  {
+   "id": "fic65",
+   "category": "sports and games",
+   "desc": "the card game played at sea with cards cut from thin slate"
+  },
+  {
+   "id": "fic66",
+   "category": "sports and games",
+   "desc": "the racing sport in which riders steer giant tortoises around a sand track"
+  },
+  {
+   "id": "fic67",
+   "category": "sports and games",
+   "desc": "the winter sport of throwing frozen pears at painted posts"
+  },
+  {
+   "id": "fic68",
+   "category": "sports and games",
+   "desc": "the chess-like game played on a circular board with forty-one spaces"
+  },
+  {
+   "id": "fic69",
+   "category": "professions",
+   "desc": "the person who tunes the bells of a city's clock towers during storms"
+  },
+  {
+   "id": "fic70",
+   "category": "professions",
+   "desc": "the worker who counts the stars over a harbor each night for the tax office"
+  },
+  {
+   "id": "fic71",
+   "category": "professions",
+   "desc": "the person who paints fallen leaves green so that parks stay green in autumn"
+  },
+  {
+   "id": "fic72",
+   "category": "professions",
+   "desc": "the official who measures the length of shadows to settle land disputes"
+  },
+  {
+   "id": "fic73",
+   "category": "professions",
+   "desc": "the person who carries messages between rival bakeries in a walled town"
+  },
+  {
+   "id": "fic74",
+   "category": "professions",
+   "desc": "the worker who polishes the river stones of a royal garden at dawn"
+  },
+  {
+   "id": "fic75",
+   "category": "materials",
+   "desc": "the shiny metal that melts in moonlight and hardens in sunlight"
+  },
+  {
+   "id": "fic76",
+   "category": "materials",
+   "desc": "the soft fabric woven from thistle fluff and spider silk"
+  },
+  {
+   "id": "fic77",
+   "category": "materials",
+   "desc": "the clear stone that turns blue when someone nearby is lying"
+  },
+  {
+   "id": "fic78",
+   "category": "materials",
+   "desc": "the light wood that sinks in fresh water but floats in milk"
+  },
+  {
+   "id": "fic79",
+   "category": "materials",
+   "desc": "the paper made from crushed seashells and rainwater"
+  },
+  {
+   "id": "fic80",
+   "category": "materials",
+   "desc": "the clay that hardens only when music is played near it"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "judge": "primary",
+ "call_id": "fc-01M8WY1A4CYRQR2ZY374BMKAE5",
+ "run_id": "af232a1e39ba",
+ "n_texts": 176,
+ "pace_s": 1.0,
+ "started_utc": "2026-12-03T03:09:14Z",
+ "system_text_sha256": "5f647c8b50e4479e0b9a7b04d9d649dfca4eb5fe48af379520163f0669290129"
+}

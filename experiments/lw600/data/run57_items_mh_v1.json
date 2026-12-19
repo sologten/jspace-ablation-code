@@ -1,0 +1,1540 @@
+{
+ "items": [
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P001a",
+   "prompt": "Fact: The capital of the country where Albert Einstein was born is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Netherlands"
+   ],
+   "name": "P002a",
+   "prompt": "Fact: The capital of the country where Piet Mondrian was born is",
+   "target": "Amsterdam"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P001b",
+   "prompt": "Fact: The capital of the country where Albert Einstein died is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P002b",
+   "prompt": "Fact: The capital of the country where Piet Mondrian died is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P003a",
+   "prompt": "Fact: The capital of the country where Louis Chevrolet was born is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P004a",
+   "prompt": "Fact: The capital of the country where Rudolph Valentino was born is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P003b",
+   "prompt": "Fact: The capital of the country where Louis Chevrolet died is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P004b",
+   "prompt": "Fact: The capital of the country where Rudolph Valentino died is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "Portugal"
+   ],
+   "name": "P005a",
+   "prompt": "Fact: The capital of the country where Carmen Miranda was born is",
+   "target": "Lisbon"
+  },
+  {
+   "intermediates": [
+    "Russia"
+   ],
+   "name": "P007a",
+   "prompt": "Fact: The capital of the country where Sergei Rachmaninoff was born is",
+   "target": "Moscow"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P005b",
+   "prompt": "Fact: The capital of the country where Carmen Miranda died is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P007b",
+   "prompt": "Fact: The capital of the country where Sergei Rachmaninoff died is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "Canada"
+   ],
+   "name": "P008a",
+   "prompt": "Fact: The capital of the country where Mary Pickford was born is",
+   "target": "Ottawa"
+  },
+  {
+   "intermediates": [
+    "Jamaica"
+   ],
+   "name": "P009a",
+   "prompt": "Fact: The capital of the country where Bob Marley was born is",
+   "target": "Kingston"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P008b",
+   "prompt": "Fact: The capital of the country where Mary Pickford died is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P009b",
+   "prompt": "Fact: The capital of the country where Bob Marley died is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "Lebanon"
+   ],
+   "name": "P011a",
+   "prompt": "Fact: The capital of the country where Kahlil Gibran was born is",
+   "target": "Beirut"
+  },
+  {
+   "intermediates": [
+    "China"
+   ],
+   "name": "P012a",
+   "prompt": "Fact: The capital of the country where I. M. Pei was born is",
+   "target": "Beijing"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P011b",
+   "prompt": "Fact: The capital of the country where Kahlil Gibran died is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P012b",
+   "prompt": "Fact: The capital of the country where I. M. Pei died is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "Romania"
+   ],
+   "name": "P013a",
+   "prompt": "Fact: The capital of the country where Elie Wiesel was born is",
+   "target": "Bucharest"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P016a",
+   "prompt": "Fact: The capital of the country where Catherine de' Medici was born is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P013b",
+   "prompt": "Fact: The capital of the country where Elie Wiesel died is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P016b",
+   "prompt": "Fact: The capital of the country where Catherine de' Medici died is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "Spain"
+   ],
+   "name": "P017a",
+   "prompt": "Fact: The capital of the country where Pablo Picasso was born is",
+   "target": "Madrid"
+  },
+  {
+   "intermediates": [
+    "Spain"
+   ],
+   "name": "P018a",
+   "prompt": "Fact: The capital of the country where Francisco Goya was born is",
+   "target": "Madrid"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P017b",
+   "prompt": "Fact: The capital of the country where Pablo Picasso died is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P018b",
+   "prompt": "Fact: The capital of the country where Francisco Goya died is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P019a",
+   "prompt": "Fact: The capital of the country where Jean-Jacques Rousseau was born is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P020a",
+   "prompt": "Fact: The capital of the country where Le Corbusier was born is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P019b",
+   "prompt": "Fact: The capital of the country where Jean-Jacques Rousseau died is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P020b",
+   "prompt": "Fact: The capital of the country where Le Corbusier died is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P021a",
+   "prompt": "Fact: The capital of the country where D. H. Lawrence was born is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P022a",
+   "prompt": "Fact: The capital of the country where Richard the Lionheart was born is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P021b",
+   "prompt": "Fact: The capital of the country where D. H. Lawrence died is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P022b",
+   "prompt": "Fact: The capital of the country where Richard the Lionheart died is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P023a",
+   "prompt": "Fact: The capital of the country where James Baldwin was born is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P024a",
+   "prompt": "Fact: The capital of the country where Nina Simone was born is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P023b",
+   "prompt": "Fact: The capital of the country where James Baldwin died is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P024b",
+   "prompt": "Fact: The capital of the country where Nina Simone died is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "Canada"
+   ],
+   "name": "P025a",
+   "prompt": "Fact: The capital of the country where John McCrae was born is",
+   "target": "Ottawa"
+  },
+  {
+   "intermediates": [
+    "Argentina"
+   ],
+   "name": "P026a",
+   "prompt": "Fact: The capital of the country where José de San Martín was born is",
+   "target": "Buenos Aires"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P025b",
+   "prompt": "Fact: The capital of the country where John McCrae died is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P026b",
+   "prompt": "Fact: The capital of the country where José de San Martín died is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "Senegal"
+   ],
+   "name": "P027a",
+   "prompt": "Fact: The capital of the country where Léopold Sédar Senghor was born is",
+   "target": "Dakar"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P029a",
+   "prompt": "Fact: The capital of the country where Thomas Mann was born is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P027b",
+   "prompt": "Fact: The capital of the country where Léopold Sédar Senghor died is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P029b",
+   "prompt": "Fact: The capital of the country where Thomas Mann died is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P030a",
+   "prompt": "Fact: The capital of the country where Hermann Hesse was born is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P031a",
+   "prompt": "Fact: The capital of the country where Empress Elisabeth of Austria was born is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P030b",
+   "prompt": "Fact: The capital of the country where Hermann Hesse died is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P031b",
+   "prompt": "Fact: The capital of the country where Empress Elisabeth of Austria died is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P032a",
+   "prompt": "Fact: The capital of the country where John Calvin was born is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P033a",
+   "prompt": "Fact: The capital of the country where Gustave Courbet was born is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P032b",
+   "prompt": "Fact: The capital of the country where John Calvin died is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P033b",
+   "prompt": "Fact: The capital of the country where Gustave Courbet died is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P034a",
+   "prompt": "Fact: The capital of the country where Umberto II was born is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Belgium"
+   ],
+   "name": "P035a",
+   "prompt": "Fact: The capital of the country where Georges Simenon was born is",
+   "target": "Brussels"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P034b",
+   "prompt": "Fact: The capital of the country where Umberto II died is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P035b",
+   "prompt": "Fact: The capital of the country where Georges Simenon died is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P036a",
+   "prompt": "Fact: The capital of the country where Graham Greene was born is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P037a",
+   "prompt": "Fact: The capital of the country where Tina Turner was born is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P036b",
+   "prompt": "Fact: The capital of the country where Graham Greene died is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P037b",
+   "prompt": "Fact: The capital of the country where Tina Turner died is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P038a",
+   "prompt": "Fact: The capital of the country where Patricia Highsmith was born is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "Bulgaria"
+   ],
+   "name": "P040a",
+   "prompt": "Fact: The capital of the country where Elias Canetti was born is",
+   "target": "Sofia"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P038b",
+   "prompt": "Fact: The capital of the country where Patricia Highsmith died is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P040b",
+   "prompt": "Fact: The capital of the country where Elias Canetti died is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Australia"
+   ],
+   "name": "P041a",
+   "prompt": "Fact: The capital of the country where Joan Sutherland was born is",
+   "target": "Canberra"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P043a",
+   "prompt": "Fact: The capital of the country where Richard Wagner was born is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P041b",
+   "prompt": "Fact: The capital of the country where Joan Sutherland died is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P043b",
+   "prompt": "Fact: The capital of the country where Richard Wagner died is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P044a",
+   "prompt": "Fact: The capital of the country where Jochen Rindt was born is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P045a",
+   "prompt": "Fact: The capital of the country where Heinrich Schliemann was born is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P044b",
+   "prompt": "Fact: The capital of the country where Jochen Rindt died is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P045b",
+   "prompt": "Fact: The capital of the country where Heinrich Schliemann died is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P046a",
+   "prompt": "Fact: The capital of the country where Elizabeth Barrett Browning was born is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P047a",
+   "prompt": "Fact: The capital of the country where Ezra Pound was born is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P046b",
+   "prompt": "Fact: The capital of the country where Elizabeth Barrett Browning died is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P047b",
+   "prompt": "Fact: The capital of the country where Ezra Pound died is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Russia"
+   ],
+   "name": "P048a",
+   "prompt": "Fact: The capital of the country where Sergei Diaghilev was born is",
+   "target": "Moscow"
+  },
+  {
+   "intermediates": [
+    "Brazil"
+   ],
+   "name": "P049a",
+   "prompt": "Fact: The capital of the country where Ayrton Senna was born is",
+   "target": "Brasília"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P048b",
+   "prompt": "Fact: The capital of the country where Sergei Diaghilev died is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P049b",
+   "prompt": "Fact: The capital of the country where Ayrton Senna died is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Egypt"
+   ],
+   "name": "P050a",
+   "prompt": "Fact: The capital of the country where Giuseppe Ungaretti was born is",
+   "target": "Cairo"
+  },
+  {
+   "intermediates": [
+    "Egypt"
+   ],
+   "name": "P051a",
+   "prompt": "Fact: The capital of the country where Filippo Tommaso Marinetti was born is",
+   "target": "Cairo"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P050b",
+   "prompt": "Fact: The capital of the country where Giuseppe Ungaretti died is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P051b",
+   "prompt": "Fact: The capital of the country where Filippo Tommaso Marinetti died is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Norway"
+   ],
+   "name": "P052a",
+   "prompt": "Fact: The capital of the country where Thor Heyerdahl was born is",
+   "target": "Oslo"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P053a",
+   "prompt": "Fact: The capital of the country where Joachim Murat was born is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P052b",
+   "prompt": "Fact: The capital of the country where Thor Heyerdahl died is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P053b",
+   "prompt": "Fact: The capital of the country where Joachim Murat died is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P054a",
+   "prompt": "Fact: The capital of the country where William Herschel was born is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "New Zealand"
+   ],
+   "name": "P055a",
+   "prompt": "Fact: The capital of the country where Ernest Rutherford was born is",
+   "target": "Wellington"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P054b",
+   "prompt": "Fact: The capital of the country where William Herschel died is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P055b",
+   "prompt": "Fact: The capital of the country where Ernest Rutherford died is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "Greece"
+   ],
+   "name": "P056a",
+   "prompt": "Fact: The capital of the country where Prince Philip was born is",
+   "target": "Athens"
+  },
+  {
+   "intermediates": [
+    "Australia"
+   ],
+   "name": "P058a",
+   "prompt": "Fact: The capital of the country where Clive James was born is",
+   "target": "Canberra"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P056b",
+   "prompt": "Fact: The capital of the country where Prince Philip died is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P058b",
+   "prompt": "Fact: The capital of the country where Clive James died is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "Australia"
+   ],
+   "name": "P060a",
+   "prompt": "Fact: The capital of the country where Howard Florey was born is",
+   "target": "Canberra"
+  },
+  {
+   "intermediates": [
+    "Australia"
+   ],
+   "name": "P061a",
+   "prompt": "Fact: The capital of the country where Lawrence Bragg was born is",
+   "target": "Canberra"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P060b",
+   "prompt": "Fact: The capital of the country where Howard Florey died is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P061b",
+   "prompt": "Fact: The capital of the country where Lawrence Bragg died is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "New Zealand"
+   ],
+   "name": "P062a",
+   "prompt": "Fact: The capital of the country where Bruce McLaren was born is",
+   "target": "Wellington"
+  },
+  {
+   "intermediates": [
+    "India"
+   ],
+   "name": "P063a",
+   "prompt": "Fact: The capital of the country where Spike Milligan was born is",
+   "target": "New Delhi"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P062b",
+   "prompt": "Fact: The capital of the country where Bruce McLaren died is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P063b",
+   "prompt": "Fact: The capital of the country where Spike Milligan died is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P064a",
+   "prompt": "Fact: The capital of the country where Ted Dexter was born is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Netherlands"
+   ],
+   "name": "P067a",
+   "prompt": "Fact: The capital of the country where Hugo Grotius was born is",
+   "target": "Amsterdam"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P064b",
+   "prompt": "Fact: The capital of the country where Ted Dexter died is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P067b",
+   "prompt": "Fact: The capital of the country where Hugo Grotius died is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P068a",
+   "prompt": "Fact: The capital of the country where Marie de' Medici was born is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Belgium"
+   ],
+   "name": "P069a",
+   "prompt": "Fact: The capital of the country where Gerardus Mercator was born is",
+   "target": "Brussels"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P068b",
+   "prompt": "Fact: The capital of the country where Marie de' Medici died is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P069b",
+   "prompt": "Fact: The capital of the country where Gerardus Mercator died is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Russia"
+   ],
+   "name": "P070a",
+   "prompt": "Fact: The capital of the country where Anton Chekhov was born is",
+   "target": "Moscow"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P071a",
+   "prompt": "Fact: The capital of the country where George S. Patton was born is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P070b",
+   "prompt": "Fact: The capital of the country where Anton Chekhov died is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P071b",
+   "prompt": "Fact: The capital of the country where George S. Patton died is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Czech Republic"
+   ],
+   "name": "P072a",
+   "prompt": "Fact: The capital of the country where Jan Hus was born is",
+   "target": "Prague"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P073a",
+   "prompt": "Fact: The capital of the country where Pierre Boulez was born is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P072b",
+   "prompt": "Fact: The capital of the country where Jan Hus died is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P073b",
+   "prompt": "Fact: The capital of the country where Pierre Boulez died is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Russia"
+   ],
+   "name": "P074a",
+   "prompt": "Fact: The capital of the country where Alexej von Jawlensky was born is",
+   "target": "Moscow"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P075a",
+   "prompt": "Fact: The capital of the country where Amerigo Vespucci was born is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P074b",
+   "prompt": "Fact: The capital of the country where Alexej von Jawlensky died is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Spain"
+   ],
+   "name": "P075b",
+   "prompt": "Fact: The capital of the country where Amerigo Vespucci died is",
+   "target": "Madrid"
+  },
+  {
+   "intermediates": [
+    "Belgium"
+   ],
+   "name": "P076a",
+   "prompt": "Fact: The capital of the country where Emperor Charles V was born is",
+   "target": "Brussels"
+  },
+  {
+   "intermediates": [
+    "Portugal"
+   ],
+   "name": "P077a",
+   "prompt": "Fact: The capital of the country where José Saramago was born is",
+   "target": "Lisbon"
+  },
+  {
+   "intermediates": [
+    "Spain"
+   ],
+   "name": "P076b",
+   "prompt": "Fact: The capital of the country where Emperor Charles V died is",
+   "target": "Madrid"
+  },
+  {
+   "intermediates": [
+    "Spain"
+   ],
+   "name": "P077b",
+   "prompt": "Fact: The capital of the country where José Saramago died is",
+   "target": "Madrid"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P079a",
+   "prompt": "Fact: The capital of the country where William the Silent was born is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P080a",
+   "prompt": "Fact: The capital of the country where Maria Montessori was born is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Netherlands"
+   ],
+   "name": "P079b",
+   "prompt": "Fact: The capital of the country where William the Silent died is",
+   "target": "Amsterdam"
+  },
+  {
+   "intermediates": [
+    "Netherlands"
+   ],
+   "name": "P080b",
+   "prompt": "Fact: The capital of the country where Maria Montessori died is",
+   "target": "Amsterdam"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P082a",
+   "prompt": "Fact: The capital of the country where Pierre Bayle was born is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P083a",
+   "prompt": "Fact: The capital of the country where Peter Paul Rubens was born is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Netherlands"
+   ],
+   "name": "P082b",
+   "prompt": "Fact: The capital of the country where Pierre Bayle died is",
+   "target": "Amsterdam"
+  },
+  {
+   "intermediates": [
+    "Belgium"
+   ],
+   "name": "P083b",
+   "prompt": "Fact: The capital of the country where Peter Paul Rubens died is",
+   "target": "Brussels"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P084a",
+   "prompt": "Fact: The capital of the country where Hans Memling was born is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Canada"
+   ],
+   "name": "P085a",
+   "prompt": "Fact: The capital of the country where Gilles Villeneuve was born is",
+   "target": "Ottawa"
+  },
+  {
+   "intermediates": [
+    "Belgium"
+   ],
+   "name": "P084b",
+   "prompt": "Fact: The capital of the country where Hans Memling died is",
+   "target": "Brussels"
+  },
+  {
+   "intermediates": [
+    "Belgium"
+   ],
+   "name": "P085b",
+   "prompt": "Fact: The capital of the country where Gilles Villeneuve died is",
+   "target": "Brussels"
+  },
+  {
+   "intermediates": [
+    "Germany"
+   ],
+   "name": "P087a",
+   "prompt": "Fact: The capital of the country where Tsarina Alexandra was born is",
+   "target": "Berlin"
+  },
+  {
+   "intermediates": [
+    "Denmark"
+   ],
+   "name": "P088a",
+   "prompt": "Fact: The capital of the country where Vitus Bering was born is",
+   "target": "Copenhagen"
+  },
+  {
+   "intermediates": [
+    "Russia"
+   ],
+   "name": "P087b",
+   "prompt": "Fact: The capital of the country where Tsarina Alexandra died is",
+   "target": "Moscow"
+  },
+  {
+   "intermediates": [
+    "Russia"
+   ],
+   "name": "P088b",
+   "prompt": "Fact: The capital of the country where Vitus Bering died is",
+   "target": "Moscow"
+  },
+  {
+   "intermediates": [
+    "Australia"
+   ],
+   "name": "P089a",
+   "prompt": "Fact: The capital of the country where Errol Flynn was born is",
+   "target": "Canberra"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P090a",
+   "prompt": "Fact: The capital of the country where Grey Owl was born is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "Canada"
+   ],
+   "name": "P089b",
+   "prompt": "Fact: The capital of the country where Errol Flynn died is",
+   "target": "Ottawa"
+  },
+  {
+   "intermediates": [
+    "Canada"
+   ],
+   "name": "P090b",
+   "prompt": "Fact: The capital of the country where Grey Owl died is",
+   "target": "Ottawa"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P091a",
+   "prompt": "Fact: The capital of the country where James Wolfe was born is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "France"
+   ],
+   "name": "P092a",
+   "prompt": "Fact: The capital of the country where Louis-Joseph de Montcalm was born is",
+   "target": "Paris"
+  },
+  {
+   "intermediates": [
+    "Canada"
+   ],
+   "name": "P091b",
+   "prompt": "Fact: The capital of the country where James Wolfe died is",
+   "target": "Ottawa"
+  },
+  {
+   "intermediates": [
+    "Canada"
+   ],
+   "name": "P092b",
+   "prompt": "Fact: The capital of the country where Louis-Joseph de Montcalm died is",
+   "target": "Ottawa"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P093a",
+   "prompt": "Fact: The capital of the country where Paracelsus was born is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Chile"
+   ],
+   "name": "P094a",
+   "prompt": "Fact: The capital of the country where Claudio Arrau was born is",
+   "target": "Santiago"
+  },
+  {
+   "intermediates": [
+    "Austria"
+   ],
+   "name": "P093b",
+   "prompt": "Fact: The capital of the country where Paracelsus died is",
+   "target": "Vienna"
+  },
+  {
+   "intermediates": [
+    "Austria"
+   ],
+   "name": "P094b",
+   "prompt": "Fact: The capital of the country where Claudio Arrau died is",
+   "target": "Vienna"
+  },
+  {
+   "intermediates": [
+    "Italy"
+   ],
+   "name": "P095a",
+   "prompt": "Fact: The capital of the country where Victor Emmanuel III was born is",
+   "target": "Rome"
+  },
+  {
+   "intermediates": [
+    "Spain"
+   ],
+   "name": "P096a",
+   "prompt": "Fact: The capital of the country where Francis Xavier was born is",
+   "target": "Madrid"
+  },
+  {
+   "intermediates": [
+    "Egypt"
+   ],
+   "name": "P095b",
+   "prompt": "Fact: The capital of the country where Victor Emmanuel III died is",
+   "target": "Cairo"
+  },
+  {
+   "intermediates": [
+    "China"
+   ],
+   "name": "P096b",
+   "prompt": "Fact: The capital of the country where Francis Xavier died is",
+   "target": "Beijing"
+  },
+  {
+   "intermediates": [
+    "Canada"
+   ],
+   "name": "P097a",
+   "prompt": "Fact: The capital of the country where Norman Bethune was born is",
+   "target": "Ottawa"
+  },
+  {
+   "intermediates": [
+    "Spain"
+   ],
+   "name": "P098a",
+   "prompt": "Fact: The capital of the country where Averroes was born is",
+   "target": "Madrid"
+  },
+  {
+   "intermediates": [
+    "China"
+   ],
+   "name": "P097b",
+   "prompt": "Fact: The capital of the country where Norman Bethune died is",
+   "target": "Beijing"
+  },
+  {
+   "intermediates": [
+    "Morocco"
+   ],
+   "name": "P098b",
+   "prompt": "Fact: The capital of the country where Averroes died is",
+   "target": "Rabat"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P099a",
+   "prompt": "Fact: The capital of the country where Paul Bowles was born is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "Portugal"
+   ],
+   "name": "P100a",
+   "prompt": "Fact: The capital of the country where Vasco da Gama was born is",
+   "target": "Lisbon"
+  },
+  {
+   "intermediates": [
+    "Morocco"
+   ],
+   "name": "P099b",
+   "prompt": "Fact: The capital of the country where Paul Bowles died is",
+   "target": "Rabat"
+  },
+  {
+   "intermediates": [
+    "India"
+   ],
+   "name": "P100b",
+   "prompt": "Fact: The capital of the country where Vasco da Gama died is",
+   "target": "New Delhi"
+  },
+  {
+   "intermediates": [
+    "Uzbekistan"
+   ],
+   "name": "P101a",
+   "prompt": "Fact: The capital of the country where Babur was born is",
+   "target": "Tashkent"
+  },
+  {
+   "intermediates": [
+    "Uzbekistan"
+   ],
+   "name": "P102a",
+   "prompt": "Fact: The capital of the country where Avicenna was born is",
+   "target": "Tashkent"
+  },
+  {
+   "intermediates": [
+    "India"
+   ],
+   "name": "P101b",
+   "prompt": "Fact: The capital of the country where Babur died is",
+   "target": "New Delhi"
+  },
+  {
+   "intermediates": [
+    "Iran"
+   ],
+   "name": "P102b",
+   "prompt": "Fact: The capital of the country where Avicenna died is",
+   "target": "Tehran"
+  },
+  {
+   "intermediates": [
+    "Venezuela"
+   ],
+   "name": "P103a",
+   "prompt": "Fact: The capital of the country where Antonio José de Sucre was born is",
+   "target": "Caracas"
+  },
+  {
+   "intermediates": [
+    "India"
+   ],
+   "name": "P104a",
+   "prompt": "Fact: The capital of the country where George Adamson was born is",
+   "target": "New Delhi"
+  },
+  {
+   "intermediates": [
+    "Colombia"
+   ],
+   "name": "P103b",
+   "prompt": "Fact: The capital of the country where Antonio José de Sucre died is",
+   "target": "Bogotá"
+  },
+  {
+   "intermediates": [
+    "Kenya"
+   ],
+   "name": "P104b",
+   "prompt": "Fact: The capital of the country where George Adamson died is",
+   "target": "Nairobi"
+  },
+  {
+   "intermediates": [
+    "India"
+   ],
+   "name": "P105a",
+   "prompt": "Fact: The capital of the country where Jim Corbett was born is",
+   "target": "New Delhi"
+  },
+  {
+   "intermediates": [
+    "United States"
+   ],
+   "name": "P106a",
+   "prompt": "Fact: The capital of the country where Dian Fossey was born is",
+   "target": "Washington, D.C."
+  },
+  {
+   "intermediates": [
+    "Kenya"
+   ],
+   "name": "P105b",
+   "prompt": "Fact: The capital of the country where Jim Corbett died is",
+   "target": "Nairobi"
+  },
+  {
+   "intermediates": [
+    "Rwanda"
+   ],
+   "name": "P106b",
+   "prompt": "Fact: The capital of the country where Dian Fossey died is",
+   "target": "Kigali"
+  },
+  {
+   "intermediates": [
+    "Switzerland"
+   ],
+   "name": "P107a",
+   "prompt": "Fact: The capital of the country where Alexandre Yersin was born is",
+   "target": "Bern"
+  },
+  {
+   "intermediates": [
+    "Spain"
+   ],
+   "name": "P109a",
+   "prompt": "Fact: The capital of the country where Manuel de Falla was born is",
+   "target": "Madrid"
+  },
+  {
+   "intermediates": [
+    "Vietnam"
+   ],
+   "name": "P107b",
+   "prompt": "Fact: The capital of the country where Alexandre Yersin died is",
+   "target": "Hanoi"
+  },
+  {
+   "intermediates": [
+    "Argentina"
+   ],
+   "name": "P109b",
+   "prompt": "Fact: The capital of the country where Manuel de Falla died is",
+   "target": "Buenos Aires"
+  },
+  {
+   "intermediates": [
+    "Turkey"
+   ],
+   "name": "P110a",
+   "prompt": "Fact: The capital of the country where Suleiman the Magnificent was born is",
+   "target": "Ankara"
+  },
+  {
+   "intermediates": [
+    "United Kingdom"
+   ],
+   "name": "P113a",
+   "prompt": "Fact: The capital of the country where William Adams (Miura Anjin) was born is",
+   "target": "London"
+  },
+  {
+   "intermediates": [
+    "Hungary"
+   ],
+   "name": "P110b",
+   "prompt": "Fact: The capital of the country where Suleiman the Magnificent died is",
+   "target": "Budapest"
+  },
+  {
+   "intermediates": [
+    "Japan"
+   ],
+   "name": "P113b",
+   "prompt": "Fact: The capital of the country where William Adams (Miura Anjin) died is",
+   "target": "Tokyo"
+  }
+ ]
+}

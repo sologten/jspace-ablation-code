@@ -1,0 +1,21 @@
+{
+ "source": "modal billing report --for <period> --resolution h --json, the app lw600-r52c",
+ "checks": [
+  {
+   "utc": "2026-12-03T09:56:54Z",
+   "periods": [
+    "today"
+   ],
+   "run52c_usd": 1.81411702,
+   "by_period": {
+    "today": 1.81411702
+   },
+   "hourly": [
+    {
+     "interval_start": "2026-12-03T09:00:00",
+     "cost": "1.81411702"
+    }
+   ]
+  }
+ ]
+}

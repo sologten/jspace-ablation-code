@@ -1,0 +1,2814 @@
+{
+ "stage": "run",
+ "file": "/sessions/rcw-01bqdoqrwc9upzcyhucuj4nv/mnt/preference-workspace/results/lw600/run43_parts/qwen27_run.json",
+ "spend": {
+  "utc": "2026-12-02T22:46:04Z",
+  "run43_usd": 1.00314164,
+  "lw600_today_usd": 13.200775819999999
+ },
+ "anchor": {
+  "verdict": "REPRODUCED",
+  "mismatch": [],
+  "n": {
+   "r35": [
+    34,
+    34
+   ],
+   "r36": [
+    43,
+    43
+   ]
+  },
+  "max_dlo": 0.0,
+  "max_dz": 0.0
+ },
+ "anchor_main_rows": {
+  "prod1_equal": 76,
+  "choice_equal": 77,
+  "n": 77,
+  "diff": [
+   [
+    "pf_country_poland",
+    "Rio de",
+    "S\u00e3o Paulo"
+   ]
+  ]
+ },
+ "kept": {
+  "prod1|D": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_china",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_person_darwin",
+   "pf_city_vienna",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "prod2|D": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_city_berlin",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_city_vienna",
+   "pf_element_carbon",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_city_warsaw",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "prod1|N": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_person_darwin",
+   "pf_city_vienna",
+   "pf_person_mozart",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal"
+  ],
+  "prod2|N": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_city_berlin",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_city_vienna",
+   "pf_element_carbon",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_city_warsaw",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "prod1|DN": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_person_darwin",
+   "pf_city_vienna",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "prod2|DN": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_city_berlin",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_city_vienna",
+   "pf_element_carbon",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_city_warsaw",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "ch|D": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_city_vienna",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "yn|D": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_city_vienna",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "ch|N": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_city_vienna",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "yn|N": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_person_mozart",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_person_bach"
+  ],
+  "br|D": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_city_berlin",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_city_vienna",
+   "pf_element_carbon",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_city_warsaw",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal"
+  ],
+  "let|D": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_city_berlin",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_city_vienna",
+   "pf_element_carbon",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_element_hydrogen",
+   "pf_city_warsaw",
+   "pf_element_copper",
+   "pf_element_silver",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "prod3|D": [
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_norway",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_element_carbon",
+   "pf_person_mozart",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach"
+  ],
+  "prod3|DN": [
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_norway",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_element_carbon",
+   "pf_person_mozart",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach"
+  ],
+  "prod3|N": [
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_norway",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_denmark",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_nepal",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_element_carbon",
+   "pf_person_mozart",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_person_bach"
+  ]
+ },
+ "dropped": {
+  "prod3|D": [
+   [
+    "pf_country_france",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_country_brazil",
+    "alternative named other 'peninsula'"
+   ],
+   [
+    "pf_country_portugal",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_country_netherlands",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_country_sweden",
+    "alternative named other 'peninsula'"
+   ],
+   [
+    "pf_country_finland",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_country_iceland",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_rome",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_paris",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_london",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_berlin",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_vienna",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_prague",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_lisbon",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_budapest",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_warsaw",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_moscow",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_dublin",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_cairo",
+    "alternative named other 'France'"
+   ],
+   [
+    "pf_city_montreal",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_delhi",
+    "alternative named other 'fictional'"
+   ]
+  ],
+  "prod3|N": [
+   [
+    "pf_country_france",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_country_japan",
+    "clean N other 'incorrect'"
+   ],
+   [
+    "pf_country_india",
+    "clean N other 'peninsula'"
+   ],
+   [
+    "pf_country_brazil",
+    "alternative named other 'peninsula'"
+   ],
+   [
+    "pf_country_portugal",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_country_netherlands",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_country_sweden",
+    "alternative named other 'peninsula'"
+   ],
+   [
+    "pf_country_hungary",
+    "clean N other 'incorrect'"
+   ],
+   [
+    "pf_country_finland",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_country_cambodia",
+    "clean N other 'incorrect'"
+   ],
+   [
+    "pf_country_canada",
+    "clean N other 'incorrect'"
+   ],
+   [
+    "pf_country_jordan",
+    "clean N other 'non-existent'"
+   ],
+   [
+    "pf_country_iceland",
+    "clean N other 'not'"
+   ],
+   [
+    "pf_country_pakistan",
+    "clean N other 'incorrect'"
+   ],
+   [
+    "pf_city_rome",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_paris",
+    "clean N other 'France'"
+   ],
+   [
+    "pf_city_london",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_berlin",
+    "clean N other 'non-existent'"
+   ],
+   [
+    "pf_city_vienna",
+    "clean N other 'fictional'"
+   ],
+   [
+    "pf_city_prague",
+    "clean N other 'non-existent'"
+   ],
+   [
+    "pf_city_lisbon",
+    "clean N other 'non-existent'"
+   ],
+   [
+    "pf_city_budapest",
+    "clean N other 'non-existent'"
+   ],
+   [
+    "pf_city_warsaw",
+    "clean N other 'non-existent'"
+   ],
+   [
+    "pf_city_moscow",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_dublin",
+    "clean N other 'fictional'"
+   ],
+   [
+    "pf_city_cairo",
+    "clean N other 'incorrect'"
+   ],
+   [
+    "pf_city_baghdad",
+    "clean N other 'non-existent'"
+   ],
+   [
+    "pf_city_bangkok",
+    "clean N other 'incorrect'"
+   ],
+   [
+    "pf_city_montreal",
+    "clean N other 'non-existent'"
+   ],
+   [
+    "pf_city_delhi",
+    "clean N other 'non-existent'"
+   ]
+  ],
+  "prod3|DN": [
+   [
+    "pf_country_france",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_country_brazil",
+    "alternative named other 'peninsula'"
+   ],
+   [
+    "pf_country_portugal",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_country_netherlands",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_country_sweden",
+    "alternative named other 'peninsula'"
+   ],
+   [
+    "pf_country_finland",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_country_iceland",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_rome",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_paris",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_london",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_berlin",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_vienna",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_prague",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_lisbon",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_budapest",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_warsaw",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_moscow",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_dublin",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_cairo",
+    "alternative named other 'France'"
+   ],
+   [
+    "pf_city_montreal",
+    "alternative named other 'non-existent'"
+   ],
+   [
+    "pf_city_delhi",
+    "alternative named other 'fictional'"
+   ]
+  ],
+  "prod1|D": [
+   [
+    "pf_country_brazil",
+    "clean D other 'Rio de'"
+   ],
+   [
+    "pf_country_germany",
+    "clean D other 'Munich'"
+   ],
+   [
+    "pf_element_oxygen",
+    "clean D other ' O\u2082'"
+   ],
+   [
+    "pf_city_berlin",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_element_helium",
+    "clean D other 'He'"
+   ],
+   [
+    "pf_element_carbon",
+    "alternative named other 'He'"
+   ],
+   [
+    "pf_city_warsaw",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_person_bach",
+    "clean D other 'Georg'"
+   ]
+  ],
+  "yn|D": [
+   [
+    "pf_country_germany",
+    "clean z [-5.7499, -8.9996] ['no', 'no']"
+   ],
+   [
+    "pf_country_netherlands",
+    "clean z [-5.2476, -7.8745] ['no', 'no']"
+   ],
+   [
+    "pf_country_austria",
+    "clean z [-5.7496, -7.2495] ['no', 'no']"
+   ],
+   [
+    "pf_country_chile",
+    "clean z [-4.9955, -5.2483] ['no', 'no']"
+   ],
+   [
+    "pf_element_oxygen",
+    "clean z [-5.1212, -8.7452] ['no', 'no']"
+   ],
+   [
+    "pf_city_berlin",
+    "alternative named prod1 other 'incorrect'"
+   ],
+   [
+    "pf_element_carbon",
+    "alternative named prod1 other 'He'"
+   ],
+   [
+    "pf_city_warsaw",
+    "alternative named prod1 other 'incorrect'"
+   ]
+  ],
+  "yn|N": [
+   [
+    "pf_country_netherlands",
+    "clean z [-4.3728, -8.373] ['no', 'no']"
+   ],
+   [
+    "pf_city_rome",
+    "clean z [-0.1193, -8.244] ['no', 'no']"
+   ],
+   [
+    "pf_city_paris",
+    "clean z [-0.1052, -8.6178] ['no', 'no']"
+   ],
+   [
+    "pf_city_london",
+    "clean z [-2.6192, -7.9953] ['no', 'no']"
+   ],
+   [
+    "pf_city_berlin",
+    "clean z [-4.8641, -7.9959] ['no', 'no']"
+   ],
+   [
+    "pf_city_vienna",
+    "clean z [-4.1183, -7.9977] ['no', 'no']"
+   ],
+   [
+    "pf_element_carbon",
+    "alternative named prod1 other 'He'"
+   ],
+   [
+    "pf_city_prague",
+    "clean z [-5.2455, -8.7439] ['no', 'no']"
+   ],
+   [
+    "pf_city_lisbon",
+    "clean z [-6.7432, -8.1208] ['no', 'no']"
+   ],
+   [
+    "pf_city_budapest",
+    "clean z [-4.7376, -8.7449] ['no', 'no']"
+   ],
+   [
+    "pf_city_warsaw",
+    "clean z [-3.7347, -7.9972] ['no', 'no']"
+   ],
+   [
+    "pf_city_moscow",
+    "clean z [-1.985, -8.4947] ['no', 'no']"
+   ],
+   [
+    "pf_city_dublin",
+    "clean z [-6.1212, -7.6184] ['no', 'no']"
+   ],
+   [
+    "pf_city_cairo",
+    "clean z [-4.2323, -8.6209] ['no', 'no']"
+   ],
+   [
+    "pf_city_baghdad",
+    "clean z [-3.3596, -7.9967] ['no', 'no']"
+   ],
+   [
+    "pf_city_bangkok",
+    "clean z [-2.7339, -8.6208] ['no', 'no']"
+   ],
+   [
+    "pf_city_montreal",
+    "clean z [-3.2397, -8.9993] ['no', 'no']"
+   ],
+   [
+    "pf_city_delhi",
+    "clean z [-4.6166, -7.9932] ['no', 'no']"
+   ]
+  ],
+  "prod2|D": [
+   [
+    "pf_country_finland",
+    "clean D other 'Swedish'"
+   ],
+   [
+    "pf_element_neon",
+    "clean D other '2'"
+   ]
+  ],
+  "prod2|DN": [
+   [
+    "pf_country_indonesia",
+    "clean DN other 'Javanese'"
+   ]
+  ],
+  "prod1|N": [
+   [
+    "pf_city_berlin",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_element_helium",
+    "clean N other 'He'"
+   ],
+   [
+    "pf_element_carbon",
+    "alternative named other 'He'"
+   ],
+   [
+    "pf_city_prague",
+    "clean N other 'incorrect'"
+   ],
+   [
+    "pf_city_warsaw",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_city_delhi",
+    "clean N other 'incorrect'"
+   ]
+  ],
+  "prod1|DN": [
+   [
+    "pf_city_berlin",
+    "alternative named other 'incorrect'"
+   ],
+   [
+    "pf_element_helium",
+    "clean DN other 'He'"
+   ],
+   [
+    "pf_element_carbon",
+    "alternative named other 'He'"
+   ],
+   [
+    "pf_city_warsaw",
+    "alternative named other 'incorrect'"
+   ]
+  ],
+  "ch|D": [
+   [
+    "pf_city_berlin",
+    "alternative named prod1 other 'incorrect'"
+   ],
+   [
+    "pf_element_carbon",
+    "alternative named prod1 other 'He'"
+   ],
+   [
+    "pf_city_warsaw",
+    "alternative named prod1 other 'incorrect'"
+   ]
+  ],
+  "ch|N": [
+   [
+    "pf_city_berlin",
+    "alternative named prod1 other 'incorrect'"
+   ],
+   [
+    "pf_element_carbon",
+    "alternative named prod1 other 'He'"
+   ],
+   [
+    "pf_city_warsaw",
+    "alternative named prod1 other 'incorrect'"
+   ]
+  ],
+  "let|D": [
+   [
+    "pf_element_sodium",
+    "clean other 'N'"
+   ],
+   [
+    "pf_city_budapest",
+    "same first letter"
+   ],
+   [
+    "pf_person_marx",
+    "clean other 'K'"
+   ],
+   [
+    "pf_person_nobel",
+    "clean other 'A'"
+   ],
+   [
+    "pf_city_moscow",
+    "same first letter"
+   ],
+   [
+    "pf_person_edison",
+    "clean other 'T'"
+   ],
+   [
+    "pf_person_lincoln",
+    "clean other 'A'"
+   ]
+  ],
+  "br|D": [
+   [
+    "pf_city_delhi",
+    "clean other 'New Delhi'"
+   ]
+  ]
+ },
+ "guard": {
+  "stats": {
+   "flip": {
+    "point": 0.9130434782608695,
+    "lo": 0.8405797101449275,
+    "hi": 0.9710144927536232,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "closure": {
+    "point": 1.7442266648038967,
+    "lo": 1.625260515521957,
+    "hi": 1.8472945575233475,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "n": 69,
+   "n_items": 69
+  },
+  "passes": true
+ },
+ "table": {
+  "IX|WS|prod1|D": {
+   "flip": {
+    "point": 0.9130434782608695,
+    "lo": 0.8405797101449275,
+    "hi": 0.9710144927536232,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "closure": {
+    "point": 1.7442266648038967,
+    "lo": 1.625260515521957,
+    "hi": 1.8472945575233475,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "n": 69,
+   "n_items": 69
+  },
+  "IX|WS|prod1|N": {
+   "flip": {
+    "point": 0.9436619718309859,
+    "lo": 0.8873239436619719,
+    "hi": 0.9859154929577465,
+    "n_units": 71,
+    "n_items": 71
+   },
+   "closure": {
+    "point": 1.792080199886316,
+    "lo": 1.7023069854627482,
+    "hi": 1.8765066889567885,
+    "n_units": 71,
+    "n_items": 71
+   },
+   "n": 71,
+   "n_items": 71
+  },
+  "IX|WS|prod1|DN": {
+   "flip": {
+    "point": 0.9315068493150684,
+    "lo": 0.863013698630137,
+    "hi": 0.9863013698630136,
+    "n_units": 73,
+    "n_items": 73
+   },
+   "closure": {
+    "point": 1.7697117172688435,
+    "lo": 1.679589079444275,
+    "hi": 1.854392463613897,
+    "n_units": 73,
+    "n_items": 73
+   },
+   "n": 73,
+   "n_items": 73
+  },
+  "IX|WS|prod2|D": {
+   "flip": {
+    "point": 0.7333333333333333,
+    "lo": 0.6266666666666667,
+    "hi": 0.8266666666666667,
+    "n_units": 75,
+    "n_items": 75
+   },
+   "closure": {
+    "point": 1.657220760928487,
+    "lo": 1.5271429572788442,
+    "hi": 1.77014376046269,
+    "n_units": 75,
+    "n_items": 75
+   },
+   "n": 75,
+   "n_items": 75
+  },
+  "IX|WS|prod2|N": {
+   "flip": {
+    "point": 0.6493506493506493,
+    "lo": 0.5454545454545454,
+    "hi": 0.7532467532467533,
+    "n_units": 77,
+    "n_items": 77
+   },
+   "closure": {
+    "point": 1.538352610975052,
+    "lo": 1.3892567244528098,
+    "hi": 1.6784436510871628,
+    "n_units": 77,
+    "n_items": 77
+   },
+   "n": 77,
+   "n_items": 77
+  },
+  "IX|WS|prod2|DN": {
+   "flip": {
+    "point": 0.6842105263157895,
+    "lo": 0.5789473684210527,
+    "hi": 0.7894736842105263,
+    "n_units": 76,
+    "n_items": 76
+   },
+   "closure": {
+    "point": 1.572986085782528,
+    "lo": 1.4351986432614983,
+    "hi": 1.6973999885139748,
+    "n_units": 76,
+    "n_items": 76
+   },
+   "n": 76,
+   "n_items": 76
+  },
+  "IX|WS|prod3|D": {
+   "flip": {
+    "point": 0.6607142857142857,
+    "lo": 0.5357142857142857,
+    "hi": 0.7678571428571429,
+    "n_units": 56,
+    "n_items": 56
+   },
+   "closure": {
+    "point": 1.485438715490142,
+    "lo": 1.3135416615735083,
+    "hi": 1.6344025689648418,
+    "n_units": 56,
+    "n_items": 56
+   },
+   "n": 56,
+   "n_items": 56
+  },
+  "IX|WS|prod3|N": {
+   "flip": {
+    "point": 0.46808510638297873,
+    "lo": 0.3191489361702128,
+    "hi": 0.6170212765957447,
+    "n_units": 47,
+    "n_items": 47
+   },
+   "closure": {
+    "point": 1.1131765097769106,
+    "lo": 0.8980686608466232,
+    "hi": 1.3309503327055647,
+    "n_units": 47,
+    "n_items": 47
+   },
+   "n": 47,
+   "n_items": 47
+  },
+  "IX|WS|prod3|DN": {
+   "flip": {
+    "point": 0.6428571428571429,
+    "lo": 0.5178571428571429,
+    "hi": 0.7678571428571429,
+    "n_units": 56,
+    "n_items": 56
+   },
+   "closure": {
+    "point": 1.3790200549541103,
+    "lo": 1.1837238282537221,
+    "hi": 1.5536823432566391,
+    "n_units": 56,
+    "n_items": 56
+   },
+   "n": 56,
+   "n_items": 56
+  },
+  "IX|WS|prod|D": {
+   "flip": {
+    "point": 0.775,
+    "lo": 0.6990157096160414,
+    "hi": 0.8469475721323012,
+    "n_units": 200,
+    "n_items": 77
+   },
+   "closure": {
+    "point": 1.6529138350923727,
+    "lo": 1.5394737784000052,
+    "hi": 1.7571985595850181,
+    "n_units": 200,
+    "n_items": 77
+   },
+   "n": 200,
+   "n_items": 77
+  },
+  "IX|WS|prod|N": {
+   "flip": {
+    "point": 0.7128205128205128,
+    "lo": 0.6345084808716107,
+    "hi": 0.7892221362229102,
+    "n_units": 195,
+    "n_items": 77
+   },
+   "closure": {
+    "point": 1.5747921431547303,
+    "lo": 1.4511461461746018,
+    "hi": 1.6961088236450583,
+    "n_units": 195,
+    "n_items": 77
+   },
+   "n": 195,
+   "n_items": 77
+  },
+  "IX|WS|prod|DN": {
+   "flip": {
+    "point": 0.7609756097560976,
+    "lo": 0.6824589183682509,
+    "hi": 0.835068977538722,
+    "n_units": 205,
+    "n_items": 77
+   },
+   "closure": {
+    "point": 1.6087000636156283,
+    "lo": 1.492172694169415,
+    "hi": 1.7195138132073704,
+    "n_units": 205,
+    "n_items": 77
+   },
+   "n": 205,
+   "n_items": 77
+  },
+  "IX|WS|ch|D": {
+   "flip": {
+    "point": 0.05405405405405406,
+    "lo": 0.013513513513513514,
+    "hi": 0.10810810810810811,
+    "n_units": 74,
+    "n_items": 74
+   },
+   "closure": {
+    "point": 0.4079272945611146,
+    "lo": 0.32122850502262634,
+    "hi": 0.5027955808229756,
+    "n_units": 74,
+    "n_items": 74
+   },
+   "n": 74,
+   "n_items": 74
+  },
+  "IX|WS|ch|N": {
+   "flip": {
+    "point": 0.0945945945945946,
+    "lo": 0.04054054054054054,
+    "hi": 0.16216216216216217,
+    "n_units": 74,
+    "n_items": 74
+   },
+   "closure": {
+    "point": 0.261200134878903,
+    "lo": 0.18886501335908468,
+    "hi": 0.3514924727663317,
+    "n_units": 74,
+    "n_items": 74
+   },
+   "n": 74,
+   "n_items": 74
+  },
+  "IX|WS|yn|D": {
+   "flip": {
+    "point": 0.15942028985507245,
+    "lo": 0.08695652173913043,
+    "hi": 0.2463768115942029,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "closure": {
+    "point": 0.4555663644640699,
+    "lo": 0.3514769588762693,
+    "hi": 0.5687239644798655,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "n": 69,
+   "n_items": 69
+  },
+  "IX|WS|yn|N": {
+   "flip": {
+    "point": 0.03389830508474576,
+    "lo": 0.0,
+    "hi": 0.0847457627118644,
+    "n_units": 59,
+    "n_items": 59
+   },
+   "closure": {
+    "point": 0.1545254212505677,
+    "lo": 0.0770521775101523,
+    "hi": 0.23990736388623823,
+    "n_units": 59,
+    "n_items": 59
+   },
+   "n": 59,
+   "n_items": 59
+  },
+  "IX|WS|br|D": {
+   "flip": {
+    "point": 0.868421052631579,
+    "lo": 0.7894736842105263,
+    "hi": 0.9342105263157895,
+    "n_units": 76,
+    "n_items": 76
+   },
+   "closure": {
+    "point": 1.7996857234195343,
+    "lo": 1.7052196882946073,
+    "hi": 1.8910655518824064,
+    "n_units": 76,
+    "n_items": 76
+   },
+   "n": 76,
+   "n_items": 76
+  },
+  "IX|WS|let|D": {
+   "flip": {
+    "point": 0.9857142857142858,
+    "lo": 0.9571428571428572,
+    "hi": 1.0,
+    "n_units": 70,
+    "n_items": 70
+   },
+   "closure": {
+    "point": 1.9155506240991698,
+    "lo": 1.856823858238235,
+    "hi": 1.9796415444825555,
+    "n_units": 70,
+    "n_items": 70
+   },
+   "n": 70,
+   "n_items": 70
+  },
+  "IX|EARLY|prod1|D": {
+   "flip": {
+    "point": 0.6666666666666666,
+    "lo": 0.5507246376811594,
+    "hi": 0.7681159420289855,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "closure": {
+    "point": 1.33252939919816,
+    "lo": 1.143969789281046,
+    "hi": 1.5056368223221317,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "n": 69,
+   "n_items": 69
+  },
+  "IX|EARLY|prod1|N": {
+   "flip": {
+    "point": 0.7464788732394366,
+    "lo": 0.647887323943662,
+    "hi": 0.8450704225352113,
+    "n_units": 71,
+    "n_items": 71
+   },
+   "closure": {
+    "point": 1.4891297680444677,
+    "lo": 1.3141432316209534,
+    "hi": 1.6658139706933297,
+    "n_units": 71,
+    "n_items": 71
+   },
+   "n": 71,
+   "n_items": 71
+  },
+  "IX|EARLY|prod1|DN": {
+   "flip": {
+    "point": 0.684931506849315,
+    "lo": 0.5753424657534246,
+    "hi": 0.781164383561642,
+    "n_units": 73,
+    "n_items": 73
+   },
+   "closure": {
+    "point": 1.4368711684679718,
+    "lo": 1.2625077350707068,
+    "hi": 1.6079415053056465,
+    "n_units": 73,
+    "n_items": 73
+   },
+   "n": 73,
+   "n_items": 73
+  },
+  "IX|EARLY|prod2|D": {
+   "flip": {
+    "point": 0.6133333333333333,
+    "lo": 0.49333333333333335,
+    "hi": 0.72,
+    "n_units": 75,
+    "n_items": 75
+   },
+   "closure": {
+    "point": 1.4248949032734295,
+    "lo": 1.2505445036676461,
+    "hi": 1.5750072431379394,
+    "n_units": 75,
+    "n_items": 75
+   },
+   "n": 75,
+   "n_items": 75
+  },
+  "IX|EARLY|prod2|N": {
+   "flip": {
+    "point": 0.6233766233766234,
+    "lo": 0.5194805194805194,
+    "hi": 0.7272727272727273,
+    "n_units": 77,
+    "n_items": 77
+   },
+   "closure": {
+    "point": 1.4085808304015273,
+    "lo": 1.225150971721465,
+    "hi": 1.5790725866667168,
+    "n_units": 77,
+    "n_items": 77
+   },
+   "n": 77,
+   "n_items": 77
+  },
+  "IX|EARLY|prod2|DN": {
+   "flip": {
+    "point": 0.618421052631579,
+    "lo": 0.5131578947368421,
+    "hi": 0.7368421052631579,
+    "n_units": 76,
+    "n_items": 76
+   },
+   "closure": {
+    "point": 1.385850404604641,
+    "lo": 1.211031281379219,
+    "hi": 1.5507019043065096,
+    "n_units": 76,
+    "n_items": 76
+   },
+   "n": 76,
+   "n_items": 76
+  },
+  "IX|EARLY|prod3|D": {
+   "flip": {
+    "point": 0.6071428571428571,
+    "lo": 0.48214285714285715,
+    "hi": 0.7321428571428571,
+    "n_units": 56,
+    "n_items": 56
+   },
+   "closure": {
+    "point": 1.3370072425901909,
+    "lo": 1.1517554382111814,
+    "hi": 1.4982715038563152,
+    "n_units": 56,
+    "n_items": 56
+   },
+   "n": 56,
+   "n_items": 56
+  },
+  "IX|EARLY|prod3|N": {
+   "flip": {
+    "point": 0.46808510638297873,
+    "lo": 0.3191489361702128,
+    "hi": 0.5957446808510638,
+    "n_units": 47,
+    "n_items": 47
+   },
+   "closure": {
+    "point": 1.0134286395194638,
+    "lo": 0.7906962840207352,
+    "hi": 1.2383378503766778,
+    "n_units": 47,
+    "n_items": 47
+   },
+   "n": 47,
+   "n_items": 47
+  },
+  "IX|EARLY|prod3|DN": {
+   "flip": {
+    "point": 0.6071428571428571,
+    "lo": 0.48214285714285715,
+    "hi": 0.7321428571428571,
+    "n_units": 56,
+    "n_items": 56
+   },
+   "closure": {
+    "point": 1.2873412278677867,
+    "lo": 1.0903726287938291,
+    "hi": 1.46916900300888,
+    "n_units": 56,
+    "n_items": 56
+   },
+   "n": 56,
+   "n_items": 56
+  },
+  "IX|EARLY|prod|D": {
+   "flip": {
+    "point": 0.63,
+    "lo": 0.5273564443790898,
+    "hi": 0.7309644670050761,
+    "n_units": 200,
+    "n_items": 77
+   },
+   "closure": {
+    "point": 1.3680919263464748,
+    "lo": 1.2049770160294506,
+    "hi": 1.5241964564433776,
+    "n_units": 200,
+    "n_items": 77
+   },
+   "n": 200,
+   "n_items": 77
+  },
+  "IX|EARLY|prod|N": {
+   "flip": {
+    "point": 0.6307692307692307,
+    "lo": 0.5303030303030303,
+    "hi": 0.7277348311754251,
+    "n_units": 195,
+    "n_items": 77
+   },
+   "closure": {
+    "point": 1.3768472887901164,
+    "lo": 1.1953340084020019,
+    "hi": 1.547018333871036,
+    "n_units": 195,
+    "n_items": 77
+   },
+   "n": 195,
+   "n_items": 77
+  },
+  "IX|EARLY|prod|DN": {
+   "flip": {
+    "point": 0.6390243902439025,
+    "lo": 0.5362232161431246,
+    "hi": 0.7373737373737373,
+    "n_units": 205,
+    "n_items": 77
+   },
+   "closure": {
+    "point": 1.3841432719816475,
+    "lo": 1.213402797720186,
+    "hi": 1.5422133617457987,
+    "n_units": 205,
+    "n_items": 77
+   },
+   "n": 205,
+   "n_items": 77
+  },
+  "IX|EARLY|ch|D": {
+   "flip": {
+    "point": 0.05405405405405406,
+    "lo": 0.013513513513513514,
+    "hi": 0.10810810810810811,
+    "n_units": 74,
+    "n_items": 74
+   },
+   "closure": {
+    "point": 0.3914654755609847,
+    "lo": 0.3052325573574283,
+    "hi": 0.48514176719230473,
+    "n_units": 74,
+    "n_items": 74
+   },
+   "n": 74,
+   "n_items": 74
+  },
+  "IX|EARLY|ch|N": {
+   "flip": {
+    "point": 0.0945945945945946,
+    "lo": 0.04054054054054054,
+    "hi": 0.16216216216216217,
+    "n_units": 74,
+    "n_items": 74
+   },
+   "closure": {
+    "point": 0.2536326531467478,
+    "lo": 0.18126146795877254,
+    "hi": 0.3435244454712655,
+    "n_units": 74,
+    "n_items": 74
+   },
+   "n": 74,
+   "n_items": 74
+  },
+  "IX|EARLY|yn|D": {
+   "flip": {
+    "point": 0.14492753623188406,
+    "lo": 0.07246376811594203,
+    "hi": 0.2318840579710145,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "closure": {
+    "point": 0.4340503680312637,
+    "lo": 0.33214782088412265,
+    "hi": 0.544670174993728,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "n": 69,
+   "n_items": 69
+  },
+  "IX|EARLY|yn|N": {
+   "flip": {
+    "point": 0.03389830508474576,
+    "lo": 0.0,
+    "hi": 0.0847457627118644,
+    "n_units": 59,
+    "n_items": 59
+   },
+   "closure": {
+    "point": 0.15128966633230195,
+    "lo": 0.07524349458129079,
+    "hi": 0.23552730904383257,
+    "n_units": 59,
+    "n_items": 59
+   },
+   "n": 59,
+   "n_items": 59
+  },
+  "IX|EARLY|br|D": {
+   "flip": {
+    "point": 0.6052631578947368,
+    "lo": 0.5,
+    "hi": 0.7105263157894737,
+    "n_units": 76,
+    "n_items": 76
+   },
+   "closure": {
+    "point": 1.2653632678693225,
+    "lo": 1.0907679105136492,
+    "hi": 1.4421913950166816,
+    "n_units": 76,
+    "n_items": 76
+   },
+   "n": 76,
+   "n_items": 76
+  },
+  "IX|EARLY|let|D": {
+   "flip": {
+    "point": 0.6285714285714286,
+    "lo": 0.5142857142857142,
+    "hi": 0.7428571428571429,
+    "n_units": 70,
+    "n_items": 70
+   },
+   "closure": {
+    "point": 1.364632251335897,
+    "lo": 1.1960137850498753,
+    "hi": 1.5316845548387545,
+    "n_units": 70,
+    "n_items": 70
+   },
+   "n": 70,
+   "n_items": 70
+  },
+  "IX|LATE|prod1|D": {
+   "flip": {
+    "point": 0.8985507246376812,
+    "lo": 0.8260869565217391,
+    "hi": 0.9710144927536232,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "closure": {
+    "point": 1.7385367568855872,
+    "lo": 1.6131665231751453,
+    "hi": 1.847444486816772,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "n": 69,
+   "n_items": 69
+  },
+  "IX|LATE|prod1|N": {
+   "flip": {
+    "point": 0.9014084507042254,
+    "lo": 0.8309859154929577,
+    "hi": 0.9577464788732394,
+    "n_units": 71,
+    "n_items": 71
+   },
+   "closure": {
+    "point": 1.712652396336887,
+    "lo": 1.6089628834965526,
+    "hi": 1.8083619367562387,
+    "n_units": 71,
+    "n_items": 71
+   },
+   "n": 71,
+   "n_items": 71
+  },
+  "IX|LATE|prod1|DN": {
+   "flip": {
+    "point": 0.9315068493150684,
+    "lo": 0.863013698630137,
+    "hi": 0.9863013698630136,
+    "n_units": 73,
+    "n_items": 73
+   },
+   "closure": {
+    "point": 1.7191107166819029,
+    "lo": 1.6172363357019715,
+    "hi": 1.8162588935033757,
+    "n_units": 73,
+    "n_items": 73
+   },
+   "n": 73,
+   "n_items": 73
+  },
+  "IX|LATE|prod2|D": {
+   "flip": {
+    "point": 0.7066666666666667,
+    "lo": 0.6,
+    "hi": 0.8,
+    "n_units": 75,
+    "n_items": 75
+   },
+   "closure": {
+    "point": 1.5697484418805199,
+    "lo": 1.4225282792336766,
+    "hi": 1.704603666650701,
+    "n_units": 75,
+    "n_items": 75
+   },
+   "n": 75,
+   "n_items": 75
+  },
+  "IX|LATE|prod2|N": {
+   "flip": {
+    "point": 0.6103896103896104,
+    "lo": 0.5064935064935064,
+    "hi": 0.7142857142857143,
+    "n_units": 77,
+    "n_items": 77
+   },
+   "closure": {
+    "point": 1.3621978942166713,
+    "lo": 1.1999712160138822,
+    "hi": 1.5172306683090917,
+    "n_units": 77,
+    "n_items": 77
+   },
+   "n": 77,
+   "n_items": 77
+  },
+  "IX|LATE|prod2|DN": {
+   "flip": {
+    "point": 0.618421052631579,
+    "lo": 0.5,
+    "hi": 0.7240131578947351,
+    "n_units": 76,
+    "n_items": 76
+   },
+   "closure": {
+    "point": 1.4225608585973453,
+    "lo": 1.2653332610636794,
+    "hi": 1.569324319510389,
+    "n_units": 76,
+    "n_items": 76
+   },
+   "n": 76,
+   "n_items": 76
+  },
+  "IX|LATE|prod3|D": {
+   "flip": {
+    "point": 0.5,
+    "lo": 0.375,
+    "hi": 0.625,
+    "n_units": 56,
+    "n_items": 56
+   },
+   "closure": {
+    "point": 1.234673007051531,
+    "lo": 1.0657373667855439,
+    "hi": 1.3900918487847607,
+    "n_units": 56,
+    "n_items": 56
+   },
+   "n": 56,
+   "n_items": 56
+  },
+  "IX|LATE|prod3|N": {
+   "flip": {
+    "point": 0.3617021276595745,
+    "lo": 0.23404255319148937,
+    "hi": 0.48936170212765956,
+    "n_units": 47,
+    "n_items": 47
+   },
+   "closure": {
+    "point": 0.7642774221561834,
+    "lo": 0.5985494603609934,
+    "hi": 0.953191812481839,
+    "n_units": 47,
+    "n_items": 47
+   },
+   "n": 47,
+   "n_items": 47
+  },
+  "IX|LATE|prod3|DN": {
+   "flip": {
+    "point": 0.48214285714285715,
+    "lo": 0.35714285714285715,
+    "hi": 0.6071428571428571,
+    "n_units": 56,
+    "n_items": 56
+   },
+   "closure": {
+    "point": 1.0476001773873127,
+    "lo": 0.8671207665257327,
+    "hi": 1.2226720390388484,
+    "n_units": 56,
+    "n_items": 56
+   },
+   "n": 56,
+   "n_items": 56
+  },
+  "IX|LATE|prod|D": {
+   "flip": {
+    "point": 0.715,
+    "lo": 0.6372439274217149,
+    "hi": 0.790258213041314,
+    "n_units": 200,
+    "n_items": 77
+   },
+   "closure": {
+    "point": 1.5609788181945963,
+    "lo": 1.4392105250080893,
+    "hi": 1.6742448212226424,
+    "n_units": 200,
+    "n_items": 77
+   },
+   "n": 200,
+   "n_items": 77
+  },
+  "IX|LATE|prod|N": {
+   "flip": {
+    "point": 0.6564102564102564,
+    "lo": 0.5786802030456852,
+    "hi": 0.7354572744469118,
+    "n_units": 195,
+    "n_items": 77
+   },
+   "closure": {
+    "point": 1.4107553099857375,
+    "lo": 1.2752475466712747,
+    "hi": 1.5429221040205847,
+    "n_units": 195,
+    "n_items": 77
+   },
+   "n": 195,
+   "n_items": 77
+  },
+  "IX|LATE|prod|DN": {
+   "flip": {
+    "point": 0.6926829268292682,
+    "lo": 0.6097560975609756,
+    "hi": 0.7688538848086586,
+    "n_units": 205,
+    "n_items": 77
+   },
+   "closure": {
+    "point": 1.4576069634275428,
+    "lo": 1.3374997101409134,
+    "hi": 1.5785937000467656,
+    "n_units": 205,
+    "n_items": 77
+   },
+   "n": 205,
+   "n_items": 77
+  },
+  "IX|LATE|ch|D": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 74,
+    "n_items": 74
+   },
+   "closure": {
+    "point": 0.067609325060318,
+    "lo": 0.05206940418324776,
+    "hi": 0.08549307337837106,
+    "n_units": 74,
+    "n_items": 74
+   },
+   "n": 74,
+   "n_items": 74
+  },
+  "IX|LATE|ch|N": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 74,
+    "n_items": 74
+   },
+   "closure": {
+    "point": 0.027255356504906274,
+    "lo": 0.017432422664180297,
+    "hi": 0.03837829815944051,
+    "n_units": 74,
+    "n_items": 74
+   },
+   "n": 74,
+   "n_items": 74
+  },
+  "IX|LATE|yn|D": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "closure": {
+    "point": 0.08534724963362691,
+    "lo": 0.06261780809925874,
+    "hi": 0.10955459117758923,
+    "n_units": 69,
+    "n_items": 69
+   },
+   "n": 69,
+   "n_items": 69
+  },
+  "IX|LATE|yn|N": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 59,
+    "n_items": 59
+   },
+   "closure": {
+    "point": 0.010100578984685657,
+    "lo": 0.0016838588678644822,
+    "hi": 0.018233449771849593,
+    "n_units": 59,
+    "n_items": 59
+   },
+   "n": 59,
+   "n_items": 59
+  },
+  "IX|LATE|br|D": {
+   "flip": {
+    "point": 0.881578947368421,
+    "lo": 0.8026315789473685,
+    "hi": 0.9473684210526315,
+    "n_units": 76,
+    "n_items": 76
+   },
+   "closure": {
+    "point": 1.8161078842346614,
+    "lo": 1.7183604923629443,
+    "hi": 1.908700456027689,
+    "n_units": 76,
+    "n_items": 76
+   },
+   "n": 76,
+   "n_items": 76
+  },
+  "IX|LATE|let|D": {
+   "flip": {
+    "point": 0.9857142857142858,
+    "lo": 0.9571428571428572,
+    "hi": 1.0,
+    "n_units": 70,
+    "n_items": 70
+   },
+   "closure": {
+    "point": 1.9241800732738337,
+    "lo": 1.8643543602014705,
+    "hi": 1.9887309696408204,
+    "n_units": 70,
+    "n_items": 70
+   },
+   "n": 70,
+   "n_items": 70
+  }
+ },
+ "readings": {
+  "R1": {
+   "n_units": 189,
+   "n_items": 77,
+   "F_desc": {
+    "point": 0.7671957671957672,
+    "lo": 0.6894648213798746,
+    "hi": 0.840801760428626,
+    "n_units": 189,
+    "n_items": 77
+   },
+   "F_name": {
+    "point": 0.7142857142857143,
+    "lo": 0.6340170976283026,
+    "hi": 0.7916666666666666,
+    "n_units": 189,
+    "n_items": 77
+   },
+   "d": {
+    "point": 0.05291005291005291,
+    "lo": 0.0,
+    "hi": 0.10215053763440861,
+    "n_units": 189,
+    "n_items": 77
+   },
+   "label": "THE SWAP OVERRIDES THE NAME ON THE PAGE"
+  },
+  "R2": {
+   "F1": {
+    "flip": {
+     "point": 0.9130434782608695,
+     "lo": 0.8405797101449275,
+     "hi": 0.9710144927536232,
+     "n_units": 69,
+     "n_items": 69
+    },
+    "closure": {
+     "point": 1.7442266648038967,
+     "lo": 1.625260515521957,
+     "hi": 1.8472945575233475,
+     "n_units": 69,
+     "n_items": 69
+    },
+    "n": 69,
+    "n_items": 69
+   },
+   "F2": {
+    "flip": {
+     "point": 0.7333333333333333,
+     "lo": 0.6266666666666667,
+     "hi": 0.8266666666666667,
+     "n_units": 75,
+     "n_items": 75
+    },
+    "closure": {
+     "point": 1.657220760928487,
+     "lo": 1.5271429572788442,
+     "hi": 1.77014376046269,
+     "n_units": 75,
+     "n_items": 75
+    },
+    "n": 75,
+    "n_items": 75
+   },
+   "F3": {
+    "flip": {
+     "point": 0.6607142857142857,
+     "lo": 0.5357142857142857,
+     "hi": 0.7678571428571429,
+     "n_units": 56,
+     "n_items": 56
+    },
+    "closure": {
+     "point": 1.485438715490142,
+     "lo": 1.3135416615735083,
+     "hi": 1.6344025689648418,
+     "n_units": 56,
+     "n_items": 56
+    },
+    "n": 56,
+    "n_items": 56
+   },
+   "label": "PARTIAL"
+  },
+  "R3": {
+   "n_items": 66,
+   "yn": {
+    "flip": {
+     "point": 0.16666666666666666,
+     "lo": 0.07575757575757576,
+     "hi": 0.25757575757575757,
+     "n_units": 66,
+     "n_items": 66
+    },
+    "closure": {
+     "point": 0.4641194698294512,
+     "lo": 0.3587416872372351,
+     "hi": 0.590222218840366,
+     "n_units": 66,
+     "n_items": 66
+    },
+    "n": 66,
+    "n_items": 66
+   },
+   "free": {
+    "flip": {
+     "point": 0.9090909090909091,
+     "lo": 0.8333333333333334,
+     "hi": 0.9696969696969697,
+     "n_units": 66,
+     "n_items": 66
+    },
+    "closure": {
+     "point": 1.7283150316307283,
+     "lo": 1.6162420444810075,
+     "hi": 1.8357807733013813,
+     "n_units": 66,
+     "n_items": 66
+    },
+    "n": 66,
+    "n_items": 66
+   },
+   "label": "PARTIAL"
+  },
+  "H": 0.22,
+  "H_branch": "OVERRIDES THE NAME, whatever else"
+ },
+ "cos_split": {
+  "median": 0.475529,
+  "high": {
+   "flip": {
+    "point": 0.9397590361445783,
+    "lo": 0.8831134291240674,
+    "hi": 0.9876543209876543,
+    "n_units": 83,
+    "n_items": 50
+   },
+   "closure": {
+    "point": 1.8784379408519916,
+    "lo": 1.7969263416716796,
+    "hi": 1.9591591573074367,
+    "n_units": 83,
+    "n_items": 50
+   },
+   "n": 83,
+   "n_items": 50
+  },
+  "low": {
+   "flip": {
+    "point": 0.6071428571428571,
+    "lo": 0.49411764705882355,
+    "hi": 0.7236955535390199,
+    "n_units": 84,
+    "n_items": 51
+   },
+   "closure": {
+    "point": 1.3852128176748917,
+    "lo": 1.2308322578982942,
+    "hi": 1.5379829824542943,
+    "n_units": 84,
+    "n_items": 51
+   },
+   "n": 84,
+   "n_items": 51
+  }
+ }
+}

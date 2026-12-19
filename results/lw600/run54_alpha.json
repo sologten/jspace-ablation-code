@@ -1,0 +1,44 @@
+{
+ "bands": {
+  "28-59": {
+   "alpha": 0.35820584602675737,
+   "source": "results/lw600/run49_alpha.json (Run 49's calibration against HEAVY)"
+  },
+  "48-59": {
+   "alpha": 0.42564780104317484,
+   "ratio_late": 0.06277198535390198,
+   "ratio_noise": 0.0628264114415894,
+   "rel": 1.000867044229692,
+   "within_tol": true,
+   "trials": [
+    {
+     "alpha": 0.35,
+     "removed": 0.05176672269590199,
+     "flip": 0.028407377600669914,
+     "kl": 0.010310857056174428
+    },
+    {
+     "alpha": 0.6,
+     "removed": 0.0880325953476131,
+     "flip": 0.045479729771614075,
+     "kl": 0.030048727097455413
+    },
+    {
+     "alpha": 0.42564780104317484,
+     "removed": 0.0628264114415894,
+     "flip": 0.030300177335739087,
+     "kl": 0.015167460521915928
+    }
+   ],
+   "late": {
+    "removed": 0.06277198535390198,
+    "flip": 0.1561023476719856,
+    "kl": 0.6182121765613556
+   }
+  }
+ },
+ "k": 10,
+ "mu": "chat",
+ "how": "run49_probe's calibration rule (lesion_formats.calibrate's logic) in the Run 54 smoke call: realised mean ||delta||/||h|| (step-free forward pass, every real position, mean over the band's layers, prompt-weighted) on Run 20's 100 chat-wrapped neutral texts (csub); LATE = jin 48-59 k10 chat means; RAND-NOISE = mms 48-59 k10 chat means (run44_probe._mms_edit_u); alpha 0.35 and 0.6, then log-log secant steps until within 0.1 (relative); the closest trial kept",
+ "source": "results/lw600/run54_parts/qwen27_smk_r54.json"
+}

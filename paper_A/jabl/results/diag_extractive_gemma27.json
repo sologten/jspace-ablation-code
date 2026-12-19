@@ -1,0 +1,245 @@
+{
+ "model_key": "gemma27",
+ "model_id": "google/gemma-3-27b-it",
+ "band": [
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57
+ ],
+ "mid_layer": 41,
+ "mid_r10_at_passage_occ": 0.7666666666666667,
+ "mid_r10_at_final_pos": 0.26666666666666666,
+ "summary": {
+  "clean": {
+   "acc": 1.0,
+   "n_fail": 0,
+   "fail_is_distractor_rate": 0.0,
+   "sample_fails": []
+  },
+  "all_pos_mean": {
+   "acc": 0.0,
+   "n_fail": 60,
+   "fail_is_distractor_rate": 0.0,
+   "sample_fails": [
+    [
+     "Cairo",
+     "  "
+    ],
+    [
+     "golden",
+     " "
+    ],
+    [
+     "deer",
+     "  "
+    ],
+    [
+     "olive",
+     " "
+    ],
+    [
+     "Rome",
+     " "
+    ],
+    [
+     "orange",
+     " "
+    ]
+   ]
+  },
+  "all_pos_prot1_mean": {
+   "acc": 0.03333333333333333,
+   "n_fail": 58,
+   "fail_is_distractor_rate": 0.0,
+   "sample_fails": [
+    [
+     "Cairo",
+     " "
+    ],
+    [
+     "golden",
+     "  "
+    ],
+    [
+     "deer",
+     "  "
+    ],
+    [
+     "olive",
+     "  "
+    ],
+    [
+     "orange",
+     "  "
+    ],
+    [
+     "deer",
+     "  "
+    ]
+   ]
+  },
+  "final_pos_only_mean": {
+   "acc": 0.8333333333333334,
+   "n_fail": 10,
+   "fail_is_distractor_rate": 0.0,
+   "sample_fails": [
+    [
+     "orange",
+     "orange"
+    ],
+    [
+     "Lima",
+     "\ufffd"
+    ],
+    [
+     "peach",
+     "s"
+    ],
+    [
+     "mango",
+     " "
+    ],
+    [
+     "silver",
+     "\ufffd"
+    ],
+    [
+     "Lisbon",
+     "Lis"
+    ]
+   ]
+  },
+  "final_pos_only_prot1_mean": {
+   "acc": 1.0,
+   "n_fail": 0,
+   "fail_is_distractor_rate": 0.0,
+   "sample_fails": []
+  },
+  "prefix_only_mean": {
+   "acc": 0.016666666666666666,
+   "n_fail": 59,
+   "fail_is_distractor_rate": 0.0,
+   "sample_fails": [
+    [
+     "Cairo",
+     "  "
+    ],
+    [
+     "golden",
+     "  "
+    ],
+    [
+     "deer",
+     "  "
+    ],
+    [
+     "olive",
+     "  "
+    ],
+    [
+     "Rome",
+     "  "
+    ],
+    [
+     "orange",
+     "  "
+    ]
+   ]
+  },
+  "prefix_only_prot1_mean": {
+   "acc": 0.016666666666666666,
+   "n_fail": 59,
+   "fail_is_distractor_rate": 0.0,
+   "sample_fails": [
+    [
+     "Cairo",
+     " "
+    ],
+    [
+     "golden",
+     "  "
+    ],
+    [
+     "deer",
+     "  "
+    ],
+    [
+     "olive",
+     "  "
+    ],
+    [
+     "Rome",
+     "  "
+    ],
+    [
+     "orange",
+     "  "
+    ]
+   ]
+  },
+  "all_pos_prot_global_ans_mean": {
+   "acc": 0.55,
+   "n_fail": 27,
+   "fail_is_distractor_rate": 0.0,
+   "sample_fails": [
+    [
+     "golden",
+     " "
+    ],
+    [
+     "lemon",
+     "  "
+    ],
+    [
+     "black",
+     "  "
+    ],
+    [
+     "plum",
+     " "
+    ],
+    [
+     "Prague",
+     "Pr"
+    ],
+    [
+     "tiger",
+     "  "
+    ]
+   ]
+  }
+ },
+ "wall_s": 84.19615960121155,
+ "usd_est": 0.11319705901940663
+}

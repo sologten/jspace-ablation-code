@@ -1,0 +1,12 @@
+# credentials never belong here
+modal.toml
+.modal.toml
+*credentials*
+*secret*
+.env
+.env.*
+# caches
+__pycache__/
+*.py[cod]
+.DS_Store
+*.pt

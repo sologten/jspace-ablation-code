@@ -1,0 +1,42 @@
+{
+  "url": "https://arxiv.org/html/2511.20507v1",
+  "fetched_utc": "2026-12-03T01:46:33Z",
+  "html_bytes": 173820,
+  "sha256_raw": "d5f146fcc52922b743073e35fbdc956fc7cbd658d04ce8a297c07dfd5bc46728",
+  "sha256_prompt": "28b48399750e7de3aee29d7fa06c7fb5d40272a56d74ff0f73a976714c31996f",
+  "chars_raw": 5042,
+  "chars_prompt": 4743,
+  "checks": {
+    "features_in_prompt": {
+      "Anomia": true,
+      "Abandoned utterances": true,
+      "Empty speech": true,
+      "Semantic paraphasias": true,
+      "Phonemic paraphasias": true,
+      "Neologisms": true,
+      "Jargon": true,
+      "Perseverations": true,
+      "Stereotypies and automatisms": true,
+      "Short and simplified utterances": true,
+      "Omission of bound morphemes": true,
+      "Omission of function words": true,
+      "Paragrammatism": true,
+      "False starts": true,
+      "Retracing": true,
+      "Conduite d’approche": true,
+      "Meaning unclear": true,
+      "Off-topic": true,
+      "Overall communication impairment": true
+    },
+    "example_1": true,
+    "example_2": true,
+    "json_01_wording": true,
+    "sections": [
+      "D.1",
+      "D.2",
+      "D.3",
+      "D.4"
+    ]
+  },
+  "method": "HTML parsed with BeautifulSoup. Appendix D is <section id='A4' class='ltx_appendix'> with four <section class='ltx_subsection'> children (D.1 to D.4). Raw file = every heading (h2/h3/h5), paragraph (<p>), <pre> block and list item in that section in page order, one per line, whitespace inside a block collapsed to single spaces, curly quotes kept. Prompt file = the same blocks from the first subsection heading (D.1) to the end, with a blank line before each heading; the appendix title and its intro paragraph (about APROCSA) are left out. The paper shows no placeholder for the text to be judged; D.3 uses the label 'Transcript Passage:'."
+}

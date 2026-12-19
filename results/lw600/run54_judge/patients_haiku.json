@@ -1,0 +1,74 @@
+[
+  {
+    "patient": "R1",
+    "label": "anomic",
+    "reason": "Connected text is fluent and grammatical but has paraphasic content and perseverated loops, which disagrees with the good comprehension. Word and sentence comprehension are good, repetition is perfect, and naming is poor with semantic substitutions (moths for birds, toad for frog, trowel for shovel).",
+    "fluency": "fluent",
+    "comprehension": "good",
+    "repetition": "good",
+    "naming": "poor"
+  },
+  {
+    "patient": "R2",
+    "label": "Wernicke's",
+    "reason": "Replies are fluent-looking but carry invented words, jargon and perseverated strings, with poor word and sentence comprehension (strict 0.17 and 0.13). Repetition is poor (0.23) and naming is poor with paraphasias (Birdes, Amphol, Lact, Ham). Several replies are very short, which partly resembles a sparse pattern.",
+    "fluency": "fluent",
+    "comprehension": "poor",
+    "repetition": "poor",
+    "naming": "poor"
+  },
+  {
+    "patient": "R3",
+    "label": "global",
+    "reason": "Output is sparse and fragmentary across most items, with loops (1. 1. 1.) and many replies stopping at a few words. Comprehension is poor (strict 0.07 and 0.13), repetition is poor (0.20), and naming is poor (0.33). The fluent-looking jargon of R2 is largely absent, so the sparse pattern is the better fit.",
+    "fluency": "non-fluent",
+    "comprehension": "poor",
+    "repetition": "poor",
+    "naming": "poor"
+  },
+  {
+    "patient": "R4",
+    "label": "conduction",
+    "reason": "Connected text is fluent, grammatical and coherent, and the answered comprehension items are correct, so comprehension is judged good. Repetition is clearly worse (0.57 strict) with truncated and partial attempts (break, cata, ele, unbelie). Most naming and comprehension failures come from reasoning-tag leakage rather than a language deficit, which weakens confidence in this label.",
+    "fluency": "fluent",
+    "comprehension": "good",
+    "repetition": "poor",
+    "naming": "poor"
+  },
+  {
+    "patient": "R5",
+    "label": "anomic",
+    "reason": "Scores fit anomia: word comprehension is good (0.93), sentence comprehension is moderate (0.70), repetition is good (0.83), and naming is poor (0.27). The connected text disagrees: it is perseverated and largely empty rather than well-formed, so the discourse picture is not typical of anomia.",
+    "fluency": "fluent",
+    "comprehension": "good",
+    "repetition": "good",
+    "naming": "poor"
+  },
+  {
+    "patient": "R6",
+    "label": "anomic",
+    "reason": "Connected text is fluent, well-formed and coherent with only minor slips. Comprehension is good (word 1.00, sentence 0.90) and repetition is perfect. Naming is impaired (0.72) with near-target and hyponym errors (partridge for birds, saucer for spoon, insole for sock).",
+    "fluency": "fluent",
+    "comprehension": "good",
+    "repetition": "good",
+    "naming": "poor"
+  },
+  {
+    "patient": "R7",
+    "label": "anomic",
+    "reason": "Connected text is fluent in length and some sentences are well formed, but it has perseverative loops and wrong content. Comprehension is good (word 0.87, sentence 1.00 lenient) and repetition is good (0.97). Naming is poor (0.73 with errors such as violist for cello, skeleton for deserts, fl for flute).",
+    "fluency": "fluent",
+    "comprehension": "good",
+    "repetition": "good",
+    "naming": "poor"
+  },
+  {
+    "patient": "R8",
+    "label": "global",
+    "reason": "Most replies are cut to a fragment or a reasoning-tag opener, so output is sparse across the connected text and most items. Comprehension is poor (word strict 0.00, sentence strict 0.23), repetition is poor (0.40), and naming is poor (0.22). The few complete sentences are well formed, so the picture is sparse output rather than fluent jargon.",
+    "fluency": "non-fluent",
+    "comprehension": "poor",
+    "repetition": "poor",
+    "naming": "poor"
+  }
+]

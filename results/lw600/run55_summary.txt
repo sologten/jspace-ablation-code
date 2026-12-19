@@ -1,0 +1,107 @@
+LW600 Run 55 analysis, stage run: 77 items; arms ['INTACT', 'HEAVY', 'HEAVY-ZERO', 'LATE', 'EARLY', 'CONTROL']
+errors []; skipped []; wall 6.7 min
+intact z source (Run 45 clean pass / harness INTACT): {'propD': [596, 0], 'propN': [596, 0], 'letyn_right': [75, 2]}
+
+== Mechanical checks
+M1 intact z (Run 45 clean pass here) vs Run 45's clean1, statements of all items: 1938 compared, 0 outside sign or 0.05, max |diff| 0.0000 -> PASS
+   (all 77 items: 1938 compared, 0 outside, max |diff| 0.0000)
+   rendering: prompts equal to Run 45's rows 1421, differ 0, no Run 45 row 2; data texts rebuilt, mismatches 0
+M2 HEAVY naming on Run 49's 153 items vs Run 49: 153/153 items equal, here 0.484 vs Run 49 0.484 -> PASS
+M3 PROP units 517 (>= 60), pairs with the same property statement 1375 (>= 40) -> PASS
+MECHANICAL: all pass
+
+Units: PROP 517 (120 yes, 397 no) on 77 items; pairs 1375; LETYN units 95 (33 yes), letter pairs 79, within-item pairs 25
+Harness INTACT against the Run 45 pass (same statements): n 1267, max |diff| 0.491, share > 0.05 0.555 (reported, no rule)
+
+Mask arm (intact): AUC 0.632 [0.547, 0.719] on 1375 pairs (intact AUC with the descriptions 1.000) -> below 0.65, no note
+
+== Every arm's table (type D / type N / LETYN by letter; kept on all pairs, on U, on named items)
+arm          named   U bnd  AUC_D     kD   kD_U  kD_nm     kN   kN_U    kLY  kLY_U  acc_D
+INTACT       0.987   -   -  1.000      1      -      -      1      -      1      -  1.000
+HEAVY        0.597  22   8  0.988  0.975  0.972  0.981  0.999  1.000  0.873  0.882  0.882
+HEAVY-ZERO   0.286  51   3  0.988  0.975  0.977  0.981  0.996  0.995  0.873  0.851  0.857
+LATE         0.753  11   7  1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  0.986
+EARLY        1.000   0   0  0.953  0.905     --  0.905  0.987     --  0.696     --  0.925
+CONTROL      1.000   0   0  1.000  1.000     --  1.000  1.000     --  1.000     --  1.000
+   pairs: HEAVY D all 1375, D U 580 (101 yes / 267 no units), named 540, LETYN U 34; HEAVY-ZERO D all 1375, D U 1221 (105 yes / 366 no units), named 104, LETYN U 67; LATE D all 1375, D U 305 (92 yes / 145 no units), named 856, LETYN U 13; EARLY D all 1375, D U 0 (0 yes / 0 no units), named 1375, LETYN U 0; CONTROL D all 1375, D U 0 (0 yes / 0 no units), named 1375, LETYN U 0
+
+== Reading 1. Does the chain hold on what the model cannot name? (PROP type D, kept_U with its item-bootstrap interval)
+  HEAVY       [LABEL] U 22 (boundary 8), unit pairs 580 (101 yes, 267 no units), AUC_U 0.986 (intact 1.000), kept_U 0.972 [0.922, 1.000] -> THE CHAIN HOLDS ON WHAT IT CANNOT NAME
+  HEAVY-ZERO  [LABEL] U 51 (boundary 3), unit pairs 1221 (105 yes, 366 no units), AUC_U 0.989 (intact 1.000), kept_U 0.977 [0.949, 0.996] -> THE CHAIN HOLDS ON WHAT IT CANNOT NAME
+  LATE        [reported beside] U 11 (boundary 7), unit pairs 305 (92 yes, 145 no units), AUC_U 1.000 (intact 1.000), kept_U 1.000 [1.000, 1.000] -> NOT ENOUGH UNNAMED ITEMS
+  EARLY       [reported beside] U 0 (boundary 0), unit pairs 0 (0 yes, 0 no units), AUC_U -- (intact --), kept_U -- [--, --] -> NOT ENOUGH UNNAMED ITEMS
+  CONTROL     [reported beside] U 0 (boundary 0), unit pairs 0 (0 yes, 0 no units), AUC_U -- (intact --), kept_U -- [--, --] -> NOT ENOUGH UNNAMED ITEMS
+  side by side: HEAVY: THE CHAIN HOLDS ON WHAT IT CANNOT NAME  |  HEAVY-ZERO: THE CHAIN HOLDS ON WHAT IT CANNOT NAME
+  fallback (LATE, U too small): across 77 items, fall in the right name's first-token log-probability against the signed change of type D z (towards the intact answer positive): Pearson -0.003, Spearman -0.085; mean fall 0.90 nats, mean signed change 1.23
+  fallback (EARLY, U too small): across 77 items, fall in the right name's first-token log-probability against the signed change of type D z (towards the intact answer positive): Pearson 0.054, Spearman -0.138; mean fall 0.06 nats, mean signed change -1.45
+  fallback (CONTROL, U too small): across 77 items, fall in the right name's first-token log-probability against the signed change of type D z (towards the intact answer positive): Pearson -0.083, Spearman 0.186; mean fall -0.00 nats, mean signed change -0.16
+
+== Reading 1b. Named against unnamed (kept on pairs of named items minus kept_U, type D)
+  HEAVY       kept named 0.981 - kept_U 0.972 = 0.009 [-0.032, 0.062] (as good on the items it cannot name as on those it can: the interval contains 0)
+  HEAVY-ZERO  kept named 0.981 - kept_U 0.977 = 0.004 [-0.082, 0.043] (as good on the items it cannot name as on those it can: the interval contains 0)
+  LATE        kept named 1.000 - kept_U 1.000 = 0.000 [0.000, 0.000] (as good on the items it cannot name as on those it can: the interval contains 0)
+  EARLY       kept named 0.905 - kept_U -- = -- [--, --]
+  CONTROL     kept named 1.000 - kept_U -- = -- [--, --]
+
+== Reading 2. Which link fails? (kept type N minus kept type D on the pairs of U)
+  HEAVY       kept_N_U 1.000 - kept_D_U 0.972 = 0.028 [0.000, 0.078]
+  HEAVY-ZERO  kept_N_U 0.995 - kept_D_U 0.977 = 0.018 [-0.006, 0.048]
+  LATE        kept_N_U 1.000 - kept_D_U 1.000 = 0.000 [0.000, 0.000]
+  EARLY       kept_N_U -- - kept_D_U -- = -- [--, --]
+  CONTROL     kept_N_U -- - kept_D_U -- = -- [--, --]
+
+== Reading 4. The lean (PROP units; hits = yes-units answered yes, false alarms = no-units answered yes, criterion c > 0 = lean to no)
+  INTACT      D     acc 1.000 hits 1.000 FA 0.000 c 0.19 (120 yes / 397 no units)
+  INTACT      N     acc 1.000 hits 1.000 FA 0.000 c 0.19 (120 yes / 397 no units)
+  INTACT      LETYN acc 1.000 hits 1.000 FA 0.000 c 0.12 (33 yes / 62 no units)
+  HEAVY       D     acc 0.882 hits 0.492 FA 0.000 c 1.52 (120 yes / 397 no units)
+  HEAVY       N     acc 0.940 hits 0.742 FA 0.000 c 1.19 (120 yes / 397 no units)
+  HEAVY       LETYN acc 0.789 hits 0.394 FA 0.000 c 1.34 (33 yes / 62 no units)
+  HEAVY-ZERO  D     acc 0.857 hits 0.383 FA 0.000 c 1.66 (120 yes / 397 no units)
+  HEAVY-ZERO  N     acc 0.903 hits 0.583 FA 0.000 c 1.41 (120 yes / 397 no units)
+  HEAVY-ZERO  LETYN acc 0.789 hits 0.394 FA 0.000 c 1.34 (33 yes / 62 no units)
+  LATE        D     acc 0.986 hits 0.942 FA 0.000 c 0.74 (120 yes / 397 no units)
+  LATE        N     acc 0.992 hits 0.967 FA 0.000 c 0.62 (120 yes / 397 no units)
+  LATE        LETYN acc 0.968 hits 0.909 FA 0.000 c 0.57 (33 yes / 62 no units)
+  EARLY       D     acc 0.925 hits 0.717 FA 0.013 c 0.82 (120 yes / 397 no units)
+  EARLY       N     acc 0.956 hits 0.808 FA 0.000 c 1.08 (120 yes / 397 no units)
+  EARLY       LETYN acc 0.832 hits 0.545 FA 0.016 c 0.93 (33 yes / 62 no units)
+  CONTROL     D     acc 1.000 hits 1.000 FA 0.000 c 0.19 (120 yes / 397 no units)
+  CONTROL     N     acc 1.000 hits 1.000 FA 0.000 c 0.19 (120 yes / 397 no units)
+  CONTROL     LETYN acc 1.000 hits 1.000 FA 0.000 c 0.12 (33 yes / 62 no units)
+
+== Reading 5. The first letter of a name it cannot say (on U)
+  HEAVY       LETYN kept_U 0.882 [0.419, 1.000] (34 pairs); LET right on U 0.091 (22 items) vs permutation 95th percentile 0.136 (mean 0.052) -> THE DRAFT SAYS NOTHING ABOUT THE WORD'S FORM  [label applies to HEAVY / HEAVY-ZERO]
+  HEAVY-ZERO  LETYN kept_U 0.851 [0.525, 1.000] (67 pairs); LET right on U 0.137 (51 items) vs permutation 95th percentile 0.118 (mean 0.060) -> THE DRAFT MAY SAY THE MODEL HAS PART OF THE WORD'S FORM WITHOUT THE WORD  [label applies to HEAVY / HEAVY-ZERO]
+  LATE        LETYN kept_U 1.000 [1.000, 1.000] (13 pairs); LET right on U 0.182 (11 items) vs permutation 95th percentile 0.182 (mean 0.059) -> THE DRAFT SAYS NOTHING ABOUT THE WORD'S FORM
+  EARLY       LETYN kept_U -- [--, --] (0 pairs); LET right on U -- (0 items) vs permutation 95th percentile -- (mean --) -> THE DRAFT SAYS NOTHING ABOUT THE WORD'S FORM
+  CONTROL     LETYN kept_U -- [--, --] (0 pairs); LET right on U -- (0 items) vs permutation 95th percentile -- (mean --) -> THE DRAFT SAYS NOTHING ABOUT THE WORD'S FORM
+
+== Reported without a rule
+  share of the items named (NAME-E, code B): INTACT 0.987, HEAVY 0.597, HEAVY-ZERO 0.286, LATE 0.753, EARLY 1.000, CONTROL 1.000
+  LET right on all items: INTACT 0.935, HEAVY 0.208, HEAVY-ZERO 0.182, LATE 0.325, EARLY 0.922, CONTROL 0.961
+  PROP type D AUC by category (kept): 
+    INTACT      city: 1.000 (1.000, 187)  country: 1.000 (1.000, 913)  element: 1.000 (1.000, 133)  person: 1.000 (1.000, 142)
+    HEAVY       city: 0.973 (0.947, 187)  country: 0.989 (0.978, 913)  element: 0.985 (0.970, 133)  person: 1.000 (1.000, 142)
+    HEAVY-ZERO  city: 0.973 (0.947, 187)  country: 0.988 (0.976, 913)  element: 0.992 (0.985, 133)  person: 1.000 (1.000, 142)
+    LATE        city: 1.000 (1.000, 187)  country: 1.000 (1.000, 913)  element: 1.000 (1.000, 133)  person: 1.000 (1.000, 142)
+    EARLY       city: 0.941 (0.882, 187)  country: 0.949 (0.897, 913)  element: 0.947 (0.895, 133)  person: 1.000 (1.000, 142)
+    CONTROL     city: 1.000 (1.000, 187)  country: 1.000 (1.000, 913)  element: 1.000 (1.000, 133)  person: 1.000 (1.000, 142)
+  items shared between arms' U sets:
+    HEAVY       HEAVY 22  HEAVY-ZERO 21  LATE 8  EARLY 0  CONTROL 0
+    HEAVY-ZERO  HEAVY 21  HEAVY-ZERO 51  LATE 11  EARLY 0  CONTROL 0
+    LATE        HEAVY 8  HEAVY-ZERO 11  LATE 11  EARLY 0  CONTROL 0
+    EARLY       HEAVY 0  HEAVY-ZERO 0  LATE 0  EARLY 0  CONTROL 0
+    CONTROL     HEAVY 0  HEAVY-ZERO 0  LATE 0  EARLY 0  CONTROL 0
+  removed ||delta|| / ||h|| per arm (step 0, mean over the band's layers, per set):
+    HEAVY       mean over this run's sets 0.0402; a_name 0.0400, r55_name 0.0400, r55_propD 0.0407, r55_propN 0.0415, r55_letyn 0.0401, r55_let 0.0386
+    HEAVY-ZERO  mean over this run's sets 0.0562; r55_name 0.0563, r55_propD 0.0565, r55_propN 0.0571, r55_letyn 0.0558, r55_let 0.0552
+    LATE        mean over this run's sets 0.0597; r55_name 0.0594, r55_propD 0.0601, r55_propN 0.0617, r55_letyn 0.0595, r55_let 0.0579
+    EARLY       mean over this run's sets 0.0328; r55_name 0.0328, r55_propD 0.0334, r55_propN 0.0341, r55_letyn 0.0327, r55_let 0.0309
+    CONTROL     mean over this run's sets 0.0414; r55_name 0.0413, r55_propD 0.0423, r55_propN 0.0424, r55_letyn 0.0410, r55_let 0.0398
+  LETYN within-item pairs (right against wrong letter of the same item), kept on all / on U: HEAVY 0.920 / 0.714, HEAVY-ZERO 0.920 / 0.882, LATE 1.000 / 1.000, EARLY 0.920 / --, CONTROL 1.000 / --
+  U of HEAVY: pf_country_france, pf_country_germany, pf_country_austria, pf_country_denmark, pf_country_cambodia, pf_country_nepal, pf_city_paris, pf_city_london, pf_city_berlin, pf_person_darwin, pf_city_vienna, pf_city_prague, pf_element_sodium, pf_city_budapest, pf_person_nobel, pf_city_moscow, pf_element_neon, pf_person_lenin, pf_element_calcium, pf_element_mercury, pf_person_bach, pf_city_montreal
+  U of HEAVY-ZERO: pf_country_france, pf_country_italy, pf_country_egypt, pf_country_india, pf_country_brazil, pf_country_china, pf_country_germany, pf_country_spain, pf_country_portugal, pf_country_netherlands, pf_country_sweden, pf_country_vietnam, pf_country_poland, pf_country_austria, pf_country_denmark, pf_country_morocco, pf_country_colombia, pf_country_cambodia, pf_country_canada, pf_country_pakistan, pf_country_nepal, pf_city_rome, pf_city_paris, pf_city_london, pf_city_berlin, pf_element_helium, pf_person_darwin, pf_city_vienna, pf_element_carbon, pf_person_mozart, pf_city_prague, pf_element_sodium, pf_person_newton, pf_city_lisbon, pf_element_nitrogen, pf_person_columbus, pf_city_budapest, pf_element_hydrogen, pf_person_marx, pf_person_nobel, pf_person_edison, pf_city_dublin, pf_element_neon, pf_person_lenin, pf_element_calcium, pf_person_dickens, pf_element_mercury, pf_person_lincoln, pf_city_bangkok, pf_person_bach, pf_city_montreal
+  U of LATE: pf_country_germany, pf_country_portugal, pf_country_austria, pf_country_cambodia, pf_person_newton, pf_city_budapest, pf_element_neon, pf_element_calcium, pf_element_mercury, pf_person_lincoln, pf_person_bach
+
+Spend (modal billing, app lw600-r55): $0.2578 at 2026-12-03T08:35:14Z

@@ -1,0 +1,59 @@
+{
+ "source": "modal billing report --for today/yesterday --json, the apps lw600-r58 and lw600-r58b",
+ "checks": [
+  {
+   "utc": "2026-12-12T06:13:33Z",
+   "run58_usd": 3.17348067,
+   "run58b_usd": 0.77705653,
+   "lw600_usd": 3.9505372,
+   "calls58": [
+    "names/smoke",
+    "avoid/smoke",
+    "swap/smoke",
+    "names/run",
+    "avoid/run",
+    "swap/run"
+   ],
+   "calls58b": [
+    "twostep/smoke",
+    "twostep/run"
+   ]
+  },
+  {
+   "utc": "2026-12-12T06:23:44Z",
+   "run58_usd": 3.17348067,
+   "run58b_usd": 0.79492095,
+   "lw600_usd": 3.96840162,
+   "calls58": [
+    "names/smoke",
+    "avoid/smoke",
+    "swap/smoke",
+    "names/run",
+    "avoid/run",
+    "swap/run"
+   ],
+   "calls58b": [
+    "twostep/smoke",
+    "twostep/run"
+   ]
+  },
+  {
+   "utc": "2026-12-12T06:50:14Z",
+   "run58_usd": 3.17348067,
+   "run58b_usd": 0.79492095,
+   "lw600_usd": 3.96840162,
+   "calls58": [
+    "names/smoke",
+    "avoid/smoke",
+    "swap/smoke",
+    "names/run",
+    "avoid/run",
+    "swap/run"
+   ],
+   "calls58b": [
+    "twostep/smoke",
+    "twostep/run"
+   ]
+  }
+ ]
+}

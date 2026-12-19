@@ -1,0 +1,7029 @@
+{
+  "seed": 6269,
+  "draws": 10000,
+  "unit": "category and length stratum",
+  "effect": "restored V minus restored K",
+  "matched": {
+    "n": 68,
+    "clusters": 15,
+    "distinct_recipients": 60,
+    "categories": {
+      "country": 29,
+      "city": 15,
+      "person": 13,
+      "element": 11
+    },
+    "ids": [
+      "recall_0_4",
+      "recall_1_11",
+      "recall_2_3",
+      "recall_3_2",
+      "recall_3_14",
+      "recall_4_9",
+      "recall_6_17",
+      "recall_8_12",
+      "recall_9_10",
+      "recall_10_9",
+      "recall_10_24",
+      "recall_12_15",
+      "recall_14_3",
+      "recall_14_23",
+      "recall_15_19",
+      "recall_16_20",
+      "recall_17_18",
+      "recall_18_28",
+      "recall_19_21",
+      "recall_20_25",
+      "recall_21_22",
+      "recall_23_14",
+      "recall_24_0",
+      "recall_24_26",
+      "recall_25_1",
+      "recall_26_27",
+      "recall_27_29",
+      "recall_28_6",
+      "recall_29_0",
+      "recall_34_37",
+      "recall_36_45",
+      "recall_37_52",
+      "recall_38_47",
+      "recall_39_48",
+      "recall_42_63",
+      "recall_43_49",
+      "recall_43_76",
+      "recall_44_50",
+      "recall_45_36",
+      "recall_46_61",
+      "recall_47_56",
+      "recall_48_60",
+      "recall_49_76",
+      "recall_50_59",
+      "recall_51_57",
+      "recall_52_64",
+      "recall_56_65",
+      "recall_57_51",
+      "recall_57_72",
+      "recall_58_67",
+      "recall_59_62",
+      "recall_61_70",
+      "recall_62_44",
+      "recall_63_66",
+      "recall_64_75",
+      "recall_65_68",
+      "recall_66_63",
+      "recall_66_69",
+      "recall_67_58",
+      "recall_68_38",
+      "recall_68_71",
+      "recall_69_42",
+      "recall_70_73",
+      "recall_71_38",
+      "recall_72_51",
+      "recall_73_46",
+      "recall_75_34",
+      "recall_76_43"
+    ],
+    "transfers": {
+      "free": {
+        "A": 0,
+        "B": 68,
+        "full": 67,
+        "complement": 55,
+        "names": 2,
+        "swap": 62,
+        "swap_site": 20,
+        "push": 33,
+        "push2": 63,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 66,
+        "desc_complement": 58,
+        "full_K": 66,
+        "full_V": 66,
+        "full_KV": 66,
+        "full_all_K": 66,
+        "full_all_V": 50,
+        "full_all_KV": 36,
+        "full_prior_K": 66,
+        "full_prior_V": 25,
+        "full_prior_KV": 7,
+        "complement_K": 54,
+        "complement_V": 55,
+        "complement_KV": 53,
+        "complement_all_K": 49,
+        "complement_all_V": 32,
+        "complement_all_KV": 18,
+        "complement_prior_K": 47,
+        "complement_prior_V": 12,
+        "complement_prior_KV": 6,
+        "desc_full_K": 66,
+        "desc_full_V": 66,
+        "desc_full_KV": 66,
+        "desc_complement_K": 55,
+        "desc_complement_V": 58,
+        "desc_complement_KV": 54
+      },
+      "pick": {
+        "A": 0,
+        "B": 68,
+        "full": 43,
+        "complement": 22,
+        "names": 0,
+        "swap": 1,
+        "swap_site": 0,
+        "push": 2,
+        "push2": 22,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 43,
+        "desc_complement": 22,
+        "full_K": 30,
+        "full_V": 46,
+        "full_KV": 25,
+        "full_all_K": 29,
+        "full_all_V": 39,
+        "full_all_KV": 12,
+        "full_prior_K": 0,
+        "full_prior_V": 3,
+        "full_prior_KV": 0,
+        "complement_K": 13,
+        "complement_V": 26,
+        "complement_KV": 14,
+        "complement_all_K": 11,
+        "complement_all_V": 17,
+        "complement_all_KV": 3,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 31,
+        "desc_full_V": 47,
+        "desc_full_KV": 28,
+        "desc_complement_K": 15,
+        "desc_complement_V": 26,
+        "desc_complement_KV": 14
+      },
+      "pick0": {
+        "A": 0,
+        "B": 68,
+        "full": 44,
+        "complement": 25,
+        "names": 1,
+        "swap": 4,
+        "swap_site": 2,
+        "push": 4,
+        "push2": 25,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 43,
+        "desc_complement": 25,
+        "full_K": 32,
+        "full_V": 47,
+        "full_KV": 33,
+        "full_all_K": 34,
+        "full_all_V": 45,
+        "full_all_KV": 20,
+        "full_prior_K": 0,
+        "full_prior_V": 6,
+        "full_prior_KV": 0,
+        "complement_K": 15,
+        "complement_V": 30,
+        "complement_KV": 17,
+        "complement_all_K": 13,
+        "complement_all_V": 19,
+        "complement_all_KV": 9,
+        "complement_prior_K": 0,
+        "complement_prior_V": 1,
+        "complement_prior_KV": 0,
+        "desc_full_K": 34,
+        "desc_full_V": 47,
+        "desc_full_KV": 34,
+        "desc_complement_K": 16,
+        "desc_complement_V": 31,
+        "desc_complement_KV": 18
+      },
+      "pick1": {
+        "A": 0,
+        "B": 68,
+        "full": 61,
+        "complement": 40,
+        "names": 0,
+        "swap": 4,
+        "swap_site": 0,
+        "push": 2,
+        "push2": 37,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 64,
+        "desc_complement": 40,
+        "full_K": 48,
+        "full_V": 60,
+        "full_KV": 41,
+        "full_all_K": 41,
+        "full_all_V": 50,
+        "full_all_KV": 18,
+        "full_prior_K": 0,
+        "full_prior_V": 5,
+        "full_prior_KV": 0,
+        "complement_K": 25,
+        "complement_V": 37,
+        "complement_KV": 24,
+        "complement_all_K": 20,
+        "complement_all_V": 29,
+        "complement_all_KV": 7,
+        "complement_prior_K": 0,
+        "complement_prior_V": 3,
+        "complement_prior_KV": 0,
+        "desc_full_K": 50,
+        "desc_full_V": 63,
+        "desc_full_KV": 45,
+        "desc_complement_K": 27,
+        "desc_complement_V": 39,
+        "desc_complement_KV": 23
+      }
+    },
+    "paired": {
+      "free/full_K": {
+        "before": 67,
+        "retained": 66,
+        "added": 0
+      },
+      "free/full_V": {
+        "before": 67,
+        "retained": 66,
+        "added": 0
+      },
+      "free/full_KV": {
+        "before": 67,
+        "retained": 66,
+        "added": 0
+      },
+      "free/full_all_K": {
+        "before": 67,
+        "retained": 66,
+        "added": 0
+      },
+      "free/full_all_V": {
+        "before": 67,
+        "retained": 49,
+        "added": 1
+      },
+      "free/full_all_KV": {
+        "before": 67,
+        "retained": 36,
+        "added": 0
+      },
+      "free/full_prior_K": {
+        "before": 67,
+        "retained": 66,
+        "added": 0
+      },
+      "free/full_prior_V": {
+        "before": 67,
+        "retained": 25,
+        "added": 0
+      },
+      "free/full_prior_KV": {
+        "before": 67,
+        "retained": 7,
+        "added": 0
+      },
+      "pick/full_K": {
+        "before": 43,
+        "retained": 26,
+        "added": 4
+      },
+      "pick/full_V": {
+        "before": 43,
+        "retained": 41,
+        "added": 5
+      },
+      "pick/full_KV": {
+        "before": 43,
+        "retained": 23,
+        "added": 2
+      },
+      "pick/full_all_K": {
+        "before": 43,
+        "retained": 27,
+        "added": 2
+      },
+      "pick/full_all_V": {
+        "before": 43,
+        "retained": 35,
+        "added": 4
+      },
+      "pick/full_all_KV": {
+        "before": 43,
+        "retained": 11,
+        "added": 1
+      },
+      "pick/full_prior_K": {
+        "before": 43,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_prior_V": {
+        "before": 43,
+        "retained": 3,
+        "added": 0
+      },
+      "pick/full_prior_KV": {
+        "before": 43,
+        "retained": 0,
+        "added": 0
+      },
+      "free/complement_K": {
+        "before": 55,
+        "retained": 54,
+        "added": 0
+      },
+      "free/complement_V": {
+        "before": 55,
+        "retained": 55,
+        "added": 0
+      },
+      "free/complement_KV": {
+        "before": 55,
+        "retained": 53,
+        "added": 0
+      },
+      "free/complement_all_K": {
+        "before": 55,
+        "retained": 49,
+        "added": 0
+      },
+      "free/complement_all_V": {
+        "before": 55,
+        "retained": 32,
+        "added": 0
+      },
+      "free/complement_all_KV": {
+        "before": 55,
+        "retained": 18,
+        "added": 0
+      },
+      "free/complement_prior_K": {
+        "before": 55,
+        "retained": 47,
+        "added": 0
+      },
+      "free/complement_prior_V": {
+        "before": 55,
+        "retained": 12,
+        "added": 0
+      },
+      "free/complement_prior_KV": {
+        "before": 55,
+        "retained": 6,
+        "added": 0
+      },
+      "pick/complement_K": {
+        "before": 22,
+        "retained": 11,
+        "added": 2
+      },
+      "pick/complement_V": {
+        "before": 22,
+        "retained": 21,
+        "added": 5
+      },
+      "pick/complement_KV": {
+        "before": 22,
+        "retained": 12,
+        "added": 2
+      },
+      "pick/complement_all_K": {
+        "before": 22,
+        "retained": 9,
+        "added": 2
+      },
+      "pick/complement_all_V": {
+        "before": 22,
+        "retained": 16,
+        "added": 1
+      },
+      "pick/complement_all_KV": {
+        "before": 22,
+        "retained": 3,
+        "added": 0
+      },
+      "pick/complement_prior_K": {
+        "before": 22,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_V": {
+        "before": 22,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_KV": {
+        "before": 22,
+        "retained": 0,
+        "added": 0
+      },
+      "free/desc_full_K": {
+        "before": 66,
+        "retained": 66,
+        "added": 0
+      },
+      "free/desc_full_V": {
+        "before": 66,
+        "retained": 66,
+        "added": 0
+      },
+      "free/desc_full_KV": {
+        "before": 66,
+        "retained": 66,
+        "added": 0
+      },
+      "pick/desc_full_K": {
+        "before": 43,
+        "retained": 27,
+        "added": 4
+      },
+      "pick/desc_full_V": {
+        "before": 43,
+        "retained": 41,
+        "added": 6
+      },
+      "pick/desc_full_KV": {
+        "before": 43,
+        "retained": 26,
+        "added": 2
+      },
+      "free/desc_complement_K": {
+        "before": 58,
+        "retained": 55,
+        "added": 0
+      },
+      "free/desc_complement_V": {
+        "before": 58,
+        "retained": 58,
+        "added": 0
+      },
+      "free/desc_complement_KV": {
+        "before": 58,
+        "retained": 54,
+        "added": 0
+      },
+      "pick/desc_complement_K": {
+        "before": 22,
+        "retained": 13,
+        "added": 2
+      },
+      "pick/desc_complement_V": {
+        "before": 22,
+        "retained": 21,
+        "added": 5
+      },
+      "pick/desc_complement_KV": {
+        "before": 22,
+        "retained": 12,
+        "added": 2
+      }
+    },
+    "estimates": {
+      "full/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "full/hits/pair/pick": {
+        "mean": 0.23529411764705882,
+        "ci95": [
+          0.1139061380463339,
+          0.3770491803278688
+        ]
+      },
+      "full/hits/pair/pick_minus_free": {
+        "mean": 0.23529411764705882,
+        "ci95": [
+          0.1139061380463339,
+          0.3770491803278688
+        ]
+      },
+      "full/hits/all/free": {
+        "mean": -0.23529411764705882,
+        "ci95": [
+          -0.3442622950819672,
+          -0.13636363636363635
+        ]
+      },
+      "full/hits/all/pick": {
+        "mean": 0.14705882352941177,
+        "ci95": [
+          0.0547945205479452,
+          0.2647058823529412
+        ]
+      },
+      "full/hits/all/pick_minus_free": {
+        "mean": 0.38235294117647056,
+        "ci95": [
+          0.2564102564102564,
+          0.5423728813559322
+        ]
+      },
+      "full/hits/prior/free": {
+        "mean": -0.6029411764705882,
+        "ci95": [
+          -0.7333333333333333,
+          -0.4864864864864865
+        ]
+      },
+      "full/hits/prior/pick": {
+        "mean": 0.04411764705882353,
+        "ci95": [
+          0.0,
+          0.07894736842105263
+        ]
+      },
+      "full/hits/prior/pick_minus_free": {
+        "mean": 0.6470588235294118,
+        "ci95": [
+          0.5277777777777778,
+          0.7678571428571429
+        ]
+      },
+      "full/hits/all_minus_pair/free": {
+        "mean": -0.23529411764705882,
+        "ci95": [
+          -0.3442622950819672,
+          -0.13636363636363635
+        ]
+      },
+      "full/hits/all_minus_pair/pick": {
+        "mean": -0.08823529411764706,
+        "ci95": [
+          -0.19697503201024327,
+          0.03750589622641501
+        ]
+      },
+      "full/log_odds/pair/free": {
+        "mean": 0.7923789304845473,
+        "ci95": [
+          0.36360862207998823,
+          1.282351162356715
+        ]
+      },
+      "full/log_odds/pair/pick": {
+        "mean": 2.034570294267991,
+        "ci95": [
+          1.5759428401757463,
+          2.5498340865480364
+        ]
+      },
+      "full/log_odds/pair/pick_minus_free": {
+        "mean": 1.2421913637834436,
+        "ci95": [
+          0.5104756055859958,
+          1.9422033046824585
+        ]
+      },
+      "full/log_odds/all/free": {
+        "mean": -7.116465105729945,
+        "ci95": [
+          -8.90697408016987,
+          -5.415330970060127
+        ]
+      },
+      "full/log_odds/all/pick": {
+        "mean": 0.47397156322703643,
+        "ci95": [
+          -0.14216174205643684,
+          1.110446902229672
+        ]
+      },
+      "full/log_odds/all/pick_minus_free": {
+        "mean": 7.590436668956981,
+        "ci95": [
+          5.936428386915085,
+          9.490595723773135
+        ]
+      },
+      "full/log_odds/prior/free": {
+        "mean": -12.424740566926843,
+        "ci95": [
+          -14.479647515127317,
+          -10.23445237192057
+        ]
+      },
+      "full/log_odds/prior/pick": {
+        "mean": 0.052396718193502986,
+        "ci95": [
+          -0.24841755041709312,
+          0.3805399397712441
+        ]
+      },
+      "full/log_odds/prior/pick_minus_free": {
+        "mean": 12.477137285120348,
+        "ci95": [
+          10.323878626085463,
+          14.564206681095186
+        ]
+      },
+      "full/log_odds/all_minus_pair/free": {
+        "mean": -7.908844036214492,
+        "ci95": [
+          -9.594022101233987,
+          -6.447093785496683
+        ]
+      },
+      "full/log_odds/all_minus_pair/pick": {
+        "mean": -1.5605987310409546,
+        "ci95": [
+          -2.044507597828605,
+          -1.001765537200653
+        ]
+      },
+      "complement/hits/pair/free": {
+        "mean": 0.014705882352941176,
+        "ci95": [
+          0.0,
+          0.04838709677419355
+        ]
+      },
+      "complement/hits/pair/pick": {
+        "mean": 0.19117647058823528,
+        "ci95": [
+          0.10144927536231885,
+          0.29873376623376574
+        ]
+      },
+      "complement/hits/pair/pick_minus_free": {
+        "mean": 0.17647058823529413,
+        "ci95": [
+          0.07246376811594203,
+          0.29411764705882354
+        ]
+      },
+      "complement/hits/all/free": {
+        "mean": -0.25,
+        "ci95": [
+          -0.41935483870967744,
+          -0.09523809523809523
+        ]
+      },
+      "complement/hits/all/pick": {
+        "mean": 0.08823529411764706,
+        "ci95": [
+          -0.02299518845228548,
+          0.21875
+        ]
+      },
+      "complement/hits/all/pick_minus_free": {
+        "mean": 0.3382352941176471,
+        "ci95": [
+          0.19479617604617605,
+          0.5072463768115942
+        ]
+      },
+      "complement/hits/prior/free": {
+        "mean": -0.5147058823529411,
+        "ci95": [
+          -0.676923076923077,
+          -0.3582089552238806
+        ]
+      },
+      "complement/hits/prior/pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/prior/pick_minus_free": {
+        "mean": 0.5147058823529411,
+        "ci95": [
+          0.3582089552238806,
+          0.676923076923077
+        ]
+      },
+      "complement/hits/all_minus_pair/free": {
+        "mean": -0.2647058823529412,
+        "ci95": [
+          -0.4262295081967213,
+          -0.12119905956112872
+        ]
+      },
+      "complement/hits/all_minus_pair/pick": {
+        "mean": -0.10294117647058823,
+        "ci95": [
+          -0.1875,
+          -0.014705882352941176
+        ]
+      },
+      "complement/log_odds/pair/free": {
+        "mean": 1.7100800345925724,
+        "ci95": [
+          1.1105249787936315,
+          2.4063781734111007
+        ]
+      },
+      "complement/log_odds/pair/pick": {
+        "mean": 1.4233721073936014,
+        "ci95": [
+          0.9709068705193034,
+          1.9880228406240958
+        ]
+      },
+      "complement/log_odds/pair/pick_minus_free": {
+        "mean": -0.28670792719897104,
+        "ci95": [
+          -1.069520134122973,
+          0.37515447038279576
+        ]
+      },
+      "complement/log_odds/all/free": {
+        "mean": -6.022748975192799,
+        "ci95": [
+          -8.23477336055723,
+          -4.055646976061605
+        ]
+      },
+      "complement/log_odds/all/pick": {
+        "mean": 0.6195774078369141,
+        "ci95": [
+          0.04793286683099944,
+          1.2092525990327931
+        ]
+      },
+      "complement/log_odds/all/pick_minus_free": {
+        "mean": 6.6423263830297135,
+        "ci95": [
+          4.610896403593229,
+          9.031164203710919
+        ]
+      },
+      "complement/log_odds/prior/free": {
+        "mean": -9.655909622416777,
+        "ci95": [
+          -12.30422970657589,
+          -7.0714115826051644
+        ]
+      },
+      "complement/log_odds/prior/pick": {
+        "mean": -0.43355361153097716,
+        "ci95": [
+          -0.8995719129933598,
+          0.0894281516983395
+        ]
+      },
+      "complement/log_odds/prior/pick_minus_free": {
+        "mean": 9.2223560108858,
+        "ci95": [
+          6.48058790644877,
+          12.091481556192587
+        ]
+      },
+      "complement/log_odds/all_minus_pair/free": {
+        "mean": -7.732829009785371,
+        "ci95": [
+          -9.869946825030954,
+          -6.067874240686561
+        ]
+      },
+      "complement/log_odds/all_minus_pair/pick": {
+        "mean": -0.8037946995566873,
+        "ci95": [
+          -1.143819933579777,
+          -0.4161321072715967
+        ]
+      },
+      "swap/free_minus_pick": {
+        "mean": 0.8970588235294118,
+        "ci95": [
+          0.8070175438596491,
+          0.961038961038961
+        ]
+      },
+      "swap_site/free_minus_pick": {
+        "mean": 0.29411764705882354,
+        "ci95": [
+          0.13846153846153847,
+          0.463768115942029
+        ]
+      },
+      "push2/free_minus_pick": {
+        "mean": 0.6029411764705882,
+        "ci95": [
+          0.5161290322580645,
+          0.6779661016949152
+        ]
+      },
+      "full/free_minus_pick": {
+        "mean": 0.35294117647058826,
+        "ci95": [
+          0.21872996794871796,
+          0.5
+        ]
+      },
+      "complement/free_minus_pick": {
+        "mean": 0.4852941176470588,
+        "ci95": [
+          0.32856609808102344,
+          0.6551724137931034
+        ]
+      },
+      "swap_gap_minus_full_gap": {
+        "mean": 0.5441176470588235,
+        "ci95": [
+          0.3559322033898305,
+          0.7096774193548387
+        ]
+      }
+    },
+    "common_full_wins": {
+      "free": {
+        "A": 0,
+        "B": 43,
+        "full": 43,
+        "complement": 35,
+        "names": 1,
+        "swap": 41,
+        "swap_site": 15,
+        "push": 22,
+        "push2": 41,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 43,
+        "desc_complement": 35,
+        "full_K": 43,
+        "full_V": 43,
+        "full_KV": 43,
+        "full_all_K": 43,
+        "full_all_V": 33,
+        "full_all_KV": 26,
+        "full_prior_K": 43,
+        "full_prior_V": 19,
+        "full_prior_KV": 6,
+        "complement_K": 35,
+        "complement_V": 35,
+        "complement_KV": 34,
+        "complement_all_K": 32,
+        "complement_all_V": 23,
+        "complement_all_KV": 13,
+        "complement_prior_K": 30,
+        "complement_prior_V": 9,
+        "complement_prior_KV": 6,
+        "desc_full_K": 43,
+        "desc_full_V": 43,
+        "desc_full_KV": 43,
+        "desc_complement_K": 35,
+        "desc_complement_V": 35,
+        "desc_complement_KV": 34
+      },
+      "pick": {
+        "A": 0,
+        "B": 43,
+        "full": 43,
+        "complement": 22,
+        "names": 0,
+        "swap": 1,
+        "swap_site": 0,
+        "push": 2,
+        "push2": 18,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 42,
+        "desc_complement": 22,
+        "full_K": 26,
+        "full_V": 41,
+        "full_KV": 23,
+        "full_all_K": 27,
+        "full_all_V": 35,
+        "full_all_KV": 11,
+        "full_prior_K": 0,
+        "full_prior_V": 3,
+        "full_prior_KV": 0,
+        "complement_K": 12,
+        "complement_V": 24,
+        "complement_KV": 13,
+        "complement_all_K": 10,
+        "complement_all_V": 17,
+        "complement_all_KV": 3,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 28,
+        "desc_full_V": 41,
+        "desc_full_KV": 27,
+        "desc_complement_K": 14,
+        "desc_complement_V": 24,
+        "desc_complement_KV": 13
+      }
+    }
+  },
+  "complete_token": {
+    "n": 21,
+    "clusters": 8,
+    "distinct_recipients": 20,
+    "categories": {
+      "country": 1,
+      "city": 5,
+      "person": 4,
+      "element": 11
+    },
+    "ids": [
+      "recall_24_0",
+      "recall_34_37",
+      "recall_36_45",
+      "recall_38_47",
+      "recall_42_63",
+      "recall_43_76",
+      "recall_44_50",
+      "recall_45_36",
+      "recall_47_56",
+      "recall_50_59",
+      "recall_56_65",
+      "recall_59_62",
+      "recall_61_70",
+      "recall_62_44",
+      "recall_65_68",
+      "recall_68_38",
+      "recall_68_71",
+      "recall_69_42",
+      "recall_71_38",
+      "recall_75_34",
+      "recall_76_43"
+    ],
+    "transfers": {
+      "free": {
+        "A": 0,
+        "B": 21,
+        "full": 20,
+        "complement": 18,
+        "names": 1,
+        "swap": 19,
+        "swap_site": 5,
+        "push": 6,
+        "push2": 18,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 20,
+        "desc_complement": 18,
+        "full_K": 20,
+        "full_V": 20,
+        "full_KV": 20,
+        "full_all_K": 20,
+        "full_all_V": 16,
+        "full_all_KV": 13,
+        "full_prior_K": 20,
+        "full_prior_V": 10,
+        "full_prior_KV": 4,
+        "complement_K": 18,
+        "complement_V": 18,
+        "complement_KV": 18,
+        "complement_all_K": 17,
+        "complement_all_V": 13,
+        "complement_all_KV": 10,
+        "complement_prior_K": 17,
+        "complement_prior_V": 5,
+        "complement_prior_KV": 4,
+        "desc_full_K": 20,
+        "desc_full_V": 20,
+        "desc_full_KV": 20,
+        "desc_complement_K": 18,
+        "desc_complement_V": 18,
+        "desc_complement_KV": 18
+      },
+      "pick": {
+        "A": 0,
+        "B": 21,
+        "full": 17,
+        "complement": 13,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 7,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 16,
+        "desc_complement": 13,
+        "full_K": 12,
+        "full_V": 17,
+        "full_KV": 11,
+        "full_all_K": 12,
+        "full_all_V": 16,
+        "full_all_KV": 5,
+        "full_prior_K": 0,
+        "full_prior_V": 1,
+        "full_prior_KV": 0,
+        "complement_K": 8,
+        "complement_V": 12,
+        "complement_KV": 8,
+        "complement_all_K": 7,
+        "complement_all_V": 12,
+        "complement_all_KV": 2,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 12,
+        "desc_full_V": 17,
+        "desc_full_KV": 12,
+        "desc_complement_K": 9,
+        "desc_complement_V": 12,
+        "desc_complement_KV": 8
+      },
+      "pick0": {
+        "A": 0,
+        "B": 21,
+        "full": 17,
+        "complement": 13,
+        "names": 0,
+        "swap": 1,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 8,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 16,
+        "desc_complement": 13,
+        "full_K": 13,
+        "full_V": 17,
+        "full_KV": 13,
+        "full_all_K": 14,
+        "full_all_V": 17,
+        "full_all_KV": 9,
+        "full_prior_K": 0,
+        "full_prior_V": 2,
+        "full_prior_KV": 0,
+        "complement_K": 10,
+        "complement_V": 12,
+        "complement_KV": 9,
+        "complement_all_K": 9,
+        "complement_all_V": 13,
+        "complement_all_KV": 7,
+        "complement_prior_K": 0,
+        "complement_prior_V": 1,
+        "complement_prior_KV": 0,
+        "desc_full_K": 13,
+        "desc_full_V": 17,
+        "desc_full_KV": 13,
+        "desc_complement_K": 10,
+        "desc_complement_V": 12,
+        "desc_complement_KV": 10
+      },
+      "pick1": {
+        "A": 0,
+        "B": 21,
+        "full": 21,
+        "complement": 17,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 9,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 21,
+        "desc_complement": 17,
+        "full_K": 16,
+        "full_V": 20,
+        "full_KV": 15,
+        "full_all_K": 15,
+        "full_all_V": 19,
+        "full_all_KV": 7,
+        "full_prior_K": 0,
+        "full_prior_V": 2,
+        "full_prior_KV": 0,
+        "complement_K": 12,
+        "complement_V": 15,
+        "complement_KV": 12,
+        "complement_all_K": 10,
+        "complement_all_V": 15,
+        "complement_all_KV": 2,
+        "complement_prior_K": 0,
+        "complement_prior_V": 1,
+        "complement_prior_KV": 0,
+        "desc_full_K": 16,
+        "desc_full_V": 20,
+        "desc_full_KV": 16,
+        "desc_complement_K": 13,
+        "desc_complement_V": 16,
+        "desc_complement_KV": 11
+      }
+    },
+    "paired": {
+      "free/full_K": {
+        "before": 20,
+        "retained": 20,
+        "added": 0
+      },
+      "free/full_V": {
+        "before": 20,
+        "retained": 20,
+        "added": 0
+      },
+      "free/full_KV": {
+        "before": 20,
+        "retained": 20,
+        "added": 0
+      },
+      "free/full_all_K": {
+        "before": 20,
+        "retained": 20,
+        "added": 0
+      },
+      "free/full_all_V": {
+        "before": 20,
+        "retained": 16,
+        "added": 0
+      },
+      "free/full_all_KV": {
+        "before": 20,
+        "retained": 13,
+        "added": 0
+      },
+      "free/full_prior_K": {
+        "before": 20,
+        "retained": 20,
+        "added": 0
+      },
+      "free/full_prior_V": {
+        "before": 20,
+        "retained": 10,
+        "added": 0
+      },
+      "free/full_prior_KV": {
+        "before": 20,
+        "retained": 4,
+        "added": 0
+      },
+      "pick/full_K": {
+        "before": 17,
+        "retained": 12,
+        "added": 0
+      },
+      "pick/full_V": {
+        "before": 17,
+        "retained": 16,
+        "added": 1
+      },
+      "pick/full_KV": {
+        "before": 17,
+        "retained": 11,
+        "added": 0
+      },
+      "pick/full_all_K": {
+        "before": 17,
+        "retained": 12,
+        "added": 0
+      },
+      "pick/full_all_V": {
+        "before": 17,
+        "retained": 16,
+        "added": 0
+      },
+      "pick/full_all_KV": {
+        "before": 17,
+        "retained": 5,
+        "added": 0
+      },
+      "pick/full_prior_K": {
+        "before": 17,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_prior_V": {
+        "before": 17,
+        "retained": 1,
+        "added": 0
+      },
+      "pick/full_prior_KV": {
+        "before": 17,
+        "retained": 0,
+        "added": 0
+      },
+      "free/complement_K": {
+        "before": 18,
+        "retained": 18,
+        "added": 0
+      },
+      "free/complement_V": {
+        "before": 18,
+        "retained": 18,
+        "added": 0
+      },
+      "free/complement_KV": {
+        "before": 18,
+        "retained": 18,
+        "added": 0
+      },
+      "free/complement_all_K": {
+        "before": 18,
+        "retained": 17,
+        "added": 0
+      },
+      "free/complement_all_V": {
+        "before": 18,
+        "retained": 13,
+        "added": 0
+      },
+      "free/complement_all_KV": {
+        "before": 18,
+        "retained": 10,
+        "added": 0
+      },
+      "free/complement_prior_K": {
+        "before": 18,
+        "retained": 17,
+        "added": 0
+      },
+      "free/complement_prior_V": {
+        "before": 18,
+        "retained": 5,
+        "added": 0
+      },
+      "free/complement_prior_KV": {
+        "before": 18,
+        "retained": 4,
+        "added": 0
+      },
+      "pick/complement_K": {
+        "before": 13,
+        "retained": 8,
+        "added": 0
+      },
+      "pick/complement_V": {
+        "before": 13,
+        "retained": 12,
+        "added": 0
+      },
+      "pick/complement_KV": {
+        "before": 13,
+        "retained": 8,
+        "added": 0
+      },
+      "pick/complement_all_K": {
+        "before": 13,
+        "retained": 7,
+        "added": 0
+      },
+      "pick/complement_all_V": {
+        "before": 13,
+        "retained": 12,
+        "added": 0
+      },
+      "pick/complement_all_KV": {
+        "before": 13,
+        "retained": 2,
+        "added": 0
+      },
+      "pick/complement_prior_K": {
+        "before": 13,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_V": {
+        "before": 13,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_KV": {
+        "before": 13,
+        "retained": 0,
+        "added": 0
+      },
+      "free/desc_full_K": {
+        "before": 20,
+        "retained": 20,
+        "added": 0
+      },
+      "free/desc_full_V": {
+        "before": 20,
+        "retained": 20,
+        "added": 0
+      },
+      "free/desc_full_KV": {
+        "before": 20,
+        "retained": 20,
+        "added": 0
+      },
+      "pick/desc_full_K": {
+        "before": 16,
+        "retained": 11,
+        "added": 1
+      },
+      "pick/desc_full_V": {
+        "before": 16,
+        "retained": 15,
+        "added": 2
+      },
+      "pick/desc_full_KV": {
+        "before": 16,
+        "retained": 11,
+        "added": 1
+      },
+      "free/desc_complement_K": {
+        "before": 18,
+        "retained": 18,
+        "added": 0
+      },
+      "free/desc_complement_V": {
+        "before": 18,
+        "retained": 18,
+        "added": 0
+      },
+      "free/desc_complement_KV": {
+        "before": 18,
+        "retained": 18,
+        "added": 0
+      },
+      "pick/desc_complement_K": {
+        "before": 13,
+        "retained": 9,
+        "added": 0
+      },
+      "pick/desc_complement_V": {
+        "before": 13,
+        "retained": 12,
+        "added": 0
+      },
+      "pick/desc_complement_KV": {
+        "before": 13,
+        "retained": 8,
+        "added": 0
+      }
+    },
+    "estimates": {
+      "full/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "full/hits/pair/pick": {
+        "mean": 0.23809523809523808,
+        "ci95": [
+          0.0,
+          0.42857142857142855
+        ]
+      },
+      "full/hits/pair/pick_minus_free": {
+        "mean": 0.23809523809523808,
+        "ci95": [
+          0.0,
+          0.42857142857142855
+        ]
+      },
+      "full/hits/all/free": {
+        "mean": -0.19047619047619047,
+        "ci95": [
+          -0.4,
+          -0.058823529411764705
+        ]
+      },
+      "full/hits/all/pick": {
+        "mean": 0.19047619047619047,
+        "ci95": [
+          0.047619047619047616,
+          0.35
+        ]
+      },
+      "full/hits/all/pick_minus_free": {
+        "mean": 0.38095238095238093,
+        "ci95": [
+          0.2,
+          0.6153846153846154
+        ]
+      },
+      "full/hits/prior/free": {
+        "mean": -0.47619047619047616,
+        "ci95": [
+          -0.7368421052631579,
+          -0.2857142857142857
+        ]
+      },
+      "full/hits/prior/pick": {
+        "mean": 0.047619047619047616,
+        "ci95": [
+          0.0,
+          0.10344827586206896
+        ]
+      },
+      "full/hits/prior/pick_minus_free": {
+        "mean": 0.5238095238095238,
+        "ci95": [
+          0.3,
+          0.75
+        ]
+      },
+      "full/hits/all_minus_pair/free": {
+        "mean": -0.19047619047619047,
+        "ci95": [
+          -0.4,
+          -0.058823529411764705
+        ]
+      },
+      "full/hits/all_minus_pair/pick": {
+        "mean": -0.047619047619047616,
+        "ci95": [
+          -0.23809523809523808,
+          0.13636363636363635
+        ]
+      },
+      "full/log_odds/pair/free": {
+        "mean": 1.031243051801409,
+        "ci95": [
+          0.11751113891601579,
+          1.7913696625653435
+        ]
+      },
+      "full/log_odds/pair/pick": {
+        "mean": 2.630197184426444,
+        "ci95": [
+          1.4304252771230845,
+          3.5325759706043063
+        ]
+      },
+      "full/log_odds/pair/pick_minus_free": {
+        "mean": 1.598954132625035,
+        "ci95": [
+          0.31986108779907224,
+          2.8028724193573
+        ]
+      },
+      "full/log_odds/all/free": {
+        "mean": -6.746258735656738,
+        "ci95": [
+          -10.27431370661809,
+          -4.413075729652688
+        ]
+      },
+      "full/log_odds/all/pick": {
+        "mean": 1.1813200541904993,
+        "ci95": [
+          0.3140932321548462,
+          1.819604786237081
+        ]
+      },
+      "full/log_odds/all/pick_minus_free": {
+        "mean": 7.927578789847238,
+        "ci95": [
+          6.010008634626866,
+          10.962001653817984
+        ]
+      },
+      "full/log_odds/prior/free": {
+        "mean": -10.903425216674805,
+        "ci95": [
+          -14.777436519923963,
+          -9.166939845348228
+        ]
+      },
+      "full/log_odds/prior/pick": {
+        "mean": 0.445186524164109,
+        "ci95": [
+          -0.0771205949783325,
+          0.8451122641563416
+        ]
+      },
+      "full/log_odds/prior/pick_minus_free": {
+        "mean": 11.348611740838914,
+        "ci95": [
+          9.561142552283503,
+          15.269895708135195
+        ]
+      },
+      "full/log_odds/all_minus_pair/free": {
+        "mean": -7.777501787458148,
+        "ci95": [
+          -11.366430362065634,
+          -5.772275924682617
+        ]
+      },
+      "full/log_odds/all_minus_pair/pick": {
+        "mean": -1.4488771302359444,
+        "ci95": [
+          -2.005814814567566,
+          -0.847621314227582
+        ]
+      },
+      "complement/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/pair/pick": {
+        "mean": 0.19047619047619047,
+        "ci95": [
+          0.05,
+          0.35
+        ]
+      },
+      "complement/hits/pair/pick_minus_free": {
+        "mean": 0.19047619047619047,
+        "ci95": [
+          0.05,
+          0.35
+        ]
+      },
+      "complement/hits/all/free": {
+        "mean": -0.19047619047619047,
+        "ci95": [
+          -0.4444444444444444,
+          -0.034482758620689655
+        ]
+      },
+      "complement/hits/all/pick": {
+        "mean": 0.23809523809523808,
+        "ci95": [
+          0.06666666666666667,
+          0.36363636363636365
+        ]
+      },
+      "complement/hits/all/pick_minus_free": {
+        "mean": 0.42857142857142855,
+        "ci95": [
+          0.25,
+          0.6
+        ]
+      },
+      "complement/hits/prior/free": {
+        "mean": -0.5714285714285714,
+        "ci95": [
+          -0.7777777777777778,
+          -0.375
+        ]
+      },
+      "complement/hits/prior/pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/prior/pick_minus_free": {
+        "mean": 0.5714285714285714,
+        "ci95": [
+          0.375,
+          0.7777777777777778
+        ]
+      },
+      "complement/hits/all_minus_pair/free": {
+        "mean": -0.19047619047619047,
+        "ci95": [
+          -0.4444444444444444,
+          -0.034482758620689655
+        ]
+      },
+      "complement/hits/all_minus_pair/pick": {
+        "mean": 0.047619047619047616,
+        "ci95": [
+          0.0,
+          0.10344827586206896
+        ]
+      },
+      "complement/log_odds/pair/free": {
+        "mean": 1.652401288350423,
+        "ci95": [
+          0.8518125794150613,
+          2.4001001558805766
+        ]
+      },
+      "complement/log_odds/pair/pick": {
+        "mean": 2.1633481298174178,
+        "ci95": [
+          0.9208614031473795,
+          2.781205972035726
+        ]
+      },
+      "complement/log_odds/pair/pick_minus_free": {
+        "mean": 0.5109468414669945,
+        "ci95": [
+          -0.7297507047653198,
+          1.2916243881967497
+        ]
+      },
+      "complement/log_odds/all/free": {
+        "mean": -5.963548978169759,
+        "ci95": [
+          -9.65834093093872,
+          -3.062101175444467
+        ]
+      },
+      "complement/log_odds/all/pick": {
+        "mean": 1.3843769800095331,
+        "ci95": [
+          0.7075602928797404,
+          1.878024454470034
+        ]
+      },
+      "complement/log_odds/all/pick_minus_free": {
+        "mean": 7.347925958179292,
+        "ci95": [
+          4.603800508711073,
+          10.716157836914062
+        ]
+      },
+      "complement/log_odds/prior/free": {
+        "mean": -9.184868857974099,
+        "ci95": [
+          -12.686975759618422,
+          -6.627533912658691
+        ]
+      },
+      "complement/log_odds/prior/pick": {
+        "mean": 0.4103421710786365,
+        "ci95": [
+          -0.2321881476570578,
+          0.773181465055261
+        ]
+      },
+      "complement/log_odds/prior/pick_minus_free": {
+        "mean": 9.595211029052734,
+        "ci95": [
+          6.868067868550619,
+          13.085658110380171
+        ]
+      },
+      "complement/log_odds/all_minus_pair/free": {
+        "mean": -7.615950266520183,
+        "ci95": [
+          -11.204440934868419,
+          -5.076926401986018
+        ]
+      },
+      "complement/log_odds/all_minus_pair/pick": {
+        "mean": -0.7789711498078846,
+        "ci95": [
+          -1.3130832396657266,
+          0.08497355534480168
+        ]
+      },
+      "swap/free_minus_pick": {
+        "mean": 0.9047619047619048,
+        "ci95": [
+          0.7916666666666666,
+          1.0
+        ]
+      },
+      "swap_site/free_minus_pick": {
+        "mean": 0.23809523809523808,
+        "ci95": [
+          0.023214285714286253,
+          0.6428571428571429
+        ]
+      },
+      "push2/free_minus_pick": {
+        "mean": 0.5238095238095238,
+        "ci95": [
+          0.3333333333333333,
+          0.7274242424242402
+        ]
+      },
+      "full/free_minus_pick": {
+        "mean": 0.14285714285714285,
+        "ci95": [
+          -0.05409159159159156,
+          0.5
+        ]
+      },
+      "complement/free_minus_pick": {
+        "mean": 0.23809523809523808,
+        "ci95": [
+          0.0,
+          0.7142857142857143
+        ]
+      },
+      "swap_gap_minus_full_gap": {
+        "mean": 0.7619047619047619,
+        "ci95": [
+          0.375,
+          0.9696969696969697
+        ]
+      }
+    },
+    "common_full_wins": {
+      "free": {
+        "A": 0,
+        "B": 16,
+        "full": 16,
+        "complement": 14,
+        "names": 0,
+        "swap": 16,
+        "swap_site": 4,
+        "push": 5,
+        "push2": 14,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 16,
+        "desc_complement": 14,
+        "full_K": 16,
+        "full_V": 16,
+        "full_KV": 16,
+        "full_all_K": 16,
+        "full_all_V": 13,
+        "full_all_KV": 11,
+        "full_prior_K": 16,
+        "full_prior_V": 9,
+        "full_prior_KV": 4,
+        "complement_K": 14,
+        "complement_V": 14,
+        "complement_KV": 14,
+        "complement_all_K": 13,
+        "complement_all_V": 12,
+        "complement_all_KV": 9,
+        "complement_prior_K": 13,
+        "complement_prior_V": 5,
+        "complement_prior_KV": 4,
+        "desc_full_K": 16,
+        "desc_full_V": 16,
+        "desc_full_KV": 16,
+        "desc_complement_K": 14,
+        "desc_complement_V": 14,
+        "desc_complement_KV": 14
+      },
+      "pick": {
+        "A": 0,
+        "B": 16,
+        "full": 16,
+        "complement": 12,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 7,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 15,
+        "desc_complement": 12,
+        "full_K": 11,
+        "full_V": 15,
+        "full_KV": 10,
+        "full_all_K": 11,
+        "full_all_V": 15,
+        "full_all_KV": 5,
+        "full_prior_K": 0,
+        "full_prior_V": 1,
+        "full_prior_KV": 0,
+        "complement_K": 7,
+        "complement_V": 11,
+        "complement_KV": 7,
+        "complement_all_K": 6,
+        "complement_all_V": 11,
+        "complement_all_KV": 2,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 11,
+        "desc_full_V": 15,
+        "desc_full_KV": 11,
+        "desc_complement_K": 8,
+        "desc_complement_V": 11,
+        "desc_complement_KV": 7
+      }
+    }
+  },
+  "original": {
+    "n": 11,
+    "clusters": 6,
+    "distinct_recipients": 11,
+    "categories": {
+      "country": 7,
+      "city": 1,
+      "person": 2,
+      "element": 1
+    },
+    "ids": [
+      "recall_2_3",
+      "recall_3_2",
+      "recall_9_10",
+      "recall_10_9",
+      "recall_14_3",
+      "recall_23_14",
+      "recall_24_0",
+      "recall_43_76",
+      "recall_57_51",
+      "recall_66_63",
+      "recall_68_38"
+    ],
+    "transfers": {
+      "free": {
+        "A": 0,
+        "B": 11,
+        "full": 11,
+        "complement": 7,
+        "names": 0,
+        "swap": 11,
+        "swap_site": 6,
+        "push": 7,
+        "push2": 11,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 11,
+        "desc_complement": 8,
+        "full_K": 11,
+        "full_V": 11,
+        "full_KV": 11,
+        "full_all_K": 11,
+        "full_all_V": 8,
+        "full_all_KV": 7,
+        "full_prior_K": 11,
+        "full_prior_V": 4,
+        "full_prior_KV": 0,
+        "complement_K": 7,
+        "complement_V": 7,
+        "complement_KV": 7,
+        "complement_all_K": 7,
+        "complement_all_V": 4,
+        "complement_all_KV": 1,
+        "complement_prior_K": 7,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 11,
+        "desc_full_V": 11,
+        "desc_full_KV": 11,
+        "desc_complement_K": 7,
+        "desc_complement_V": 8,
+        "desc_complement_KV": 7
+      },
+      "pick": {
+        "A": 0,
+        "B": 11,
+        "full": 9,
+        "complement": 4,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 4,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 9,
+        "desc_complement": 4,
+        "full_K": 6,
+        "full_V": 9,
+        "full_KV": 2,
+        "full_all_K": 5,
+        "full_all_V": 6,
+        "full_all_KV": 1,
+        "full_prior_K": 0,
+        "full_prior_V": 0,
+        "full_prior_KV": 0,
+        "complement_K": 1,
+        "complement_V": 3,
+        "complement_KV": 2,
+        "complement_all_K": 1,
+        "complement_all_V": 2,
+        "complement_all_KV": 0,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 7,
+        "desc_full_V": 9,
+        "desc_full_KV": 6,
+        "desc_complement_K": 3,
+        "desc_complement_V": 3,
+        "desc_complement_KV": 2
+      },
+      "pick0": {
+        "A": 0,
+        "B": 11,
+        "full": 9,
+        "complement": 6,
+        "names": 1,
+        "swap": 0,
+        "swap_site": 1,
+        "push": 1,
+        "push2": 4,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 9,
+        "desc_complement": 6,
+        "full_K": 6,
+        "full_V": 9,
+        "full_KV": 8,
+        "full_all_K": 6,
+        "full_all_V": 7,
+        "full_all_KV": 3,
+        "full_prior_K": 0,
+        "full_prior_V": 1,
+        "full_prior_KV": 0,
+        "complement_K": 2,
+        "complement_V": 4,
+        "complement_KV": 3,
+        "complement_all_K": 1,
+        "complement_all_V": 2,
+        "complement_all_KV": 2,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 7,
+        "desc_full_V": 9,
+        "desc_full_KV": 9,
+        "desc_complement_K": 3,
+        "desc_complement_V": 5,
+        "desc_complement_KV": 4
+      },
+      "pick1": {
+        "A": 0,
+        "B": 11,
+        "full": 10,
+        "complement": 4,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 7,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 11,
+        "desc_complement": 4,
+        "full_K": 8,
+        "full_V": 10,
+        "full_KV": 3,
+        "full_all_K": 6,
+        "full_all_V": 7,
+        "full_all_KV": 1,
+        "full_prior_K": 0,
+        "full_prior_V": 0,
+        "full_prior_KV": 0,
+        "complement_K": 3,
+        "complement_V": 3,
+        "complement_KV": 3,
+        "complement_all_K": 2,
+        "complement_all_V": 3,
+        "complement_all_KV": 0,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 9,
+        "desc_full_V": 11,
+        "desc_full_KV": 6,
+        "desc_complement_K": 4,
+        "desc_complement_V": 4,
+        "desc_complement_KV": 3
+      }
+    },
+    "paired": {
+      "free/full_K": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/full_V": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/full_KV": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/full_all_K": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/full_all_V": {
+        "before": 11,
+        "retained": 8,
+        "added": 0
+      },
+      "free/full_all_KV": {
+        "before": 11,
+        "retained": 7,
+        "added": 0
+      },
+      "free/full_prior_K": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/full_prior_V": {
+        "before": 11,
+        "retained": 4,
+        "added": 0
+      },
+      "free/full_prior_KV": {
+        "before": 11,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_K": {
+        "before": 9,
+        "retained": 6,
+        "added": 0
+      },
+      "pick/full_V": {
+        "before": 9,
+        "retained": 9,
+        "added": 0
+      },
+      "pick/full_KV": {
+        "before": 9,
+        "retained": 2,
+        "added": 0
+      },
+      "pick/full_all_K": {
+        "before": 9,
+        "retained": 5,
+        "added": 0
+      },
+      "pick/full_all_V": {
+        "before": 9,
+        "retained": 6,
+        "added": 0
+      },
+      "pick/full_all_KV": {
+        "before": 9,
+        "retained": 1,
+        "added": 0
+      },
+      "pick/full_prior_K": {
+        "before": 9,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_prior_V": {
+        "before": 9,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_prior_KV": {
+        "before": 9,
+        "retained": 0,
+        "added": 0
+      },
+      "free/complement_K": {
+        "before": 7,
+        "retained": 7,
+        "added": 0
+      },
+      "free/complement_V": {
+        "before": 7,
+        "retained": 7,
+        "added": 0
+      },
+      "free/complement_KV": {
+        "before": 7,
+        "retained": 7,
+        "added": 0
+      },
+      "free/complement_all_K": {
+        "before": 7,
+        "retained": 7,
+        "added": 0
+      },
+      "free/complement_all_V": {
+        "before": 7,
+        "retained": 4,
+        "added": 0
+      },
+      "free/complement_all_KV": {
+        "before": 7,
+        "retained": 1,
+        "added": 0
+      },
+      "free/complement_prior_K": {
+        "before": 7,
+        "retained": 7,
+        "added": 0
+      },
+      "free/complement_prior_V": {
+        "before": 7,
+        "retained": 0,
+        "added": 0
+      },
+      "free/complement_prior_KV": {
+        "before": 7,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_K": {
+        "before": 4,
+        "retained": 1,
+        "added": 0
+      },
+      "pick/complement_V": {
+        "before": 4,
+        "retained": 3,
+        "added": 0
+      },
+      "pick/complement_KV": {
+        "before": 4,
+        "retained": 2,
+        "added": 0
+      },
+      "pick/complement_all_K": {
+        "before": 4,
+        "retained": 1,
+        "added": 0
+      },
+      "pick/complement_all_V": {
+        "before": 4,
+        "retained": 2,
+        "added": 0
+      },
+      "pick/complement_all_KV": {
+        "before": 4,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_K": {
+        "before": 4,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_V": {
+        "before": 4,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_KV": {
+        "before": 4,
+        "retained": 0,
+        "added": 0
+      },
+      "free/desc_full_K": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/desc_full_V": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/desc_full_KV": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "pick/desc_full_K": {
+        "before": 9,
+        "retained": 7,
+        "added": 0
+      },
+      "pick/desc_full_V": {
+        "before": 9,
+        "retained": 9,
+        "added": 0
+      },
+      "pick/desc_full_KV": {
+        "before": 9,
+        "retained": 6,
+        "added": 0
+      },
+      "free/desc_complement_K": {
+        "before": 8,
+        "retained": 7,
+        "added": 0
+      },
+      "free/desc_complement_V": {
+        "before": 8,
+        "retained": 8,
+        "added": 0
+      },
+      "free/desc_complement_KV": {
+        "before": 8,
+        "retained": 7,
+        "added": 0
+      },
+      "pick/desc_complement_K": {
+        "before": 4,
+        "retained": 3,
+        "added": 0
+      },
+      "pick/desc_complement_V": {
+        "before": 4,
+        "retained": 3,
+        "added": 0
+      },
+      "pick/desc_complement_KV": {
+        "before": 4,
+        "retained": 2,
+        "added": 0
+      }
+    },
+    "estimates": {
+      "full/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "full/hits/pair/pick": {
+        "mean": 0.2727272727272727,
+        "ci95": [
+          0.07142857142857142,
+          0.6666666666666666
+        ]
+      },
+      "full/hits/pair/pick_minus_free": {
+        "mean": 0.2727272727272727,
+        "ci95": [
+          0.07142857142857142,
+          0.6666666666666666
+        ]
+      },
+      "full/hits/all/free": {
+        "mean": -0.2727272727272727,
+        "ci95": [
+          -0.5333333333333333,
+          0.0
+        ]
+      },
+      "full/hits/all/pick": {
+        "mean": 0.09090909090909091,
+        "ci95": [
+          0.0,
+          0.375
+        ]
+      },
+      "full/hits/all/pick_minus_free": {
+        "mean": 0.36363636363636365,
+        "ci95": [
+          0.08333333333333333,
+          0.6666666666666666
+        ]
+      },
+      "full/hits/prior/free": {
+        "mean": -0.6363636363636364,
+        "ci95": [
+          -0.8888888888888888,
+          -0.375
+        ]
+      },
+      "full/hits/prior/pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "full/hits/prior/pick_minus_free": {
+        "mean": 0.6363636363636364,
+        "ci95": [
+          0.375,
+          0.8888888888888888
+        ]
+      },
+      "full/hits/all_minus_pair/free": {
+        "mean": -0.2727272727272727,
+        "ci95": [
+          -0.5333333333333333,
+          0.0
+        ]
+      },
+      "full/hits/all_minus_pair/pick": {
+        "mean": -0.18181818181818182,
+        "ci95": [
+          -0.4444444444444444,
+          0.0
+        ]
+      },
+      "full/log_odds/pair/free": {
+        "mean": -0.09021290865811435,
+        "ci95": [
+          -0.46694718466864693,
+          0.7337287267049154
+        ]
+      },
+      "full/log_odds/pair/pick": {
+        "mean": 2.36334228515625,
+        "ci95": [
+          1.4509093374013906,
+          2.8979643908413975
+        ]
+      },
+      "full/log_odds/pair/pick_minus_free": {
+        "mean": 2.4535551938143643,
+        "ci95": [
+          1.0166455904642742,
+          3.0684197930728687
+        ]
+      },
+      "full/log_odds/all/free": {
+        "mean": -9.965833924033426,
+        "ci95": [
+          -12.25232712427775,
+          -6.772022247314453
+        ]
+      },
+      "full/log_odds/all/pick": {
+        "mean": 0.02816850488836115,
+        "ci95": [
+          -0.6103825569152832,
+          1.155202070871989
+        ]
+      },
+      "full/log_odds/all/pick_minus_free": {
+        "mean": 9.994002428921787,
+        "ci95": [
+          7.4098961353302,
+          11.809832784864637
+        ]
+      },
+      "full/log_odds/prior/free": {
+        "mean": -13.989619081670588,
+        "ci95": [
+          -15.17159112294515,
+          -11.019187768300375
+        ]
+      },
+      "full/log_odds/prior/pick": {
+        "mean": -0.11889735135165128,
+        "ci95": [
+          -0.624656613667806,
+          1.0631909370422363
+        ]
+      },
+      "full/log_odds/prior/pick_minus_free": {
+        "mean": 13.870721730318936,
+        "ci95": [
+          12.082378705342611,
+          14.595970658694997
+        ]
+      },
+      "full/log_odds/all_minus_pair/free": {
+        "mean": -9.87562101537531,
+        "ci95": [
+          -12.045626386006672,
+          -7.211698532104492
+        ]
+      },
+      "full/log_odds/all_minus_pair/pick": {
+        "mean": -2.3351737802678887,
+        "ci95": [
+          -3.055187225341797,
+          -0.9390004475911459
+        ]
+      },
+      "complement/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/pair/pick": {
+        "mean": 0.18181818181818182,
+        "ci95": [
+          0.0,
+          0.6666666666666666
+        ]
+      },
+      "complement/hits/pair/pick_minus_free": {
+        "mean": 0.18181818181818182,
+        "ci95": [
+          0.0,
+          0.6666666666666666
+        ]
+      },
+      "complement/hits/all/free": {
+        "mean": -0.2727272727272727,
+        "ci95": [
+          -0.5,
+          -0.1111111111111111
+        ]
+      },
+      "complement/hits/all/pick": {
+        "mean": 0.09090909090909091,
+        "ci95": [
+          0.0,
+          0.375
+        ]
+      },
+      "complement/hits/all/pick_minus_free": {
+        "mean": 0.36363636363636365,
+        "ci95": [
+          0.18181818181818182,
+          0.6666666666666666
+        ]
+      },
+      "complement/hits/prior/free": {
+        "mean": -0.6363636363636364,
+        "ci95": [
+          -1.0,
+          -0.3333333333333333
+        ]
+      },
+      "complement/hits/prior/pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/prior/pick_minus_free": {
+        "mean": 0.6363636363636364,
+        "ci95": [
+          0.3333333333333333,
+          1.0
+        ]
+      },
+      "complement/hits/all_minus_pair/free": {
+        "mean": -0.2727272727272727,
+        "ci95": [
+          -0.5,
+          -0.1111111111111111
+        ]
+      },
+      "complement/hits/all_minus_pair/pick": {
+        "mean": -0.09090909090909091,
+        "ci95": [
+          -0.375,
+          0.0
+        ]
+      },
+      "complement/log_odds/pair/free": {
+        "mean": 1.6420048800381748,
+        "ci95": [
+          0.7876155853271485,
+          2.4516952514648436
+        ]
+      },
+      "complement/log_odds/pair/pick": {
+        "mean": 1.0687704953280361,
+        "ci95": [
+          0.5005870145909926,
+          2.375847339630127
+        ]
+      },
+      "complement/log_odds/pair/pick_minus_free": {
+        "mean": -0.5732343847101385,
+        "ci95": [
+          -1.7901099522908528,
+          1.3268729448318481
+        ]
+      },
+      "complement/log_odds/all/free": {
+        "mean": -5.319087895480069,
+        "ci95": [
+          -8.694848219553629,
+          -3.7329465321132114
+        ]
+      },
+      "complement/log_odds/all/pick": {
+        "mean": 0.47694761102849786,
+        "ci95": [
+          -0.32869728406270343,
+          1.4269129435221355
+        ]
+      },
+      "complement/log_odds/all/pick_minus_free": {
+        "mean": 5.796035506508567,
+        "ci95": [
+          4.225947916507721,
+          9.982935746510824
+        ]
+      },
+      "complement/log_odds/prior/free": {
+        "mean": -8.24488691850142,
+        "ci95": [
+          -12.472705205281576,
+          -5.104968452453614
+        ]
+      },
+      "complement/log_odds/prior/pick": {
+        "mean": -0.5341665961525657,
+        "ci95": [
+          -1.2458939870198569,
+          0.7498238881429037
+        ]
+      },
+      "complement/log_odds/prior/pick_minus_free": {
+        "mean": 7.7107203223488545,
+        "ci95": [
+          4.542380841573079,
+          12.859893560409546
+        ]
+      },
+      "complement/log_odds/all_minus_pair/free": {
+        "mean": -6.961092775518244,
+        "ci95": [
+          -10.088743686676025,
+          -5.5891617861661045
+        ]
+      },
+      "complement/log_odds/all_minus_pair/pick": {
+        "mean": -0.5918228842995383,
+        "ci95": [
+          -1.5574345588684082,
+          0.2245405681927945
+        ]
+      },
+      "swap/free_minus_pick": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "swap_site/free_minus_pick": {
+        "mean": 0.5454545454545454,
+        "ci95": [
+          0.16666666666666666,
+          0.7272727272727273
+        ]
+      },
+      "push2/free_minus_pick": {
+        "mean": 0.6363636363636364,
+        "ci95": [
+          0.3333333333333333,
+          0.8181818181818182
+        ]
+      },
+      "full/free_minus_pick": {
+        "mean": 0.18181818181818182,
+        "ci95": [
+          0.0,
+          0.26666666666666666
+        ]
+      },
+      "complement/free_minus_pick": {
+        "mean": 0.2727272727272727,
+        "ci95": [
+          0.0,
+          0.5
+        ]
+      },
+      "swap_gap_minus_full_gap": {
+        "mean": 0.8181818181818182,
+        "ci95": [
+          0.7333333333333333,
+          1.0
+        ]
+      }
+    },
+    "common_full_wins": {
+      "free": {
+        "A": 0,
+        "B": 9,
+        "full": 9,
+        "complement": 6,
+        "names": 0,
+        "swap": 9,
+        "swap_site": 5,
+        "push": 6,
+        "push2": 9,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 9,
+        "desc_complement": 6,
+        "full_K": 9,
+        "full_V": 9,
+        "full_KV": 9,
+        "full_all_K": 9,
+        "full_all_V": 7,
+        "full_all_KV": 6,
+        "full_prior_K": 9,
+        "full_prior_V": 3,
+        "full_prior_KV": 0,
+        "complement_K": 6,
+        "complement_V": 6,
+        "complement_KV": 6,
+        "complement_all_K": 6,
+        "complement_all_V": 3,
+        "complement_all_KV": 1,
+        "complement_prior_K": 6,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 9,
+        "desc_full_V": 9,
+        "desc_full_KV": 9,
+        "desc_complement_K": 6,
+        "desc_complement_V": 6,
+        "desc_complement_KV": 6
+      },
+      "pick": {
+        "A": 0,
+        "B": 9,
+        "full": 9,
+        "complement": 4,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 4,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 9,
+        "desc_complement": 4,
+        "full_K": 6,
+        "full_V": 9,
+        "full_KV": 2,
+        "full_all_K": 5,
+        "full_all_V": 6,
+        "full_all_KV": 1,
+        "full_prior_K": 0,
+        "full_prior_V": 0,
+        "full_prior_KV": 0,
+        "complement_K": 1,
+        "complement_V": 3,
+        "complement_KV": 2,
+        "complement_all_K": 1,
+        "complement_all_V": 2,
+        "complement_all_KV": 0,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 7,
+        "desc_full_V": 9,
+        "desc_full_KV": 6,
+        "desc_complement_K": 3,
+        "desc_complement_V": 3,
+        "desc_complement_KV": 2
+      }
+    }
+  },
+  "cycle": {
+    "n": 59,
+    "clusters": 15,
+    "distinct_recipients": 59,
+    "categories": {
+      "country": 24,
+      "city": 14,
+      "person": 11,
+      "element": 10
+    },
+    "ids": [
+      "recall_0_4",
+      "recall_1_11",
+      "recall_2_3",
+      "recall_3_14",
+      "recall_4_9",
+      "recall_6_17",
+      "recall_8_12",
+      "recall_9_10",
+      "recall_10_24",
+      "recall_12_15",
+      "recall_14_23",
+      "recall_15_19",
+      "recall_16_20",
+      "recall_17_18",
+      "recall_18_28",
+      "recall_19_21",
+      "recall_20_25",
+      "recall_21_22",
+      "recall_24_26",
+      "recall_25_1",
+      "recall_26_27",
+      "recall_27_29",
+      "recall_28_6",
+      "recall_29_0",
+      "recall_34_37",
+      "recall_36_45",
+      "recall_37_52",
+      "recall_38_47",
+      "recall_39_48",
+      "recall_42_63",
+      "recall_43_49",
+      "recall_44_50",
+      "recall_45_36",
+      "recall_46_61",
+      "recall_47_56",
+      "recall_48_60",
+      "recall_49_76",
+      "recall_50_59",
+      "recall_51_57",
+      "recall_52_64",
+      "recall_56_65",
+      "recall_57_72",
+      "recall_58_67",
+      "recall_59_62",
+      "recall_61_70",
+      "recall_62_44",
+      "recall_63_66",
+      "recall_64_75",
+      "recall_65_68",
+      "recall_66_69",
+      "recall_67_58",
+      "recall_68_71",
+      "recall_69_42",
+      "recall_70_73",
+      "recall_71_38",
+      "recall_72_51",
+      "recall_73_46",
+      "recall_75_34",
+      "recall_76_43"
+    ],
+    "transfers": {
+      "free": {
+        "A": 0,
+        "B": 59,
+        "full": 58,
+        "complement": 49,
+        "names": 2,
+        "swap": 53,
+        "swap_site": 14,
+        "push": 27,
+        "push2": 54,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 57,
+        "desc_complement": 51,
+        "full_K": 57,
+        "full_V": 57,
+        "full_KV": 57,
+        "full_all_K": 57,
+        "full_all_V": 43,
+        "full_all_KV": 30,
+        "full_prior_K": 57,
+        "full_prior_V": 22,
+        "full_prior_KV": 7,
+        "complement_K": 48,
+        "complement_V": 49,
+        "complement_KV": 47,
+        "complement_all_K": 43,
+        "complement_all_V": 29,
+        "complement_all_KV": 17,
+        "complement_prior_K": 41,
+        "complement_prior_V": 12,
+        "complement_prior_KV": 6,
+        "desc_full_K": 57,
+        "desc_full_V": 57,
+        "desc_full_KV": 57,
+        "desc_complement_K": 49,
+        "desc_complement_V": 51,
+        "desc_complement_KV": 48
+      },
+      "pick": {
+        "A": 0,
+        "B": 59,
+        "full": 35,
+        "complement": 18,
+        "names": 0,
+        "swap": 1,
+        "swap_site": 0,
+        "push": 2,
+        "push2": 18,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 35,
+        "desc_complement": 18,
+        "full_K": 25,
+        "full_V": 38,
+        "full_KV": 23,
+        "full_all_K": 25,
+        "full_all_V": 33,
+        "full_all_KV": 11,
+        "full_prior_K": 0,
+        "full_prior_V": 3,
+        "full_prior_KV": 0,
+        "complement_K": 12,
+        "complement_V": 23,
+        "complement_KV": 12,
+        "complement_all_K": 10,
+        "complement_all_V": 15,
+        "complement_all_KV": 3,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 25,
+        "desc_full_V": 39,
+        "desc_full_KV": 23,
+        "desc_complement_K": 12,
+        "desc_complement_V": 23,
+        "desc_complement_KV": 12
+      },
+      "pick0": {
+        "A": 0,
+        "B": 59,
+        "full": 36,
+        "complement": 19,
+        "names": 0,
+        "swap": 4,
+        "swap_site": 1,
+        "push": 3,
+        "push2": 21,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 35,
+        "desc_complement": 19,
+        "full_K": 27,
+        "full_V": 39,
+        "full_KV": 26,
+        "full_all_K": 29,
+        "full_all_V": 38,
+        "full_all_KV": 17,
+        "full_prior_K": 0,
+        "full_prior_V": 5,
+        "full_prior_KV": 0,
+        "complement_K": 13,
+        "complement_V": 26,
+        "complement_KV": 14,
+        "complement_all_K": 12,
+        "complement_all_V": 17,
+        "complement_all_KV": 7,
+        "complement_prior_K": 0,
+        "complement_prior_V": 1,
+        "complement_prior_KV": 0,
+        "desc_full_K": 28,
+        "desc_full_V": 39,
+        "desc_full_KV": 26,
+        "desc_complement_K": 13,
+        "desc_complement_V": 26,
+        "desc_complement_KV": 14
+      },
+      "pick1": {
+        "A": 0,
+        "B": 59,
+        "full": 53,
+        "complement": 36,
+        "names": 0,
+        "swap": 4,
+        "swap_site": 0,
+        "push": 2,
+        "push2": 30,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 55,
+        "desc_complement": 36,
+        "full_K": 41,
+        "full_V": 52,
+        "full_KV": 38,
+        "full_all_K": 36,
+        "full_all_V": 43,
+        "full_all_KV": 17,
+        "full_prior_K": 0,
+        "full_prior_V": 5,
+        "full_prior_KV": 0,
+        "complement_K": 22,
+        "complement_V": 34,
+        "complement_KV": 21,
+        "complement_all_K": 18,
+        "complement_all_V": 26,
+        "complement_all_KV": 7,
+        "complement_prior_K": 0,
+        "complement_prior_V": 3,
+        "complement_prior_KV": 0,
+        "desc_full_K": 43,
+        "desc_full_V": 54,
+        "desc_full_KV": 40,
+        "desc_complement_K": 23,
+        "desc_complement_V": 35,
+        "desc_complement_KV": 20
+      }
+    },
+    "paired": {
+      "free/full_K": {
+        "before": 58,
+        "retained": 57,
+        "added": 0
+      },
+      "free/full_V": {
+        "before": 58,
+        "retained": 57,
+        "added": 0
+      },
+      "free/full_KV": {
+        "before": 58,
+        "retained": 57,
+        "added": 0
+      },
+      "free/full_all_K": {
+        "before": 58,
+        "retained": 57,
+        "added": 0
+      },
+      "free/full_all_V": {
+        "before": 58,
+        "retained": 42,
+        "added": 1
+      },
+      "free/full_all_KV": {
+        "before": 58,
+        "retained": 30,
+        "added": 0
+      },
+      "free/full_prior_K": {
+        "before": 58,
+        "retained": 57,
+        "added": 0
+      },
+      "free/full_prior_V": {
+        "before": 58,
+        "retained": 22,
+        "added": 0
+      },
+      "free/full_prior_KV": {
+        "before": 58,
+        "retained": 7,
+        "added": 0
+      },
+      "pick/full_K": {
+        "before": 35,
+        "retained": 21,
+        "added": 4
+      },
+      "pick/full_V": {
+        "before": 35,
+        "retained": 33,
+        "added": 5
+      },
+      "pick/full_KV": {
+        "before": 35,
+        "retained": 21,
+        "added": 2
+      },
+      "pick/full_all_K": {
+        "before": 35,
+        "retained": 23,
+        "added": 2
+      },
+      "pick/full_all_V": {
+        "before": 35,
+        "retained": 29,
+        "added": 4
+      },
+      "pick/full_all_KV": {
+        "before": 35,
+        "retained": 10,
+        "added": 1
+      },
+      "pick/full_prior_K": {
+        "before": 35,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_prior_V": {
+        "before": 35,
+        "retained": 3,
+        "added": 0
+      },
+      "pick/full_prior_KV": {
+        "before": 35,
+        "retained": 0,
+        "added": 0
+      },
+      "free/complement_K": {
+        "before": 49,
+        "retained": 48,
+        "added": 0
+      },
+      "free/complement_V": {
+        "before": 49,
+        "retained": 49,
+        "added": 0
+      },
+      "free/complement_KV": {
+        "before": 49,
+        "retained": 47,
+        "added": 0
+      },
+      "free/complement_all_K": {
+        "before": 49,
+        "retained": 43,
+        "added": 0
+      },
+      "free/complement_all_V": {
+        "before": 49,
+        "retained": 29,
+        "added": 0
+      },
+      "free/complement_all_KV": {
+        "before": 49,
+        "retained": 17,
+        "added": 0
+      },
+      "free/complement_prior_K": {
+        "before": 49,
+        "retained": 41,
+        "added": 0
+      },
+      "free/complement_prior_V": {
+        "before": 49,
+        "retained": 12,
+        "added": 0
+      },
+      "free/complement_prior_KV": {
+        "before": 49,
+        "retained": 6,
+        "added": 0
+      },
+      "pick/complement_K": {
+        "before": 18,
+        "retained": 10,
+        "added": 2
+      },
+      "pick/complement_V": {
+        "before": 18,
+        "retained": 18,
+        "added": 5
+      },
+      "pick/complement_KV": {
+        "before": 18,
+        "retained": 10,
+        "added": 2
+      },
+      "pick/complement_all_K": {
+        "before": 18,
+        "retained": 8,
+        "added": 2
+      },
+      "pick/complement_all_V": {
+        "before": 18,
+        "retained": 14,
+        "added": 1
+      },
+      "pick/complement_all_KV": {
+        "before": 18,
+        "retained": 3,
+        "added": 0
+      },
+      "pick/complement_prior_K": {
+        "before": 18,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_V": {
+        "before": 18,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_KV": {
+        "before": 18,
+        "retained": 0,
+        "added": 0
+      },
+      "free/desc_full_K": {
+        "before": 57,
+        "retained": 57,
+        "added": 0
+      },
+      "free/desc_full_V": {
+        "before": 57,
+        "retained": 57,
+        "added": 0
+      },
+      "free/desc_full_KV": {
+        "before": 57,
+        "retained": 57,
+        "added": 0
+      },
+      "pick/desc_full_K": {
+        "before": 35,
+        "retained": 21,
+        "added": 4
+      },
+      "pick/desc_full_V": {
+        "before": 35,
+        "retained": 33,
+        "added": 6
+      },
+      "pick/desc_full_KV": {
+        "before": 35,
+        "retained": 21,
+        "added": 2
+      },
+      "free/desc_complement_K": {
+        "before": 51,
+        "retained": 49,
+        "added": 0
+      },
+      "free/desc_complement_V": {
+        "before": 51,
+        "retained": 51,
+        "added": 0
+      },
+      "free/desc_complement_KV": {
+        "before": 51,
+        "retained": 48,
+        "added": 0
+      },
+      "pick/desc_complement_K": {
+        "before": 18,
+        "retained": 10,
+        "added": 2
+      },
+      "pick/desc_complement_V": {
+        "before": 18,
+        "retained": 18,
+        "added": 5
+      },
+      "pick/desc_complement_KV": {
+        "before": 18,
+        "retained": 10,
+        "added": 2
+      }
+    },
+    "estimates": {
+      "full/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "full/hits/pair/pick": {
+        "mean": 0.22033898305084745,
+        "ci95": [
+          0.08620689655172414,
+          0.3829787234042553
+        ]
+      },
+      "full/hits/pair/pick_minus_free": {
+        "mean": 0.22033898305084745,
+        "ci95": [
+          0.08620689655172414,
+          0.3829787234042553
+        ]
+      },
+      "full/hits/all/free": {
+        "mean": -0.23728813559322035,
+        "ci95": [
+          -0.35185185185185186,
+          -0.13330882352941212
+        ]
+      },
+      "full/hits/all/pick": {
+        "mean": 0.13559322033898305,
+        "ci95": [
+          0.02857142857142857,
+          0.2608954451345752
+        ]
+      },
+      "full/hits/all/pick_minus_free": {
+        "mean": 0.3728813559322034,
+        "ci95": [
+          0.23076923076923078,
+          0.5357142857142857
+        ]
+      },
+      "full/hits/prior/free": {
+        "mean": -0.5932203389830508,
+        "ci95": [
+          -0.7358490566037735,
+          -0.47058823529411764
+        ]
+      },
+      "full/hits/prior/pick": {
+        "mean": 0.05084745762711865,
+        "ci95": [
+          0.0,
+          0.09836065573770492
+        ]
+      },
+      "full/hits/prior/pick_minus_free": {
+        "mean": 0.6440677966101694,
+        "ci95": [
+          0.5208333333333334,
+          0.7777777777777778
+        ]
+      },
+      "full/hits/all_minus_pair/free": {
+        "mean": -0.23728813559322035,
+        "ci95": [
+          -0.35185185185185186,
+          -0.13330882352941212
+        ]
+      },
+      "full/hits/all_minus_pair/pick": {
+        "mean": -0.0847457627118644,
+        "ci95": [
+          -0.2222222222222222,
+          0.0545707070707067
+        ]
+      },
+      "full/log_odds/pair/free": {
+        "mean": 0.9437204134666314,
+        "ci95": [
+          0.5431981147961183,
+          1.3910349792778176
+        ]
+      },
+      "full/log_odds/pair/pick": {
+        "mean": 1.974178597078485,
+        "ci95": [
+          1.4616829109663412,
+          2.5672153293363973
+        ]
+      },
+      "full/log_odds/pair/pick_minus_free": {
+        "mean": 1.0304581836118536,
+        "ci95": [
+          0.3357076760570398,
+          1.7740009146030336
+        ]
+      },
+      "full/log_odds/all/free": {
+        "mean": -6.682596206665039,
+        "ci95": [
+          -8.628310097032664,
+          -5.056789094565521
+        ]
+      },
+      "full/log_odds/all/pick": {
+        "mean": 0.45848253217794127,
+        "ci95": [
+          -0.22159710170730712,
+          1.140753001792758
+        ]
+      },
+      "full/log_odds/all/pick_minus_free": {
+        "mean": 7.14107873884298,
+        "ci95": [
+          5.476673682767247,
+          9.240876397620076
+        ]
+      },
+      "full/log_odds/prior/free": {
+        "mean": -12.35107355602717,
+        "ci95": [
+          -14.756060140137327,
+          -10.025344739179637
+        ]
+      },
+      "full/log_odds/prior/pick": {
+        "mean": -0.019115981409105205,
+        "ci95": [
+          -0.33094614541352685,
+          0.32455235454771225
+        ]
+      },
+      "full/log_odds/prior/pick_minus_free": {
+        "mean": 12.331957574618064,
+        "ci95": [
+          10.044273733181653,
+          14.778015169230374
+        ]
+      },
+      "full/log_odds/all_minus_pair/free": {
+        "mean": -7.6263166201316706,
+        "ci95": [
+          -9.466983977914444,
+          -6.184396383906996
+        ]
+      },
+      "full/log_odds/all_minus_pair/pick": {
+        "mean": -1.5156960649005438,
+        "ci95": [
+          -2.0272043783111138,
+          -0.9665308818288522
+        ]
+      },
+      "complement/hits/pair/free": {
+        "mean": 0.01694915254237288,
+        "ci95": [
+          0.0,
+          0.05357142857142857
+        ]
+      },
+      "complement/hits/pair/pick": {
+        "mean": 0.1864406779661017,
+        "ci95": [
+          0.09230769230769231,
+          0.29788167226577067
+        ]
+      },
+      "complement/hits/pair/pick_minus_free": {
+        "mean": 0.1694915254237288,
+        "ci95": [
+          0.05555555555555555,
+          0.29310344827586204
+        ]
+      },
+      "complement/hits/all/free": {
+        "mean": -0.23728813559322035,
+        "ci95": [
+          -0.4166666666666667,
+          -0.07142857142857142
+        ]
+      },
+      "complement/hits/all/pick": {
+        "mean": 0.0847457627118644,
+        "ci95": [
+          -0.03225806451612903,
+          0.22000847457627107
+        ]
+      },
+      "complement/hits/all/pick_minus_free": {
+        "mean": 0.3220338983050847,
+        "ci95": [
+          0.15873015873015872,
+          0.5084745762711864
+        ]
+      },
+      "complement/hits/prior/free": {
+        "mean": -0.4915254237288136,
+        "ci95": [
+          -0.6666666666666666,
+          -0.32786885245901637
+        ]
+      },
+      "complement/hits/prior/pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/prior/pick_minus_free": {
+        "mean": 0.4915254237288136,
+        "ci95": [
+          0.32786885245901637,
+          0.6666666666666666
+        ]
+      },
+      "complement/hits/all_minus_pair/free": {
+        "mean": -0.2542372881355932,
+        "ci95": [
+          -0.423728813559322,
+          -0.1
+        ]
+      },
+      "complement/hits/all_minus_pair/pick": {
+        "mean": -0.1016949152542373,
+        "ci95": [
+          -0.203125,
+          0.0
+        ]
+      },
+      "complement/log_odds/pair/free": {
+        "mean": 1.6628380468336201,
+        "ci95": [
+          0.9946026778990222,
+          2.4355773402315783
+        ]
+      },
+      "complement/log_odds/pair/pick": {
+        "mean": 1.4677459021746102,
+        "ci95": [
+          1.0264328023365568,
+          2.005735039597466
+        ]
+      },
+      "complement/log_odds/pair/pick_minus_free": {
+        "mean": -0.19509214465901004,
+        "ci95": [
+          -1.0044950123379628,
+          0.47295329512142736
+        ]
+      },
+      "complement/log_odds/all/free": {
+        "mean": -6.14303771520065,
+        "ci95": [
+          -8.467232115745546,
+          -4.024260157660435
+        ]
+      },
+      "complement/log_odds/all/pick": {
+        "mean": 0.6050589771594032,
+        "ci95": [
+          0.024549454551756056,
+          1.2238226331166764
+        ]
+      },
+      "complement/log_odds/all/pick_minus_free": {
+        "mean": 6.748096692360054,
+        "ci95": [
+          4.566960741012327,
+          9.270359876490476
+        ]
+      },
+      "complement/log_odds/prior/free": {
+        "mean": -9.929086782164493,
+        "ci95": [
+          -12.715657725988823,
+          -7.211461684275784
+        ]
+      },
+      "complement/log_odds/prior/pick": {
+        "mean": -0.4255153849973517,
+        "ci95": [
+          -0.8771490185266356,
+          0.07816115973425675
+        ]
+      },
+      "complement/log_odds/prior/pick_minus_free": {
+        "mean": 9.503571397167141,
+        "ci95": [
+          6.670212404926618,
+          12.453777313083311
+        ]
+      },
+      "complement/log_odds/all_minus_pair/free": {
+        "mean": -7.805875762034271,
+        "ci95": [
+          -10.04683922104196,
+          -5.9738936425572255
+        ]
+      },
+      "complement/log_odds/all_minus_pair/pick": {
+        "mean": -0.862686925015207,
+        "ci95": [
+          -1.1900226936737697,
+          -0.4785956037189314
+        ]
+      },
+      "swap/free_minus_pick": {
+        "mean": 0.8813559322033898,
+        "ci95": [
+          0.7735849056603774,
+          0.9571428571428572
+        ]
+      },
+      "swap_site/free_minus_pick": {
+        "mean": 0.23728813559322035,
+        "ci95": [
+          0.1111111111111111,
+          0.39285714285714285
+        ]
+      },
+      "push2/free_minus_pick": {
+        "mean": 0.6101694915254238,
+        "ci95": [
+          0.5272727272727272,
+          0.6779661016949152
+        ]
+      },
+      "full/free_minus_pick": {
+        "mean": 0.3898305084745763,
+        "ci95": [
+          0.23333333333333334,
+          0.5535714285714286
+        ]
+      },
+      "complement/free_minus_pick": {
+        "mean": 0.5254237288135594,
+        "ci95": [
+          0.35,
+          0.712175324675324
+        ]
+      },
+      "swap_gap_minus_full_gap": {
+        "mean": 0.4915254237288136,
+        "ci95": [
+          0.2799852941176471,
+          0.6833333333333333
+        ]
+      }
+    },
+    "common_full_wins": {
+      "free": {
+        "A": 0,
+        "B": 35,
+        "full": 35,
+        "complement": 29,
+        "names": 1,
+        "swap": 33,
+        "swap_site": 10,
+        "push": 17,
+        "push2": 33,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 35,
+        "desc_complement": 29,
+        "full_K": 35,
+        "full_V": 35,
+        "full_KV": 35,
+        "full_all_K": 35,
+        "full_all_V": 26,
+        "full_all_KV": 20,
+        "full_prior_K": 35,
+        "full_prior_V": 16,
+        "full_prior_KV": 6,
+        "complement_K": 29,
+        "complement_V": 29,
+        "complement_KV": 28,
+        "complement_all_K": 26,
+        "complement_all_V": 20,
+        "complement_all_KV": 12,
+        "complement_prior_K": 24,
+        "complement_prior_V": 9,
+        "complement_prior_KV": 6,
+        "desc_full_K": 35,
+        "desc_full_V": 35,
+        "desc_full_KV": 35,
+        "desc_complement_K": 29,
+        "desc_complement_V": 29,
+        "desc_complement_KV": 28
+      },
+      "pick": {
+        "A": 0,
+        "B": 35,
+        "full": 35,
+        "complement": 18,
+        "names": 0,
+        "swap": 1,
+        "swap_site": 0,
+        "push": 2,
+        "push2": 14,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 34,
+        "desc_complement": 18,
+        "full_K": 21,
+        "full_V": 33,
+        "full_KV": 21,
+        "full_all_K": 23,
+        "full_all_V": 29,
+        "full_all_KV": 10,
+        "full_prior_K": 0,
+        "full_prior_V": 3,
+        "full_prior_KV": 0,
+        "complement_K": 11,
+        "complement_V": 21,
+        "complement_KV": 11,
+        "complement_all_K": 9,
+        "complement_all_V": 15,
+        "complement_all_KV": 3,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 22,
+        "desc_full_V": 33,
+        "desc_full_KV": 22,
+        "desc_complement_K": 11,
+        "desc_complement_V": 21,
+        "desc_complement_KV": 11
+      }
+    }
+  },
+  "category_city": {
+    "n": 15,
+    "clusters": 4,
+    "distinct_recipients": 14,
+    "categories": {
+      "city": 15
+    },
+    "ids": [
+      "recall_34_37",
+      "recall_37_52",
+      "recall_43_49",
+      "recall_43_76",
+      "recall_46_61",
+      "recall_49_76",
+      "recall_52_64",
+      "recall_58_67",
+      "recall_61_70",
+      "recall_64_75",
+      "recall_67_58",
+      "recall_70_73",
+      "recall_73_46",
+      "recall_75_34",
+      "recall_76_43"
+    ],
+    "transfers": {
+      "free": {
+        "A": 0,
+        "B": 15,
+        "full": 15,
+        "complement": 12,
+        "names": 1,
+        "swap": 15,
+        "swap_site": 10,
+        "push": 15,
+        "push2": 15,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 15,
+        "desc_complement": 12,
+        "full_K": 15,
+        "full_V": 15,
+        "full_KV": 15,
+        "full_all_K": 15,
+        "full_all_V": 11,
+        "full_all_KV": 6,
+        "full_prior_K": 15,
+        "full_prior_V": 4,
+        "full_prior_KV": 0,
+        "complement_K": 12,
+        "complement_V": 12,
+        "complement_KV": 12,
+        "complement_all_K": 10,
+        "complement_all_V": 4,
+        "complement_all_KV": 0,
+        "complement_prior_K": 10,
+        "complement_prior_V": 1,
+        "complement_prior_KV": 0,
+        "desc_full_K": 15,
+        "desc_full_V": 15,
+        "desc_full_KV": 15,
+        "desc_complement_K": 12,
+        "desc_complement_V": 12,
+        "desc_complement_KV": 12
+      },
+      "pick": {
+        "A": 0,
+        "B": 15,
+        "full": 9,
+        "complement": 1,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 1,
+        "push2": 8,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 8,
+        "desc_complement": 1,
+        "full_K": 8,
+        "full_V": 10,
+        "full_KV": 5,
+        "full_all_K": 6,
+        "full_all_V": 8,
+        "full_all_KV": 2,
+        "full_prior_K": 0,
+        "full_prior_V": 0,
+        "full_prior_KV": 0,
+        "complement_K": 1,
+        "complement_V": 2,
+        "complement_KV": 1,
+        "complement_all_K": 1,
+        "complement_all_V": 0,
+        "complement_all_KV": 0,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 8,
+        "desc_full_V": 10,
+        "desc_full_KV": 5,
+        "desc_complement_K": 1,
+        "desc_complement_V": 2,
+        "desc_complement_KV": 1
+      },
+      "pick0": {
+        "A": 0,
+        "B": 15,
+        "full": 9,
+        "complement": 1,
+        "names": 0,
+        "swap": 2,
+        "swap_site": 0,
+        "push": 1,
+        "push2": 8,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 8,
+        "desc_complement": 1,
+        "full_K": 9,
+        "full_V": 10,
+        "full_KV": 8,
+        "full_all_K": 9,
+        "full_all_V": 10,
+        "full_all_KV": 4,
+        "full_prior_K": 0,
+        "full_prior_V": 0,
+        "full_prior_KV": 0,
+        "complement_K": 1,
+        "complement_V": 2,
+        "complement_KV": 1,
+        "complement_all_K": 1,
+        "complement_all_V": 0,
+        "complement_all_KV": 0,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 9,
+        "desc_full_V": 10,
+        "desc_full_KV": 8,
+        "desc_complement_K": 1,
+        "desc_complement_V": 2,
+        "desc_complement_KV": 1
+      },
+      "pick1": {
+        "A": 0,
+        "B": 15,
+        "full": 13,
+        "complement": 4,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 1,
+        "push2": 10,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 13,
+        "desc_complement": 4,
+        "full_K": 9,
+        "full_V": 13,
+        "full_KV": 6,
+        "full_all_K": 7,
+        "full_all_V": 10,
+        "full_all_KV": 2,
+        "full_prior_K": 0,
+        "full_prior_V": 0,
+        "full_prior_KV": 0,
+        "complement_K": 2,
+        "complement_V": 4,
+        "complement_KV": 2,
+        "complement_all_K": 1,
+        "complement_all_V": 2,
+        "complement_all_KV": 0,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 9,
+        "desc_full_V": 13,
+        "desc_full_KV": 6,
+        "desc_complement_K": 2,
+        "desc_complement_V": 4,
+        "desc_complement_KV": 1
+      }
+    },
+    "paired": {
+      "free/full_K": {
+        "before": 15,
+        "retained": 15,
+        "added": 0
+      },
+      "free/full_V": {
+        "before": 15,
+        "retained": 15,
+        "added": 0
+      },
+      "free/full_KV": {
+        "before": 15,
+        "retained": 15,
+        "added": 0
+      },
+      "free/full_all_K": {
+        "before": 15,
+        "retained": 15,
+        "added": 0
+      },
+      "free/full_all_V": {
+        "before": 15,
+        "retained": 11,
+        "added": 0
+      },
+      "free/full_all_KV": {
+        "before": 15,
+        "retained": 6,
+        "added": 0
+      },
+      "free/full_prior_K": {
+        "before": 15,
+        "retained": 15,
+        "added": 0
+      },
+      "free/full_prior_V": {
+        "before": 15,
+        "retained": 4,
+        "added": 0
+      },
+      "free/full_prior_KV": {
+        "before": 15,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_K": {
+        "before": 9,
+        "retained": 6,
+        "added": 2
+      },
+      "pick/full_V": {
+        "before": 9,
+        "retained": 8,
+        "added": 2
+      },
+      "pick/full_KV": {
+        "before": 9,
+        "retained": 5,
+        "added": 0
+      },
+      "pick/full_all_K": {
+        "before": 9,
+        "retained": 5,
+        "added": 1
+      },
+      "pick/full_all_V": {
+        "before": 9,
+        "retained": 7,
+        "added": 1
+      },
+      "pick/full_all_KV": {
+        "before": 9,
+        "retained": 2,
+        "added": 0
+      },
+      "pick/full_prior_K": {
+        "before": 9,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_prior_V": {
+        "before": 9,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_prior_KV": {
+        "before": 9,
+        "retained": 0,
+        "added": 0
+      },
+      "free/complement_K": {
+        "before": 12,
+        "retained": 12,
+        "added": 0
+      },
+      "free/complement_V": {
+        "before": 12,
+        "retained": 12,
+        "added": 0
+      },
+      "free/complement_KV": {
+        "before": 12,
+        "retained": 12,
+        "added": 0
+      },
+      "free/complement_all_K": {
+        "before": 12,
+        "retained": 10,
+        "added": 0
+      },
+      "free/complement_all_V": {
+        "before": 12,
+        "retained": 4,
+        "added": 0
+      },
+      "free/complement_all_KV": {
+        "before": 12,
+        "retained": 0,
+        "added": 0
+      },
+      "free/complement_prior_K": {
+        "before": 12,
+        "retained": 10,
+        "added": 0
+      },
+      "free/complement_prior_V": {
+        "before": 12,
+        "retained": 1,
+        "added": 0
+      },
+      "free/complement_prior_KV": {
+        "before": 12,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_K": {
+        "before": 1,
+        "retained": 0,
+        "added": 1
+      },
+      "pick/complement_V": {
+        "before": 1,
+        "retained": 1,
+        "added": 1
+      },
+      "pick/complement_KV": {
+        "before": 1,
+        "retained": 0,
+        "added": 1
+      },
+      "pick/complement_all_K": {
+        "before": 1,
+        "retained": 0,
+        "added": 1
+      },
+      "pick/complement_all_V": {
+        "before": 1,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_all_KV": {
+        "before": 1,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_K": {
+        "before": 1,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_V": {
+        "before": 1,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_KV": {
+        "before": 1,
+        "retained": 0,
+        "added": 0
+      },
+      "free/desc_full_K": {
+        "before": 15,
+        "retained": 15,
+        "added": 0
+      },
+      "free/desc_full_V": {
+        "before": 15,
+        "retained": 15,
+        "added": 0
+      },
+      "free/desc_full_KV": {
+        "before": 15,
+        "retained": 15,
+        "added": 0
+      },
+      "pick/desc_full_K": {
+        "before": 8,
+        "retained": 5,
+        "added": 3
+      },
+      "pick/desc_full_V": {
+        "before": 8,
+        "retained": 7,
+        "added": 3
+      },
+      "pick/desc_full_KV": {
+        "before": 8,
+        "retained": 4,
+        "added": 1
+      },
+      "free/desc_complement_K": {
+        "before": 12,
+        "retained": 12,
+        "added": 0
+      },
+      "free/desc_complement_V": {
+        "before": 12,
+        "retained": 12,
+        "added": 0
+      },
+      "free/desc_complement_KV": {
+        "before": 12,
+        "retained": 12,
+        "added": 0
+      },
+      "pick/desc_complement_K": {
+        "before": 1,
+        "retained": 0,
+        "added": 1
+      },
+      "pick/desc_complement_V": {
+        "before": 1,
+        "retained": 1,
+        "added": 1
+      },
+      "pick/desc_complement_KV": {
+        "before": 1,
+        "retained": 0,
+        "added": 1
+      }
+    },
+    "estimates": {
+      "full/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "full/hits/pair/pick": {
+        "mean": 0.13333333333333333,
+        "ci95": [
+          -0.3333333333333333,
+          0.5714285714285714
+        ]
+      },
+      "full/hits/pair/pick_minus_free": {
+        "mean": 0.13333333333333333,
+        "ci95": [
+          -0.3333333333333333,
+          0.5714285714285714
+        ]
+      },
+      "full/hits/all/free": {
+        "mean": -0.26666666666666666,
+        "ci95": [
+          -0.5,
+          0.0
+        ]
+      },
+      "full/hits/all/pick": {
+        "mean": 0.13333333333333333,
+        "ci95": [
+          0.0,
+          0.375
+        ]
+      },
+      "full/hits/all/pick_minus_free": {
+        "mean": 0.4,
+        "ci95": [
+          0.0,
+          0.8571428571428571
+        ]
+      },
+      "full/hits/prior/free": {
+        "mean": -0.7333333333333333,
+        "ci95": [
+          -0.9285714285714286,
+          -0.5714285714285714
+        ]
+      },
+      "full/hits/prior/pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "full/hits/prior/pick_minus_free": {
+        "mean": 0.7333333333333333,
+        "ci95": [
+          0.5714285714285714,
+          0.9285714285714286
+        ]
+      },
+      "full/hits/all_minus_pair/free": {
+        "mean": -0.26666666666666666,
+        "ci95": [
+          -0.5,
+          0.0
+        ]
+      },
+      "full/hits/all_minus_pair/pick": {
+        "mean": 0.0,
+        "ci95": [
+          -0.2222222222222222,
+          0.3333333333333333
+        ]
+      },
+      "full/log_odds/pair/free": {
+        "mean": 0.3611550013224284,
+        "ci95": [
+          0.06662727804744945,
+          0.7768440842628479
+        ]
+      },
+      "full/log_odds/pair/pick": {
+        "mean": 2.6571287790934246,
+        "ci95": [
+          1.2907581329345703,
+          3.5680425431993275
+        ]
+      },
+      "full/log_odds/pair/pick_minus_free": {
+        "mean": 2.295973777770996,
+        "ci95": [
+          0.5345060030619303,
+          3.4702856275770397
+        ]
+      },
+      "full/log_odds/all/free": {
+        "mean": -6.651376406351726,
+        "ci95": [
+          -7.275398867470877,
+          -5.757200717926025
+        ]
+      },
+      "full/log_odds/all/pick": {
+        "mean": 0.7531663258870442,
+        "ci95": [
+          0.15569893519083658,
+          1.151477919684516
+        ]
+      },
+      "full/log_odds/all/pick_minus_free": {
+        "mean": 7.404542732238769,
+        "ci95": [
+          5.912899653116862,
+          8.398971451653374
+        ]
+      },
+      "full/log_odds/prior/free": {
+        "mean": -11.404066530863444,
+        "ci95": [
+          -12.140029009650736,
+          -9.950919151306152
+        ]
+      },
+      "full/log_odds/prior/pick": {
+        "mean": -0.2703740437825521,
+        "ci95": [
+          -0.8466177853670988,
+          0.46209263801574707
+        ]
+      },
+      "full/log_odds/prior/pick_minus_free": {
+        "mean": 11.133692487080891,
+        "ci95": [
+          9.104301365939053,
+          12.574948086458093
+        ]
+      },
+      "full/log_odds/all_minus_pair/free": {
+        "mean": -7.012531407674154,
+        "ci95": [
+          -7.491145526661592,
+          -6.173654296181419
+        ]
+      },
+      "full/log_odds/all_minus_pair/pick": {
+        "mean": -1.9039624532063801,
+        "ci95": [
+          -2.424164499555315,
+          -1.1350591977437336
+        ]
+      },
+      "complement/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/pair/pick": {
+        "mean": 0.06666666666666667,
+        "ci95": [
+          0.0,
+          0.1875
+        ]
+      },
+      "complement/hits/pair/pick_minus_free": {
+        "mean": 0.06666666666666667,
+        "ci95": [
+          0.0,
+          0.1875
+        ]
+      },
+      "complement/hits/all/free": {
+        "mean": -0.4,
+        "ci95": [
+          -0.5555555555555556,
+          -0.16666666666666666
+        ]
+      },
+      "complement/hits/all/pick": {
+        "mean": -0.06666666666666667,
+        "ci95": [
+          -0.15789473684210525,
+          0.0
+        ]
+      },
+      "complement/hits/all/pick_minus_free": {
+        "mean": 0.3333333333333333,
+        "ci95": [
+          0.16666666666666666,
+          0.4444444444444444
+        ]
+      },
+      "complement/hits/prior/free": {
+        "mean": -0.6,
+        "ci95": [
+          -0.8947368421052632,
+          -0.3125
+        ]
+      },
+      "complement/hits/prior/pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/prior/pick_minus_free": {
+        "mean": 0.6,
+        "ci95": [
+          0.3125,
+          0.8947368421052632
+        ]
+      },
+      "complement/hits/all_minus_pair/free": {
+        "mean": -0.4,
+        "ci95": [
+          -0.5555555555555556,
+          -0.16666666666666666
+        ]
+      },
+      "complement/hits/all_minus_pair/pick": {
+        "mean": -0.13333333333333333,
+        "ci95": [
+          -0.2222222222222222,
+          0.0
+        ]
+      },
+      "complement/log_odds/pair/free": {
+        "mean": 1.9485068003336588,
+        "ci95": [
+          1.1597699617084705,
+          2.738549550374349
+        ]
+      },
+      "complement/log_odds/pair/pick": {
+        "mean": 1.307852045694987,
+        "ci95": [
+          0.5886767251150948,
+          1.9734612192426408
+        ]
+      },
+      "complement/log_odds/pair/pick_minus_free": {
+        "mean": -0.6406547546386718,
+        "ci95": [
+          -1.7428460121154785,
+          -0.23939358560662521
+        ]
+      },
+      "complement/log_odds/all/free": {
+        "mean": -4.601832898457845,
+        "ci95": [
+          -5.330463469028473,
+          -4.151059831891741
+        ]
+      },
+      "complement/log_odds/all/pick": {
+        "mean": 0.7292620340983073,
+        "ci95": [
+          -0.043531036376953124,
+          1.273990511894226
+        ]
+      },
+      "complement/log_odds/all/pick_minus_free": {
+        "mean": 5.3310949325561525,
+        "ci95": [
+          4.257775034223284,
+          6.270249843597412
+        ]
+      },
+      "complement/log_odds/prior/free": {
+        "mean": -7.563367970784506,
+        "ci95": [
+          -8.568408216748919,
+          -6.530284722646077
+        ]
+      },
+      "complement/log_odds/prior/pick": {
+        "mean": -0.8207773844401042,
+        "ci95": [
+          -1.5288149226795544,
+          -0.25757092237472534
+        ]
+      },
+      "complement/log_odds/prior/pick_minus_free": {
+        "mean": 6.742590586344401,
+        "ci95": [
+          5.469477480108088,
+          7.540733158588409
+        ]
+      },
+      "complement/log_odds/all_minus_pair/free": {
+        "mean": -6.550339698791504,
+        "ci95": [
+          -7.535250425338745,
+          -5.45236507214998
+        ]
+      },
+      "complement/log_odds/all_minus_pair/pick": {
+        "mean": -0.5785900115966797,
+        "ci95": [
+          -0.8176140785217285,
+          -0.37498681685503793
+        ]
+      },
+      "swap/free_minus_pick": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "swap_site/free_minus_pick": {
+        "mean": 0.6666666666666666,
+        "ci95": [
+          0.5714285714285714,
+          0.75
+        ]
+      },
+      "push2/free_minus_pick": {
+        "mean": 0.4666666666666667,
+        "ci95": [
+          0.3125,
+          0.5789473684210527
+        ]
+      },
+      "full/free_minus_pick": {
+        "mean": 0.4,
+        "ci95": [
+          0.125,
+          0.5789473684210527
+        ]
+      },
+      "complement/free_minus_pick": {
+        "mean": 0.7333333333333333,
+        "ci95": [
+          0.375,
+          1.0
+        ]
+      },
+      "swap_gap_minus_full_gap": {
+        "mean": 0.6,
+        "ci95": [
+          0.42105263157894735,
+          0.875
+        ]
+      }
+    },
+    "common_full_wins": {
+      "free": {
+        "A": 0,
+        "B": 9,
+        "full": 9,
+        "complement": 6,
+        "names": 0,
+        "swap": 9,
+        "swap_site": 7,
+        "push": 9,
+        "push2": 9,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 9,
+        "desc_complement": 6,
+        "full_K": 9,
+        "full_V": 9,
+        "full_KV": 9,
+        "full_all_K": 9,
+        "full_all_V": 5,
+        "full_all_KV": 3,
+        "full_prior_K": 9,
+        "full_prior_V": 3,
+        "full_prior_KV": 0,
+        "complement_K": 6,
+        "complement_V": 6,
+        "complement_KV": 6,
+        "complement_all_K": 5,
+        "complement_all_V": 3,
+        "complement_all_KV": 0,
+        "complement_prior_K": 5,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 9,
+        "desc_full_V": 9,
+        "desc_full_KV": 9,
+        "desc_complement_K": 6,
+        "desc_complement_V": 6,
+        "desc_complement_KV": 6
+      },
+      "pick": {
+        "A": 0,
+        "B": 9,
+        "full": 9,
+        "complement": 1,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 1,
+        "push2": 7,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 8,
+        "desc_complement": 1,
+        "full_K": 6,
+        "full_V": 8,
+        "full_KV": 5,
+        "full_all_K": 5,
+        "full_all_V": 7,
+        "full_all_KV": 2,
+        "full_prior_K": 0,
+        "full_prior_V": 0,
+        "full_prior_KV": 0,
+        "complement_K": 1,
+        "complement_V": 2,
+        "complement_KV": 1,
+        "complement_all_K": 1,
+        "complement_all_V": 0,
+        "complement_all_KV": 0,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 6,
+        "desc_full_V": 8,
+        "desc_full_KV": 5,
+        "desc_complement_K": 1,
+        "desc_complement_V": 2,
+        "desc_complement_KV": 1
+      }
+    }
+  },
+  "category_country": {
+    "n": 29,
+    "clusters": 5,
+    "distinct_recipients": 25,
+    "categories": {
+      "country": 29
+    },
+    "ids": [
+      "recall_0_4",
+      "recall_1_11",
+      "recall_2_3",
+      "recall_3_2",
+      "recall_3_14",
+      "recall_4_9",
+      "recall_6_17",
+      "recall_8_12",
+      "recall_9_10",
+      "recall_10_9",
+      "recall_10_24",
+      "recall_12_15",
+      "recall_14_3",
+      "recall_14_23",
+      "recall_15_19",
+      "recall_16_20",
+      "recall_17_18",
+      "recall_18_28",
+      "recall_19_21",
+      "recall_20_25",
+      "recall_21_22",
+      "recall_23_14",
+      "recall_24_0",
+      "recall_24_26",
+      "recall_25_1",
+      "recall_26_27",
+      "recall_27_29",
+      "recall_28_6",
+      "recall_29_0"
+    ],
+    "transfers": {
+      "free": {
+        "A": 0,
+        "B": 29,
+        "full": 28,
+        "complement": 19,
+        "names": 1,
+        "swap": 28,
+        "swap_site": 10,
+        "push": 18,
+        "push2": 29,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 27,
+        "desc_complement": 22,
+        "full_K": 27,
+        "full_V": 27,
+        "full_KV": 27,
+        "full_all_K": 27,
+        "full_all_V": 20,
+        "full_all_KV": 15,
+        "full_prior_K": 27,
+        "full_prior_V": 10,
+        "full_prior_KV": 1,
+        "complement_K": 18,
+        "complement_V": 19,
+        "complement_KV": 17,
+        "complement_all_K": 16,
+        "complement_all_V": 12,
+        "complement_all_KV": 5,
+        "complement_prior_K": 14,
+        "complement_prior_V": 4,
+        "complement_prior_KV": 0,
+        "desc_full_K": 27,
+        "desc_full_V": 27,
+        "desc_full_KV": 27,
+        "desc_complement_K": 19,
+        "desc_complement_V": 22,
+        "desc_complement_KV": 18
+      },
+      "pick": {
+        "A": 0,
+        "B": 29,
+        "full": 18,
+        "complement": 6,
+        "names": 0,
+        "swap": 1,
+        "swap_site": 0,
+        "push": 1,
+        "push2": 11,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 19,
+        "desc_complement": 6,
+        "full_K": 14,
+        "full_V": 19,
+        "full_KV": 9,
+        "full_all_K": 14,
+        "full_all_V": 16,
+        "full_all_KV": 5,
+        "full_prior_K": 0,
+        "full_prior_V": 2,
+        "full_prior_KV": 0,
+        "complement_K": 4,
+        "complement_V": 7,
+        "complement_KV": 4,
+        "complement_all_K": 3,
+        "complement_all_V": 2,
+        "complement_all_KV": 1,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 14,
+        "desc_full_V": 20,
+        "desc_full_KV": 11,
+        "desc_complement_K": 5,
+        "desc_complement_V": 7,
+        "desc_complement_KV": 4
+      },
+      "pick0": {
+        "A": 0,
+        "B": 29,
+        "full": 19,
+        "complement": 9,
+        "names": 1,
+        "swap": 2,
+        "swap_site": 2,
+        "push": 3,
+        "push2": 12,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 19,
+        "desc_complement": 9,
+        "full_K": 14,
+        "full_V": 20,
+        "full_KV": 14,
+        "full_all_K": 15,
+        "full_all_V": 20,
+        "full_all_KV": 7,
+        "full_prior_K": 0,
+        "full_prior_V": 5,
+        "full_prior_KV": 0,
+        "complement_K": 5,
+        "complement_V": 11,
+        "complement_KV": 5,
+        "complement_all_K": 3,
+        "complement_all_V": 3,
+        "complement_all_KV": 1,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 15,
+        "desc_full_V": 20,
+        "desc_full_KV": 14,
+        "desc_complement_K": 5,
+        "desc_complement_V": 12,
+        "desc_complement_KV": 6
+      },
+      "pick1": {
+        "A": 0,
+        "B": 29,
+        "full": 24,
+        "complement": 12,
+        "names": 0,
+        "swap": 4,
+        "swap_site": 0,
+        "push": 1,
+        "push2": 18,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 27,
+        "desc_complement": 12,
+        "full_K": 22,
+        "full_V": 24,
+        "full_KV": 15,
+        "full_all_K": 19,
+        "full_all_V": 17,
+        "full_all_KV": 7,
+        "full_prior_K": 0,
+        "full_prior_V": 2,
+        "full_prior_KV": 0,
+        "complement_K": 7,
+        "complement_V": 10,
+        "complement_KV": 6,
+        "complement_all_K": 6,
+        "complement_all_V": 6,
+        "complement_all_KV": 3,
+        "complement_prior_K": 0,
+        "complement_prior_V": 1,
+        "complement_prior_KV": 0,
+        "desc_full_K": 24,
+        "desc_full_V": 27,
+        "desc_full_KV": 19,
+        "desc_complement_K": 9,
+        "desc_complement_V": 12,
+        "desc_complement_KV": 6
+      }
+    },
+    "paired": {
+      "free/full_K": {
+        "before": 28,
+        "retained": 27,
+        "added": 0
+      },
+      "free/full_V": {
+        "before": 28,
+        "retained": 27,
+        "added": 0
+      },
+      "free/full_KV": {
+        "before": 28,
+        "retained": 27,
+        "added": 0
+      },
+      "free/full_all_K": {
+        "before": 28,
+        "retained": 27,
+        "added": 0
+      },
+      "free/full_all_V": {
+        "before": 28,
+        "retained": 19,
+        "added": 1
+      },
+      "free/full_all_KV": {
+        "before": 28,
+        "retained": 15,
+        "added": 0
+      },
+      "free/full_prior_K": {
+        "before": 28,
+        "retained": 27,
+        "added": 0
+      },
+      "free/full_prior_V": {
+        "before": 28,
+        "retained": 10,
+        "added": 0
+      },
+      "free/full_prior_KV": {
+        "before": 28,
+        "retained": 1,
+        "added": 0
+      },
+      "pick/full_K": {
+        "before": 18,
+        "retained": 12,
+        "added": 2
+      },
+      "pick/full_V": {
+        "before": 18,
+        "retained": 17,
+        "added": 2
+      },
+      "pick/full_KV": {
+        "before": 18,
+        "retained": 7,
+        "added": 2
+      },
+      "pick/full_all_K": {
+        "before": 18,
+        "retained": 13,
+        "added": 1
+      },
+      "pick/full_all_V": {
+        "before": 18,
+        "retained": 13,
+        "added": 3
+      },
+      "pick/full_all_KV": {
+        "before": 18,
+        "retained": 4,
+        "added": 1
+      },
+      "pick/full_prior_K": {
+        "before": 18,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_prior_V": {
+        "before": 18,
+        "retained": 2,
+        "added": 0
+      },
+      "pick/full_prior_KV": {
+        "before": 18,
+        "retained": 0,
+        "added": 0
+      },
+      "free/complement_K": {
+        "before": 19,
+        "retained": 18,
+        "added": 0
+      },
+      "free/complement_V": {
+        "before": 19,
+        "retained": 19,
+        "added": 0
+      },
+      "free/complement_KV": {
+        "before": 19,
+        "retained": 17,
+        "added": 0
+      },
+      "free/complement_all_K": {
+        "before": 19,
+        "retained": 16,
+        "added": 0
+      },
+      "free/complement_all_V": {
+        "before": 19,
+        "retained": 12,
+        "added": 0
+      },
+      "free/complement_all_KV": {
+        "before": 19,
+        "retained": 5,
+        "added": 0
+      },
+      "free/complement_prior_K": {
+        "before": 19,
+        "retained": 14,
+        "added": 0
+      },
+      "free/complement_prior_V": {
+        "before": 19,
+        "retained": 4,
+        "added": 0
+      },
+      "free/complement_prior_KV": {
+        "before": 19,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_K": {
+        "before": 6,
+        "retained": 3,
+        "added": 1
+      },
+      "pick/complement_V": {
+        "before": 6,
+        "retained": 5,
+        "added": 2
+      },
+      "pick/complement_KV": {
+        "before": 6,
+        "retained": 3,
+        "added": 1
+      },
+      "pick/complement_all_K": {
+        "before": 6,
+        "retained": 2,
+        "added": 1
+      },
+      "pick/complement_all_V": {
+        "before": 6,
+        "retained": 2,
+        "added": 0
+      },
+      "pick/complement_all_KV": {
+        "before": 6,
+        "retained": 1,
+        "added": 0
+      },
+      "pick/complement_prior_K": {
+        "before": 6,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_V": {
+        "before": 6,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_KV": {
+        "before": 6,
+        "retained": 0,
+        "added": 0
+      },
+      "free/desc_full_K": {
+        "before": 27,
+        "retained": 27,
+        "added": 0
+      },
+      "free/desc_full_V": {
+        "before": 27,
+        "retained": 27,
+        "added": 0
+      },
+      "free/desc_full_KV": {
+        "before": 27,
+        "retained": 27,
+        "added": 0
+      },
+      "pick/desc_full_K": {
+        "before": 19,
+        "retained": 13,
+        "added": 1
+      },
+      "pick/desc_full_V": {
+        "before": 19,
+        "retained": 18,
+        "added": 2
+      },
+      "pick/desc_full_KV": {
+        "before": 19,
+        "retained": 10,
+        "added": 1
+      },
+      "free/desc_complement_K": {
+        "before": 22,
+        "retained": 19,
+        "added": 0
+      },
+      "free/desc_complement_V": {
+        "before": 22,
+        "retained": 22,
+        "added": 0
+      },
+      "free/desc_complement_KV": {
+        "before": 22,
+        "retained": 18,
+        "added": 0
+      },
+      "pick/desc_complement_K": {
+        "before": 6,
+        "retained": 4,
+        "added": 1
+      },
+      "pick/desc_complement_V": {
+        "before": 6,
+        "retained": 5,
+        "added": 2
+      },
+      "pick/desc_complement_KV": {
+        "before": 6,
+        "retained": 3,
+        "added": 1
+      }
+    },
+    "estimates": {
+      "full/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "full/hits/pair/pick": {
+        "mean": 0.1724137931034483,
+        "ci95": [
+          0.07687500000000005,
+          0.2916666666666667
+        ]
+      },
+      "full/hits/pair/pick_minus_free": {
+        "mean": 0.1724137931034483,
+        "ci95": [
+          0.07687500000000005,
+          0.2916666666666667
+        ]
+      },
+      "full/hits/all/free": {
+        "mean": -0.2413793103448276,
+        "ci95": [
+          -0.36363636363636365,
+          -0.13043478260869565
+        ]
+      },
+      "full/hits/all/pick": {
+        "mean": 0.06896551724137931,
+        "ci95": [
+          0.0,
+          0.24
+        ]
+      },
+      "full/hits/all/pick_minus_free": {
+        "mean": 0.3103448275862069,
+        "ci95": [
+          0.16666666666666666,
+          0.5
+        ]
+      },
+      "full/hits/prior/free": {
+        "mean": -0.5862068965517241,
+        "ci95": [
+          -0.782608695652174,
+          -0.4642857142857143
+        ]
+      },
+      "full/hits/prior/pick": {
+        "mean": 0.06896551724137931,
+        "ci95": [
+          0.0,
+          0.12121212121212122
+        ]
+      },
+      "full/hits/prior/pick_minus_free": {
+        "mean": 0.6551724137931034,
+        "ci95": [
+          0.5,
+          0.8333333333333334
+        ]
+      },
+      "full/hits/all_minus_pair/free": {
+        "mean": -0.2413793103448276,
+        "ci95": [
+          -0.36363636363636365,
+          -0.13043478260869565
+        ]
+      },
+      "full/hits/all_minus_pair/pick": {
+        "mean": -0.10344827586206896,
+        "ci95": [
+          -0.2916666666666667,
+          0.13793103448275862
+        ]
+      },
+      "full/log_odds/pair/free": {
+        "mean": 0.7061817563813308,
+        "ci95": [
+          -0.025516473329984225,
+          1.7424771568991921
+        ]
+      },
+      "full/log_odds/pair/pick": {
+        "mean": 1.5649905698052768,
+        "ci95": [
+          1.209869536486539,
+          1.8720518549283345
+        ]
+      },
+      "full/log_odds/pair/pick_minus_free": {
+        "mean": 0.858808813423946,
+        "ci95": [
+          -0.5326076204126532,
+          1.847779787503756
+        ]
+      },
+      "full/log_odds/all/free": {
+        "mean": -6.653130958820212,
+        "ci95": [
+          -9.661944022545448,
+          -3.5223715522072534
+        ]
+      },
+      "full/log_odds/all/pick": {
+        "mean": -0.4892794839267073,
+        "ci95": [
+          -1.0739660012094598,
+          0.2618980010350545
+        ]
+      },
+      "full/log_odds/all/pick_minus_free": {
+        "mean": 6.163851474893504,
+        "ci95": [
+          3.68873861857823,
+          9.358165352432817
+        ]
+      },
+      "full/log_odds/prior/free": {
+        "mean": -12.409226976591965,
+        "ci95": [
+          -15.687982273101806,
+          -8.2121018929915
+        ]
+      },
+      "full/log_odds/prior/pick": {
+        "mean": -0.22148638758166084,
+        "ci95": [
+          -0.5321233973783606,
+          0.2210017494533373
+        ]
+      },
+      "full/log_odds/prior/pick_minus_free": {
+        "mean": 12.187740589010305,
+        "ci95": [
+          8.144032695076682,
+          15.479310258229573
+        ]
+      },
+      "full/log_odds/all_minus_pair/free": {
+        "mean": -7.3593127152015425,
+        "ci95": [
+          -9.686963140964508,
+          -4.9273060018366035
+        ]
+      },
+      "full/log_odds/all_minus_pair/pick": {
+        "mean": -2.054270053731984,
+        "ci95": [
+          -2.6341065105639005,
+          -1.1749563433907249
+        ]
+      },
+      "complement/hits/pair/free": {
+        "mean": 0.034482758620689655,
+        "ci95": [
+          0.0,
+          0.12
+        ]
+      },
+      "complement/hits/pair/pick": {
+        "mean": 0.10344827586206896,
+        "ci95": [
+          0.0,
+          0.1875
+        ]
+      },
+      "complement/hits/pair/pick_minus_free": {
+        "mean": 0.06896551724137931,
+        "ci95": [
+          -0.08695652173913043,
+          0.1875
+        ]
+      },
+      "complement/hits/all/free": {
+        "mean": -0.13793103448275862,
+        "ci95": [
+          -0.391304347826087,
+          0.125
+        ]
+      },
+      "complement/hits/all/pick": {
+        "mean": -0.034482758620689655,
+        "ci95": [
+          -0.13157894736842105,
+          0.09090909090909091
+        ]
+      },
+      "complement/hits/all/pick_minus_free": {
+        "mean": 0.10344827586206896,
+        "ci95": [
+          -0.06896551724137931,
+          0.2692307692307692
+        ]
+      },
+      "complement/hits/prior/free": {
+        "mean": -0.3448275862068966,
+        "ci95": [
+          -0.6296296296296297,
+          -0.041666666666666664
+        ]
+      },
+      "complement/hits/prior/pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/prior/pick_minus_free": {
+        "mean": 0.3448275862068966,
+        "ci95": [
+          0.041666666666666664,
+          0.6296296296296297
+        ]
+      },
+      "complement/hits/all_minus_pair/free": {
+        "mean": -0.1724137931034483,
+        "ci95": [
+          -0.4090909090909091,
+          0.041666666666666664
+        ]
+      },
+      "complement/hits/all_minus_pair/pick": {
+        "mean": -0.13793103448275862,
+        "ci95": [
+          -0.2564102564102564,
+          0.0
+        ]
+      },
+      "complement/log_odds/pair/free": {
+        "mean": 1.7889249078158675,
+        "ci95": [
+          0.6127156458402935,
+          3.4237490944240405
+        ]
+      },
+      "complement/log_odds/pair/pick": {
+        "mean": 0.8015746083752863,
+        "ci95": [
+          0.643162166371065,
+          1.0259922345479329
+        ]
+      },
+      "complement/log_odds/pair/pick_minus_free": {
+        "mean": -0.9873502994405812,
+        "ci95": [
+          -2.5010602188110354,
+          0.06284313201904297
+        ]
+      },
+      "complement/log_odds/all/free": {
+        "mean": -4.246937028292952,
+        "ci95": [
+          -7.183349644696271,
+          -0.8330572048823038
+        ]
+      },
+      "complement/log_odds/all/pick": {
+        "mean": -0.2822475104496397,
+        "ci95": [
+          -0.8473502993583679,
+          0.41326361436110276
+        ]
+      },
+      "complement/log_odds/all/pick_minus_free": {
+        "mean": 3.964689517843312,
+        "ci95": [
+          1.1010431845982869,
+          6.362963896531325
+        ]
+      },
+      "complement/log_odds/prior/free": {
+        "mean": -7.854358738866345,
+        "ci95": [
+          -12.37382357461112,
+          -2.7222201029459634
+        ]
+      },
+      "complement/log_odds/prior/pick": {
+        "mean": -1.1889529392637055,
+        "ci95": [
+          -1.5032623731173003,
+          -0.8728673369796188
+        ]
+      },
+      "complement/log_odds/prior/pick_minus_free": {
+        "mean": 6.66540579960264,
+        "ci95": [
+          1.6931573152542114,
+          11.024973290307182
+        ]
+      },
+      "complement/log_odds/all_minus_pair/free": {
+        "mean": -6.0358619361088195,
+        "ci95": [
+          -8.721130575452532,
+          -3.9577922423680625
+        ]
+      },
+      "complement/log_odds/all_minus_pair/pick": {
+        "mean": -1.083822118824926,
+        "ci95": [
+          -1.536424458026886,
+          -0.46525340610080296
+        ]
+      },
+      "swap/free_minus_pick": {
+        "mean": 0.9310344827586207,
+        "ci95": [
+          0.8787878787878788,
+          1.0
+        ]
+      },
+      "swap_site/free_minus_pick": {
+        "mean": 0.3448275862068966,
+        "ci95": [
+          0.13636363636363635,
+          0.6071428571428571
+        ]
+      },
+      "push2/free_minus_pick": {
+        "mean": 0.6206896551724138,
+        "ci95": [
+          0.46153846153846156,
+          0.75
+        ]
+      },
+      "full/free_minus_pick": {
+        "mean": 0.3448275862068966,
+        "ci95": [
+          0.20833333333333334,
+          0.56
+        ]
+      },
+      "complement/free_minus_pick": {
+        "mean": 0.4482758620689655,
+        "ci95": [
+          0.3076923076923077,
+          0.5909090909090909
+        ]
+      },
+      "swap_gap_minus_full_gap": {
+        "mean": 0.5862068965517241,
+        "ci95": [
+          0.4,
+          0.7272727272727273
+        ]
+      }
+    },
+    "common_full_wins": {
+      "free": {
+        "A": 0,
+        "B": 18,
+        "full": 18,
+        "complement": 13,
+        "names": 1,
+        "swap": 17,
+        "swap_site": 8,
+        "push": 13,
+        "push2": 18,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 18,
+        "desc_complement": 13,
+        "full_K": 18,
+        "full_V": 18,
+        "full_KV": 18,
+        "full_all_K": 18,
+        "full_all_V": 14,
+        "full_all_KV": 11,
+        "full_prior_K": 18,
+        "full_prior_V": 7,
+        "full_prior_KV": 0,
+        "complement_K": 13,
+        "complement_V": 13,
+        "complement_KV": 12,
+        "complement_all_K": 11,
+        "complement_all_V": 7,
+        "complement_all_KV": 2,
+        "complement_prior_K": 9,
+        "complement_prior_V": 3,
+        "complement_prior_KV": 0,
+        "desc_full_K": 18,
+        "desc_full_V": 18,
+        "desc_full_KV": 18,
+        "desc_complement_K": 13,
+        "desc_complement_V": 13,
+        "desc_complement_KV": 12
+      },
+      "pick": {
+        "A": 0,
+        "B": 18,
+        "full": 18,
+        "complement": 6,
+        "names": 0,
+        "swap": 1,
+        "swap_site": 0,
+        "push": 1,
+        "push2": 8,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 18,
+        "desc_complement": 6,
+        "full_K": 12,
+        "full_V": 17,
+        "full_KV": 7,
+        "full_all_K": 13,
+        "full_all_V": 13,
+        "full_all_KV": 4,
+        "full_prior_K": 0,
+        "full_prior_V": 2,
+        "full_prior_KV": 0,
+        "complement_K": 3,
+        "complement_V": 6,
+        "complement_KV": 3,
+        "complement_all_K": 2,
+        "complement_all_V": 2,
+        "complement_all_KV": 1,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 13,
+        "desc_full_V": 17,
+        "desc_full_KV": 10,
+        "desc_complement_K": 4,
+        "desc_complement_V": 6,
+        "desc_complement_KV": 3
+      }
+    }
+  },
+  "category_element": {
+    "n": 11,
+    "clusters": 2,
+    "distinct_recipients": 10,
+    "categories": {
+      "element": 11
+    },
+    "ids": [
+      "recall_38_47",
+      "recall_44_50",
+      "recall_47_56",
+      "recall_50_59",
+      "recall_56_65",
+      "recall_59_62",
+      "recall_62_44",
+      "recall_65_68",
+      "recall_68_38",
+      "recall_68_71",
+      "recall_71_38"
+    ],
+    "transfers": {
+      "free": {
+        "A": 0,
+        "B": 11,
+        "full": 11,
+        "complement": 11,
+        "names": 0,
+        "swap": 11,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 9,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 11,
+        "desc_complement": 11,
+        "full_K": 11,
+        "full_V": 11,
+        "full_KV": 11,
+        "full_all_K": 11,
+        "full_all_V": 10,
+        "full_all_KV": 9,
+        "full_prior_K": 11,
+        "full_prior_V": 7,
+        "full_prior_KV": 4,
+        "complement_K": 11,
+        "complement_V": 11,
+        "complement_KV": 11,
+        "complement_all_K": 11,
+        "complement_all_V": 10,
+        "complement_all_KV": 9,
+        "complement_prior_K": 11,
+        "complement_prior_V": 5,
+        "complement_prior_KV": 4,
+        "desc_full_K": 11,
+        "desc_full_V": 11,
+        "desc_full_KV": 11,
+        "desc_complement_K": 11,
+        "desc_complement_V": 11,
+        "desc_complement_KV": 11
+      },
+      "pick": {
+        "A": 0,
+        "B": 11,
+        "full": 11,
+        "complement": 11,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 2,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 11,
+        "desc_complement": 11,
+        "full_K": 8,
+        "full_V": 11,
+        "full_KV": 8,
+        "full_all_K": 8,
+        "full_all_V": 11,
+        "full_all_KV": 4,
+        "full_prior_K": 0,
+        "full_prior_V": 1,
+        "full_prior_KV": 0,
+        "complement_K": 8,
+        "complement_V": 11,
+        "complement_KV": 7,
+        "complement_all_K": 7,
+        "complement_all_V": 11,
+        "complement_all_KV": 2,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 8,
+        "desc_full_V": 11,
+        "desc_full_KV": 8,
+        "desc_complement_K": 8,
+        "desc_complement_V": 11,
+        "desc_complement_KV": 7
+      },
+      "pick0": {
+        "A": 0,
+        "B": 11,
+        "full": 11,
+        "complement": 11,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 3,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 11,
+        "desc_complement": 11,
+        "full_K": 9,
+        "full_V": 11,
+        "full_KV": 8,
+        "full_all_K": 9,
+        "full_all_V": 11,
+        "full_all_KV": 7,
+        "full_prior_K": 0,
+        "full_prior_V": 1,
+        "full_prior_KV": 0,
+        "complement_K": 9,
+        "complement_V": 11,
+        "complement_KV": 8,
+        "complement_all_K": 9,
+        "complement_all_V": 11,
+        "complement_all_KV": 7,
+        "complement_prior_K": 0,
+        "complement_prior_V": 1,
+        "complement_prior_KV": 0,
+        "desc_full_K": 9,
+        "desc_full_V": 11,
+        "desc_full_KV": 8,
+        "desc_complement_K": 9,
+        "desc_complement_V": 11,
+        "desc_complement_KV": 8
+      },
+      "pick1": {
+        "A": 0,
+        "B": 11,
+        "full": 11,
+        "complement": 11,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 2,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 11,
+        "desc_complement": 11,
+        "full_K": 8,
+        "full_V": 11,
+        "full_KV": 9,
+        "full_all_K": 8,
+        "full_all_V": 11,
+        "full_all_KV": 4,
+        "full_prior_K": 0,
+        "full_prior_V": 1,
+        "full_prior_KV": 0,
+        "complement_K": 8,
+        "complement_V": 11,
+        "complement_KV": 8,
+        "complement_all_K": 7,
+        "complement_all_V": 11,
+        "complement_all_KV": 2,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 8,
+        "desc_full_V": 11,
+        "desc_full_KV": 9,
+        "desc_complement_K": 8,
+        "desc_complement_V": 11,
+        "desc_complement_KV": 8
+      }
+    },
+    "paired": {
+      "free/full_K": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/full_V": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/full_KV": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/full_all_K": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/full_all_V": {
+        "before": 11,
+        "retained": 10,
+        "added": 0
+      },
+      "free/full_all_KV": {
+        "before": 11,
+        "retained": 9,
+        "added": 0
+      },
+      "free/full_prior_K": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/full_prior_V": {
+        "before": 11,
+        "retained": 7,
+        "added": 0
+      },
+      "free/full_prior_KV": {
+        "before": 11,
+        "retained": 4,
+        "added": 0
+      },
+      "pick/full_K": {
+        "before": 11,
+        "retained": 8,
+        "added": 0
+      },
+      "pick/full_V": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "pick/full_KV": {
+        "before": 11,
+        "retained": 8,
+        "added": 0
+      },
+      "pick/full_all_K": {
+        "before": 11,
+        "retained": 8,
+        "added": 0
+      },
+      "pick/full_all_V": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "pick/full_all_KV": {
+        "before": 11,
+        "retained": 4,
+        "added": 0
+      },
+      "pick/full_prior_K": {
+        "before": 11,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_prior_V": {
+        "before": 11,
+        "retained": 1,
+        "added": 0
+      },
+      "pick/full_prior_KV": {
+        "before": 11,
+        "retained": 0,
+        "added": 0
+      },
+      "free/complement_K": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/complement_V": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/complement_KV": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/complement_all_K": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/complement_all_V": {
+        "before": 11,
+        "retained": 10,
+        "added": 0
+      },
+      "free/complement_all_KV": {
+        "before": 11,
+        "retained": 9,
+        "added": 0
+      },
+      "free/complement_prior_K": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/complement_prior_V": {
+        "before": 11,
+        "retained": 5,
+        "added": 0
+      },
+      "free/complement_prior_KV": {
+        "before": 11,
+        "retained": 4,
+        "added": 0
+      },
+      "pick/complement_K": {
+        "before": 11,
+        "retained": 8,
+        "added": 0
+      },
+      "pick/complement_V": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "pick/complement_KV": {
+        "before": 11,
+        "retained": 7,
+        "added": 0
+      },
+      "pick/complement_all_K": {
+        "before": 11,
+        "retained": 7,
+        "added": 0
+      },
+      "pick/complement_all_V": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "pick/complement_all_KV": {
+        "before": 11,
+        "retained": 2,
+        "added": 0
+      },
+      "pick/complement_prior_K": {
+        "before": 11,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_V": {
+        "before": 11,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_KV": {
+        "before": 11,
+        "retained": 0,
+        "added": 0
+      },
+      "free/desc_full_K": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/desc_full_V": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/desc_full_KV": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "pick/desc_full_K": {
+        "before": 11,
+        "retained": 8,
+        "added": 0
+      },
+      "pick/desc_full_V": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "pick/desc_full_KV": {
+        "before": 11,
+        "retained": 8,
+        "added": 0
+      },
+      "free/desc_complement_K": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/desc_complement_V": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "free/desc_complement_KV": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "pick/desc_complement_K": {
+        "before": 11,
+        "retained": 8,
+        "added": 0
+      },
+      "pick/desc_complement_V": {
+        "before": 11,
+        "retained": 11,
+        "added": 0
+      },
+      "pick/desc_complement_KV": {
+        "before": 11,
+        "retained": 7,
+        "added": 0
+      }
+    },
+    "estimates": {
+      "full/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "full/hits/pair/pick": {
+        "mean": 0.2727272727272727,
+        "ci95": [
+          0.14285714285714285,
+          0.5
+        ]
+      },
+      "full/hits/pair/pick_minus_free": {
+        "mean": 0.2727272727272727,
+        "ci95": [
+          0.14285714285714285,
+          0.5
+        ]
+      },
+      "full/hits/all/free": {
+        "mean": -0.09090909090909091,
+        "ci95": [
+          -0.14285714285714285,
+          0.0
+        ]
+      },
+      "full/hits/all/pick": {
+        "mean": 0.2727272727272727,
+        "ci95": [
+          0.14285714285714285,
+          0.5
+        ]
+      },
+      "full/hits/all/pick_minus_free": {
+        "mean": 0.36363636363636365,
+        "ci95": [
+          0.2857142857142857,
+          0.5
+        ]
+      },
+      "full/hits/prior/free": {
+        "mean": -0.36363636363636365,
+        "ci95": [
+          -0.42857142857142855,
+          -0.25
+        ]
+      },
+      "full/hits/prior/pick": {
+        "mean": 0.09090909090909091,
+        "ci95": [
+          0.0,
+          0.14285714285714285
+        ]
+      },
+      "full/hits/prior/pick_minus_free": {
+        "mean": 0.45454545454545453,
+        "ci95": [
+          0.25,
+          0.5714285714285714
+        ]
+      },
+      "full/hits/all_minus_pair/free": {
+        "mean": -0.09090909090909091,
+        "ci95": [
+          -0.14285714285714285,
+          0.0
+        ]
+      },
+      "full/hits/all_minus_pair/pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "full/log_odds/pair/free": {
+        "mean": 1.5254872061989524,
+        "ci95": [
+          0.9558338437761579,
+          2.5223805904388428
+        ]
+      },
+      "full/log_odds/pair/pick": {
+        "mean": 3.0969516147266734,
+        "ci95": [
+          2.7441810199192593,
+          3.7143001556396484
+        ]
+      },
+      "full/log_odds/pair/pick_minus_free": {
+        "mean": 1.571464408527721,
+        "ci95": [
+          1.1919195652008057,
+          1.7883471761431013
+        ]
+      },
+      "full/log_odds/all/free": {
+        "mean": -4.507905353199352,
+        "ci95": [
+          -6.1190932137625555,
+          -1.6883265972137451
+        ]
+      },
+      "full/log_odds/all/pick": {
+        "mean": 1.633763313293457,
+        "ci95": [
+          1.2040369851248605,
+          2.385784387588501
+        ]
+      },
+      "full/log_odds/all/pick_minus_free": {
+        "mean": 6.141668666492809,
+        "ci95": [
+          4.074110984802246,
+          7.323130198887417
+        ]
+      },
+      "full/log_odds/prior/free": {
+        "mean": -8.677939935164018,
+        "ci95": [
+          -8.7153411592756,
+          -8.61248779296875
+        ]
+      },
+      "full/log_odds/prior/pick": {
+        "mean": 0.45306960019198333,
+        "ci95": [
+          0.12462210655212402,
+          0.6407538822719029
+        ]
+      },
+      "full/log_odds/prior/pick_minus_free": {
+        "mean": 9.131009535356002,
+        "ci95": [
+          8.737109899520874,
+          9.356095041547503
+        ]
+      },
+      "full/log_odds/all_minus_pair/free": {
+        "mean": -6.033392559398305,
+        "ci95": [
+          -7.074927057538714,
+          -4.210707187652588
+        ]
+      },
+      "full/log_odds/all_minus_pair/pick": {
+        "mean": -1.4631883014332165,
+        "ci95": [
+          -1.5401440347943987,
+          -1.3285157680511475
+        ]
+      },
+      "complement/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/pair/pick": {
+        "mean": 0.2727272727272727,
+        "ci95": [
+          0.14285714285714285,
+          0.5
+        ]
+      },
+      "complement/hits/pair/pick_minus_free": {
+        "mean": 0.2727272727272727,
+        "ci95": [
+          0.14285714285714285,
+          0.5
+        ]
+      },
+      "complement/hits/all/free": {
+        "mean": -0.09090909090909091,
+        "ci95": [
+          -0.14285714285714285,
+          0.0
+        ]
+      },
+      "complement/hits/all/pick": {
+        "mean": 0.36363636363636365,
+        "ci95": [
+          0.2857142857142857,
+          0.5
+        ]
+      },
+      "complement/hits/all/pick_minus_free": {
+        "mean": 0.45454545454545453,
+        "ci95": [
+          0.42857142857142855,
+          0.5
+        ]
+      },
+      "complement/hits/prior/free": {
+        "mean": -0.5454545454545454,
+        "ci95": [
+          -0.5714285714285714,
+          -0.5
+        ]
+      },
+      "complement/hits/prior/pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/prior/pick_minus_free": {
+        "mean": 0.5454545454545454,
+        "ci95": [
+          0.5,
+          0.5714285714285714
+        ]
+      },
+      "complement/hits/all_minus_pair/free": {
+        "mean": -0.09090909090909091,
+        "ci95": [
+          -0.14285714285714285,
+          0.0
+        ]
+      },
+      "complement/hits/all_minus_pair/pick": {
+        "mean": 0.09090909090909091,
+        "ci95": [
+          0.0,
+          0.14285714285714285
+        ]
+      },
+      "complement/log_odds/pair/free": {
+        "mean": 1.87739406932484,
+        "ci95": [
+          1.3058577946254186,
+          2.877582550048828
+        ]
+      },
+      "complement/log_odds/pair/pick": {
+        "mean": 3.1311088475314053,
+        "ci95": [
+          3.0033441952296664,
+          3.3546969890594482
+        ]
+      },
+      "complement/log_odds/pair/pick_minus_free": {
+        "mean": 1.2537147782065652,
+        "ci95": [
+          0.4771144390106201,
+          1.697486400604248
+        ]
+      },
+      "complement/log_odds/all/free": {
+        "mean": -4.967139330777255,
+        "ci95": [
+          -6.38276481628418,
+          -2.4897947311401367
+        ]
+      },
+      "complement/log_odds/all/pick": {
+        "mean": 1.7526498274369673,
+        "ci95": [
+          1.3554932730538505,
+          2.447673797607422
+        ]
+      },
+      "complement/log_odds/all/pick_minus_free": {
+        "mean": 6.719789158214223,
+        "ci95": [
+          4.937468528747559,
+          7.73825808933803
+        ]
+      },
+      "complement/log_odds/prior/free": {
+        "mean": -8.528123248707164,
+        "ci95": [
+          -8.668204035077776,
+          -8.282981872558594
+        ]
+      },
+      "complement/log_odds/prior/pick": {
+        "mean": 0.5446450493552468,
+        "ci95": [
+          0.2952556610107422,
+          0.6871532712663923
+        ]
+      },
+      "complement/log_odds/prior/pick_minus_free": {
+        "mean": 9.072768298062412,
+        "ci95": [
+          8.578237533569336,
+          9.35535730634417
+        ]
+      },
+      "complement/log_odds/all_minus_pair/free": {
+        "mean": -6.844533400102095,
+        "ci95": [
+          -7.688622610909598,
+          -5.367377281188965
+        ]
+      },
+      "complement/log_odds/all_minus_pair/pick": {
+        "mean": -1.378459020094438,
+        "ci95": [
+          -1.6478509221758162,
+          -0.9070231914520264
+        ]
+      },
+      "swap/free_minus_pick": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "swap_site/free_minus_pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "push2/free_minus_pick": {
+        "mean": 0.6363636363636364,
+        "ci95": [
+          0.5714285714285714,
+          0.75
+        ]
+      },
+      "full/free_minus_pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/free_minus_pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "swap_gap_minus_full_gap": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "common_full_wins": {
+      "free": {
+        "A": 0,
+        "B": 11,
+        "full": 11,
+        "complement": 11,
+        "names": 0,
+        "swap": 11,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 9,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 11,
+        "desc_complement": 11,
+        "full_K": 11,
+        "full_V": 11,
+        "full_KV": 11,
+        "full_all_K": 11,
+        "full_all_V": 10,
+        "full_all_KV": 9,
+        "full_prior_K": 11,
+        "full_prior_V": 7,
+        "full_prior_KV": 4,
+        "complement_K": 11,
+        "complement_V": 11,
+        "complement_KV": 11,
+        "complement_all_K": 11,
+        "complement_all_V": 10,
+        "complement_all_KV": 9,
+        "complement_prior_K": 11,
+        "complement_prior_V": 5,
+        "complement_prior_KV": 4,
+        "desc_full_K": 11,
+        "desc_full_V": 11,
+        "desc_full_KV": 11,
+        "desc_complement_K": 11,
+        "desc_complement_V": 11,
+        "desc_complement_KV": 11
+      },
+      "pick": {
+        "A": 0,
+        "B": 11,
+        "full": 11,
+        "complement": 11,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 2,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 11,
+        "desc_complement": 11,
+        "full_K": 8,
+        "full_V": 11,
+        "full_KV": 8,
+        "full_all_K": 8,
+        "full_all_V": 11,
+        "full_all_KV": 4,
+        "full_prior_K": 0,
+        "full_prior_V": 1,
+        "full_prior_KV": 0,
+        "complement_K": 8,
+        "complement_V": 11,
+        "complement_KV": 7,
+        "complement_all_K": 7,
+        "complement_all_V": 11,
+        "complement_all_KV": 2,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 8,
+        "desc_full_V": 11,
+        "desc_full_KV": 8,
+        "desc_complement_K": 8,
+        "desc_complement_V": 11,
+        "desc_complement_KV": 7
+      }
+    }
+  },
+  "category_person": {
+    "n": 13,
+    "clusters": 4,
+    "distinct_recipients": 11,
+    "categories": {
+      "person": 13
+    },
+    "ids": [
+      "recall_36_45",
+      "recall_39_48",
+      "recall_42_63",
+      "recall_45_36",
+      "recall_48_60",
+      "recall_51_57",
+      "recall_57_51",
+      "recall_57_72",
+      "recall_63_66",
+      "recall_66_63",
+      "recall_66_69",
+      "recall_69_42",
+      "recall_72_51"
+    ],
+    "transfers": {
+      "free": {
+        "A": 0,
+        "B": 13,
+        "full": 13,
+        "complement": 13,
+        "names": 0,
+        "swap": 8,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 10,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 13,
+        "desc_complement": 13,
+        "full_K": 13,
+        "full_V": 13,
+        "full_KV": 13,
+        "full_all_K": 13,
+        "full_all_V": 9,
+        "full_all_KV": 6,
+        "full_prior_K": 13,
+        "full_prior_V": 4,
+        "full_prior_KV": 2,
+        "complement_K": 13,
+        "complement_V": 13,
+        "complement_KV": 13,
+        "complement_all_K": 12,
+        "complement_all_V": 6,
+        "complement_all_KV": 4,
+        "complement_prior_K": 12,
+        "complement_prior_V": 2,
+        "complement_prior_KV": 2,
+        "desc_full_K": 13,
+        "desc_full_V": 13,
+        "desc_full_KV": 13,
+        "desc_complement_K": 13,
+        "desc_complement_V": 13,
+        "desc_complement_KV": 13
+      },
+      "pick": {
+        "A": 0,
+        "B": 13,
+        "full": 5,
+        "complement": 4,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 1,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 5,
+        "desc_complement": 4,
+        "full_K": 0,
+        "full_V": 6,
+        "full_KV": 3,
+        "full_all_K": 1,
+        "full_all_V": 4,
+        "full_all_KV": 1,
+        "full_prior_K": 0,
+        "full_prior_V": 0,
+        "full_prior_KV": 0,
+        "complement_K": 0,
+        "complement_V": 6,
+        "complement_KV": 2,
+        "complement_all_K": 0,
+        "complement_all_V": 4,
+        "complement_all_KV": 0,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 1,
+        "desc_full_V": 6,
+        "desc_full_KV": 4,
+        "desc_complement_K": 1,
+        "desc_complement_V": 6,
+        "desc_complement_KV": 2
+      },
+      "pick0": {
+        "A": 0,
+        "B": 13,
+        "full": 5,
+        "complement": 4,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 2,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 5,
+        "desc_complement": 4,
+        "full_K": 0,
+        "full_V": 6,
+        "full_KV": 3,
+        "full_all_K": 1,
+        "full_all_V": 4,
+        "full_all_KV": 2,
+        "full_prior_K": 0,
+        "full_prior_V": 0,
+        "full_prior_KV": 0,
+        "complement_K": 0,
+        "complement_V": 6,
+        "complement_KV": 3,
+        "complement_all_K": 0,
+        "complement_all_V": 5,
+        "complement_all_KV": 1,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 1,
+        "desc_full_V": 6,
+        "desc_full_KV": 4,
+        "desc_complement_K": 1,
+        "desc_complement_V": 6,
+        "desc_complement_KV": 3
+      },
+      "pick1": {
+        "A": 0,
+        "B": 13,
+        "full": 13,
+        "complement": 13,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 7,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 13,
+        "desc_complement": 13,
+        "full_K": 9,
+        "full_V": 12,
+        "full_KV": 11,
+        "full_all_K": 7,
+        "full_all_V": 12,
+        "full_all_KV": 5,
+        "full_prior_K": 0,
+        "full_prior_V": 2,
+        "full_prior_KV": 0,
+        "complement_K": 8,
+        "complement_V": 12,
+        "complement_KV": 8,
+        "complement_all_K": 6,
+        "complement_all_V": 10,
+        "complement_all_KV": 2,
+        "complement_prior_K": 0,
+        "complement_prior_V": 2,
+        "complement_prior_KV": 0,
+        "desc_full_K": 9,
+        "desc_full_V": 12,
+        "desc_full_KV": 11,
+        "desc_complement_K": 8,
+        "desc_complement_V": 12,
+        "desc_complement_KV": 8
+      }
+    },
+    "paired": {
+      "free/full_K": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "free/full_V": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "free/full_KV": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "free/full_all_K": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "free/full_all_V": {
+        "before": 13,
+        "retained": 9,
+        "added": 0
+      },
+      "free/full_all_KV": {
+        "before": 13,
+        "retained": 6,
+        "added": 0
+      },
+      "free/full_prior_K": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "free/full_prior_V": {
+        "before": 13,
+        "retained": 4,
+        "added": 0
+      },
+      "free/full_prior_KV": {
+        "before": 13,
+        "retained": 2,
+        "added": 0
+      },
+      "pick/full_K": {
+        "before": 5,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_V": {
+        "before": 5,
+        "retained": 5,
+        "added": 1
+      },
+      "pick/full_KV": {
+        "before": 5,
+        "retained": 3,
+        "added": 0
+      },
+      "pick/full_all_K": {
+        "before": 5,
+        "retained": 1,
+        "added": 0
+      },
+      "pick/full_all_V": {
+        "before": 5,
+        "retained": 4,
+        "added": 0
+      },
+      "pick/full_all_KV": {
+        "before": 5,
+        "retained": 1,
+        "added": 0
+      },
+      "pick/full_prior_K": {
+        "before": 5,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_prior_V": {
+        "before": 5,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/full_prior_KV": {
+        "before": 5,
+        "retained": 0,
+        "added": 0
+      },
+      "free/complement_K": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "free/complement_V": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "free/complement_KV": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "free/complement_all_K": {
+        "before": 13,
+        "retained": 12,
+        "added": 0
+      },
+      "free/complement_all_V": {
+        "before": 13,
+        "retained": 6,
+        "added": 0
+      },
+      "free/complement_all_KV": {
+        "before": 13,
+        "retained": 4,
+        "added": 0
+      },
+      "free/complement_prior_K": {
+        "before": 13,
+        "retained": 12,
+        "added": 0
+      },
+      "free/complement_prior_V": {
+        "before": 13,
+        "retained": 2,
+        "added": 0
+      },
+      "free/complement_prior_KV": {
+        "before": 13,
+        "retained": 2,
+        "added": 0
+      },
+      "pick/complement_K": {
+        "before": 4,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_V": {
+        "before": 4,
+        "retained": 4,
+        "added": 2
+      },
+      "pick/complement_KV": {
+        "before": 4,
+        "retained": 2,
+        "added": 0
+      },
+      "pick/complement_all_K": {
+        "before": 4,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_all_V": {
+        "before": 4,
+        "retained": 3,
+        "added": 1
+      },
+      "pick/complement_all_KV": {
+        "before": 4,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_K": {
+        "before": 4,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_V": {
+        "before": 4,
+        "retained": 0,
+        "added": 0
+      },
+      "pick/complement_prior_KV": {
+        "before": 4,
+        "retained": 0,
+        "added": 0
+      },
+      "free/desc_full_K": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "free/desc_full_V": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "free/desc_full_KV": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "pick/desc_full_K": {
+        "before": 5,
+        "retained": 1,
+        "added": 0
+      },
+      "pick/desc_full_V": {
+        "before": 5,
+        "retained": 5,
+        "added": 1
+      },
+      "pick/desc_full_KV": {
+        "before": 5,
+        "retained": 4,
+        "added": 0
+      },
+      "free/desc_complement_K": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "free/desc_complement_V": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "free/desc_complement_KV": {
+        "before": 13,
+        "retained": 13,
+        "added": 0
+      },
+      "pick/desc_complement_K": {
+        "before": 4,
+        "retained": 1,
+        "added": 0
+      },
+      "pick/desc_complement_V": {
+        "before": 4,
+        "retained": 4,
+        "added": 2
+      },
+      "pick/desc_complement_KV": {
+        "before": 4,
+        "retained": 2,
+        "added": 0
+      }
+    },
+    "estimates": {
+      "full/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "full/hits/pair/pick": {
+        "mean": 0.46153846153846156,
+        "ci95": [
+          0.2631578947368421,
+          0.8
+        ]
+      },
+      "full/hits/pair/pick_minus_free": {
+        "mean": 0.46153846153846156,
+        "ci95": [
+          0.2631578947368421,
+          0.8
+        ]
+      },
+      "full/hits/all/free": {
+        "mean": -0.3076923076923077,
+        "ci95": [
+          -0.7272727272727273,
+          0.0
+        ]
+      },
+      "full/hits/all/pick": {
+        "mean": 0.23076923076923078,
+        "ci95": [
+          0.0,
+          0.5
+        ]
+      },
+      "full/hits/all/pick_minus_free": {
+        "mean": 0.5384615384615384,
+        "ci95": [
+          0.2,
+          1.1
+        ]
+      },
+      "full/hits/prior/free": {
+        "mean": -0.6923076923076923,
+        "ci95": [
+          -1.0,
+          -0.25
+        ]
+      },
+      "full/hits/prior/pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "full/hits/prior/pick_minus_free": {
+        "mean": 0.6923076923076923,
+        "ci95": [
+          0.25,
+          1.0
+        ]
+      },
+      "full/hits/all_minus_pair/free": {
+        "mean": -0.3076923076923077,
+        "ci95": [
+          -0.7272727272727273,
+          0.0
+        ]
+      },
+      "full/hits/all_minus_pair/pick": {
+        "mean": -0.23076923076923078,
+        "ci95": [
+          -0.5,
+          -0.07142857142857142
+        ]
+      },
+      "full/log_odds/pair/free": {
+        "mean": 0.8619086192204402,
+        "ci95": [
+          0.25554609298706055,
+          1.174044833463781
+        ]
+      },
+      "full/log_odds/pair/pick": {
+        "mean": 1.464819541344276,
+        "ci95": [
+          0.9176434108189174,
+          2.279617190361023
+        ]
+      },
+      "full/log_odds/pair/pick_minus_free": {
+        "mean": 0.6029109221238357,
+        "ci95": [
+          -0.2009551399632504,
+          1.7095272064208984
+        ]
+      },
+      "full/log_odds/all/free": {
+        "mean": -10.893940338721642,
+        "ci95": [
+          -14.15733173915318,
+          -7.086650371551514
+        ]
+      },
+      "full/log_odds/all/pick": {
+        "mean": 1.3192523075984075,
+        "ci95": [
+          0.7726721082414899,
+          2.199039077758789
+        ]
+      },
+      "full/log_odds/all/pick_minus_free": {
+        "mean": 12.21319264632005,
+        "ci95": [
+          8.61141554514567,
+          15.907583475112915
+        ]
+      },
+      "full/log_odds/prior/free": {
+        "mean": -16.807418383084812,
+        "ci95": [
+          -19.744390392303465,
+          -13.135340094566345
+        ]
+      },
+      "full/log_odds/prior/pick": {
+        "mean": 0.6967636255117563,
+        "ci95": [
+          0.3554252175723805,
+          1.0747058391571045
+        ]
+      },
+      "full/log_odds/prior/pick_minus_free": {
+        "mean": 17.504182008596565,
+        "ci95": [
+          14.247230768203735,
+          20.695699882507324
+        ]
+      },
+      "full/log_odds/all_minus_pair/free": {
+        "mean": -11.755848957942082,
+        "ci95": [
+          -15.178960936410087,
+          -7.762218316396077
+        ]
+      },
+      "full/log_odds/all_minus_pair/pick": {
+        "mean": -0.14556723374586839,
+        "ci95": [
+          -0.20105722215440539,
+          -0.020714759826660156
+        ]
+      },
+      "complement/hits/pair/free": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/pair/pick": {
+        "mean": 0.46153846153846156,
+        "ci95": [
+          0.2631578947368421,
+          0.8
+        ]
+      },
+      "complement/hits/pair/pick_minus_free": {
+        "mean": 0.46153846153846156,
+        "ci95": [
+          0.2631578947368421,
+          0.8
+        ]
+      },
+      "complement/hits/all/free": {
+        "mean": -0.46153846153846156,
+        "ci95": [
+          -0.8571428571428571,
+          0.0
+        ]
+      },
+      "complement/hits/all/pick": {
+        "mean": 0.3076923076923077,
+        "ci95": [
+          0.058823529411764705,
+          0.5
+        ]
+      },
+      "complement/hits/all/pick_minus_free": {
+        "mean": 0.7692307692307693,
+        "ci95": [
+          0.5,
+          1.1818181818181819
+        ]
+      },
+      "complement/hits/prior/free": {
+        "mean": -0.7692307692307693,
+        "ci95": [
+          -0.9,
+          -0.625
+        ]
+      },
+      "complement/hits/prior/pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "complement/hits/prior/pick_minus_free": {
+        "mean": 0.7692307692307693,
+        "ci95": [
+          0.625,
+          0.9
+        ]
+      },
+      "complement/hits/all_minus_pair/free": {
+        "mean": -0.46153846153846156,
+        "ci95": [
+          -0.8571428571428571,
+          0.0
+        ]
+      },
+      "complement/hits/all_minus_pair/pick": {
+        "mean": -0.15384615384615385,
+        "ci95": [
+          -0.36363636363636365,
+          0.0
+        ]
+      },
+      "complement/log_odds/pair/free": {
+        "mean": 1.1175140967735877,
+        "ci95": [
+          0.5158174514770508,
+          1.385622297014509
+        ]
+      },
+      "complement/log_odds/pair/pick": {
+        "mean": 1.498743203970102,
+        "ci95": [
+          0.9264820884255802,
+          2.2303866386413573
+        ]
+      },
+      "complement/log_odds/pair/pick_minus_free": {
+        "mean": 0.3812291071965144,
+        "ci95": [
+          -0.4024041680728688,
+          1.3158774375915527
+        ]
+      },
+      "complement/log_odds/all/free": {
+        "mean": -12.516902336707481,
+        "ci95": [
+          -15.109538759504046,
+          -9.28999400138855
+        ]
+      },
+      "complement/log_odds/all/pick": {
+        "mean": 1.5460279171283429,
+        "ci95": [
+          1.1172892626594095,
+          2.2051548957824707
+        ]
+      },
+      "complement/log_odds/all/pick_minus_free": {
+        "mean": 14.062930253835825,
+        "ci95": [
+          11.120182991027832,
+          16.485116481781006
+        ]
+      },
+      "complement/log_odds/prior/free": {
+        "mean": -17.04350581535926,
+        "ci95": [
+          -19.779859109358355,
+          -13.444692850112915
+        ]
+      },
+      "complement/log_odds/prior/pick": {
+        "mean": 0.870658067556528,
+        "ci95": [
+          0.49234799777760224,
+          1.2821624279022217
+        ]
+      },
+      "complement/log_odds/prior/pick_minus_free": {
+        "mean": 17.91416388291579,
+        "ci95": [
+          14.688867950439453,
+          20.49559246410023
+        ]
+      },
+      "complement/log_odds/all_minus_pair/free": {
+        "mean": -13.63441643348107,
+        "ci95": [
+          -16.495161056518555,
+          -9.695322513580322
+        ]
+      },
+      "complement/log_odds/all_minus_pair/pick": {
+        "mean": 0.047284713158240683,
+        "ci95": [
+          -0.09001391274588448,
+          0.18313963272992304
+        ]
+      },
+      "swap/free_minus_pick": {
+        "mean": 0.6153846153846154,
+        "ci95": [
+          0.25,
+          0.7777777777777778
+        ]
+      },
+      "swap_site/free_minus_pick": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "push2/free_minus_pick": {
+        "mean": 0.6923076923076923,
+        "ci95": [
+          0.5,
+          0.7777777777777778
+        ]
+      },
+      "full/free_minus_pick": {
+        "mean": 0.6153846153846154,
+        "ci95": [
+          0.5,
+          0.7647058823529411
+        ]
+      },
+      "complement/free_minus_pick": {
+        "mean": 0.6923076923076923,
+        "ci95": [
+          0.5,
+          0.875
+        ]
+      },
+      "swap_gap_minus_full_gap": {
+        "mean": 0.0,
+        "ci95": [
+          -0.2727272727272727,
+          0.17647058823529413
+        ]
+      }
+    },
+    "common_full_wins": {
+      "free": {
+        "A": 0,
+        "B": 5,
+        "full": 5,
+        "complement": 5,
+        "names": 0,
+        "swap": 4,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 5,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 5,
+        "desc_complement": 5,
+        "full_K": 5,
+        "full_V": 5,
+        "full_KV": 5,
+        "full_all_K": 5,
+        "full_all_V": 4,
+        "full_all_KV": 3,
+        "full_prior_K": 5,
+        "full_prior_V": 2,
+        "full_prior_KV": 2,
+        "complement_K": 5,
+        "complement_V": 5,
+        "complement_KV": 5,
+        "complement_all_K": 5,
+        "complement_all_V": 3,
+        "complement_all_KV": 2,
+        "complement_prior_K": 5,
+        "complement_prior_V": 1,
+        "complement_prior_KV": 2,
+        "desc_full_K": 5,
+        "desc_full_V": 5,
+        "desc_full_KV": 5,
+        "desc_complement_K": 5,
+        "desc_complement_V": 5,
+        "desc_complement_KV": 5
+      },
+      "pick": {
+        "A": 0,
+        "B": 5,
+        "full": 5,
+        "complement": 4,
+        "names": 0,
+        "swap": 0,
+        "swap_site": 0,
+        "push": 0,
+        "push2": 1,
+        "K": 0,
+        "V": 0,
+        "KV": 0,
+        "desc_full": 5,
+        "desc_complement": 4,
+        "full_K": 0,
+        "full_V": 5,
+        "full_KV": 3,
+        "full_all_K": 1,
+        "full_all_V": 4,
+        "full_all_KV": 1,
+        "full_prior_K": 0,
+        "full_prior_V": 0,
+        "full_prior_KV": 0,
+        "complement_K": 0,
+        "complement_V": 5,
+        "complement_KV": 2,
+        "complement_all_K": 0,
+        "complement_all_V": 4,
+        "complement_all_KV": 0,
+        "complement_prior_K": 0,
+        "complement_prior_V": 0,
+        "complement_prior_KV": 0,
+        "desc_full_K": 1,
+        "desc_full_V": 5,
+        "desc_full_KV": 4,
+        "desc_complement_K": 1,
+        "desc_complement_V": 5,
+        "desc_complement_KV": 2
+      }
+    }
+  }
+}

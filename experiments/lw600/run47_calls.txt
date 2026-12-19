@@ -1,0 +1,7 @@
+# Run 47 calls (Gemma-3-27B-it). Smoke worst case: (420 s Modal timeout + 90 s startup) / 60 x $0.095 = $0.8075.
+spawned fc-01M8WNC0EKW61D6PHE0CE1X43A gemma27/smoke app=lw600-r47 fn=run47 modal_timeout=420 cfg={"tag":"","t_max":300.0,"t_hard":350.0,"load_kill":150} 2026-12-03T00:37:47Z
+# Cost arithmetic before the production spawn (rate $0.095 per container-minute, H100):
+#   smoke (spawned above): worst case (420 + 90) s = 8.5 min x 0.095 = $0.8075 (container wall 1.4 min, est $0.09)
+#   production: Modal timeout 1680 s + startup timeout 90 s = 1770 s = 29.5 min x 0.095 = $2.8025
+#   worst case whole run: 0.8075 + 2.8025 = $3.61 <= $4.00 cap. In-run guards: t_max 1440 s, t_hard 1520 s, load watchdog 150 s.
+spawned fc-01M8WNGZATY5DEX7CMF7NN6SR4 gemma27/run app=lw600-r47 fn=run47 modal_timeout=1680 cfg={"tag":"","t_max":1440.0,"t_hard":1520.0,"load_kill":150} 2026-12-03T00:40:30Z

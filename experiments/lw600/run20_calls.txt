@@ -1,0 +1,3 @@
+spawned fc-01M8RB0FSGQMY3Y5MBQNTEN7GT qwen27/run_B app=lw600-r20 hard=67 keep=153 cfg={"tag":"_B","parts":"B","t_max":1020.0,"t_hard":1140.0,"load_kill":120,"ll_match":"chat"} 2026-12-01T08:19:46Z
+spawned fc-01M8RDPJQ25W6K986VNYE5B0AK qwen27/run_C app=lw600-r20c hard=67 keep=153 cfg={"tag":"_C","parts":"C","t_max":2220.0,"t_hard":2340.0,"load_kill":120,"ll_match":"chat","ll_k":18} 2026-12-01T09:06:47Z
+spawned fc-01M8RFRRZBM2BWDABPS9FR1YGD qwen27/run_D app=lw600-r20d hard=67 keep=153 cfg={"tag":"_D","parts":"C","t_max":480.0,"t_hard":540.0,"load_kill":120,"ll_match":"chat"} 2026-12-01T09:42:56Z

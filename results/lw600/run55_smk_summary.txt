@@ -1,0 +1,57 @@
+LW600 Run 55 analysis, stage smk: 10 items; arms ['INTACT', 'HEAVY']
+errors []; skipped []; wall 2.7 min
+intact z source (Run 45 clean pass / harness INTACT): {'propD': [76, 0], 'propN': [76, 0], 'letyn_right': [10, 0]}
+
+== Mechanical checks
+M1 intact z (Run 45 clean pass here) vs Run 45's clean1, statements of the smoke items: 248 compared, 0 outside sign or 0.05, max |diff| 0.0000 -> PASS
+   (all 77 items: 1938 compared, 0 outside, max |diff| 0.0000)
+   rendering: prompts equal to Run 45's rows 182, differ 0, no Run 45 row 0; data texts rebuilt, mismatches 0
+M2 HEAVY naming on Run 49's 153 items vs Run 49: 153/153 items equal, here 0.484 vs Run 49 0.484 -> PASS
+M3 PROP units 66 (>= 60), pairs with the same property statement 10 (>= 40) -> below (smoke: 10 items, not applied)
+MECHANICAL: all pass
+
+Units: PROP 66 (15 yes, 51 no) on 10 items; pairs 10; LETYN units 12 (4 yes), letter pairs 1, within-item pairs 4
+Harness INTACT against the Run 45 pass (same statements): n 162, max |diff| 0.375, share > 0.05 0.623 (reported, no rule)
+
+Mask arm (intact): AUC 0.550 [0.500, 0.667] on 10 pairs (intact AUC with the descriptions 1.000) -> below 0.65, no note
+
+== Every arm's table (type D / type N / LETYN by letter; kept on all pairs, on U, on named items)
+arm          named   U bnd  AUC_D     kD   kD_U  kD_nm     kN   kN_U    kLY  kLY_U  acc_D
+INTACT       1.000   -   -  1.000      1      -      -      1      -      1      -  1.000
+HEAVY        0.600   4   0  1.000  1.000  1.000  1.000  1.000  1.000  1.000     --  0.894
+   pairs: HEAVY D all 10, D U 4 (3 yes / 4 no units), named 6, LETYN U 0
+
+== Reading 1. Does the chain hold on what the model cannot name? (PROP type D, kept_U with its item-bootstrap interval)
+  HEAVY       [LABEL] U 4 (boundary 0), unit pairs 4 (3 yes, 4 no units), AUC_U 1.000 (intact 1.000), kept_U 1.000 [1.000, 1.000] -> NOT ENOUGH UNNAMED ITEMS
+  side by side: HEAVY: NOT ENOUGH UNNAMED ITEMS  |  HEAVY-ZERO: n/a
+  fallback (HEAVY, U too small): across 10 items, fall in the right name's first-token log-probability against the signed change of type D z (towards the intact answer positive): Pearson -0.356, Spearman -0.309; mean fall 1.83 nats, mean signed change -1.01
+
+== Reading 1b. Named against unnamed (kept on pairs of named items minus kept_U, type D)
+  HEAVY       kept named 1.000 - kept_U 1.000 = 0.000 [0.000, 0.000] (as good on the items it cannot name as on those it can: the interval contains 0)
+
+== Reading 2. Which link fails? (kept type N minus kept type D on the pairs of U)
+  HEAVY       kept_N_U 1.000 - kept_D_U 1.000 = 0.000 [0.000, 0.000]
+
+== Reading 4. The lean (PROP units; hits = yes-units answered yes, false alarms = no-units answered yes, criterion c > 0 = lean to no)
+  INTACT      D     acc 1.000 hits 1.000 FA 0.000 c 0.24 (15 yes / 51 no units)
+  INTACT      N     acc 1.000 hits 1.000 FA 0.000 c 0.24 (15 yes / 51 no units)
+  INTACT      LETYN acc 1.000 hits 1.000 FA 0.000 c 0.16 (4 yes / 8 no units)
+  HEAVY       D     acc 0.894 hits 0.533 FA 0.000 c 1.13 (15 yes / 51 no units)
+  HEAVY       N     acc 0.909 hits 0.600 FA 0.000 c 1.05 (15 yes / 51 no units)
+  HEAVY       LETYN acc 0.833 hits 0.500 FA 0.000 c 0.80 (4 yes / 8 no units)
+
+== Reading 5. The first letter of a name it cannot say (on U)
+  HEAVY       LETYN kept_U -- [--, --] (0 pairs); LET right on U 0.000 (4 items) vs permutation 95th percentile 0.000 (mean 0.000) -> THE DRAFT SAYS NOTHING ABOUT THE WORD'S FORM  [label applies to HEAVY / HEAVY-ZERO]
+
+== Reported without a rule
+  share of the items named (NAME-E, code B): INTACT 1.000, HEAVY 0.600
+  LET right on all items: INTACT 1.000, HEAVY 0.300
+  PROP type D AUC by category (kept): 
+    INTACT      city: 1.000 (1.000, 2)  country: 1.000 (1.000, 5)  element: 1.000 (1.000, 3)
+    HEAVY       city: 1.000 (1.000, 2)  country: 1.000 (1.000, 5)  element: 1.000 (1.000, 3)
+  items shared between arms' U sets:
+    HEAVY       HEAVY 4
+  removed ||delta|| / ||h|| per arm (step 0, mean over the band's layers, per set):
+    HEAVY       mean over this run's sets 0.0400; a_name 0.0400, r55_name 0.0396, r55_propD 0.0406, r55_propN 0.0414, r55_letyn 0.0400, r55_let 0.0386
+  LETYN within-item pairs (right against wrong letter of the same item), kept on all / on U: HEAVY 1.000 / 1.000
+  U of HEAVY: pf_country_france, pf_city_rome, pf_city_paris, pf_city_london

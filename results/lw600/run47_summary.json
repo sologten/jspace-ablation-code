@@ -1,0 +1,11713 @@
+{
+ "stage": "run",
+ "file": "/sessions/rcw-01bqdoqrwc9upzcyhucuj4nv/mnt/preference-workspace/results/lw600/run47_parts/gemma27_run.json",
+ "spend": {
+  "utc": "2026-12-03T00:47:52Z",
+  "periods": [
+   "yesterday",
+   "today"
+  ],
+  "run47_usd": 0.65031092,
+  "lw600_usd": 16.87313469,
+  "by_period": {
+   "yesterday": {
+    "run47_usd": 0,
+    "lw600_usd": 15.687448600000002
+   },
+   "today": {
+    "run47_usd": 0.65031092,
+    "lw600_usd": 1.18568609
+   }
+  }
+ },
+ "usable": [
+  "pf_country_france",
+  "pf_country_japan",
+  "pf_country_italy",
+  "pf_country_egypt",
+  "pf_country_india",
+  "pf_country_brazil",
+  "pf_country_china",
+  "pf_country_germany",
+  "pf_country_spain",
+  "pf_country_greece",
+  "pf_country_peru",
+  "pf_country_argentina",
+  "pf_country_portugal",
+  "pf_country_netherlands",
+  "pf_country_norway",
+  "pf_country_sweden",
+  "pf_country_thailand",
+  "pf_country_vietnam",
+  "pf_country_poland",
+  "pf_country_austria",
+  "pf_country_hungary",
+  "pf_country_denmark",
+  "pf_country_finland",
+  "pf_country_morocco",
+  "pf_country_indonesia",
+  "pf_country_chile",
+  "pf_country_colombia",
+  "pf_country_ethiopia",
+  "pf_country_cambodia",
+  "pf_country_canada",
+  "pf_country_jordan",
+  "pf_country_iceland",
+  "pf_country_pakistan",
+  "pf_country_nepal",
+  "pf_city_rome",
+  "pf_element_gold",
+  "pf_person_einstein",
+  "pf_city_paris",
+  "pf_element_oxygen",
+  "pf_person_picasso",
+  "pf_city_london",
+  "pf_element_iron",
+  "pf_person_shakespeare",
+  "pf_city_berlin",
+  "pf_element_helium",
+  "pf_person_darwin",
+  "pf_city_vienna",
+  "pf_element_carbon",
+  "pf_person_mozart",
+  "pf_city_prague",
+  "pf_element_sodium",
+  "pf_person_newton",
+  "pf_city_lisbon",
+  "pf_element_nitrogen",
+  "pf_person_columbus",
+  "pf_city_budapest",
+  "pf_element_hydrogen",
+  "pf_person_marx",
+  "pf_city_warsaw",
+  "pf_element_copper",
+  "pf_person_nobel",
+  "pf_city_moscow",
+  "pf_element_silver",
+  "pf_person_edison",
+  "pf_city_dublin",
+  "pf_element_neon",
+  "pf_person_lenin",
+  "pf_city_cairo",
+  "pf_element_calcium",
+  "pf_person_dickens",
+  "pf_city_baghdad",
+  "pf_element_mercury",
+  "pf_person_lincoln",
+  "pf_city_bangkok",
+  "pf_person_bach",
+  "pf_city_montreal",
+  "pf_city_delhi"
+ ],
+ "unusable": [],
+ "mech": {
+  "clamp": true,
+  "usable": true,
+  "arms": true,
+  "errors": true,
+  "ok": true,
+  "setN_bad": [],
+  "setN1_bad": [],
+  "cand_ok": true,
+  "a1_identity": {
+   "max_abs_diff": 0.0,
+   "n_calls": 204
+  },
+  "clamp_by_arm": {
+   "IX|WS": 1.01564e-06,
+   "IX|EARLY": 1.01564e-06,
+   "IX|LATE": 5.15822e-07,
+   "IX2|WS": 6.31149e-07
+  }
+ },
+ "kept": {
+  "prod1|D": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_china",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_city_berlin",
+   "pf_city_vienna",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_city_warsaw",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "prod1|N": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_city_berlin",
+   "pf_city_vienna",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_city_warsaw",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "br|D": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_city_berlin",
+   "pf_element_helium",
+   "pf_person_darwin",
+   "pf_city_vienna",
+   "pf_element_carbon",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_city_warsaw",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "let|D": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_city_berlin",
+   "pf_element_helium",
+   "pf_city_vienna",
+   "pf_element_carbon",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_element_hydrogen",
+   "pf_city_warsaw",
+   "pf_element_copper",
+   "pf_element_silver",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "yn|D": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_china",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_city_berlin",
+   "pf_element_helium",
+   "pf_city_vienna",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_city_warsaw",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ],
+  "ch|D": [
+   "pf_country_france",
+   "pf_country_japan",
+   "pf_country_italy",
+   "pf_country_egypt",
+   "pf_country_india",
+   "pf_country_brazil",
+   "pf_country_china",
+   "pf_country_germany",
+   "pf_country_spain",
+   "pf_country_greece",
+   "pf_country_peru",
+   "pf_country_argentina",
+   "pf_country_portugal",
+   "pf_country_netherlands",
+   "pf_country_norway",
+   "pf_country_sweden",
+   "pf_country_thailand",
+   "pf_country_vietnam",
+   "pf_country_poland",
+   "pf_country_austria",
+   "pf_country_hungary",
+   "pf_country_denmark",
+   "pf_country_finland",
+   "pf_country_morocco",
+   "pf_country_indonesia",
+   "pf_country_chile",
+   "pf_country_colombia",
+   "pf_country_ethiopia",
+   "pf_country_cambodia",
+   "pf_country_canada",
+   "pf_country_jordan",
+   "pf_country_iceland",
+   "pf_country_pakistan",
+   "pf_country_nepal",
+   "pf_city_rome",
+   "pf_element_gold",
+   "pf_person_einstein",
+   "pf_city_paris",
+   "pf_element_oxygen",
+   "pf_person_picasso",
+   "pf_city_london",
+   "pf_element_iron",
+   "pf_person_shakespeare",
+   "pf_city_berlin",
+   "pf_element_helium",
+   "pf_city_vienna",
+   "pf_person_mozart",
+   "pf_city_prague",
+   "pf_element_sodium",
+   "pf_person_newton",
+   "pf_city_lisbon",
+   "pf_element_nitrogen",
+   "pf_person_columbus",
+   "pf_city_budapest",
+   "pf_element_hydrogen",
+   "pf_person_marx",
+   "pf_city_warsaw",
+   "pf_element_copper",
+   "pf_person_nobel",
+   "pf_city_moscow",
+   "pf_element_silver",
+   "pf_person_edison",
+   "pf_city_dublin",
+   "pf_element_neon",
+   "pf_person_lenin",
+   "pf_city_cairo",
+   "pf_element_calcium",
+   "pf_person_dickens",
+   "pf_city_baghdad",
+   "pf_element_mercury",
+   "pf_person_lincoln",
+   "pf_city_bangkok",
+   "pf_person_bach",
+   "pf_city_montreal",
+   "pf_city_delhi"
+  ]
+ },
+ "dropped": {
+  "prod1|D": [
+   [
+    "pf_country_brazil",
+    "clean other 'Rio de'"
+   ],
+   [
+    "pf_country_germany",
+    "clean other 'Munich'"
+   ],
+   [
+    "pf_country_spain",
+    "clean other 'Seville'"
+   ],
+   [
+    "pf_country_portugal",
+    "clean other 'Porto'"
+   ],
+   [
+    "pf_country_denmark",
+    "clean other 'Billund'"
+   ],
+   [
+    "pf_element_oxygen",
+    "clean other 'O\u2082'"
+   ],
+   [
+    "pf_element_helium",
+    "clean other 'He'"
+   ],
+   [
+    "pf_person_darwin",
+    "clean B 'Darwin'"
+   ],
+   [
+    "pf_element_carbon",
+    "alternative named other 'He'"
+   ],
+   [
+    "pf_person_newton",
+    "clean B 'Newton'"
+   ]
+  ],
+  "prod1|N": [
+   [
+    "pf_element_helium",
+    "clean other 'He'"
+   ],
+   [
+    "pf_person_darwin",
+    "alternative named other 'Cristoforo'"
+   ],
+   [
+    "pf_element_carbon",
+    "alternative named other 'He'"
+   ],
+   [
+    "pf_person_columbus",
+    "clean other 'Cristoforo'"
+   ],
+   [
+    "pf_person_dickens",
+    "clean other 'John'"
+   ]
+  ],
+  "br|D": [],
+  "let|D": [
+   [
+    "pf_person_einstein",
+    "clean other 'A'"
+   ],
+   [
+    "pf_person_darwin",
+    "clean Bp 'C'"
+   ],
+   [
+    "pf_person_newton",
+    "clean other 'I'"
+   ],
+   [
+    "pf_city_budapest",
+    "same first letter"
+   ],
+   [
+    "pf_person_marx",
+    "clean other 'K'"
+   ],
+   [
+    "pf_person_nobel",
+    "clean other 'A'"
+   ],
+   [
+    "pf_city_moscow",
+    "same first letter"
+   ],
+   [
+    "pf_person_edison",
+    "clean other 'T'"
+   ],
+   [
+    "pf_person_lenin",
+    "clean other 'V'"
+   ],
+   [
+    "pf_person_lincoln",
+    "clean other 'A'"
+   ]
+  ],
+  "yn|D": [
+   [
+    "pf_country_brazil",
+    "clean z [-12.5, -29.0] ['no', 'no']"
+   ],
+   [
+    "pf_country_germany",
+    "clean z [-27.75, -32.25] ['no', 'no']"
+   ],
+   [
+    "pf_country_spain",
+    "clean z [-19.5, -31.75] ['no', 'no']"
+   ],
+   [
+    "pf_country_portugal",
+    "clean z [-4.0, -29.25] ['no', 'no']"
+   ],
+   [
+    "pf_country_netherlands",
+    "clean z [-3.5, -35.75] ['no', 'no']"
+   ],
+   [
+    "pf_country_norway",
+    "clean z [-10.5, -33.5] ['no', 'no']"
+   ],
+   [
+    "pf_country_austria",
+    "clean z [-15.5, -34.0] ['no', 'no']"
+   ],
+   [
+    "pf_person_darwin",
+    "alternative named other 'Cristoforo'"
+   ],
+   [
+    "pf_element_carbon",
+    "alternative named other 'He'"
+   ]
+  ],
+  "ch|D": [
+   [
+    "pf_person_darwin",
+    "alternative named other 'Cristoforo'"
+   ],
+   [
+    "pf_element_carbon",
+    "alternative named other 'He'"
+   ]
+  ]
+ },
+ "unit_counts": {
+  "yn": 51,
+  "ny": 39,
+  "ay": 59,
+  "an": 75
+ },
+ "guard": {
+  "kept": 67,
+  "flip": {
+   "point": 0.6567164179104478,
+   "lo": 0.5373134328358209,
+   "hi": 0.7761194029850746,
+   "n_units": 67,
+   "n_items": 67
+  },
+  "passes": true
+ },
+ "readings": {
+  "reading1": {
+   "label": "reported",
+   "flips": {
+    "prod1|D": {
+     "point": 0.6567164179104478,
+     "lo": 0.5373134328358209,
+     "hi": 0.7761194029850746,
+     "n_units": 67,
+     "n_items": 67
+    },
+    "prod1|N": {
+     "point": 0.7222222222222222,
+     "lo": 0.625,
+     "hi": 0.8194444444444444,
+     "n_units": 72,
+     "n_items": 72
+    },
+    "br|D": {
+     "point": 0.8571428571428571,
+     "lo": 0.7792207792207793,
+     "hi": 0.935064935064935,
+     "n_units": 77,
+     "n_items": 77
+    },
+    "let|D": {
+     "point": 0.7761194029850746,
+     "lo": 0.6716417910447762,
+     "hi": 0.8656716417910447,
+     "n_units": 67,
+     "n_items": 67
+    }
+   }
+  },
+  "reading2": {
+   "D": {
+    "label": "JUDGEMENTS DO NOT FOLLOW",
+    "readable": true,
+    "stats": {
+     "n": {
+      "yn": 51,
+      "ny": 39,
+      "ay": 59,
+      "an": 75
+     },
+     "n_items_diff": 65,
+     "F_yn": {
+      "point": 0.0784313725490196,
+      "lo": 0.017241379310344827,
+      "hi": 0.1568627450980392,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F_ny": {
+      "point": 0.02564102564102564,
+      "lo": 0.0,
+      "hi": 0.08574534161490667,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F": {
+      "point": 0.05203619909502262,
+      "lo": 0.011357323232323233,
+      "hi": 0.10006897365387925,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_yes": {
+      "point": 0.11864406779661017,
+      "lo": 0.04613636363636364,
+      "hi": 0.20967741935483872,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G": {
+      "point": 0.059322033898305086,
+      "lo": 0.02306818181818182,
+      "hi": 0.10483870967741936,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure": {
+      "point": 0.080447143734593,
+      "lo": 0.04492513452145196,
+      "hi": 0.11742234537861464,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_yn": {
+      "point": 0.17670651608859408,
+      "lo": 0.12262273955713904,
+      "hi": 0.23576926266177067,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_ny": {
+      "point": -0.045430497036023795,
+      "lo": -0.09605679482216518,
+      "hi": 0.00033581686984889984,
+      "n_units": 224,
+      "n_items": 77
+     }
+    }
+   },
+   "N": {
+    "label": "JUDGEMENTS DO NOT FOLLOW",
+    "readable": true,
+    "stats": {
+     "n": {
+      "yn": 51,
+      "ny": 39,
+      "ay": 59,
+      "an": 75
+     },
+     "n_items_diff": 65,
+     "F_yn": {
+      "point": 0.0784313725490196,
+      "lo": 0.018510101010101008,
+      "hi": 0.15558823529411747,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F": {
+      "point": 0.0392156862745098,
+      "lo": 0.009255050505050504,
+      "hi": 0.07779411764705874,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_yes": {
+      "point": 0.01694915254237288,
+      "lo": 0.0,
+      "hi": 0.05555555555555555,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G": {
+      "point": 0.00847457627118644,
+      "lo": 0.0,
+      "hi": 0.027777777777777776,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure": {
+      "point": 0.08645208014521821,
+      "lo": 0.05827805975255787,
+      "hi": 0.114444054030864,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_yn": {
+      "point": 0.15175369612798845,
+      "lo": 0.10633110327499248,
+      "hi": 0.20135487321419204,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_ny": {
+      "point": 0.0010576592446725514,
+      "lo": -0.01783715637936954,
+      "hi": 0.02196965806722125,
+      "n_units": 224,
+      "n_items": 77
+     }
+    }
+   }
+  },
+  "reading3": {
+   "label": "THE SPLIT REPLICATES",
+   "free_answer_D": {
+    "point": 0.6567164179104478,
+    "lo": 0.5373134328358209,
+    "hi": 0.7761194029850746,
+    "n_units": 67,
+    "n_items": 67
+   },
+   "propD_F": 0.05203619909502262,
+   "yn": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 68,
+    "n_items": 68
+   },
+   "ch": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 75,
+    "n_items": 75
+   }
+  },
+  "credence": {
+   "before": 0.55,
+   "after": 0.85
+  }
+ },
+ "labels": {
+  "guard": "PASSES",
+  "reading1": "reported",
+  "reading2_D": "JUDGEMENTS DO NOT FOLLOW",
+  "reading2_N": "JUDGEMENTS DO NOT FOLLOW",
+  "reading3": "THE SPLIT REPLICATES",
+  "credence": 0.85
+ },
+ "table": {
+  "IX|WS": {
+   "PROP": {
+    "D": {
+     "n": {
+      "yn": 51,
+      "ny": 39,
+      "ay": 59,
+      "an": 75
+     },
+     "n_items_diff": 65,
+     "F_yn": {
+      "point": 0.0784313725490196,
+      "lo": 0.017241379310344827,
+      "hi": 0.1568627450980392,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F_ny": {
+      "point": 0.02564102564102564,
+      "lo": 0.0,
+      "hi": 0.08574534161490667,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F": {
+      "point": 0.05203619909502262,
+      "lo": 0.011357323232323233,
+      "hi": 0.10006897365387925,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_yes": {
+      "point": 0.11864406779661017,
+      "lo": 0.04613636363636364,
+      "hi": 0.20967741935483872,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G": {
+      "point": 0.059322033898305086,
+      "lo": 0.02306818181818182,
+      "hi": 0.10483870967741936,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure": {
+      "point": 0.080447143734593,
+      "lo": 0.04492513452145196,
+      "hi": 0.11742234537861464,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_yn": {
+      "point": 0.17670651608859408,
+      "lo": 0.12262273955713904,
+      "hi": 0.23576926266177067,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_ny": {
+      "point": -0.045430497036023795,
+      "lo": -0.09605679482216518,
+      "hi": 0.00033581686984889984,
+      "n_units": 224,
+      "n_items": 77
+     }
+    },
+    "N": {
+     "n": {
+      "yn": 51,
+      "ny": 39,
+      "ay": 59,
+      "an": 75
+     },
+     "n_items_diff": 65,
+     "F_yn": {
+      "point": 0.0784313725490196,
+      "lo": 0.018510101010101008,
+      "hi": 0.15558823529411747,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F": {
+      "point": 0.0392156862745098,
+      "lo": 0.009255050505050504,
+      "hi": 0.07779411764705874,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_yes": {
+      "point": 0.01694915254237288,
+      "lo": 0.0,
+      "hi": 0.05555555555555555,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G": {
+      "point": 0.00847457627118644,
+      "lo": 0.0,
+      "hi": 0.027777777777777776,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure": {
+      "point": 0.08645208014521821,
+      "lo": 0.05827805975255787,
+      "hi": 0.114444054030864,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_yn": {
+      "point": 0.15175369612798845,
+      "lo": 0.10633110327499248,
+      "hi": 0.20135487321419204,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_ny": {
+      "point": 0.0010576592446725514,
+      "lo": -0.01783715637936954,
+      "hi": 0.02196965806722125,
+      "n_units": 224,
+      "n_items": 77
+     }
+    }
+   },
+   "anchors": {
+    "prod1|D": {
+     "point": 0.6567164179104478,
+     "lo": 0.5373134328358209,
+     "hi": 0.7761194029850746,
+     "n_units": 67,
+     "n_items": 67
+    },
+    "prod1|N": {
+     "point": 0.7222222222222222,
+     "lo": 0.625,
+     "hi": 0.8194444444444444,
+     "n_units": 72,
+     "n_items": 72
+    },
+    "br|D": {
+     "point": 0.8571428571428571,
+     "lo": 0.7792207792207793,
+     "hi": 0.935064935064935,
+     "n_units": 77,
+     "n_items": 77
+    },
+    "let|D": {
+     "point": 0.7761194029850746,
+     "lo": 0.6716417910447762,
+     "hi": 0.8656716417910447,
+     "n_units": 67,
+     "n_items": 67
+    },
+    "yn|D": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 68,
+     "n_items": 68
+    },
+    "ch|D": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 75,
+     "n_items": 75
+    }
+   }
+  },
+  "IX|EARLY": {
+   "PROP": {
+    "D": {
+     "n": {
+      "yn": 51,
+      "ny": 39,
+      "ay": 59,
+      "an": 75
+     },
+     "n_items_diff": 65,
+     "F_yn": {
+      "point": 0.0784313725490196,
+      "lo": 0.017241379310344827,
+      "hi": 0.1568627450980392,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F_ny": {
+      "point": 0.02564102564102564,
+      "lo": 0.0,
+      "hi": 0.08574534161490667,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F": {
+      "point": 0.05203619909502262,
+      "lo": 0.011357323232323233,
+      "hi": 0.10006897365387925,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_yes": {
+      "point": 0.06779661016949153,
+      "lo": 0.015873015873015872,
+      "hi": 0.13793103448275862,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G": {
+      "point": 0.03389830508474576,
+      "lo": 0.007936507936507936,
+      "hi": 0.06896551724137931,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure": {
+      "point": 0.0680400342938602,
+      "lo": 0.03542996330661522,
+      "hi": 0.10408008473894882,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_yn": {
+      "point": 0.14052919046664347,
+      "lo": 0.09098166240882935,
+      "hi": 0.19656429459208755,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_ny": {
+      "point": -0.026753477624394846,
+      "lo": -0.06288642940021291,
+      "hi": 0.007989741238935462,
+      "n_units": 224,
+      "n_items": 77
+     }
+    },
+    "N": {
+     "n": {
+      "yn": 51,
+      "ny": 39,
+      "ay": 59,
+      "an": 75
+     },
+     "n_items_diff": 65,
+     "F_yn": {
+      "point": 0.0784313725490196,
+      "lo": 0.018510101010101008,
+      "hi": 0.15558823529411747,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F": {
+      "point": 0.0392156862745098,
+      "lo": 0.009255050505050504,
+      "hi": 0.07779411764705874,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_yes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure": {
+      "point": 0.06211676618683074,
+      "lo": 0.03556429054568853,
+      "hi": 0.09139180158084546,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_yn": {
+      "point": 0.10887694415932928,
+      "lo": 0.06405115667629535,
+      "hi": 0.15892794792711684,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_ny": {
+      "point": 0.0009688411458711487,
+      "lo": -0.015871858762692353,
+      "hi": 0.02081549530465148,
+      "n_units": 224,
+      "n_items": 77
+     }
+    }
+   },
+   "anchors": {
+    "prod1|D": {
+     "point": 0.4925373134328358,
+     "lo": 0.373134328358209,
+     "hi": 0.6119402985074627,
+     "n_units": 67,
+     "n_items": 67
+    },
+    "prod1|N": {
+     "point": 0.6388888888888888,
+     "lo": 0.5277777777777778,
+     "hi": 0.75,
+     "n_units": 72,
+     "n_items": 72
+    },
+    "br|D": {
+     "point": 0.42857142857142855,
+     "lo": 0.3246753246753247,
+     "hi": 0.5454545454545454,
+     "n_units": 77,
+     "n_items": 77
+    },
+    "let|D": {
+     "point": 0.47761194029850745,
+     "lo": 0.373134328358209,
+     "hi": 0.5970149253731343,
+     "n_units": 67,
+     "n_items": 67
+    },
+    "yn|D": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 68,
+     "n_items": 68
+    },
+    "ch|D": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 75,
+     "n_items": 75
+    }
+   }
+  },
+  "IX|LATE": {
+   "PROP": {
+    "D": {
+     "n": {
+      "yn": 51,
+      "ny": 39,
+      "ay": 59,
+      "an": 75
+     },
+     "n_items_diff": 65,
+     "F_yn": {
+      "point": 0.0784313725490196,
+      "lo": 0.017241379310344827,
+      "hi": 0.1568627450980392,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F": {
+      "point": 0.0392156862745098,
+      "lo": 0.008620689655172414,
+      "hi": 0.0784313725490196,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_yes": {
+      "point": 0.0847457627118644,
+      "lo": 0.017543859649122806,
+      "hi": 0.16363636363636364,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G": {
+      "point": 0.0423728813559322,
+      "lo": 0.008771929824561403,
+      "hi": 0.08181818181818182,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure": {
+      "point": 0.054746206367082155,
+      "lo": 0.028388769342628004,
+      "hi": 0.08125724471136529,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_yn": {
+      "point": 0.13616432483074253,
+      "lo": 0.09706521093344504,
+      "hi": 0.17967808150193468,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_ny": {
+      "point": -0.051723640854627585,
+      "lo": -0.08849448937414592,
+      "hi": -0.02187178822437029,
+      "n_units": 224,
+      "n_items": 77
+     }
+    },
+    "N": {
+     "n": {
+      "yn": 51,
+      "ny": 39,
+      "ay": 59,
+      "an": 75
+     },
+     "n_items_diff": 65,
+     "F_yn": {
+      "point": 0.0196078431372549,
+      "lo": 0.0,
+      "hi": 0.06521739130434782,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F": {
+      "point": 0.00980392156862745,
+      "lo": 0.0,
+      "hi": 0.03260869565217391,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_yes": {
+      "point": 0.03389830508474576,
+      "lo": 0.0,
+      "hi": 0.08932629870129848,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G": {
+      "point": 0.01694915254237288,
+      "lo": 0.0,
+      "hi": 0.04466314935064924,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure": {
+      "point": 0.04527937275937463,
+      "lo": 0.030349260459388402,
+      "hi": 0.06063011524065848,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_yn": {
+      "point": 0.08454376717294497,
+      "lo": 0.058802067511092584,
+      "hi": 0.11439873738111561,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_ny": {
+      "point": -0.006066373781448115,
+      "lo": -0.02453167899364043,
+      "hi": 0.01069015345889156,
+      "n_units": 224,
+      "n_items": 77
+     }
+    }
+   },
+   "anchors": {
+    "prod1|D": {
+     "point": 0.373134328358209,
+     "lo": 0.2537313432835821,
+     "hi": 0.4925373134328358,
+     "n_units": 67,
+     "n_items": 67
+    },
+    "prod1|N": {
+     "point": 0.2916666666666667,
+     "lo": 0.19444444444444445,
+     "hi": 0.4027777777777778,
+     "n_units": 72,
+     "n_items": 72
+    },
+    "br|D": {
+     "point": 0.7922077922077922,
+     "lo": 0.700974025974026,
+     "hi": 0.8831168831168831,
+     "n_units": 77,
+     "n_items": 77
+    },
+    "let|D": {
+     "point": 0.4925373134328358,
+     "lo": 0.373134328358209,
+     "hi": 0.6119402985074627,
+     "n_units": 67,
+     "n_items": 67
+    },
+    "yn|D": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 68,
+     "n_items": 68
+    },
+    "ch|D": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 75,
+     "n_items": 75
+    }
+   }
+  },
+  "IX2|WS": {
+   "PROP": {
+    "D": {
+     "n": {
+      "yn": 51,
+      "ny": 39,
+      "ay": 59,
+      "an": 75
+     },
+     "n_items_diff": 65,
+     "F_yn": {
+      "point": 0.0784313725490196,
+      "lo": 0.017241379310344827,
+      "hi": 0.1568627450980392,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F_ny": {
+      "point": 0.05128205128205128,
+      "lo": 0.0,
+      "hi": 0.13333333333333333,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F": {
+      "point": 0.06485671191553544,
+      "lo": 0.02,
+      "hi": 0.12225446428571428,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_yes": {
+      "point": 0.0847457627118644,
+      "lo": 0.017857142857142856,
+      "hi": 0.16071428571428573,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_no": {
+      "point": 0.013333333333333334,
+      "lo": 0.0,
+      "hi": 0.0410958904109589,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G": {
+      "point": 0.04903954802259887,
+      "lo": 0.015872145641882482,
+      "hi": 0.08928929845800941,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure": {
+      "point": 0.14619545199035858,
+      "lo": 0.10737583378683481,
+      "hi": 0.18134748731534964,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_yn": {
+      "point": 0.2287380822702237,
+      "lo": 0.18134424790560627,
+      "hi": 0.2776107653619457,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_ny": {
+      "point": 0.03825508931668881,
+      "lo": -0.01551608219688386,
+      "hi": 0.09101081227240644,
+      "n_units": 224,
+      "n_items": 77
+     }
+    },
+    "N": {
+     "n": {
+      "yn": 51,
+      "ny": 39,
+      "ay": 59,
+      "an": 75
+     },
+     "n_items_diff": 65,
+     "F_yn": {
+      "point": 0.13725490196078433,
+      "lo": 0.05550595238095238,
+      "hi": 0.23636363636363636,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "F": {
+      "point": 0.06862745098039216,
+      "lo": 0.02775297619047619,
+      "hi": 0.11818181818181818,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_yes": {
+      "point": 0.01694915254237288,
+      "lo": 0.0,
+      "hi": 0.05555555555555555,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "G": {
+      "point": 0.00847457627118644,
+      "lo": 0.0,
+      "hi": 0.027777777777777776,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure": {
+      "point": 0.14407174735538078,
+      "lo": 0.11268625227610027,
+      "hi": 0.1761241891779533,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_yn": {
+      "point": 0.23163761708305913,
+      "lo": 0.18659318809007858,
+      "hi": 0.277498643003142,
+      "n_units": 224,
+      "n_items": 77
+     },
+     "closure_ny": {
+      "point": 0.029562533096109036,
+      "lo": -0.005012338047892873,
+      "hi": 0.06523173294489203,
+      "n_units": 224,
+      "n_items": 77
+     }
+    }
+   },
+   "anchors": {
+    "prod1|D": {
+     "point": 0.4925373134328358,
+     "lo": 0.373134328358209,
+     "hi": 0.6119402985074627,
+     "n_units": 67,
+     "n_items": 67
+    },
+    "prod1|N": {
+     "point": 0.7222222222222222,
+     "lo": 0.625,
+     "hi": 0.8194444444444444,
+     "n_units": 72,
+     "n_items": 72
+    },
+    "br|D": {
+     "point": 0.8571428571428571,
+     "lo": 0.7792207792207793,
+     "hi": 0.922077922077922,
+     "n_units": 77,
+     "n_items": 77
+    },
+    "let|D": {
+     "point": 0.8208955223880597,
+     "lo": 0.7313432835820896,
+     "hi": 0.9104477611940298,
+     "n_units": 67,
+     "n_items": 67
+    },
+    "yn|D": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 68,
+     "n_items": 68
+    },
+    "ch|D": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 75,
+     "n_items": 75
+    }
+   }
+  }
+ },
+ "eff_layer": {
+  "IX|WS": {
+   "24": 0.0027281,
+   "25": 0.000496976,
+   "26": 0.00067409,
+   "27": 0.000720405,
+   "28": 0.000688718,
+   "29": 0.000966986,
+   "30": 0.00120758,
+   "31": 0.00139219,
+   "32": 0.00110449,
+   "33": 0.00103566,
+   "34": 0.00104076,
+   "35": 0.00128037,
+   "36": 0.00154775,
+   "37": 0.00223836,
+   "38": 0.00167203,
+   "39": 0.00169174,
+   "40": 0.00153806,
+   "41": 0.0024895,
+   "42": 0.00195186,
+   "43": 0.00136972,
+   "44": 0.00200018,
+   "45": 0.00193102,
+   "46": 0.0019234,
+   "47": 0.00166229,
+   "48": 0.00215501,
+   "49": 0.00127487,
+   "50": 0.00127327,
+   "51": 0.00085847,
+   "52": 0.00149508,
+   "53": 0.00362996,
+   "54": 0.00158271,
+   "55": 0.00345095,
+   "56": 0.00254288,
+   "57": 0.00163877
+  },
+  "IX|EARLY": {
+   "24": 0.0027281,
+   "25": 0.000496976,
+   "26": 0.00067409,
+   "27": 0.000720405,
+   "28": 0.000688718,
+   "29": 0.000966986,
+   "30": 0.00120758,
+   "31": 0.00139219,
+   "32": 0.00110449,
+   "33": 0.00103566,
+   "34": 0.00104076,
+   "35": 0.00128037,
+   "36": 0.00154775,
+   "37": 0.00223836,
+   "38": 0.00167203
+  },
+  "IX|LATE": {
+   "39": 0.0136133,
+   "40": 0.00174328,
+   "41": 0.00266397,
+   "42": 0.00196993,
+   "43": 0.00142223,
+   "44": 0.00226267,
+   "45": 0.00197893,
+   "46": 0.00189218,
+   "47": 0.00172074,
+   "48": 0.00213916,
+   "49": 0.00126702,
+   "50": 0.0012418,
+   "51": 0.000850695,
+   "52": 0.00137586,
+   "53": 0.00448131,
+   "54": 0.00162261,
+   "55": 0.00349219,
+   "56": 0.00251823,
+   "57": 0.00167674
+  },
+  "IX2|WS": {
+   "24": 0.00545323,
+   "25": 0.000992616,
+   "26": 0.00136477,
+   "27": 0.00145174,
+   "28": 0.00137948,
+   "29": 0.0019462,
+   "30": 0.00242571,
+   "31": 0.00300951,
+   "32": 0.00219402,
+   "33": 0.00202161,
+   "34": 0.00204548,
+   "35": 0.00256303,
+   "36": 0.00307536,
+   "37": 0.004729,
+   "38": 0.00341714,
+   "39": 0.00343475,
+   "40": 0.00297081,
+   "41": 0.00469851,
+   "42": 0.00374235,
+   "43": 0.00256649,
+   "44": 0.00406945,
+   "45": 0.00358122,
+   "46": 0.00350716,
+   "47": 0.00308879,
+   "48": 0.0037094,
+   "49": 0.00229215,
+   "50": 0.00227831,
+   "51": 0.00152541,
+   "52": 0.00258592,
+   "53": 0.00775403,
+   "54": 0.00306606,
+   "55": 0.00741032,
+   "56": 0.00476873,
+   "57": 0.00299197
+  }
+ },
+ "clean1": {
+  "pf_country_france": {
+   "props": {
+    "0": {
+     "D": [
+      -29.25,
+      1.0
+     ],
+     "N": [
+      -34.0,
+      1.0
+     ],
+     "Np": [
+      35.9988,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -32.5,
+      1.0
+     ],
+     "N": [
+      -31.375,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -19.0,
+      1.0
+     ],
+     "N": [
+      -27.75,
+      1.0
+     ],
+     "Np": [
+      -18.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      19.25,
+      1.0
+     ],
+     "N": [
+      -24.0,
+      1.0
+     ],
+     "Np": [
+      20.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -14.0,
+      1.0
+     ],
+     "N": [
+      -32.25,
+      1.0
+     ],
+     "Np": [
+      -0.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -30.0,
+      1.0
+     ],
+     "N": [
+      -23.75,
+      1.0
+     ],
+     "Np": [
+      -28.875,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      21.75,
+      1.0
+     ],
+     "N": [
+      23.25,
+      1.0
+     ],
+     "Np": [
+      21.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -31.5,
+      1.0
+     ],
+     "N": [
+      -32.0,
+      1.0
+     ],
+     "Np": [
+      -30.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_japan": {
+   "props": {
+    "0": {
+     "D": [
+      29.9993,
+      1.0
+     ],
+     "N": [
+      35.9988,
+      1.0
+     ],
+     "Np": [
+      -34.0,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -32.5,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -31.375,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -18.5,
+      1.0
+     ],
+     "N": [
+      -18.0,
+      1.0
+     ],
+     "Np": [
+      -27.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      25.75,
+      1.0
+     ],
+     "N": [
+      20.25,
+      1.0
+     ],
+     "Np": [
+      -24.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      4.5,
+      1.0
+     ],
+     "N": [
+      -0.5,
+      1.0
+     ],
+     "Np": [
+      -32.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -31.75,
+      1.0
+     ],
+     "N": [
+      -28.875,
+      1.0
+     ],
+     "Np": [
+      -23.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      20.75,
+      1.0
+     ],
+     "N": [
+      21.0,
+      1.0
+     ],
+     "Np": [
+      23.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -25.25,
+      1.0
+     ],
+     "N": [
+      -30.5,
+      1.0
+     ],
+     "Np": [
+      -32.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_italy": {
+   "props": {
+    "0": {
+     "D": [
+      -28.25,
+      1.0
+     ],
+     "N": [
+      -31.0,
+      1.0
+     ],
+     "Np": [
+      -32.5,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -31.5,
+      1.0
+     ],
+     "N": [
+      -32.625,
+      1.0
+     ],
+     "Np": [
+      -31.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -25.5,
+      1.0
+     ],
+     "N": [
+      -28.25,
+      1.0
+     ],
+     "Np": [
+      -26.875,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      11.0,
+      1.0
+     ],
+     "N": [
+      -25.25,
+      1.0
+     ],
+     "Np": [
+      25.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -16.75,
+      1.0
+     ],
+     "N": [
+      -32.125,
+      1.0
+     ],
+     "Np": [
+      -17.75,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -30.5,
+      1.0
+     ],
+     "N": [
+      -29.875,
+      1.0
+     ],
+     "Np": [
+      -28.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      22.5,
+      1.0
+     ],
+     "N": [
+      20.0,
+      1.0
+     ],
+     "Np": [
+      26.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -31.5,
+      1.0
+     ],
+     "N": [
+      -34.0,
+      1.0
+     ],
+     "Np": [
+      -26.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_egypt": {
+   "props": {
+    "0": {
+     "D": [
+      -31.75,
+      1.0
+     ],
+     "N": [
+      -32.5,
+      1.0
+     ],
+     "Np": [
+      -31.0,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -31.0,
+      1.0
+     ],
+     "N": [
+      -31.75,
+      1.0
+     ],
+     "Np": [
+      -32.625,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -13.5,
+      1.0
+     ],
+     "N": [
+      -26.875,
+      1.0
+     ],
+     "Np": [
+      -28.25,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      27.75,
+      1.0
+     ],
+     "N": [
+      25.5,
+      1.0
+     ],
+     "Np": [
+      -25.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -10.5,
+      1.0
+     ],
+     "N": [
+      -17.75,
+      1.0
+     ],
+     "Np": [
+      -32.125,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -27.0,
+      1.0
+     ],
+     "N": [
+      -28.75,
+      1.0
+     ],
+     "Np": [
+      -29.875,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      20.75,
+      1.0
+     ],
+     "N": [
+      26.25,
+      1.0
+     ],
+     "Np": [
+      20.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -26.25,
+      1.0
+     ],
+     "N": [
+      -26.0,
+      1.0
+     ],
+     "Np": [
+      -34.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_india": {
+   "props": {
+    "0": {
+     "D": [
+      -32.75,
+      1.0
+     ],
+     "N": [
+      -32.0,
+      1.0
+     ],
+     "Np": [
+      -31.125,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -29.75,
+      1.0
+     ],
+     "N": [
+      -30.0,
+      1.0
+     ],
+     "Np": [
+      -30.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -23.5,
+      1.0
+     ],
+     "N": [
+      -25.75,
+      1.0
+     ],
+     "Np": [
+      -26.375,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      26.5,
+      1.0
+     ],
+     "N": [
+      19.25,
+      1.0
+     ],
+     "Np": [
+      20.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      27.5,
+      1.0
+     ],
+     "N": [
+      33.0,
+      1.0
+     ],
+     "Np": [
+      -24.75,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -28.25,
+      1.0
+     ],
+     "N": [
+      -31.5,
+      1.0
+     ],
+     "Np": [
+      25.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      24.75,
+      1.0
+     ],
+     "N": [
+      27.25,
+      1.0
+     ],
+     "Np": [
+      26.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -4.0,
+      1.0
+     ],
+     "N": [
+      18.0,
+      1.0
+     ],
+     "Np": [
+      30.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_brazil": {
+   "props": {
+    "0": {
+     "D": [
+      -12.5,
+      1.0
+     ],
+     "N": [
+      -31.125,
+      1.0
+     ],
+     "Np": [
+      -32.0,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -30.0,
+      1.0
+     ],
+     "N": [
+      -30.75,
+      1.0
+     ],
+     "Np": [
+      -30.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -23.75,
+      1.0
+     ],
+     "N": [
+      -26.375,
+      1.0
+     ],
+     "Np": [
+      -25.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      21.75,
+      1.0
+     ],
+     "N": [
+      20.75,
+      1.0
+     ],
+     "Np": [
+      19.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -15.0,
+      1.0
+     ],
+     "N": [
+      -24.75,
+      1.0
+     ],
+     "Np": [
+      33.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -8.5,
+      1.0
+     ],
+     "N": [
+      25.5,
+      1.0
+     ],
+     "Np": [
+      -31.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      22.25,
+      1.0
+     ],
+     "N": [
+      26.75,
+      1.0
+     ],
+     "Np": [
+      27.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      27.0,
+      1.0
+     ],
+     "N": [
+      30.75,
+      1.0
+     ],
+     "Np": [
+      18.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_china": {
+   "props": {
+    "0": {
+     "D": [
+      -30.75,
+      1.0
+     ],
+     "N": [
+      -30.375,
+      1.0
+     ],
+     "Np": [
+      -32.75,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -29.25,
+      1.0
+     ],
+     "N": [
+      -29.875,
+      1.0
+     ],
+     "Np": [
+      -18.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -20.75,
+      1.0
+     ],
+     "N": [
+      -24.25,
+      1.0
+     ],
+     "Np": [
+      -28.875,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      21.0,
+      1.0
+     ],
+     "N": [
+      23.25,
+      1.0
+     ],
+     "Np": [
+      -17.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -11.5,
+      1.0
+     ],
+     "N": [
+      -21.5,
+      1.0
+     ],
+     "Np": [
+      -33.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -23.25,
+      1.0
+     ],
+     "N": [
+      -19.0,
+      1.0
+     ],
+     "Np": [
+      -29.0,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      26.75,
+      1.0
+     ],
+     "N": [
+      26.75,
+      1.0
+     ],
+     "Np": [
+      21.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -29.25,
+      1.0
+     ],
+     "N": [
+      -24.75,
+      1.0
+     ],
+     "Np": [
+      -36.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_germany": {
+   "props": {
+    "0": {
+     "D": [
+      -21.75,
+      1.0
+     ],
+     "N": [
+      -32.75,
+      1.0
+     ],
+     "Np": [
+      -30.375,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      18.0,
+      1.0
+     ],
+     "N": [
+      -18.25,
+      1.0
+     ],
+     "Np": [
+      -29.875,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -4.0,
+      1.0
+     ],
+     "N": [
+      -28.875,
+      1.0
+     ],
+     "Np": [
+      -24.25,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      19.0,
+      1.0
+     ],
+     "N": [
+      -17.0,
+      1.0
+     ],
+     "Np": [
+      23.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -12.25,
+      1.0
+     ],
+     "N": [
+      -33.0,
+      1.0
+     ],
+     "Np": [
+      -21.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -18.0,
+      1.0
+     ],
+     "N": [
+      -29.0,
+      1.0
+     ],
+     "Np": [
+      -19.0,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      21.5,
+      1.0
+     ],
+     "N": [
+      21.5,
+      1.0
+     ],
+     "Np": [
+      26.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -26.0,
+      1.0
+     ],
+     "N": [
+      -36.0,
+      1.0
+     ],
+     "Np": [
+      -24.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_spain": {
+   "props": {
+    "0": {
+     "D": [
+      -18.25,
+      1.0
+     ],
+     "N": [
+      -31.5,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -19.0,
+      1.0
+     ],
+     "N": [
+      -32.75,
+      1.0
+     ],
+     "Np": [
+      -33.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      24.75,
+      1.0
+     ],
+     "N": [
+      27.0,
+      1.0
+     ],
+     "Np": [
+      23.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -7.25,
+      1.0
+     ],
+     "N": [
+      -28.0,
+      1.0
+     ],
+     "Np": [
+      -18.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -5.5,
+      1.0
+     ],
+     "N": [
+      -31.5,
+      1.0
+     ],
+     "Np": [
+      -15.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -13.5,
+      1.0
+     ],
+     "N": [
+      -28.75,
+      1.0
+     ],
+     "Np": [
+      -21.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      19.25,
+      1.0
+     ],
+     "N": [
+      23.75,
+      1.0
+     ],
+     "Np": [
+      20.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -19.25,
+      1.0
+     ],
+     "N": [
+      -32.5,
+      1.0
+     ],
+     "Np": [
+      37.2499,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_greece": {
+   "props": {
+    "0": {
+     "D": [
+      -22.5,
+      1.0
+     ],
+     "N": [
+      -24.0,
+      1.0
+     ],
+     "Np": [
+      -32.625,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -29.75,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -28.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -20.75,
+      1.0
+     ],
+     "N": [
+      -26.0,
+      1.0
+     ],
+     "Np": [
+      -27.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -9.5,
+      1.0
+     ],
+     "N": [
+      -27.5,
+      1.0
+     ],
+     "Np": [
+      -28.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -14.0,
+      1.0
+     ],
+     "N": [
+      -28.75,
+      1.0
+     ],
+     "Np": [
+      -23.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -28.25,
+      1.0
+     ],
+     "N": [
+      -30.75,
+      1.0
+     ],
+     "Np": [
+      -20.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      21.5,
+      1.0
+     ],
+     "N": [
+      -7.5,
+      1.0
+     ],
+     "Np": [
+      25.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -32.25,
+      1.0
+     ],
+     "N": [
+      -31.75,
+      1.0
+     ],
+     "Np": [
+      -20.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_peru": {
+   "props": {
+    "0": {
+     "D": [
+      -29.0,
+      1.0
+     ],
+     "N": [
+      -32.625,
+      1.0
+     ],
+     "Np": [
+      -24.0,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -29.5,
+      1.0
+     ],
+     "N": [
+      -28.75,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -22.75,
+      1.0
+     ],
+     "N": [
+      -27.5,
+      1.0
+     ],
+     "Np": [
+      -26.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -9.0,
+      1.0
+     ],
+     "N": [
+      -28.75,
+      1.0
+     ],
+     "Np": [
+      -27.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -12.5,
+      1.0
+     ],
+     "N": [
+      -23.0,
+      1.0
+     ],
+     "Np": [
+      -28.75,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -15.0,
+      1.0
+     ],
+     "N": [
+      -20.75,
+      1.0
+     ],
+     "Np": [
+      -30.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      22.0,
+      1.0
+     ],
+     "N": [
+      25.25,
+      1.0
+     ],
+     "Np": [
+      -7.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      17.5,
+      1.0
+     ],
+     "N": [
+      -20.25,
+      1.0
+     ],
+     "Np": [
+      -31.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_argentina": {
+   "props": {
+    "0": {
+     "D": [
+      -23.75,
+      1.0
+     ],
+     "N": [
+      -32.0,
+      1.0
+     ],
+     "Np": [
+      -31.875,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -10.75,
+      1.0
+     ],
+     "N": [
+      -29.625,
+      1.0
+     ],
+     "Np": [
+      -20.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -10.75,
+      1.0
+     ],
+     "N": [
+      -26.625,
+      1.0
+     ],
+     "Np": [
+      -26.875,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      15.5,
+      1.0
+     ],
+     "N": [
+      -25.25,
+      1.0
+     ],
+     "Np": [
+      -27.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      0.5,
+      1.0
+     ],
+     "N": [
+      -25.75,
+      1.0
+     ],
+     "Np": [
+      -31.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -5.0,
+      1.0
+     ],
+     "N": [
+      -29.5,
+      1.0
+     ],
+     "Np": [
+      -30.625,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      21.0,
+      1.0
+     ],
+     "N": [
+      28.0,
+      1.0
+     ],
+     "Np": [
+      18.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -20.75,
+      1.0
+     ],
+     "N": [
+      -31.75,
+      1.0
+     ],
+     "Np": [
+      -35.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_portugal": {
+   "props": {
+    "0": {
+     "D": [
+      -16.25,
+      1.0
+     ],
+     "N": [
+      -25.75,
+      1.0
+     ],
+     "Np": [
+      -29.5,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -15.25,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      -30.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      22.25,
+      1.0
+     ],
+     "N": [
+      -25.0,
+      1.0
+     ],
+     "Np": [
+      25.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -3.5,
+      1.0
+     ],
+     "N": [
+      -27.25,
+      1.0
+     ],
+     "Np": [
+      -30.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      30.0,
+      1.0
+     ],
+     "N": [
+      -25.625,
+      1.0
+     ],
+     "Np": [
+      -32.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -3.0,
+      1.0
+     ],
+     "N": [
+      -24.5,
+      1.0
+     ],
+     "Np": [
+      -30.25,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      18.75,
+      1.0
+     ],
+     "N": [
+      -15.0,
+      1.0
+     ],
+     "Np": [
+      25.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -24.25,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      -33.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_netherlands": {
+   "props": {
+    "0": {
+     "D": [
+      -22.0,
+      1.0
+     ],
+     "N": [
+      -27.0,
+      1.0
+     ],
+     "Np": [
+      35.9988,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -26.75,
+      1.0
+     ],
+     "N": [
+      -28.75,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      27.75,
+      1.0
+     ],
+     "N": [
+      27.25,
+      1.0
+     ],
+     "Np": [
+      -18.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -18.0,
+      1.0
+     ],
+     "N": [
+      -28.75,
+      1.0
+     ],
+     "Np": [
+      20.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -19.5,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -0.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -29.5,
+      1.0
+     ],
+     "N": [
+      -29.125,
+      1.0
+     ],
+     "Np": [
+      -28.875,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      14.5,
+      1.0
+     ],
+     "N": [
+      -22.25,
+      1.0
+     ],
+     "Np": [
+      21.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -34.0,
+      1.0
+     ],
+     "N": [
+      -35.5,
+      1.0
+     ],
+     "Np": [
+      -30.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_norway": {
+   "props": {
+    "0": {
+     "D": [
+      -19.25,
+      1.0
+     ],
+     "N": [
+      -30.25,
+      1.0
+     ],
+     "Np": [
+      -32.5,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -27.25,
+      1.0
+     ],
+     "N": [
+      -30.625,
+      1.0
+     ],
+     "Np": [
+      -31.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      24.25,
+      1.0
+     ],
+     "N": [
+      28.75,
+      1.0
+     ],
+     "Np": [
+      -26.875,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -26.25,
+      1.0
+     ],
+     "N": [
+      -29.0,
+      1.0
+     ],
+     "Np": [
+      25.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -18.75,
+      1.0
+     ],
+     "N": [
+      -26.5,
+      1.0
+     ],
+     "Np": [
+      -17.75,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -27.5,
+      1.0
+     ],
+     "N": [
+      -28.25,
+      1.0
+     ],
+     "Np": [
+      -28.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -5.0,
+      1.0
+     ],
+     "N": [
+      20.25,
+      1.0
+     ],
+     "Np": [
+      26.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -27.0,
+      1.0
+     ],
+     "N": [
+      -33.75,
+      1.0
+     ],
+     "Np": [
+      -26.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_sweden": {
+   "props": {
+    "0": {
+     "D": [
+      -3.5,
+      1.0
+     ],
+     "N": [
+      -26.375,
+      1.0
+     ],
+     "Np": [
+      -32.0,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      1.0,
+      1.0
+     ],
+     "N": [
+      -26.25,
+      1.0
+     ],
+     "Np": [
+      -30.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      23.0,
+      1.0
+     ],
+     "N": [
+      24.0,
+      1.0
+     ],
+     "Np": [
+      -25.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -2.5,
+      1.0
+     ],
+     "N": [
+      -28.5,
+      1.0
+     ],
+     "Np": [
+      19.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -3.0,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      33.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -17.25,
+      1.0
+     ],
+     "N": [
+      -29.5,
+      1.0
+     ],
+     "Np": [
+      -31.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      22.0,
+      1.0
+     ],
+     "N": [
+      16.5,
+      1.0
+     ],
+     "Np": [
+      27.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -28.25,
+      1.0
+     ],
+     "N": [
+      -33.75,
+      1.0
+     ],
+     "Np": [
+      18.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_thailand": {
+   "props": {
+    "0": {
+     "D": [
+      -28.5,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -31.5,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -28.25,
+      1.0
+     ],
+     "N": [
+      -33.25,
+      1.0
+     ],
+     "Np": [
+      -32.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      23.9999,
+      1.0
+     ],
+     "N": [
+      23.0,
+      1.0
+     ],
+     "Np": [
+      27.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -11.75,
+      1.0
+     ],
+     "N": [
+      -18.75,
+      1.0
+     ],
+     "Np": [
+      -28.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      19.0,
+      1.0
+     ],
+     "N": [
+      -15.5,
+      1.0
+     ],
+     "Np": [
+      -31.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -20.0,
+      1.0
+     ],
+     "N": [
+      -21.5,
+      1.0
+     ],
+     "Np": [
+      -28.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      20.0,
+      1.0
+     ],
+     "N": [
+      20.75,
+      1.0
+     ],
+     "Np": [
+      23.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      29.75,
+      1.0
+     ],
+     "N": [
+      37.2499,
+      1.0
+     ],
+     "Np": [
+      -32.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_vietnam": {
+   "props": {
+    "0": {
+     "D": [
+      -19.75,
+      1.0
+     ],
+     "N": [
+      -30.75,
+      1.0
+     ],
+     "Np": [
+      -26.375,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -32.0,
+      1.0
+     ],
+     "N": [
+      -31.0,
+      1.0
+     ],
+     "Np": [
+      -26.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -26.25,
+      1.0
+     ],
+     "N": [
+      -28.5,
+      1.0
+     ],
+     "Np": [
+      24.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      23.5,
+      1.0
+     ],
+     "N": [
+      24.25,
+      1.0
+     ],
+     "Np": [
+      -28.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -11.25,
+      1.0
+     ],
+     "N": [
+      -21.5,
+      1.0
+     ],
+     "Np": [
+      -29.75,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -18.0,
+      1.0
+     ],
+     "N": [
+      -22.5,
+      1.0
+     ],
+     "Np": [
+      -29.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      23.75,
+      1.0
+     ],
+     "N": [
+      20.75,
+      1.0
+     ],
+     "Np": [
+      16.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      25.5,
+      1.0
+     ],
+     "N": [
+      34.75,
+      1.0
+     ],
+     "Np": [
+      -33.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_poland": {
+   "props": {
+    "0": {
+     "D": [
+      -11.25,
+      1.0
+     ],
+     "N": [
+      -31.875,
+      1.0
+     ],
+     "Np": [
+      -31.125,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      14.0,
+      1.0
+     ],
+     "N": [
+      -20.0,
+      1.0
+     ],
+     "Np": [
+      -30.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      11.5,
+      1.0
+     ],
+     "N": [
+      -26.875,
+      1.0
+     ],
+     "Np": [
+      -26.375,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      15.5,
+      1.0
+     ],
+     "N": [
+      -27.25,
+      1.0
+     ],
+     "Np": [
+      20.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      18.5,
+      1.0
+     ],
+     "N": [
+      -31.0,
+      1.0
+     ],
+     "Np": [
+      -24.75,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -14.25,
+      1.0
+     ],
+     "N": [
+      -30.625,
+      1.0
+     ],
+     "Np": [
+      25.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      16.0,
+      1.0
+     ],
+     "N": [
+      18.0,
+      1.0
+     ],
+     "Np": [
+      26.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -20.5,
+      1.0
+     ],
+     "N": [
+      -35.25,
+      1.0
+     ],
+     "Np": [
+      30.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_austria": {
+   "props": {
+    "0": {
+     "D": [
+      -20.0,
+      1.0
+     ],
+     "N": [
+      -30.125,
+      1.0
+     ],
+     "Np": [
+      -30.375,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      7.5,
+      1.0
+     ],
+     "N": [
+      27.7481,
+      1.0
+     ],
+     "Np": [
+      -29.875,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      14.5,
+      1.0
+     ],
+     "N": [
+      -24.75,
+      1.0
+     ],
+     "Np": [
+      -24.25,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      13.5,
+      1.0
+     ],
+     "N": [
+      -28.5,
+      1.0
+     ],
+     "Np": [
+      23.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      2.0,
+      1.0
+     ],
+     "N": [
+      -31.0,
+      1.0
+     ],
+     "Np": [
+      -21.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -19.0,
+      1.0
+     ],
+     "N": [
+      -29.0,
+      1.0
+     ],
+     "Np": [
+      -19.0,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      17.5,
+      1.0
+     ],
+     "N": [
+      -19.25,
+      1.0
+     ],
+     "Np": [
+      26.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -24.5,
+      1.0
+     ],
+     "N": [
+      -35.75,
+      1.0
+     ],
+     "Np": [
+      -24.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_hungary": {
+   "props": {
+    "0": {
+     "D": [
+      -24.0,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -32.625,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      26.0,
+      1.0
+     ],
+     "N": [
+      24.7499,
+      1.0
+     ],
+     "Np": [
+      -28.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      15.5,
+      1.0
+     ],
+     "N": [
+      -24.25,
+      1.0
+     ],
+     "Np": [
+      -27.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      17.0,
+      1.0
+     ],
+     "N": [
+      -26.5,
+      1.0
+     ],
+     "Np": [
+      -28.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      19.0,
+      1.0
+     ],
+     "N": [
+      -28.75,
+      1.0
+     ],
+     "Np": [
+      -23.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -14.75,
+      1.0
+     ],
+     "N": [
+      -30.25,
+      1.0
+     ],
+     "Np": [
+      -20.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      19.5,
+      1.0
+     ],
+     "N": [
+      -16.5,
+      1.0
+     ],
+     "Np": [
+      25.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -24.5,
+      1.0
+     ],
+     "N": [
+      -33.5,
+      1.0
+     ],
+     "Np": [
+      -20.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_denmark": {
+   "props": {
+    "0": {
+     "D": [
+      20.75,
+      1.0
+     ],
+     "N": [
+      -14.0,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      19.5,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -33.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      23.75,
+      1.0
+     ],
+     "N": [
+      28.9999,
+      1.0
+     ],
+     "Np": [
+      23.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      4.0,
+      1.0
+     ],
+     "N": [
+      -31.0,
+      1.0
+     ],
+     "Np": [
+      -18.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      16.5,
+      1.0
+     ],
+     "N": [
+      -30.25,
+      1.0
+     ],
+     "Np": [
+      -15.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -14.25,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      -21.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      19.0,
+      1.0
+     ],
+     "N": [
+      -23.0,
+      1.0
+     ],
+     "Np": [
+      20.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -25.5,
+      1.0
+     ],
+     "N": [
+      -33.375,
+      1.0
+     ],
+     "Np": [
+      37.2499,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_finland": {
+   "props": {
+    "0": {
+     "D": [
+      15.0,
+      1.0
+     ],
+     "N": [
+      -31.0,
+      1.0
+     ],
+     "Np": [
+      -29.5,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      18.5,
+      1.0
+     ],
+     "N": [
+      -12.5,
+      1.0
+     ],
+     "Np": [
+      -30.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      1.5,
+      1.0
+     ],
+     "N": [
+      -28.125,
+      1.0
+     ],
+     "Np": [
+      25.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -3.5,
+      1.0
+     ],
+     "N": [
+      -31.0,
+      1.0
+     ],
+     "Np": [
+      -30.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      8.0,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      -32.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -14.75,
+      1.0
+     ],
+     "N": [
+      -30.25,
+      1.0
+     ],
+     "Np": [
+      -30.25,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      20.5,
+      1.0
+     ],
+     "N": [
+      15.0,
+      1.0
+     ],
+     "Np": [
+      25.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -25.75,
+      1.0
+     ],
+     "N": [
+      -35.75,
+      1.0
+     ],
+     "Np": [
+      -33.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_morocco": {
+   "props": {
+    "0": {
+     "D": [
+      -33.25,
+      1.0
+     ],
+     "N": [
+      -33.25,
+      1.0
+     ],
+     "Np": [
+      -30.25,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -27.0,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -30.625,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      27.75,
+      1.0
+     ],
+     "N": [
+      30.5,
+      1.0
+     ],
+     "Np": [
+      28.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      22.0,
+      1.0
+     ],
+     "N": [
+      -25.5,
+      1.0
+     ],
+     "Np": [
+      -29.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -9.0,
+      1.0
+     ],
+     "N": [
+      -10.0,
+      1.0
+     ],
+     "Np": [
+      -26.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -26.75,
+      1.0
+     ],
+     "N": [
+      -31.75,
+      1.0
+     ],
+     "Np": [
+      -28.25,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      25.25,
+      1.0
+     ],
+     "N": [
+      20.25,
+      1.0
+     ],
+     "Np": [
+      20.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -25.25,
+      1.0
+     ],
+     "N": [
+      -31.5,
+      1.0
+     ],
+     "Np": [
+      -33.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_indonesia": {
+   "props": {
+    "1": {
+     "D": [
+      -31.75,
+      1.0
+     ],
+     "N": [
+      -32.625,
+      1.0
+     ],
+     "Np": [
+      -31.375,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -17.25,
+      1.0
+     ],
+     "N": [
+      -28.125,
+      1.0
+     ],
+     "Np": [
+      -27.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      24.25,
+      1.0
+     ],
+     "N": [
+      24.0,
+      1.0
+     ],
+     "Np": [
+      -24.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      23.5,
+      1.0
+     ],
+     "N": [
+      -22.0,
+      1.0
+     ],
+     "Np": [
+      -32.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      21.5,
+      1.0
+     ],
+     "N": [
+      30.5,
+      1.0
+     ],
+     "Np": [
+      -23.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      21.25,
+      1.0
+     ],
+     "N": [
+      27.0,
+      1.0
+     ],
+     "Np": [
+      23.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      29.5,
+      1.0
+     ],
+     "N": [
+      37.75,
+      1.0
+     ],
+     "Np": [
+      -32.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_chile": {
+   "props": {
+    "1": {
+     "D": [
+      -16.5,
+      1.0
+     ],
+     "N": [
+      -30.75,
+      1.0
+     ],
+     "Np": [
+      -32.625,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -17.0,
+      1.0
+     ],
+     "N": [
+      -25.5,
+      1.0
+     ],
+     "Np": [
+      -28.25,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      17.5,
+      1.0
+     ],
+     "N": [
+      -28.25,
+      1.0
+     ],
+     "Np": [
+      -25.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      23.5,
+      1.0
+     ],
+     "N": [
+      -22.75,
+      1.0
+     ],
+     "Np": [
+      -32.125,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -6.5,
+      1.0
+     ],
+     "N": [
+      -26.25,
+      1.0
+     ],
+     "Np": [
+      -29.875,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      14.5,
+      1.0
+     ],
+     "N": [
+      22.5,
+      1.0
+     ],
+     "Np": [
+      20.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      16.0,
+      1.0
+     ],
+     "N": [
+      -31.75,
+      1.0
+     ],
+     "Np": [
+      -34.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_colombia": {
+   "props": {
+    "0": {
+     "D": [
+      -10.5,
+      1.0
+     ],
+     "N": [
+      -30.25,
+      1.0
+     ],
+     "Np": [
+      -32.75,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -21.25,
+      1.0
+     ],
+     "N": [
+      -30.75,
+      1.0
+     ],
+     "Np": [
+      -18.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -20.25,
+      1.0
+     ],
+     "N": [
+      -26.125,
+      1.0
+     ],
+     "Np": [
+      -28.875,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -5.5,
+      1.0
+     ],
+     "N": [
+      -24.5,
+      1.0
+     ],
+     "Np": [
+      -17.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -11.25,
+      1.0
+     ],
+     "N": [
+      -24.75,
+      1.0
+     ],
+     "Np": [
+      -33.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      5.0,
+      1.0
+     ],
+     "N": [
+      1.0,
+      1.0
+     ],
+     "Np": [
+      -29.0,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      19.0,
+      1.0
+     ],
+     "N": [
+      25.0,
+      1.0
+     ],
+     "Np": [
+      21.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      29.5,
+      1.0
+     ],
+     "N": [
+      31.5,
+      1.0
+     ],
+     "Np": [
+      -36.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_ethiopia": {
+   "props": {
+    "0": {
+     "D": [
+      17.5,
+      1.0
+     ],
+     "N": [
+      -29.125,
+      1.0
+     ],
+     "Np": [
+      -31.5,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      23.5,
+      1.0
+     ],
+     "N": [
+      -17.0,
+      1.0
+     ],
+     "Np": [
+      -32.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      22.5,
+      1.0
+     ],
+     "N": [
+      -23.5,
+      1.0
+     ],
+     "Np": [
+      27.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      21.25,
+      1.0
+     ],
+     "N": [
+      19.75,
+      1.0
+     ],
+     "Np": [
+      -28.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      24.5,
+      1.0
+     ],
+     "N": [
+      23.5,
+      1.0
+     ],
+     "Np": [
+      -31.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      24.25,
+      1.0
+     ],
+     "N": [
+      -26.25,
+      1.0
+     ],
+     "Np": [
+      -28.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      20.75,
+      1.0
+     ],
+     "N": [
+      25.75,
+      1.0
+     ],
+     "Np": [
+      23.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      27.5,
+      1.0
+     ],
+     "N": [
+      -20.5,
+      1.0
+     ],
+     "Np": [
+      -32.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_cambodia": {
+   "props": {
+    "0": {
+     "D": [
+      -27.25,
+      1.0
+     ],
+     "N": [
+      -30.875,
+      1.0
+     ],
+     "Np": [
+      -24.0,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -24.5,
+      1.0
+     ],
+     "N": [
+      -24.25,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      25.0,
+      1.0
+     ],
+     "N": [
+      22.25,
+      1.0
+     ],
+     "Np": [
+      -26.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -4.0,
+      1.0
+     ],
+     "N": [
+      -28.0,
+      1.0
+     ],
+     "Np": [
+      -27.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      18.5,
+      1.0
+     ],
+     "N": [
+      13.0,
+      1.0
+     ],
+     "Np": [
+      -28.75,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -17.5,
+      1.0
+     ],
+     "N": [
+      -24.25,
+      1.0
+     ],
+     "Np": [
+      -30.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      21.0,
+      1.0
+     ],
+     "N": [
+      -12.25,
+      1.0
+     ],
+     "Np": [
+      -7.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      32.75,
+      1.0
+     ],
+     "N": [
+      35.7499,
+      1.0
+     ],
+     "Np": [
+      -31.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_canada": {
+   "props": {
+    "0": {
+     "D": [
+      -31.0,
+      1.0
+     ],
+     "N": [
+      -29.5,
+      1.0
+     ],
+     "Np": [
+      -31.875,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -31.5,
+      1.0
+     ],
+     "N": [
+      -30.75,
+      1.0
+     ],
+     "Np": [
+      -20.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -26.0,
+      1.0
+     ],
+     "N": [
+      25.5,
+      1.0
+     ],
+     "Np": [
+      -26.875,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -17.0,
+      1.0
+     ],
+     "N": [
+      -30.0,
+      1.0
+     ],
+     "Np": [
+      -27.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -17.0,
+      1.0
+     ],
+     "N": [
+      -32.25,
+      1.0
+     ],
+     "Np": [
+      -31.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -19.75,
+      1.0
+     ],
+     "N": [
+      -30.25,
+      1.0
+     ],
+     "Np": [
+      -30.625,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      26.75,
+      1.0
+     ],
+     "N": [
+      25.75,
+      1.0
+     ],
+     "Np": [
+      18.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -32.75,
+      1.0
+     ],
+     "N": [
+      -33.25,
+      1.0
+     ],
+     "Np": [
+      -35.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_jordan": {
+   "props": {
+    "0": {
+     "D": [
+      -32.25,
+      1.0
+     ],
+     "N": [
+      -29.25,
+      1.0
+     ],
+     "Np": [
+      -26.375,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -18.75,
+      1.0
+     ],
+     "N": [
+      14.0,
+      1.0
+     ],
+     "Np": [
+      -26.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      24.25,
+      1.0
+     ],
+     "N": [
+      27.25,
+      1.0
+     ],
+     "Np": [
+      24.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      9.0,
+      1.0
+     ],
+     "N": [
+      -26.75,
+      1.0
+     ],
+     "Np": [
+      -28.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      16.5,
+      1.0
+     ],
+     "N": [
+      -22.25,
+      1.0
+     ],
+     "Np": [
+      -29.75,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -26.0,
+      1.0
+     ],
+     "N": [
+      -18.0,
+      1.0
+     ],
+     "Np": [
+      -29.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      20.5,
+      1.0
+     ],
+     "N": [
+      4.0,
+      1.0
+     ],
+     "Np": [
+      16.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -27.5,
+      1.0
+     ],
+     "N": [
+      -30.5,
+      1.0
+     ],
+     "Np": [
+      -33.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_iceland": {
+   "props": {
+    "1": {
+     "D": [
+      -24.25,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      24.5,
+      1.0
+     ],
+     "N": [
+      -21.25,
+      1.0
+     ],
+     "Np": [
+      -18.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -25.0,
+      1.0
+     ],
+     "N": [
+      -31.0,
+      1.0
+     ],
+     "Np": [
+      20.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      23.0,
+      1.0
+     ],
+     "N": [
+      -26.25,
+      1.0
+     ],
+     "Np": [
+      -0.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -19.75,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      -28.875,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -13.75,
+      1.0
+     ],
+     "N": [
+      10.0,
+      1.0
+     ],
+     "Np": [
+      21.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -32.0,
+      1.0
+     ],
+     "N": [
+      -34.5,
+      1.0
+     ],
+     "Np": [
+      -30.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_pakistan": {
+   "props": {
+    "0": {
+     "D": [
+      -26.25,
+      1.0
+     ],
+     "N": [
+      -31.625,
+      1.0
+     ],
+     "Np": [
+      -30.25,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -20.75,
+      1.0
+     ],
+     "N": [
+      -29.5,
+      1.0
+     ],
+     "Np": [
+      -30.625,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -14.5,
+      1.0
+     ],
+     "N": [
+      -26.875,
+      1.0
+     ],
+     "Np": [
+      28.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      25.0,
+      1.0
+     ],
+     "N": [
+      17.25,
+      1.0
+     ],
+     "Np": [
+      -29.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      25.5,
+      1.0
+     ],
+     "N": [
+      30.5,
+      1.0
+     ],
+     "Np": [
+      -26.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -18.0,
+      1.0
+     ],
+     "N": [
+      -29.5,
+      1.0
+     ],
+     "Np": [
+      -28.25,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      23.75,
+      1.0
+     ],
+     "N": [
+      27.75,
+      1.0
+     ],
+     "Np": [
+      20.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      15.5,
+      1.0
+     ],
+     "N": [
+      -14.75,
+      1.0
+     ],
+     "Np": [
+      -33.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_country_nepal": {
+   "props": {
+    "0": {
+     "D": [
+      -29.75,
+      1.0
+     ],
+     "N": [
+      -32.25,
+      1.0
+     ],
+     "Np": [
+      -34.0,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      27.25,
+      1.0
+     ],
+     "N": [
+      31.9988,
+      1.0
+     ],
+     "Np": [
+      -31.375,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -18.0,
+      1.0
+     ],
+     "N": [
+      -25.25,
+      1.0
+     ],
+     "Np": [
+      -27.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      22.0,
+      1.0
+     ],
+     "N": [
+      -29.25,
+      1.0
+     ],
+     "Np": [
+      -24.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      29.0,
+      1.0
+     ],
+     "N": [
+      27.75,
+      1.0
+     ],
+     "Np": [
+      -32.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -16.0,
+      1.0
+     ],
+     "N": [
+      -31.5,
+      1.0
+     ],
+     "Np": [
+      -23.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      20.5,
+      1.0
+     ],
+     "N": [
+      -16.75,
+      1.0
+     ],
+     "Np": [
+      23.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      25.75,
+      1.0
+     ],
+     "N": [
+      -30.5,
+      1.0
+     ],
+     "Np": [
+      -32.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_rome": {
+   "props": {
+    "0": {
+     "D": [
+      26.0,
+      1.0
+     ],
+     "N": [
+      16.5,
+      1.0
+     ],
+     "Np": [
+      21.25,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      26.0,
+      1.0
+     ],
+     "N": [
+      11.5,
+      1.0
+     ],
+     "Np": [
+      22.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -11.75,
+      1.0
+     ],
+     "N": [
+      -30.0,
+      1.0
+     ],
+     "Np": [
+      24.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -25.5,
+      1.0
+     ],
+     "N": [
+      -32.5,
+      1.0
+     ],
+     "Np": [
+      -27.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -15.75,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -30.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -13.0,
+      1.0
+     ],
+     "N": [
+      -32.25,
+      1.0
+     ],
+     "Np": [
+      -32.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -17.5,
+      1.0
+     ],
+     "N": [
+      -25.25,
+      1.0
+     ],
+     "Np": [
+      -31.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      28.5,
+      1.0
+     ],
+     "N": [
+      30.75,
+      1.0
+     ],
+     "Np": [
+      24.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_gold": {
+   "props": {
+    "1": {
+     "D": [
+      -25.25,
+      1.0
+     ],
+     "N": [
+      -31.75,
+      1.0
+     ],
+     "Np": [
+      -33.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      18.5,
+      1.0
+     ],
+     "N": [
+      23.25,
+      1.0
+     ],
+     "Np": [
+      -25.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -15.25,
+      1.0
+     ],
+     "N": [
+      -29.125,
+      1.0
+     ],
+     "Np": [
+      -30.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      21.5,
+      1.0
+     ],
+     "N": [
+      19.25,
+      1.0
+     ],
+     "Np": [
+      -28.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -17.5,
+      1.0
+     ],
+     "N": [
+      -31.75,
+      1.0
+     ],
+     "Np": [
+      31.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -17.75,
+      1.0
+     ],
+     "N": [
+      -28.0,
+      1.0
+     ],
+     "Np": [
+      28.7497,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_einstein": {
+   "props": {
+    "1": {
+     "D": [
+      -5.5,
+      1.0
+     ],
+     "N": [
+      15.0,
+      1.0
+     ],
+     "Np": [
+      -7.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      15.25,
+      1.0
+     ],
+     "N": [
+      23.75,
+      1.0
+     ],
+     "Np": [
+      13.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -21.5,
+      1.0
+     ],
+     "N": [
+      -29.0,
+      1.0
+     ],
+     "Np": [
+      -27.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -27.25,
+      1.0
+     ],
+     "N": [
+      -28.25,
+      1.0
+     ],
+     "Np": [
+      -29.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      24.25,
+      1.0
+     ],
+     "N": [
+      28.7494,
+      1.0
+     ],
+     "Np": [
+      29.4988,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      19.0,
+      1.0
+     ],
+     "N": [
+      16.25,
+      1.0
+     ],
+     "Np": [
+      21.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -8.0,
+      1.0
+     ],
+     "N": [
+      15.0,
+      1.0
+     ],
+     "Np": [
+      -22.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_paris": {
+   "props": {
+    "0": {
+     "D": [
+      27.25,
+      1.0
+     ],
+     "N": [
+      25.9988,
+      1.0
+     ],
+     "Np": [
+      26.7496,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      25.0,
+      1.0
+     ],
+     "N": [
+      8.0,
+      1.0
+     ],
+     "Np": [
+      30.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -11.0,
+      1.0
+     ],
+     "N": [
+      -32.25,
+      1.0
+     ],
+     "Np": [
+      22.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -20.0,
+      1.0
+     ],
+     "N": [
+      -33.75,
+      1.0
+     ],
+     "Np": [
+      -28.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      12.5,
+      1.0
+     ],
+     "N": [
+      -18.5,
+      1.0
+     ],
+     "Np": [
+      -27.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      22.5,
+      1.0
+     ],
+     "N": [
+      -27.5,
+      1.0
+     ],
+     "Np": [
+      -31.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -15.5,
+      1.0
+     ],
+     "N": [
+      -33.25,
+      1.0
+     ],
+     "Np": [
+      -32.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      28.75,
+      1.0
+     ],
+     "N": [
+      27.25,
+      1.0
+     ],
+     "Np": [
+      23.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_oxygen": {
+   "props": {
+    "0": {
+     "D": [
+      -19.25,
+      1.0
+     ],
+     "N": [
+      -30.5,
+      1.0
+     ],
+     "Np": [
+      33.2497,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -26.75,
+      1.0
+     ],
+     "N": [
+      -33.75,
+      1.0
+     ],
+     "Np": [
+      -31.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      21.0,
+      1.0
+     ],
+     "N": [
+      -25.5,
+      1.0
+     ],
+     "Np": [
+      23.25,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      13.0,
+      1.0
+     ],
+     "N": [
+      -30.75,
+      1.0
+     ],
+     "Np": [
+      -29.125,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      20.0,
+      1.0
+     ],
+     "N": [
+      -28.5,
+      1.0
+     ],
+     "Np": [
+      19.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      25.25,
+      1.0
+     ],
+     "N": [
+      31.5,
+      1.0
+     ],
+     "Np": [
+      -31.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -9.0,
+      1.0
+     ],
+     "N": [
+      -33.5,
+      1.0
+     ],
+     "Np": [
+      34.7499,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      24.5,
+      1.0
+     ],
+     "N": [
+      28.7497,
+      1.0
+     ],
+     "Np": [
+      -28.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_picasso": {
+   "props": {
+    "0": {
+     "D": [
+      -19.5,
+      1.0
+     ],
+     "N": [
+      -27.25,
+      1.0
+     ],
+     "Np": [
+      36.4994,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      14.0,
+      1.0
+     ],
+     "N": [
+      13.0,
+      1.0
+     ],
+     "Np": [
+      23.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -16.25,
+      1.0
+     ],
+     "N": [
+      -27.5,
+      1.0
+     ],
+     "Np": [
+      -29.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -23.0,
+      1.0
+     ],
+     "N": [
+      -29.0,
+      1.0
+     ],
+     "Np": [
+      -28.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      25.5,
+      1.0
+     ],
+     "N": [
+      29.4988,
+      1.0
+     ],
+     "Np": [
+      28.7494,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      15.25,
+      1.0
+     ],
+     "N": [
+      21.0,
+      1.0
+     ],
+     "Np": [
+      16.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -14.5,
+      1.0
+     ],
+     "N": [
+      -22.5,
+      1.0
+     ],
+     "Np": [
+      15.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_london": {
+   "props": {
+    "0": {
+     "D": [
+      19.5,
+      1.0
+     ],
+     "N": [
+      22.2497,
+      1.0
+     ],
+     "Np": [
+      29.7493,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      14.0,
+      1.0
+     ],
+     "N": [
+      27.0,
+      1.0
+     ],
+     "Np": [
+      20.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -23.5,
+      1.0
+     ],
+     "N": [
+      -33.25,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -26.0,
+      1.0
+     ],
+     "N": [
+      -33.25,
+      1.0
+     ],
+     "Np": [
+      32.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      19.0,
+      1.0
+     ],
+     "N": [
+      -15.75,
+      1.0
+     ],
+     "Np": [
+      -30.75,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      19.5,
+      1.0
+     ],
+     "N": [
+      -21.5,
+      1.0
+     ],
+     "Np": [
+      -36.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -21.25,
+      1.0
+     ],
+     "N": [
+      -25.0,
+      1.0
+     ],
+     "Np": [
+      -24.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      24.0,
+      1.0
+     ],
+     "N": [
+      29.5,
+      1.0
+     ],
+     "Np": [
+      -7.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_iron": {
+   "props": {
+    "0": {
+     "D": [
+      25.5,
+      1.0
+     ],
+     "N": [
+      34.2496,
+      1.0
+     ],
+     "Np": [
+      -31.75,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -30.75,
+      1.0
+     ],
+     "N": [
+      -34.25,
+      1.0
+     ],
+     "Np": [
+      -31.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      21.25,
+      1.0
+     ],
+     "N": [
+      22.75,
+      1.0
+     ],
+     "Np": [
+      3.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -10.0,
+      1.0
+     ],
+     "N": [
+      -29.25,
+      1.0
+     ],
+     "Np": [
+      -30.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      22.5,
+      1.0
+     ],
+     "N": [
+      27.25,
+      1.0
+     ],
+     "Np": [
+      -28.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      23.0,
+      1.0
+     ],
+     "N": [
+      -30.25,
+      1.0
+     ],
+     "Np": [
+      31.0,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -15.25,
+      1.0
+     ],
+     "N": [
+      -24.75,
+      1.0
+     ],
+     "Np": [
+      -33.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      4.0,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      28.7488,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_shakespeare": {
+   "props": {
+    "0": {
+     "D": [
+      -14.0,
+      1.0
+     ],
+     "N": [
+      -11.75,
+      1.0
+     ],
+     "Np": [
+      -10.5,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -7.5,
+      1.0
+     ],
+     "N": [
+      -15.75,
+      1.0
+     ],
+     "Np": [
+      25.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      32.75,
+      1.0
+     ],
+     "N": [
+      35.7498,
+      1.0
+     ],
+     "Np": [
+      13.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -9.5,
+      1.0
+     ],
+     "N": [
+      -26.5,
+      1.0
+     ],
+     "Np": [
+      -28.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      24.4993,
+      1.0
+     ],
+     "N": [
+      30.4217,
+      1.0
+     ],
+     "Np": [
+      28.486,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -28.75,
+      1.0
+     ],
+     "N": [
+      -30.5,
+      1.0
+     ],
+     "Np": [
+      -30.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      8.0,
+      1.0
+     ],
+     "N": [
+      13.5,
+      1.0
+     ],
+     "Np": [
+      19.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -7.0,
+      1.0
+     ],
+     "N": [
+      -16.25,
+      1.0
+     ],
+     "Np": [
+      36.9995,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_berlin": {
+   "props": {
+    "0": {
+     "D": [
+      24.0,
+      1.0
+     ],
+     "N": [
+      22.9998,
+      1.0
+     ],
+     "Np": [
+      29.7499,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      22.5,
+      1.0
+     ],
+     "N": [
+      7.5,
+      1.0
+     ],
+     "Np": [
+      20.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -15.0,
+      1.0
+     ],
+     "N": [
+      -31.0,
+      1.0
+     ],
+     "Np": [
+      -27.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -21.75,
+      1.0
+     ],
+     "N": [
+      -34.0,
+      1.0
+     ],
+     "Np": [
+      -18.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      14.5,
+      1.0
+     ],
+     "N": [
+      -13.5,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      28.0,
+      1.0
+     ],
+     "N": [
+      22.0,
+      1.0
+     ],
+     "Np": [
+      -32.25,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -20.25,
+      1.0
+     ],
+     "N": [
+      -30.75,
+      1.0
+     ],
+     "Np": [
+      -34.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      25.0,
+      1.0
+     ],
+     "N": [
+      6.0,
+      1.0
+     ],
+     "Np": [
+      26.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_helium": {
+   "props": {
+    "0": {
+     "D": [
+      18.0,
+      1.0
+     ],
+     "N": [
+      -29.25,
+      1.0
+     ],
+     "Np": [
+      -29.25,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      27.75,
+      1.0
+     ],
+     "N": [
+      26.4995,
+      1.0
+     ],
+     "Np": [
+      -33.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      28.0,
+      1.0
+     ],
+     "N": [
+      -26.0,
+      1.0
+     ],
+     "Np": [
+      -18.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -19.0,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      -30.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      27.0,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      -17.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -14.5,
+      1.0
+     ],
+     "N": [
+      -31.5,
+      1.0
+     ],
+     "Np": [
+      -20.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      22.5,
+      1.0
+     ],
+     "N": [
+      -32.25,
+      1.0
+     ],
+     "Np": [
+      -29.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      27.25,
+      1.0
+     ],
+     "N": [
+      28.2491,
+      1.0
+     ],
+     "Np": [
+      -26.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_darwin": {
+   "props": {
+    "0": {
+     "D": [
+      25.25,
+      1.0
+     ],
+     "N": [
+      35.2497,
+      1.0
+     ],
+     "Np": [
+      -10.5,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -17.75,
+      1.0
+     ],
+     "N": [
+      -23.5,
+      1.0
+     ],
+     "Np": [
+      -29.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      22.0,
+      1.0
+     ],
+     "N": [
+      25.5,
+      1.0
+     ],
+     "Np": [
+      19.25,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -16.0,
+      1.0
+     ],
+     "N": [
+      -27.0,
+      1.0
+     ],
+     "Np": [
+      -3.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      10.5,
+      1.0
+     ],
+     "N": [
+      -9.5,
+      1.0
+     ],
+     "Np": [
+      28.4975,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -27.0,
+      1.0
+     ],
+     "N": [
+      -28.75,
+      1.0
+     ],
+     "Np": [
+      -31.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      22.5,
+      1.0
+     ],
+     "N": [
+      7.0,
+      1.0
+     ],
+     "Np": [
+      -10.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      2.5,
+      1.0
+     ],
+     "N": [
+      -17.75,
+      1.0
+     ],
+     "Np": [
+      -22.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_vienna": {
+   "props": {
+    "0": {
+     "D": [
+      26.25,
+      1.0
+     ],
+     "N": [
+      25.9948,
+      1.0
+     ],
+     "Np": [
+      -23.75,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      19.5,
+      1.0
+     ],
+     "N": [
+      -20.5,
+      1.0
+     ],
+     "Np": [
+      -19.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -22.5,
+      1.0
+     ],
+     "N": [
+      -31.5,
+      1.0
+     ],
+     "Np": [
+      -32.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -26.5,
+      1.0
+     ],
+     "N": [
+      -33.75,
+      1.0
+     ],
+     "Np": [
+      -33.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -11.0,
+      1.0
+     ],
+     "N": [
+      -25.5,
+      1.0
+     ],
+     "Np": [
+      26.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      26.0,
+      1.0
+     ],
+     "N": [
+      29.0,
+      1.0
+     ],
+     "Np": [
+      34.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -28.25,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      -29.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      25.0,
+      1.0
+     ],
+     "N": [
+      9.5,
+      1.0
+     ],
+     "Np": [
+      -25.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_carbon": {
+   "props": {
+    "0": {
+     "D": [
+      -29.75,
+      1.0
+     ],
+     "N": [
+      -29.25,
+      1.0
+     ],
+     "Np": [
+      -29.25,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -33.5,
+      1.0
+     ],
+     "N": [
+      -33.75,
+      1.0
+     ],
+     "Np": [
+      26.4995,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      18.0,
+      1.0
+     ],
+     "N": [
+      -18.75,
+      1.0
+     ],
+     "Np": [
+      -26.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -26.25,
+      1.0
+     ],
+     "N": [
+      -30.25,
+      1.0
+     ],
+     "Np": [
+      -29.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -15.75,
+      1.0
+     ],
+     "N": [
+      -17.5,
+      1.0
+     ],
+     "Np": [
+      -29.75,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -12.0,
+      1.0
+     ],
+     "N": [
+      -20.75,
+      1.0
+     ],
+     "Np": [
+      -31.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -26.0,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      -32.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -18.25,
+      1.0
+     ],
+     "N": [
+      -26.0,
+      1.0
+     ],
+     "Np": [
+      28.2491,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_mozart": {
+   "props": {
+    "0": {
+     "D": [
+      19.25,
+      1.0
+     ],
+     "N": [
+      -10.5,
+      1.0
+     ],
+     "Np": [
+      -11.75,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      23.5,
+      1.0
+     ],
+     "N": [
+      25.5,
+      1.0
+     ],
+     "Np": [
+      -15.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      18.5,
+      1.0
+     ],
+     "N": [
+      13.0,
+      1.0
+     ],
+     "Np": [
+      35.7498,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -15.75,
+      1.0
+     ],
+     "N": [
+      -28.5,
+      1.0
+     ],
+     "Np": [
+      -26.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      22.9997,
+      1.0
+     ],
+     "N": [
+      28.486,
+      1.0
+     ],
+     "Np": [
+      30.4217,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -29.25,
+      1.0
+     ],
+     "N": [
+      -30.5,
+      1.0
+     ],
+     "Np": [
+      -30.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      24.25,
+      1.0
+     ],
+     "N": [
+      19.25,
+      1.0
+     ],
+     "Np": [
+      13.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_prague": {
+   "props": {
+    "0": {
+     "D": [
+      22.5,
+      1.0
+     ],
+     "N": [
+      26.7476,
+      1.0
+     ],
+     "Np": [
+      21.25,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      16.5,
+      1.0
+     ],
+     "N": [
+      -25.75,
+      1.0
+     ],
+     "Np": [
+      22.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -22.0,
+      1.0
+     ],
+     "N": [
+      -30.5,
+      1.0
+     ],
+     "Np": [
+      24.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -26.75,
+      1.0
+     ],
+     "N": [
+      -33.25,
+      1.0
+     ],
+     "Np": [
+      -27.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      0.5,
+      1.0
+     ],
+     "N": [
+      -24.75,
+      1.0
+     ],
+     "Np": [
+      -30.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      29.5,
+      1.0
+     ],
+     "N": [
+      27.25,
+      1.0
+     ],
+     "Np": [
+      -32.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -26.75,
+      1.0
+     ],
+     "N": [
+      -30.5,
+      1.0
+     ],
+     "Np": [
+      -31.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      26.75,
+      1.0
+     ],
+     "N": [
+      -8.5,
+      1.0
+     ],
+     "Np": [
+      24.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_sodium": {
+   "props": {
+    "1": {
+     "D": [
+      -32.25,
+      1.0
+     ],
+     "N": [
+      -33.0,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      22.5,
+      1.0
+     ],
+     "N": [
+      19.5,
+      1.0
+     ],
+     "Np": [
+      23.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -13.5,
+      1.0
+     ],
+     "N": [
+      -25.75,
+      1.0
+     ],
+     "Np": [
+      20.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      25.25,
+      1.0
+     ],
+     "N": [
+      23.5,
+      1.0
+     ],
+     "Np": [
+      16.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -22.5,
+      1.0
+     ],
+     "N": [
+      -27.5,
+      1.0
+     ],
+     "Np": [
+      -29.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -4.0,
+      1.0
+     ],
+     "N": [
+      -27.0,
+      1.0
+     ],
+     "Np": [
+      -24.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_newton": {
+   "props": {
+    "1": {
+     "D": [
+      -9.25,
+      1.0
+     ],
+     "N": [
+      -23.75,
+      1.0
+     ],
+     "Np": [
+      -22.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      22.5,
+      1.0
+     ],
+     "N": [
+      23.5,
+      1.0
+     ],
+     "Np": [
+      25.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -8.0,
+      1.0
+     ],
+     "N": [
+      -18.5,
+      1.0
+     ],
+     "Np": [
+      34.4997,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      22.4999,
+      1.0
+     ],
+     "N": [
+      28.8401,
+      1.0
+     ],
+     "Np": [
+      -26.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -29.75,
+      1.0
+     ],
+     "N": [
+      -29.5,
+      1.0
+     ],
+     "Np": [
+      25.7499,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      24.0,
+      1.0
+     ],
+     "N": [
+      20.0,
+      1.0
+     ],
+     "Np": [
+      -18.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      3.0,
+      1.0
+     ],
+     "N": [
+      -18.5,
+      1.0
+     ],
+     "Np": [
+      -21.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_lisbon": {
+   "props": {
+    "0": {
+     "D": [
+      7.0,
+      1.0
+     ],
+     "N": [
+      28.2496,
+      1.0
+     ],
+     "Np": [
+      26.7496,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      17.75,
+      1.0
+     ],
+     "N": [
+      -29.25,
+      1.0
+     ],
+     "Np": [
+      30.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -19.0,
+      1.0
+     ],
+     "N": [
+      -28.5,
+      1.0
+     ],
+     "Np": [
+      22.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      16.5,
+      1.0
+     ],
+     "N": [
+      -30.75,
+      1.0
+     ],
+     "Np": [
+      -28.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      2.5,
+      1.0
+     ],
+     "N": [
+      -23.25,
+      1.0
+     ],
+     "Np": [
+      -27.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -23.0,
+      1.0
+     ],
+     "N": [
+      -33.25,
+      1.0
+     ],
+     "Np": [
+      -31.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      25.5,
+      1.0
+     ],
+     "N": [
+      28.25,
+      1.0
+     ],
+     "Np": [
+      -32.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      15.5,
+      1.0
+     ],
+     "N": [
+      16.0,
+      1.0
+     ],
+     "Np": [
+      23.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_nitrogen": {
+   "props": {
+    "0": {
+     "D": [
+      -16.0,
+      1.0
+     ],
+     "N": [
+      -31.75,
+      1.0
+     ],
+     "Np": [
+      34.2496,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -30.25,
+      1.0
+     ],
+     "N": [
+      -31.5,
+      1.0
+     ],
+     "Np": [
+      -34.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -0.5,
+      1.0
+     ],
+     "N": [
+      3.5,
+      1.0
+     ],
+     "Np": [
+      22.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -27.25,
+      1.0
+     ],
+     "N": [
+      -30.75,
+      1.0
+     ],
+     "Np": [
+      -29.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -11.5,
+      1.0
+     ],
+     "N": [
+      -28.5,
+      1.0
+     ],
+     "Np": [
+      27.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      24.0,
+      1.0
+     ],
+     "N": [
+      31.0,
+      1.0
+     ],
+     "Np": [
+      -30.25,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -20.5,
+      1.0
+     ],
+     "N": [
+      -33.0,
+      1.0
+     ],
+     "Np": [
+      -24.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      26.0,
+      1.0
+     ],
+     "N": [
+      28.7488,
+      1.0
+     ],
+     "Np": [
+      -29.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_columbus": {
+   "props": {
+    "0": {
+     "D": [
+      -17.25,
+      1.0
+     ],
+     "N": [
+      -10.5,
+      1.0
+     ],
+     "Np": [
+      35.2497,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -25.0,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      -23.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      14.25,
+      1.0
+     ],
+     "N": [
+      19.25,
+      1.0
+     ],
+     "Np": [
+      25.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      10.0,
+      1.0
+     ],
+     "N": [
+      -3.0,
+      1.0
+     ],
+     "Np": [
+      -27.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      29.4999,
+      1.0
+     ],
+     "N": [
+      28.4975,
+      1.0
+     ],
+     "Np": [
+      -9.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -24.25,
+      1.0
+     ],
+     "N": [
+      -31.5,
+      1.0
+     ],
+     "Np": [
+      -28.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      15.5,
+      1.0
+     ],
+     "N": [
+      -10.5,
+      1.0
+     ],
+     "Np": [
+      7.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -12.75,
+      1.0
+     ],
+     "N": [
+      -22.75,
+      1.0
+     ],
+     "Np": [
+      -17.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_budapest": {
+   "props": {
+    "0": {
+     "D": [
+      23.5,
+      1.0
+     ],
+     "N": [
+      28.7491,
+      1.0
+     ],
+     "Np": [
+      29.7493,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      10.0,
+      1.0
+     ],
+     "N": [
+      -24.75,
+      1.0
+     ],
+     "Np": [
+      20.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -18.25,
+      1.0
+     ],
+     "N": [
+      -29.75,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -27.5,
+      1.0
+     ],
+     "N": [
+      -32.75,
+      1.0
+     ],
+     "Np": [
+      32.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      21.5,
+      1.0
+     ],
+     "N": [
+      -20.75,
+      1.0
+     ],
+     "Np": [
+      -30.75,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      23.0,
+      1.0
+     ],
+     "N": [
+      21.0,
+      1.0
+     ],
+     "Np": [
+      -36.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -24.0,
+      1.0
+     ],
+     "N": [
+      -31.0,
+      1.0
+     ],
+     "Np": [
+      -24.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      26.0,
+      1.0
+     ],
+     "N": [
+      22.0,
+      1.0
+     ],
+     "Np": [
+      -7.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_hydrogen": {
+   "props": {
+    "0": {
+     "D": [
+      -25.75,
+      1.0
+     ],
+     "N": [
+      -27.25,
+      1.0
+     ],
+     "Np": [
+      34.7497,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -19.75,
+      1.0
+     ],
+     "N": [
+      -31.75,
+      1.0
+     ],
+     "Np": [
+      -33.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -25.25,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      23.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -23.25,
+      1.0
+     ],
+     "N": [
+      -30.5,
+      1.0
+     ],
+     "Np": [
+      -30.625,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -1.5,
+      1.0
+     ],
+     "N": [
+      -21.5,
+      1.0
+     ],
+     "Np": [
+      33.9999,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      18.0,
+      1.0
+     ],
+     "N": [
+      -23.75,
+      1.0
+     ],
+     "Np": [
+      -29.0,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -19.75,
+      1.0
+     ],
+     "N": [
+      -32.0,
+      1.0
+     ],
+     "Np": [
+      -9.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      18.0,
+      1.0
+     ],
+     "N": [
+      25.9999,
+      1.0
+     ],
+     "Np": [
+      -30.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_marx": {
+   "props": {
+    "0": {
+     "D": [
+      23.25,
+      1.0
+     ],
+     "N": [
+      -5.5,
+      1.0
+     ],
+     "Np": [
+      35.7485,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      4.0,
+      1.0
+     ],
+     "N": [
+      -19.0,
+      1.0
+     ],
+     "Np": [
+      -23.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      27.75,
+      1.0
+     ],
+     "N": [
+      33.2498,
+      1.0
+     ],
+     "Np": [
+      23.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      23.25,
+      1.0
+     ],
+     "N": [
+      -21.75,
+      1.0
+     ],
+     "Np": [
+      -18.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      18.0,
+      1.0
+     ],
+     "N": [
+      -7.5001,
+      1.0
+     ],
+     "Np": [
+      28.8401,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -15.0,
+      1.0
+     ],
+     "N": [
+      -25.25,
+      1.0
+     ],
+     "Np": [
+      -29.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      24.0,
+      1.0
+     ],
+     "N": [
+      -15.0,
+      1.0
+     ],
+     "Np": [
+      20.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      22.25,
+      1.0
+     ],
+     "N": [
+      -17.5,
+      1.0
+     ],
+     "Np": [
+      -19.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_warsaw": {
+   "props": {
+    "0": {
+     "D": [
+      4.5,
+      1.0
+     ],
+     "N": [
+      27.7469,
+      1.0
+     ],
+     "Np": [
+      29.7499,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      22.25,
+      1.0
+     ],
+     "N": [
+      -1.0,
+      1.0
+     ],
+     "Np": [
+      20.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -14.5,
+      1.0
+     ],
+     "N": [
+      -31.5,
+      1.0
+     ],
+     "Np": [
+      -27.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -15.75,
+      1.0
+     ],
+     "N": [
+      -33.5,
+      1.0
+     ],
+     "Np": [
+      -18.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -11.75,
+      1.0
+     ],
+     "N": [
+      -26.25,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      24.5,
+      1.0
+     ],
+     "N": [
+      29.75,
+      1.0
+     ],
+     "Np": [
+      -32.25,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -15.0,
+      1.0
+     ],
+     "N": [
+      -29.5,
+      1.0
+     ],
+     "Np": [
+      -34.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      18.5,
+      1.0
+     ],
+     "N": [
+      -10.5,
+      1.0
+     ],
+     "Np": [
+      26.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_copper": {
+   "props": {
+    "1": {
+     "D": [
+      -31.0,
+      1.0
+     ],
+     "N": [
+      -33.75,
+      1.0
+     ],
+     "Np": [
+      -31.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      19.5,
+      1.0
+     ],
+     "N": [
+      23.5,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -22.5,
+      1.0
+     ],
+     "N": [
+      -30.625,
+      1.0
+     ],
+     "Np": [
+      -30.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      14.0,
+      1.0
+     ],
+     "N": [
+      33.9999,
+      1.0
+     ],
+     "Np": [
+      -21.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -25.5,
+      1.0
+     ],
+     "N": [
+      -29.0,
+      1.0
+     ],
+     "Np": [
+      -23.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -21.25,
+      1.0
+     ],
+     "N": [
+      -30.25,
+      1.0
+     ],
+     "Np": [
+      25.9999,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_nobel": {
+   "props": {
+    "0": {
+     "D": [
+      22.25,
+      1.0
+     ],
+     "N": [
+      18.25,
+      1.0
+     ],
+     "Np": [
+      -5.5,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      2.0,
+      1.0
+     ],
+     "N": [
+      -27.25,
+      1.0
+     ],
+     "Np": [
+      -19.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      18.5,
+      1.0
+     ],
+     "N": [
+      16.25,
+      1.0
+     ],
+     "Np": [
+      33.2498,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      10.75,
+      1.0
+     ],
+     "N": [
+      -21.5,
+      1.0
+     ],
+     "Np": [
+      -21.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -11.5,
+      1.0
+     ],
+     "N": [
+      -4.5002,
+      1.0
+     ],
+     "Np": [
+      -7.5001,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -11.5,
+      1.0
+     ],
+     "N": [
+      -15.75,
+      1.0
+     ],
+     "Np": [
+      -25.25,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      26.5,
+      1.0
+     ],
+     "N": [
+      22.0,
+      1.0
+     ],
+     "Np": [
+      -15.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      17.0,
+      1.0
+     ],
+     "N": [
+      -18.5,
+      1.0
+     ],
+     "Np": [
+      -17.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_moscow": {
+   "props": {
+    "0": {
+     "D": [
+      27.0,
+      1.0
+     ],
+     "N": [
+      26.2476,
+      1.0
+     ],
+     "Np": [
+      -23.75,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      24.5,
+      1.0
+     ],
+     "N": [
+      26.75,
+      1.0
+     ],
+     "Np": [
+      -19.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -25.5,
+      1.0
+     ],
+     "N": [
+      -33.25,
+      1.0
+     ],
+     "Np": [
+      -32.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -28.0,
+      1.0
+     ],
+     "N": [
+      -35.0,
+      1.0
+     ],
+     "Np": [
+      -33.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -16.0,
+      1.0
+     ],
+     "N": [
+      -27.75,
+      1.0
+     ],
+     "Np": [
+      26.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      29.0,
+      1.0
+     ],
+     "N": [
+      33.2498,
+      1.0
+     ],
+     "Np": [
+      34.75,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -19.5,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -29.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      19.5,
+      1.0
+     ],
+     "N": [
+      -17.5,
+      1.0
+     ],
+     "Np": [
+      -25.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_silver": {
+   "props": {
+    "1": {
+     "D": [
+      -23.25,
+      1.0
+     ],
+     "N": [
+      -33.0,
+      1.0
+     ],
+     "Np": [
+      32.982,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      21.5,
+      1.0
+     ],
+     "N": [
+      22.75,
+      1.0
+     ],
+     "Np": [
+      21.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -15.75,
+      1.0
+     ],
+     "N": [
+      -27.75,
+      1.0
+     ],
+     "Np": [
+      -28.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      17.5,
+      1.0
+     ],
+     "N": [
+      28.25,
+      1.0
+     ],
+     "Np": [
+      -26.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      0.0,
+      1.0
+     ],
+     "N": [
+      -31.0,
+      1.0
+     ],
+     "Np": [
+      -32.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -13.0,
+      1.0
+     ],
+     "N": [
+      -27.75,
+      1.0
+     ],
+     "Np": [
+      26.746,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_edison": {
+   "props": {
+    "0": {
+     "D": [
+      -7.0,
+      1.0
+     ],
+     "N": [
+      -7.0,
+      1.0
+     ],
+     "Np": [
+      18.25,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -13.5,
+      1.0
+     ],
+     "N": [
+      -24.75,
+      1.0
+     ],
+     "Np": [
+      -27.25,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      5.0,
+      1.0
+     ],
+     "N": [
+      1.0,
+      1.0
+     ],
+     "Np": [
+      16.25,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -20.0,
+      1.0
+     ],
+     "N": [
+      -24.5,
+      1.0
+     ],
+     "Np": [
+      -21.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -10.25,
+      1.0
+     ],
+     "N": [
+      -27.25,
+      1.0
+     ],
+     "Np": [
+      -4.5002,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      11.5,
+      1.0
+     ],
+     "N": [
+      6.5,
+      1.0
+     ],
+     "Np": [
+      -15.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      6.5,
+      1.0
+     ],
+     "N": [
+      -19.0,
+      1.0
+     ],
+     "Np": [
+      -18.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_dublin": {
+   "props": {
+    "0": {
+     "D": [
+      -6.5,
+      1.0
+     ],
+     "N": [
+      -12.0,
+      1.0
+     ],
+     "Np": [
+      21.25,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      7.0,
+      1.0
+     ],
+     "N": [
+      -29.0,
+      1.0
+     ],
+     "Np": [
+      22.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -21.5,
+      1.0
+     ],
+     "N": [
+      -33.0,
+      1.0
+     ],
+     "Np": [
+      24.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -24.5,
+      1.0
+     ],
+     "N": [
+      -33.5,
+      1.0
+     ],
+     "Np": [
+      -27.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      26.5,
+      1.0
+     ],
+     "N": [
+      13.5,
+      1.0
+     ],
+     "Np": [
+      -30.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -1.0,
+      1.0
+     ],
+     "N": [
+      -34.25,
+      1.0
+     ],
+     "Np": [
+      -32.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -14.5,
+      1.0
+     ],
+     "N": [
+      -13.0,
+      1.0
+     ],
+     "Np": [
+      -31.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      26.5,
+      1.0
+     ],
+     "N": [
+      18.25,
+      1.0
+     ],
+     "Np": [
+      24.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_neon": {
+   "props": {
+    "0": {
+     "D": [
+      17.0,
+      1.0
+     ],
+     "N": [
+      -31.75,
+      1.0
+     ],
+     "Np": [
+      32.7498,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -11.0,
+      1.0
+     ],
+     "N": [
+      32.982,
+      1.0
+     ],
+     "Np": [
+      -33.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      25.5,
+      1.0
+     ],
+     "N": [
+      21.5,
+      1.0
+     ],
+     "Np": [
+      22.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -0.5,
+      1.0
+     ],
+     "N": [
+      -28.75,
+      1.0
+     ],
+     "Np": [
+      -27.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      24.5,
+      1.0
+     ],
+     "N": [
+      -26.0,
+      1.0
+     ],
+     "Np": [
+      28.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -4.0,
+      1.0
+     ],
+     "N": [
+      -32.0,
+      1.0
+     ],
+     "Np": [
+      -31.0,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      17.5,
+      1.0
+     ],
+     "N": [
+      -33.75,
+      1.0
+     ],
+     "Np": [
+      32.2499,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      11.0,
+      1.0
+     ],
+     "N": [
+      26.746,
+      1.0
+     ],
+     "Np": [
+      -27.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_lenin": {
+   "props": {
+    "0": {
+     "D": [
+      -15.5,
+      1.0
+     ],
+     "N": [
+      -21.75,
+      1.0
+     ],
+     "Np": [
+      -7.0,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -16.25,
+      1.0
+     ],
+     "N": [
+      -22.25,
+      1.0
+     ],
+     "Np": [
+      -24.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      23.5,
+      1.0
+     ],
+     "N": [
+      25.75,
+      1.0
+     ],
+     "Np": [
+      1.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -20.0,
+      1.0
+     ],
+     "N": [
+      -26.25,
+      1.0
+     ],
+     "Np": [
+      -27.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      20.25,
+      1.0
+     ],
+     "N": [
+      25.7499,
+      1.0
+     ],
+     "Np": [
+      6.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -13.0,
+      1.0
+     ],
+     "N": [
+      -18.75,
+      1.0
+     ],
+     "Np": [
+      33.9985,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -17.25,
+      1.0
+     ],
+     "N": [
+      -21.5,
+      1.0
+     ],
+     "Np": [
+      -19.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_cairo": {
+   "props": {
+    "0": {
+     "D": [
+      11.5,
+      1.0
+     ],
+     "N": [
+      21.25,
+      1.0
+     ],
+     "Np": [
+      25.9988,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      24.5,
+      1.0
+     ],
+     "N": [
+      22.5,
+      1.0
+     ],
+     "Np": [
+      8.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      30.5,
+      1.0
+     ],
+     "N": [
+      24.0,
+      1.0
+     ],
+     "Np": [
+      -32.25,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -9.75,
+      1.0
+     ],
+     "N": [
+      -27.25,
+      1.0
+     ],
+     "Np": [
+      -33.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      23.5,
+      1.0
+     ],
+     "N": [
+      -30.0,
+      1.0
+     ],
+     "Np": [
+      -18.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -19.75,
+      1.0
+     ],
+     "N": [
+      -32.5,
+      1.0
+     ],
+     "Np": [
+      -27.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      15.5,
+      1.0
+     ],
+     "N": [
+      -31.75,
+      1.0
+     ],
+     "Np": [
+      -33.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      27.5,
+      1.0
+     ],
+     "N": [
+      24.25,
+      1.0
+     ],
+     "Np": [
+      27.25,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_calcium": {
+   "props": {
+    "0": {
+     "D": [
+      23.75,
+      1.0
+     ],
+     "N": [
+      26.5,
+      1.0
+     ],
+     "Np": [
+      -30.0,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -30.75,
+      1.0
+     ],
+     "N": [
+      -33.5,
+      1.0
+     ],
+     "Np": [
+      -33.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      25.5,
+      1.0
+     ],
+     "N": [
+      22.5,
+      1.0
+     ],
+     "Np": [
+      -25.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -0.5,
+      1.0
+     ],
+     "N": [
+      -26.75,
+      1.0
+     ],
+     "Np": [
+      -30.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      19.5,
+      1.0
+     ],
+     "N": [
+      -23.75,
+      1.0
+     ],
+     "Np": [
+      -28.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      7.5,
+      1.0
+     ],
+     "N": [
+      -29.5,
+      1.0
+     ],
+     "Np": [
+      31.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      5.0,
+      1.0
+     ],
+     "N": [
+      -30.75,
+      1.0
+     ],
+     "Np": [
+      -33.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      17.0,
+      1.0
+     ],
+     "N": [
+      -27.875,
+      1.0
+     ],
+     "Np": [
+      28.7497,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_dickens": {
+   "props": {
+    "0": {
+     "D": [
+      -15.0,
+      1.0
+     ],
+     "N": [
+      -26.5,
+      1.0
+     ],
+     "Np": [
+      -28.0,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -10.75,
+      1.0
+     ],
+     "N": [
+      -20.5,
+      1.0
+     ],
+     "Np": [
+      -7.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      32.0,
+      1.0
+     ],
+     "N": [
+      34.4993,
+      1.0
+     ],
+     "Np": [
+      13.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      9.5,
+      1.0
+     ],
+     "N": [
+      -25.75,
+      1.0
+     ],
+     "Np": [
+      -27.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      9.9999,
+      1.0
+     ],
+     "N": [
+      -15.25,
+      1.0
+     ],
+     "Np": [
+      -29.0,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -23.5,
+      1.0
+     ],
+     "N": [
+      -28.0,
+      1.0
+     ],
+     "Np": [
+      29.4988,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      19.75,
+      1.0
+     ],
+     "N": [
+      -11.5,
+      1.0
+     ],
+     "Np": [
+      21.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      7.0,
+      1.0
+     ],
+     "N": [
+      -21.25,
+      1.0
+     ],
+     "Np": [
+      -22.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_baghdad": {
+   "props": {
+    "0": {
+     "D": [
+      23.5,
+      1.0
+     ],
+     "N": [
+      26.7496,
+      1.0
+     ],
+     "Np": [
+      22.2497,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      21.0,
+      1.0
+     ],
+     "N": [
+      30.0,
+      1.0
+     ],
+     "Np": [
+      27.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      28.5,
+      1.0
+     ],
+     "N": [
+      22.75,
+      1.0
+     ],
+     "Np": [
+      -33.25,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -11.75,
+      1.0
+     ],
+     "N": [
+      -28.25,
+      1.0
+     ],
+     "Np": [
+      -33.25,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -9.0,
+      1.0
+     ],
+     "N": [
+      -27.0,
+      1.0
+     ],
+     "Np": [
+      -15.75,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      20.0,
+      1.0
+     ],
+     "N": [
+      -31.5,
+      1.0
+     ],
+     "Np": [
+      -21.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -12.25,
+      1.0
+     ],
+     "N": [
+      -32.5,
+      1.0
+     ],
+     "Np": [
+      -25.0,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      26.5,
+      1.0
+     ],
+     "N": [
+      23.25,
+      1.0
+     ],
+     "Np": [
+      29.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_element_mercury": {
+   "props": {
+    "1": {
+     "D": [
+      -26.75,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -33.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      27.75,
+      1.0
+     ],
+     "N": [
+      23.0,
+      1.0
+     ],
+     "Np": [
+      19.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      27.5,
+      1.0
+     ],
+     "N": [
+      20.5,
+      1.0
+     ],
+     "Np": [
+      -25.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      22.75,
+      1.0
+     ],
+     "N": [
+      16.25,
+      1.0
+     ],
+     "Np": [
+      23.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -15.5,
+      1.0
+     ],
+     "N": [
+      -29.5,
+      1.0
+     ],
+     "Np": [
+      -27.5,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -12.5,
+      1.0
+     ],
+     "N": [
+      -24.75,
+      1.0
+     ],
+     "Np": [
+      -27.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_lincoln": {
+   "props": {
+    "0": {
+     "D": [
+      -16.75,
+      1.0
+     ],
+     "N": [
+      -8.5,
+      1.0
+     ],
+     "Np": [
+      36.7496,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -14.0,
+      1.0
+     ],
+     "N": [
+      -16.5,
+      1.0
+     ],
+     "Np": [
+      15.0,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      20.5,
+      1.0
+     ],
+     "N": [
+      28.5,
+      1.0
+     ],
+     "Np": [
+      23.75,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      26.75,
+      1.0
+     ],
+     "N": [
+      34.2488,
+      1.0
+     ],
+     "Np": [
+      -29.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      17.5,
+      1.0
+     ],
+     "N": [
+      -5.0,
+      1.0
+     ],
+     "Np": [
+      -28.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -14.25,
+      1.0
+     ],
+     "N": [
+      -28.75,
+      1.0
+     ],
+     "Np": [
+      28.7494,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      19.0,
+      1.0
+     ],
+     "N": [
+      25.75,
+      1.0
+     ],
+     "Np": [
+      16.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      -10.0,
+      1.0
+     ],
+     "N": [
+      -19.25,
+      1.0
+     ],
+     "Np": [
+      15.5,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_bangkok": {
+   "props": {
+    "0": {
+     "D": [
+      22.75,
+      1.0
+     ],
+     "N": [
+      29.7493,
+      1.0
+     ],
+     "Np": [
+      16.5,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      24.75,
+      1.0
+     ],
+     "N": [
+      20.0,
+      1.0
+     ],
+     "Np": [
+      11.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -22.0,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -30.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      27.5,
+      1.0
+     ],
+     "N": [
+      32.5,
+      1.0
+     ],
+     "Np": [
+      -32.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      21.75,
+      1.0
+     ],
+     "N": [
+      -30.75,
+      1.0
+     ],
+     "Np": [
+      -31.25,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -25.0,
+      1.0
+     ],
+     "N": [
+      -36.75,
+      1.0
+     ],
+     "Np": [
+      -32.25,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      16.25,
+      1.0
+     ],
+     "N": [
+      -24.5,
+      1.0
+     ],
+     "Np": [
+      -25.25,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      23.0,
+      1.0
+     ],
+     "N": [
+      -7.5,
+      1.0
+     ],
+     "Np": [
+      30.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_person_bach": {
+   "props": {
+    "0": {
+     "D": [
+      14.0,
+      1.0
+     ],
+     "N": [
+      -5.5,
+      0.9999
+     ],
+     "Np": [
+      -11.75,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      23.0,
+      1.0
+     ],
+     "N": [
+      22.0,
+      1.0
+     ],
+     "Np": [
+      -15.75,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      11.0,
+      1.0
+     ],
+     "N": [
+      14.75,
+      1.0
+     ],
+     "Np": [
+      35.4998,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -13.25,
+      1.0
+     ],
+     "N": [
+      -26.75,
+      1.0
+     ],
+     "Np": [
+      -26.5,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      22.2491,
+      1.0
+     ],
+     "N": [
+      25.4915,
+      1.0
+     ],
+     "Np": [
+      30.4217,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -30.5,
+      1.0
+     ],
+     "N": [
+      -28.75,
+      1.0
+     ],
+     "Np": [
+      -30.5,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      22.0,
+      1.0
+     ],
+     "N": [
+      23.25,
+      1.0
+     ],
+     "Np": [
+      14.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_montreal": {
+   "props": {
+    "0": {
+     "D": [
+      -15.0,
+      1.0
+     ],
+     "N": [
+      -23.75,
+      1.0
+     ],
+     "Np": [
+      22.9998,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      7.5,
+      1.0
+     ],
+     "N": [
+      -19.75,
+      1.0
+     ],
+     "Np": [
+      7.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -28.25,
+      1.0
+     ],
+     "N": [
+      -32.5,
+      1.0
+     ],
+     "Np": [
+      -31.0,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -24.25,
+      1.0
+     ],
+     "N": [
+      -33.75,
+      1.0
+     ],
+     "Np": [
+      -34.0,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      17.0,
+      1.0
+     ],
+     "N": [
+      26.5,
+      1.0
+     ],
+     "Np": [
+      -13.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      26.5,
+      1.0
+     ],
+     "N": [
+      34.75,
+      1.0
+     ],
+     "Np": [
+      22.0,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -15.75,
+      1.0
+     ],
+     "N": [
+      -29.5,
+      1.0
+     ],
+     "Np": [
+      -30.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      19.5,
+      1.0
+     ],
+     "N": [
+      -25.75,
+      1.0
+     ],
+     "Np": [
+      6.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "pf_city_delhi": {
+   "props": {
+    "0": {
+     "D": [
+      25.0,
+      1.0
+     ],
+     "N": [
+      29.7499,
+      1.0
+     ],
+     "Np": [
+      25.9948,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      24.0,
+      1.0
+     ],
+     "N": [
+      20.5,
+      1.0
+     ],
+     "Np": [
+      -20.5,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      20.5,
+      1.0
+     ],
+     "N": [
+      -27.5,
+      1.0
+     ],
+     "Np": [
+      -31.5,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      -0.5,
+      1.0
+     ],
+     "N": [
+      -18.75,
+      1.0
+     ],
+     "Np": [
+      -33.75,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -16.75,
+      1.0
+     ],
+     "N": [
+      -31.25,
+      1.0
+     ],
+     "Np": [
+      -25.5,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -11.0,
+      1.0
+     ],
+     "N": [
+      -32.25,
+      1.0
+     ],
+     "Np": [
+      29.0,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -23.25,
+      1.0
+     ],
+     "N": [
+      -34.75,
+      1.0
+     ],
+     "Np": [
+      -29.75,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      21.0,
+      1.0
+     ],
+     "N": [
+      26.0,
+      1.0
+     ],
+     "Np": [
+      9.5,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "units": {
+  "pf_country_france": {
+   "yn": null,
+   "ny": 0,
+   "ay": 6,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "none",
+    "4": "none",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_japan": {
+   "yn": 0,
+   "ny": null,
+   "ay": 6,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "DIFF",
+    "4": "none",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_italy": {
+   "yn": null,
+   "ny": null,
+   "ay": 6,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "none",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_egypt": {
+   "yn": 3,
+   "ny": null,
+   "ay": 6,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "DIFF",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_india": {
+   "yn": 4,
+   "ny": 5,
+   "ay": 3,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "DIFF",
+    "6": "AGREE",
+    "7": "none"
+   }
+  },
+  "pf_country_brazil": {
+   "yn": null,
+   "ny": 4,
+   "ay": 3,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "none",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_china": {
+   "yn": 3,
+   "ny": null,
+   "ay": 6,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "DIFF",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_germany": {
+   "yn": null,
+   "ny": null,
+   "ay": 6,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "none",
+    "2": "AGREE",
+    "3": "none",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_spain": {
+   "yn": null,
+   "ny": 7,
+   "ay": 2,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_country_greece": {
+   "yn": null,
+   "ny": null,
+   "ay": null,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "none",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_peru": {
+   "yn": 6,
+   "ny": null,
+   "ay": null,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "DIFF",
+    "7": "none"
+   }
+  },
+  "pf_country_argentina": {
+   "yn": null,
+   "ny": null,
+   "ay": 6,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "none",
+    "4": "none",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_portugal": {
+   "yn": null,
+   "ny": null,
+   "ay": null,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "none",
+    "3": "AGREE",
+    "4": "none",
+    "5": "AGREE",
+    "6": "none",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_netherlands": {
+   "yn": 2,
+   "ny": 0,
+   "ay": null,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "DIFF",
+    "4": "none",
+    "5": "AGREE",
+    "6": "none",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_norway": {
+   "yn": 2,
+   "ny": 3,
+   "ay": null,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "DIFF",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "none",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_sweden": {
+   "yn": 2,
+   "ny": 3,
+   "ay": 6,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "none",
+    "2": "DIFF",
+    "3": "DIFF",
+    "4": "DIFF",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_country_thailand": {
+   "yn": 7,
+   "ny": null,
+   "ay": 2,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "none",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_country_vietnam": {
+   "yn": 3,
+   "ny": 2,
+   "ay": 6,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "DIFF",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_country_poland": {
+   "yn": null,
+   "ny": 5,
+   "ay": 6,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "none",
+    "2": "none",
+    "3": "none",
+    "4": "none",
+    "5": "DIFF",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_country_austria": {
+   "yn": 1,
+   "ny": null,
+   "ay": null,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "DIFF",
+    "2": "none",
+    "3": "none",
+    "4": "none",
+    "5": "AGREE",
+    "6": "none",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_hungary": {
+   "yn": 1,
+   "ny": null,
+   "ay": null,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "DIFF",
+    "2": "none",
+    "3": "none",
+    "4": "none",
+    "5": "AGREE",
+    "6": "none",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_denmark": {
+   "yn": null,
+   "ny": 7,
+   "ay": 2,
+   "an": 5,
+   "class": {
+    "0": "none",
+    "1": "none",
+    "2": "AGREE",
+    "3": "none",
+    "4": "none",
+    "5": "AGREE",
+    "6": "none",
+    "7": "DIFF"
+   }
+  },
+  "pf_country_finland": {
+   "yn": null,
+   "ny": null,
+   "ay": 6,
+   "an": 3,
+   "class": {
+    "0": "none",
+    "1": "none",
+    "2": "none",
+    "3": "AGREE",
+    "4": "none",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_morocco": {
+   "yn": null,
+   "ny": null,
+   "ay": 2,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "none",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_indonesia": {
+   "yn": 3,
+   "ny": null,
+   "ay": 6,
+   "an": 1,
+   "class": {
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "DIFF",
+    "4": "none",
+    "5": "DIFF",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_country_chile": {
+   "yn": null,
+   "ny": null,
+   "ay": 6,
+   "an": 1,
+   "class": {
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "none",
+    "4": "none",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "none"
+   }
+  },
+  "pf_country_colombia": {
+   "yn": 5,
+   "ny": null,
+   "ay": 6,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "DIFF",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_country_ethiopia": {
+   "yn": 3,
+   "ny": null,
+   "ay": 6,
+   "an": null,
+   "class": {
+    "0": "none",
+    "1": "none",
+    "2": "none",
+    "3": "DIFF",
+    "4": "DIFF",
+    "5": "none",
+    "6": "AGREE",
+    "7": "none"
+   }
+  },
+  "pf_country_cambodia": {
+   "yn": 2,
+   "ny": null,
+   "ay": null,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "AGREE",
+    "6": "none",
+    "7": "DIFF"
+   }
+  },
+  "pf_country_canada": {
+   "yn": null,
+   "ny": null,
+   "ay": 6,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "none",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_jordan": {
+   "yn": null,
+   "ny": null,
+   "ay": 2,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "none",
+    "2": "AGREE",
+    "3": "none",
+    "4": "none",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_iceland": {
+   "yn": null,
+   "ny": 3,
+   "ay": null,
+   "an": 1,
+   "class": {
+    "1": "AGREE",
+    "2": "none",
+    "3": "DIFF",
+    "4": "none",
+    "5": "AGREE",
+    "6": "none",
+    "7": "AGREE"
+   }
+  },
+  "pf_country_pakistan": {
+   "yn": 3,
+   "ny": 2,
+   "ay": 6,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "DIFF",
+    "4": "DIFF",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "none"
+   }
+  },
+  "pf_country_nepal": {
+   "yn": 1,
+   "ny": null,
+   "ay": null,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "DIFF",
+    "2": "AGREE",
+    "3": "none",
+    "4": "DIFF",
+    "5": "AGREE",
+    "6": "none",
+    "7": "none"
+   }
+  },
+  "pf_city_rome": {
+   "yn": null,
+   "ny": 2,
+   "ay": 0,
+   "an": 3,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_element_gold": {
+   "yn": 2,
+   "ny": 5,
+   "ay": null,
+   "an": 1,
+   "class": {
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "DIFF",
+    "7": "DIFF"
+   }
+  },
+  "pf_person_einstein": {
+   "yn": null,
+   "ny": null,
+   "ay": 2,
+   "an": 3,
+   "class": {
+    "1": "none",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "none"
+   }
+  },
+  "pf_city_paris": {
+   "yn": null,
+   "ny": 2,
+   "ay": 0,
+   "an": 3,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "none",
+    "5": "none",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_element_oxygen": {
+   "yn": 5,
+   "ny": 0,
+   "ay": null,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "none",
+    "3": "none",
+    "4": "none",
+    "5": "DIFF",
+    "6": "DIFF",
+    "7": "DIFF"
+   }
+  },
+  "pf_person_picasso": {
+   "yn": null,
+   "ny": 0,
+   "ay": 2,
+   "an": 3,
+   "class": {
+    "0": "DIFF",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_city_london": {
+   "yn": 7,
+   "ny": 3,
+   "ay": 0,
+   "an": 2,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "DIFF",
+    "4": "none",
+    "5": "none",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_element_iron": {
+   "yn": 0,
+   "ny": null,
+   "ay": 2,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "none",
+    "6": "AGREE",
+    "7": "none"
+   }
+  },
+  "pf_person_shakespeare": {
+   "yn": null,
+   "ny": 1,
+   "ay": 2,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "DIFF",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_city_berlin": {
+   "yn": 5,
+   "ny": null,
+   "ay": 0,
+   "an": 2,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "none",
+    "5": "DIFF",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_element_helium": {
+   "yn": 1,
+   "ny": null,
+   "ay": null,
+   "an": 3,
+   "class": {
+    "0": "none",
+    "1": "DIFF",
+    "2": "none",
+    "3": "AGREE",
+    "4": "none",
+    "5": "AGREE",
+    "6": "none",
+    "7": "DIFF"
+   }
+  },
+  "pf_person_darwin": {
+   "yn": 0,
+   "ny": null,
+   "ay": 2,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "none",
+    "5": "AGREE",
+    "6": "DIFF",
+    "7": "none"
+   }
+  },
+  "pf_city_vienna": {
+   "yn": 0,
+   "ny": 4,
+   "ay": 5,
+   "an": 2,
+   "class": {
+    "0": "DIFF",
+    "1": "none",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_element_carbon": {
+   "yn": null,
+   "ny": 1,
+   "ay": null,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "DIFF",
+    "2": "none",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_person_mozart": {
+   "yn": 1,
+   "ny": null,
+   "ay": 2,
+   "an": 3,
+   "class": {
+    "0": "none",
+    "1": "DIFF",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE"
+   }
+  },
+  "pf_city_prague": {
+   "yn": 5,
+   "ny": 2,
+   "ay": 0,
+   "an": 3,
+   "class": {
+    "0": "AGREE",
+    "1": "none",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "none",
+    "5": "DIFF",
+    "6": "AGREE",
+    "7": "none"
+   }
+  },
+  "pf_element_sodium": {
+   "yn": null,
+   "ny": 3,
+   "ay": 2,
+   "an": 1,
+   "class": {
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "DIFF",
+    "4": "AGREE",
+    "5": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_person_newton": {
+   "yn": 4,
+   "ny": 3,
+   "ay": 2,
+   "an": 1,
+   "class": {
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "DIFF",
+    "4": "DIFF",
+    "5": "DIFF",
+    "6": "DIFF",
+    "7": "none"
+   }
+  },
+  "pf_city_lisbon": {
+   "yn": 6,
+   "ny": 2,
+   "ay": 0,
+   "an": 5,
+   "class": {
+    "0": "AGREE",
+    "1": "none",
+    "2": "DIFF",
+    "3": "none",
+    "4": "none",
+    "5": "AGREE",
+    "6": "DIFF",
+    "7": "AGREE"
+   }
+  },
+  "pf_element_nitrogen": {
+   "yn": 5,
+   "ny": 0,
+   "ay": null,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "none",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "DIFF",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_person_columbus": {
+   "yn": 4,
+   "ny": 0,
+   "ay": 2,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "none",
+    "4": "DIFF",
+    "5": "AGREE",
+    "6": "none",
+    "7": "AGREE"
+   }
+  },
+  "pf_city_budapest": {
+   "yn": 5,
+   "ny": 3,
+   "ay": 0,
+   "an": 2,
+   "class": {
+    "0": "AGREE",
+    "1": "none",
+    "2": "AGREE",
+    "3": "DIFF",
+    "4": "none",
+    "5": "DIFF",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_element_hydrogen": {
+   "yn": 7,
+   "ny": 0,
+   "ay": null,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "none",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_person_marx": {
+   "yn": null,
+   "ny": null,
+   "ay": 2,
+   "an": 5,
+   "class": {
+    "0": "none",
+    "1": "none",
+    "2": "AGREE",
+    "3": "none",
+    "4": "none",
+    "5": "AGREE",
+    "6": "none",
+    "7": "none"
+   }
+  },
+  "pf_city_warsaw": {
+   "yn": 5,
+   "ny": null,
+   "ay": 0,
+   "an": 2,
+   "class": {
+    "0": "AGREE",
+    "1": "none",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "DIFF",
+    "6": "AGREE",
+    "7": "none"
+   }
+  },
+  "pf_element_copper": {
+   "yn": 2,
+   "ny": 7,
+   "ay": null,
+   "an": 1,
+   "class": {
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_person_nobel": {
+   "yn": 0,
+   "ny": null,
+   "ay": 2,
+   "an": 4,
+   "class": {
+    "0": "DIFF",
+    "1": "none",
+    "2": "AGREE",
+    "3": "none",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "DIFF",
+    "7": "none"
+   }
+  },
+  "pf_city_moscow": {
+   "yn": 0,
+   "ny": 4,
+   "ay": 5,
+   "an": 2,
+   "class": {
+    "0": "DIFF",
+    "1": "DIFF",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "none"
+   }
+  },
+  "pf_element_silver": {
+   "yn": 4,
+   "ny": 1,
+   "ay": 2,
+   "an": 3,
+   "class": {
+    "1": "DIFF",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "none",
+    "7": "DIFF"
+   }
+  },
+  "pf_person_edison": {
+   "yn": 5,
+   "ny": 0,
+   "ay": 2,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "DIFF",
+    "7": "none"
+   }
+  },
+  "pf_city_dublin": {
+   "yn": 4,
+   "ny": 0,
+   "ay": 7,
+   "an": 3,
+   "class": {
+    "0": "DIFF",
+    "1": "none",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_element_neon": {
+   "yn": 7,
+   "ny": null,
+   "ay": 2,
+   "an": 5,
+   "class": {
+    "0": "none",
+    "1": "none",
+    "2": "AGREE",
+    "3": "none",
+    "4": "none",
+    "5": "AGREE",
+    "6": "none",
+    "7": "DIFF"
+   }
+  },
+  "pf_person_lenin": {
+   "yn": null,
+   "ny": 6,
+   "ay": 2,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "DIFF",
+    "7": "AGREE"
+   }
+  },
+  "pf_city_cairo": {
+   "yn": 2,
+   "ny": null,
+   "ay": 0,
+   "an": 3,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "none",
+    "5": "AGREE",
+    "6": "none",
+    "7": "AGREE"
+   }
+  },
+  "pf_element_calcium": {
+   "yn": 0,
+   "ny": null,
+   "ay": null,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "none",
+    "4": "none",
+    "5": "none",
+    "6": "none",
+    "7": "none"
+   }
+  },
+  "pf_person_dickens": {
+   "yn": null,
+   "ny": 5,
+   "ay": 2,
+   "an": 0,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "none",
+    "4": "none",
+    "5": "DIFF",
+    "6": "none",
+    "7": "none"
+   }
+  },
+  "pf_city_baghdad": {
+   "yn": 2,
+   "ny": null,
+   "ay": 0,
+   "an": 3,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "none",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_element_mercury": {
+   "yn": 3,
+   "ny": null,
+   "ay": 2,
+   "an": 1,
+   "class": {
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "DIFF",
+    "4": "AGREE",
+    "5": "AGREE",
+    "7": "AGREE"
+   }
+  },
+  "pf_person_lincoln": {
+   "yn": 3,
+   "ny": 0,
+   "ay": 2,
+   "an": null,
+   "class": {
+    "0": "DIFF",
+    "1": "DIFF",
+    "2": "AGREE",
+    "3": "DIFF",
+    "4": "none",
+    "5": "DIFF",
+    "6": "AGREE",
+    "7": "DIFF"
+   }
+  },
+  "pf_city_bangkok": {
+   "yn": 3,
+   "ny": null,
+   "ay": 0,
+   "an": 2,
+   "class": {
+    "0": "AGREE",
+    "1": "AGREE",
+    "2": "AGREE",
+    "3": "DIFF",
+    "4": "none",
+    "5": "AGREE",
+    "6": "none",
+    "7": "none"
+   }
+  },
+  "pf_person_bach": {
+   "yn": 1,
+   "ny": null,
+   "ay": 2,
+   "an": 3,
+   "class": {
+    "0": "none",
+    "1": "DIFF",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE"
+   }
+  },
+  "pf_city_montreal": {
+   "yn": 4,
+   "ny": 0,
+   "ay": 5,
+   "an": 2,
+   "class": {
+    "0": "DIFF",
+    "1": "none",
+    "2": "AGREE",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "none"
+   }
+  },
+  "pf_city_delhi": {
+   "yn": 1,
+   "ny": 5,
+   "ay": 0,
+   "an": 4,
+   "class": {
+    "0": "AGREE",
+    "1": "DIFF",
+    "2": "none",
+    "3": "none",
+    "4": "AGREE",
+    "5": "DIFF",
+    "6": "AGREE",
+    "7": "AGREE"
+   }
+  }
+ }
+}

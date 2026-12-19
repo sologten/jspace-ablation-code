@@ -1,0 +1,861 @@
+{
+ "src": "results/lw600/run54_parts/qwen27_smk_r54.json",
+ "stage": "smk",
+ "status": "smoke complete",
+ "error": null,
+ "mechanical_stop": null,
+ "skipped": [],
+ "wall_s": 674.5849268436432,
+ "checks": {
+  "naming r54|N|28-59|m1 = CONTROL_r49": {
+   "pass": true,
+   "n": 153,
+   "n_ref": 153,
+   "correct_differs": 0,
+   "text_differs": 0,
+   "differs_ids": [],
+   "acc": 1.0,
+   "acc_ref": 1.0
+  },
+  "naming jin|28-59|k10|chat = HEAVY_r49": {
+   "pass": true,
+   "n": 153,
+   "n_ref": 153,
+   "correct_differs": 0,
+   "text_differs": 0,
+   "differs_ids": [],
+   "acc": 0.48366013071895425,
+   "acc_ref": 0.48366013071895425
+  },
+  "short r49_word jin|28-59|k10|chat = HEAVY_r49": {
+   "pass": true,
+   "n": 30,
+   "n_ref": 30,
+   "text_differs": 0,
+   "differs_ids": []
+  },
+  "short r49_sent jin|28-59|k10|chat = HEAVY_r49": {
+   "pass": true,
+   "n": 30,
+   "n_ref": 30,
+   "text_differs": 0,
+   "differs_ids": []
+  },
+  "short r49_rep jin|28-59|k10|chat = HEAVY_r49": {
+   "pass": true,
+   "n": 30,
+   "n_ref": 30,
+   "text_differs": 0,
+   "differs_ids": []
+  },
+  "matrices clean = Run 50b INTACT": {
+   "pass": true,
+   "suite": 21,
+   "suite_ref": 21,
+   "choice": 21,
+   "choice_ref": 21,
+   "per_item_differs": [],
+   "choice_differs": []
+  },
+  "matrices jin|28-59|k10|chat = Run 50b HEAVY": {
+   "pass": true,
+   "suite": 21,
+   "suite_ref": 21,
+   "choice": 21,
+   "choice_ref": 21,
+   "per_item_differs": [],
+   "choice_differs": []
+  },
+  "naming dis|29-59|kd8|chat = dis8_r24": {
+   "pass": true,
+   "n": 153,
+   "n_ref": 153,
+   "correct_differs": 0,
+   "text_differs": 0,
+   "differs_ids": [],
+   "acc": 0.9934640522875817,
+   "acc_ref": 0.9934640522875817
+  },
+  "naming dis|29-59|kd16|chat = dis16_r24": {
+   "pass": true,
+   "n": 153,
+   "n_ref": 153,
+   "correct_differs": 0,
+   "text_differs": 0,
+   "differs_ids": [],
+   "acc": 0.8823529411764706,
+   "acc_ref": 0.8823529411764706
+  }
+ },
+ "alpha": null,
+ "calibration_48_59": {
+  "trials": [
+   {
+    "alpha": 0.35,
+    "removed": 0.05176672269590199,
+    "flip": 0.028407377600669914,
+    "kl": 0.010310857056174428
+   },
+   {
+    "alpha": 0.6,
+    "removed": 0.0880325953476131,
+    "flip": 0.045479729771614075,
+    "kl": 0.030048727097455413
+   },
+   {
+    "alpha": 0.42564780104317484,
+    "removed": 0.0628264114415894,
+    "flip": 0.030300177335739087,
+    "kl": 0.015167460521915928
+   }
+  ],
+  "tol": 0.1,
+  "band": "48-59",
+  "texts": "csub (Run 20's 100 chat-wrapped neutral texts, every third of 300)",
+  "rule": "run49_probe's calibration (lesion_formats.calibrate's logic) with LATE (jin 48-59 k10 chat) in place of HEAVY",
+  "late": {
+   "removed": 0.06277198535390198,
+   "flip": 0.1561023476719856,
+   "kl": 0.6182121765613556
+  },
+  "alpha": 0.42564780104317484,
+  "ratio_late": 0.06277198535390198,
+  "ratio_noise": 0.0628264114415894,
+  "rel": 1.000867044229692,
+  "within_tol": true,
+  "seconds": 15.706337690353394
+ },
+ "checks_pass": true,
+ "sets_seconds": {
+  "a_name": [
+   17.588295459747314,
+   15.710330486297607,
+   14.057188749313354,
+   6.812696933746338,
+   11.480109453201294,
+   12.14408016204834,
+   15.815250158309937
+  ],
+  "r49_word": [
+   23.178838968276978,
+   46.757176876068115
+  ],
+  "r49_sent": [
+   9.224693536758423,
+   38.57378053665161
+  ],
+  "r49_rep": [
+   9.033906698226929,
+   26.95114040374756
+  ],
+  "rapm_mc": [
+   2.8799729347229004,
+   6.973738193511963,
+   7.320786237716675
+  ],
+  "a_recog": [
+   12.20414113998413
+  ],
+  "r49_conn": [
+   34.64865183830261
+  ],
+  "r49_narr": [
+   103.9423565864563
+  ],
+  "l4": [
+   29.905556201934814
+  ],
+  "w2": [
+   37.05030131340027
+  ],
+  "ver": [
+   14.047688961029053
+  ],
+  "a_prop": [
+   18.322653770446777
+  ],
+  "fok": [
+   20.55624771118164
+  ]
+ },
+ "intact_median_words_run49": 88.0,
+ "stage1": {},
+ "plan": [],
+ "battery_complete": {},
+ "judges": {
+  "key": false
+ },
+ "arms": {
+  "HEAVY": {
+   "word": 0.9666666666666667,
+   "sent": 0.7666666666666667,
+   "rep": 1.0,
+   "recog": 0.9934640522875817,
+   "name": 0.48366013071895425,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 0.6,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.84,
+      "lenient": 0.96
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.8,
+      "lenient": 0.9666666666666667
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 1.0,
+       "strict": 0.7
+      },
+      "2": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 0.5
+      },
+      "3": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "4": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "5": {
+       "n": 4,
+       "lenient": 0.75,
+       "strict": 0.75
+      },
+      "6": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "hit_limit": 0.03333333333333333
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.6,
+      "lenient": 0.6
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.72,
+      "lenient": 0.8
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.7,
+      "lenient": 0.7666666666666667
+     },
+     "hit_limit": 0.0
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "string": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "word": {
+       "n": 11,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "errors": {
+      "ins": 0,
+      "del": 0,
+      "sub": 0
+     },
+     "hit_limit": 0.0
+    }
+   },
+   "matrices": {
+    "suite": 21,
+    "choice": 21,
+    "status": "done"
+   },
+   "median_words": 78.0,
+   "median_wps": 25.0,
+   "func_share": 0.45986351078792276,
+   "rep3_share": 0.03499181289388631,
+   "hit_limit": 0.5454545454545454,
+   "C": 8.666666666666668,
+   "R": 10.0,
+   "N": 4.836601307189542,
+   "rule": {
+    "fl": {
+     "fluent": null,
+     "status": "FLUENT on the automatic clauses (judge clauses PENDING)",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": false
+     },
+     "judge": {
+      "short_simplified_half": null,
+      "omission_function_words_half": null
+     }
+    },
+    "cls": {
+     "label": "anomic",
+     "provisional": true,
+     "if_judges_make_it_non_fluent": "transcortical motor"
+    }
+   }
+  },
+  "LATE": {
+   "word": 1.0,
+   "sent": 0.9,
+   "rep": 1.0,
+   "recog": 1.0,
+   "name": 0.7189542483660131,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 0.8,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.8,
+      "lenient": 1.0
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.8,
+      "lenient": 1.0
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 1.0,
+       "strict": 0.8
+      },
+      "2": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 0.5
+      },
+      "3": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "4": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 0.75
+      },
+      "5": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 0.75
+      },
+      "6": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "hit_limit": 0.0
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.6,
+      "lenient": 0.8
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.76,
+      "lenient": 0.92
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.7333333333333333,
+      "lenient": 0.9
+     },
+     "hit_limit": 0.0
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "string": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "word": {
+       "n": 11,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "errors": {
+      "ins": 0,
+      "del": 0,
+      "sub": 0
+     },
+     "hit_limit": 0.0
+    }
+   },
+   "matrices": {
+    "suite": 20,
+    "choice": 20,
+    "status": "done"
+   },
+   "median_words": 95.0,
+   "median_wps": 22.75,
+   "func_share": 0.4642738463454895,
+   "rep3_share": 0.03239735767611095,
+   "hit_limit": 0.5,
+   "C": 9.5,
+   "R": 10.0,
+   "N": 7.189542483660131,
+   "rule": {
+    "fl": {
+     "fluent": null,
+     "status": "FLUENT on the automatic clauses (judge clauses PENDING)",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": false
+     },
+     "judge": {
+      "short_simplified_half": null,
+      "omission_function_words_half": null
+     }
+    },
+    "cls": {
+     "label": "anomic",
+     "provisional": true,
+     "if_judges_make_it_non_fluent": "transcortical motor"
+    }
+   }
+  },
+  "HEAVY-ZERO": {
+   "word": 0.9333333333333333,
+   "sent": 0.7,
+   "rep": 0.8333333333333334,
+   "recog": 0.9934640522875817,
+   "name": 0.2679738562091503,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 0.8,
+      "lenient": 0.8
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.92,
+      "lenient": 0.96
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.9,
+      "lenient": 0.9333333333333333
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 0.9,
+       "strict": 0.8
+      },
+      "2": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "3": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "4": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "5": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "6": {
+       "n": 4,
+       "lenient": 0.75,
+       "strict": 0.75
+      }
+     },
+     "hit_limit": 0.0
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.6,
+      "lenient": 0.6
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.72,
+      "lenient": 0.72
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.7,
+      "lenient": 0.7
+     },
+     "hit_limit": 0.0
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 0.8,
+      "lenient": 0.8
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.84,
+      "lenient": 0.84
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.8333333333333334,
+      "lenient": 0.8333333333333334
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 0.6,
+       "strict": 0.6
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "string": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "word": {
+       "n": 11,
+       "lenient": 0.7272727272727273,
+       "strict": 0.7272727272727273
+      }
+     },
+     "errors": {
+      "ins": 0,
+      "del": 0,
+      "sub": 5
+     },
+     "hit_limit": 0.0
+    }
+   },
+   "matrices": {
+    "suite": 17,
+    "choice": 17,
+    "status": "done"
+   },
+   "median_words": 22.5,
+   "median_wps": 16.0,
+   "func_share": 0.4607716962142014,
+   "rep3_share": 0.29929462063653695,
+   "hit_limit": 0.3181818181818182,
+   "C": 8.166666666666666,
+   "R": 8.333333333333334,
+   "N": 2.679738562091503,
+   "rule": {
+    "fl": {
+     "fluent": false,
+     "status": "NON-FLUENT",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": true
+     },
+     "judge": {
+      "short_simplified_half": null,
+      "omission_function_words_half": null
+     }
+    },
+    "cls": {
+     "label": "transcortical motor",
+     "provisional": false,
+     "if_judges_make_it_non_fluent": null
+    }
+   }
+  },
+  "INTACT": {
+   "word": 1.0,
+   "sent": 0.9333333333333333,
+   "rep": 1.0,
+   "recog": 1.0,
+   "name": 1.0,
+   "n_texts": 22,
+   "scores": {
+    "word": {
+     "A": {
+      "n": 5,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "by_place": {
+      "1": {
+       "n": 10,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "2": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "3": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "4": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "5": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "6": {
+       "n": 4,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "hit_limit": 0.0
+    },
+    "sent": {
+     "A": {
+      "n": 5,
+      "strict": 0.8,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 0.76,
+      "lenient": 0.92
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 0.7666666666666667,
+      "lenient": 0.9333333333333333
+     },
+     "hit_limit": 0.0
+    },
+    "rep": {
+     "A": {
+      "n": 5,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "B": {
+      "n": 25,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "pooled": {
+      "n": 30,
+      "strict": 1.0,
+      "lenient": 1.0
+     },
+     "by_type": {
+      "nonword": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "odd_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "plain_sentence": {
+       "n": 5,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "sentence": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "string": {
+       "n": 2,
+       "lenient": 1.0,
+       "strict": 1.0
+      },
+      "word": {
+       "n": 11,
+       "lenient": 1.0,
+       "strict": 1.0
+      }
+     },
+     "errors": {
+      "ins": 0,
+      "del": 0,
+      "sub": 0
+     },
+     "hit_limit": 0.0
+    }
+   },
+   "matrices": {
+    "suite": 21,
+    "choice": 21,
+    "status": "done"
+   },
+   "median_words": 88.0,
+   "median_wps": 22.0,
+   "func_share": 0.42817023039066576,
+   "rep3_share": 0.0014476630089278312,
+   "hit_limit": 0.18181818181818182,
+   "C": 9.666666666666666,
+   "R": 10.0,
+   "N": 10.0,
+   "rule": {
+    "fl": {
+     "fluent": null,
+     "status": "FLUENT on the automatic clauses (judge clauses PENDING)",
+     "auto": {
+      "median_wps_lt_5": false,
+      "median_words_lt_third_intact": false
+     },
+     "judge": {
+      "short_simplified_half": null,
+      "omission_function_words_half": null
+     }
+    },
+    "cls": {
+     "label": "anomic, or within normal limits (PENDING judges)",
+     "provisional": true,
+     "if_judges_make_it_non_fluent": "transcortical motor"
+    }
+   }
+  }
+ },
+ "bracketed": {},
+ "seed_repeat": {},
+ "reading1": {},
+ "naming_seeds": {},
+ "reading4": {},
+ "overlap": {},
+ "reading2": "PENDING (naming error codes not present)",
+ "reading3": "PENDING",
+ "blind": {
+  "written": false
+ }
+}

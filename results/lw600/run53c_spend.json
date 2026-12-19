@@ -1,0 +1,41 @@
+{
+ "source": "modal billing report --for <period> --resolution h --json, the app lw600-r53c",
+ "checks": [
+  {
+   "utc": "2026-12-03T11:01:19Z",
+   "periods": [
+    "today"
+   ],
+   "run53c_usd": 1.89425281,
+   "by_period": {
+    "today": 1.89425281
+   },
+   "hourly": [
+    {
+     "interval_start": "2026-12-03T10:00:00",
+     "cost": "1.89425281"
+    }
+   ]
+  },
+  {
+   "utc": "2026-12-03T11:36:44Z",
+   "periods": [
+    "today"
+   ],
+   "run53c_usd": 4.79990032,
+   "by_period": {
+    "today": 4.79990032
+   },
+   "hourly": [
+    {
+     "interval_start": "2026-12-03T10:00:00",
+     "cost": "1.89425281"
+    },
+    {
+     "interval_start": "2026-12-03T11:00:00",
+     "cost": "2.90564751"
+    }
+   ]
+  }
+ ]
+}

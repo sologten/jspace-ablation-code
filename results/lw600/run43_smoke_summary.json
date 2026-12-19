@@ -1,0 +1,1231 @@
+{
+ "stage": "smoke",
+ "file": "/sessions/rcw-01bqdoqrwc9upzcyhucuj4nv/mnt/preference-workspace/results/lw600/run43_parts/qwen27_smoke.json",
+ "anchor": {
+  "verdict": "REPRODUCED",
+  "mismatch": [],
+  "n": {
+   "r35": [
+    1,
+    1
+   ],
+   "r36": [
+    1,
+    1
+   ]
+  },
+  "max_dlo": 0.06349999999999767,
+  "max_dz": 0.125
+ },
+ "anchor_main_rows": {
+  "prod1_equal": 2,
+  "choice_equal": 2,
+  "n": 2,
+  "diff": []
+ },
+ "kept": {
+  "prod1|D": [
+   "pf_country_japan",
+   "pf_city_rome"
+  ],
+  "prod2|D": [
+   "pf_country_japan",
+   "pf_city_rome"
+  ],
+  "prod3|D": [
+   "pf_country_japan"
+  ],
+  "prod1|N": [
+   "pf_country_japan",
+   "pf_city_rome"
+  ],
+  "prod2|N": [
+   "pf_country_japan",
+   "pf_city_rome"
+  ],
+  "prod1|DN": [
+   "pf_country_japan",
+   "pf_city_rome"
+  ],
+  "prod2|DN": [
+   "pf_country_japan",
+   "pf_city_rome"
+  ],
+  "prod3|DN": [
+   "pf_country_japan"
+  ],
+  "ch|D": [
+   "pf_country_japan",
+   "pf_city_rome"
+  ],
+  "yn|D": [
+   "pf_country_japan",
+   "pf_city_rome"
+  ],
+  "ch|N": [
+   "pf_country_japan",
+   "pf_city_rome"
+  ],
+  "yn|N": [
+   "pf_country_japan",
+   "pf_city_rome"
+  ],
+  "br|D": [
+   "pf_country_japan",
+   "pf_city_rome"
+  ],
+  "let|D": [
+   "pf_country_japan",
+   "pf_city_rome"
+  ]
+ },
+ "dropped": {
+  "prod3|N": [
+   [
+    "pf_country_japan",
+    "clean N other 'incorrect'"
+   ],
+   [
+    "pf_city_rome",
+    "alternative named other 'incorrect'"
+   ]
+  ],
+  "prod3|D": [
+   [
+    "pf_city_rome",
+    "alternative named other 'incorrect'"
+   ]
+  ],
+  "prod3|DN": [
+   [
+    "pf_city_rome",
+    "alternative named other 'incorrect'"
+   ]
+  ]
+ },
+ "guard": {
+  "stats": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 2.033837729668236,
+    "lo": 1.8147292329128069,
+    "hi": 2.2501412939117644,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "passes": false
+ },
+ "table": {
+  "IX|WS|prod1|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 2.033837729668236,
+    "lo": 1.8147292329128069,
+    "hi": 2.2501412939117644,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|WS|prod1|N": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 2.028772139891458,
+    "lo": 1.8656972210558789,
+    "hi": 2.1641938674579624,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|WS|prod1|DN": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.9752693563732675,
+    "lo": 1.794290305752268,
+    "hi": 2.1843664050213727,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|WS|prod2|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.955533733910593,
+    "lo": 1.5971987953864117,
+    "hi": 2.3670873169622197,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|WS|prod2|N": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.819348316085049,
+    "lo": 1.3696561278127346,
+    "hi": 2.336424876251442,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|WS|prod2|DN": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.868520346374894,
+    "lo": 1.5006565689397386,
+    "hi": 2.2976371026449893,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|WS|prod3|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 1,
+    "n_items": 1
+   },
+   "closure": {
+    "point": 2.0486721195597295,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 1,
+    "n_items": 1
+   },
+   "n": 1,
+   "n_items": 1
+  },
+  "IX|WS|prod3|N": {
+   "flip": null,
+   "closure": null,
+   "n": 0,
+   "n_items": 0
+  },
+  "IX|WS|prod3|DN": {
+   "flip": {
+    "point": 1.0,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 1,
+    "n_items": 1
+   },
+   "closure": {
+    "point": 2.118326652099857,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 1,
+    "n_items": 1
+   },
+   "n": 1,
+   "n_items": 1
+  },
+  "IX|WS|prod|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 5,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 2.005701853534357,
+    "lo": 1.705419094484136,
+    "hi": 2.2227875672604855,
+    "n_units": 5,
+    "n_items": 2
+   },
+   "n": 5,
+   "n_items": 2
+  },
+  "IX|WS|prod|N": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 4,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.9180018643015553,
+    "lo": 1.5831252880980917,
+    "hi": 2.2483719813441794,
+    "n_units": 4,
+    "n_items": 2
+   },
+   "n": 4,
+   "n_items": 2
+  },
+  "IX|WS|prod|DN": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 5,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.95581998709786,
+    "lo": 1.653398794132234,
+    "hi": 2.2028660172603134,
+    "n_units": 5,
+    "n_items": 2
+   },
+   "n": 5,
+   "n_items": 2
+  },
+  "IX|WS|ch|D": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 0.06312822457759293,
+    "lo": 0.033749376384874935,
+    "hi": 0.09242608960682723,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|WS|ch|N": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 0.1979087484585888,
+    "lo": 0.0916436122460196,
+    "hi": 0.28879452183587445,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|WS|yn|D": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 0.05024630822251112,
+    "lo": 0.014511051444764701,
+    "hi": 0.08837127227810118,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|WS|yn|N": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 0.06015793367428987,
+    "lo": 6.061928663230899e-05,
+    "hi": 0.08997774168320988,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|WS|br|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.8841667205726977,
+    "lo": 1.8557687891008976,
+    "hi": 1.9092918915404122,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|WS|let|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 2.3415432607625566,
+    "lo": 2.32342403102409,
+    "hi": 2.3648657813708067,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|EARLY|prod1|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.8819637191005847,
+    "lo": 1.5258972112817895,
+    "hi": 2.2334720169961253,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|EARLY|prod1|N": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.9323401806957252,
+    "lo": 1.604109718163823,
+    "hi": 2.204911441766468,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|EARLY|prod1|DN": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.9132788192033736,
+    "lo": 1.6368389808657484,
+    "hi": 2.2326680199247626,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|EARLY|prod2|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.7375793062663816,
+    "lo": 1.3299917370609886,
+    "hi": 2.2057003474482553,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|EARLY|prod2|N": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.6599139259264388,
+    "lo": 1.2469833501644267,
+    "hi": 2.1347203096505267,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|EARLY|prod2|DN": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.712119621143709,
+    "lo": 1.371969056750959,
+    "hi": 2.108908638679932,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|EARLY|prod3|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 1,
+    "n_items": 1
+   },
+   "closure": {
+    "point": 1.9612704774776875,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 1,
+    "n_items": 1
+   },
+   "n": 1,
+   "n_items": 1
+  },
+  "IX|EARLY|prod3|N": {
+   "flip": null,
+   "closure": null,
+   "n": 0,
+   "n_items": 0
+  },
+  "IX|EARLY|prod3|DN": {
+   "flip": {
+    "point": 1.0,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 1,
+    "n_items": 1
+   },
+   "closure": {
+    "point": 2.032302186741909,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 1,
+    "n_items": 1
+   },
+   "n": 1,
+   "n_items": 1
+  },
+  "IX|EARLY|prod|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 5,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.839714561756401,
+    "lo": 1.4274537256274578,
+    "hi": 2.1377534439601384,
+    "n_units": 5,
+    "n_items": 2
+   },
+   "n": 5,
+   "n_items": 2
+  },
+  "IX|EARLY|prod|N": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 4,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.7882461097813565,
+    "lo": 1.4006711533142802,
+    "hi": 2.170605441038439,
+    "n_units": 4,
+    "n_items": 2
+   },
+   "n": 4,
+   "n_items": 2
+  },
+  "IX|EARLY|prod|DN": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 5,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.8520839761029928,
+    "lo": 1.5097489387053609,
+    "hi": 2.131735382624006,
+    "n_units": 5,
+    "n_items": 2
+   },
+   "n": 5,
+   "n_items": 2
+  },
+  "IX|EARLY|ch|D": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 0.06453531298179309,
+    "lo": 0.033749376384874935,
+    "hi": 0.09523638775839506,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|EARLY|ch|N": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 0.21846089742506905,
+    "lo": 0.12216094733820669,
+    "hi": 0.3008237094609064,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|EARLY|yn|D": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 0.05014670351092366,
+    "lo": 0.0074429785146019126,
+    "hi": 0.09570613493323905,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|EARLY|yn|N": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 0.05004583614783364,
+    "lo": -0.030818845323828118,
+    "hi": 0.0901702460446369,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|EARLY|br|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.6196951074886259,
+    "lo": 1.1315168162567866,
+    "hi": 2.051612588594837,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|EARLY|let|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 2.2969688702799838,
+    "lo": 2.2377141461958954,
+    "hi": 2.343003772630514,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|LATE|prod1|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.914125838661705,
+    "lo": 1.6121591700752531,
+    "hi": 2.2122268601428603,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|LATE|prod1|N": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.9481860450650785,
+    "lo": 1.7332882029837444,
+    "hi": 2.1266428993303874,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|LATE|prod1|DN": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.8230894340301884,
+    "lo": 1.5395846949972716,
+    "hi": 2.150641181075632,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|LATE|prod2|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.8030101701844945,
+    "lo": 1.3289264325272983,
+    "hi": 2.347503156837986,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|LATE|prod2|N": {
+   "flip": {
+    "point": 0.5,
+    "lo": 0.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.580369848452848,
+    "lo": 0.930921308164375,
+    "hi": 2.327135360452566,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|LATE|prod2|DN": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.651413010759463,
+    "lo": 1.0850224273548723,
+    "hi": 2.312113261344334,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|LATE|prod3|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 1,
+    "n_items": 1
+   },
+   "closure": {
+    "point": 1.9321340075656948,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 1,
+    "n_items": 1
+   },
+   "n": 1,
+   "n_items": 1
+  },
+  "IX|LATE|prod3|N": {
+   "flip": null,
+   "closure": null,
+   "n": 0,
+   "n_items": 0
+  },
+  "IX|LATE|prod3|DN": {
+   "flip": {
+    "point": 1.0,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 1,
+    "n_items": 1
+   },
+   "closure": {
+    "point": 1.8924952256421725,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 1,
+    "n_items": 1
+   },
+   "n": 1,
+   "n_items": 1
+  },
+  "IX|LATE|prod|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 5,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.8736362706998158,
+    "lo": 1.4698332955863478,
+    "hi": 2.1655606466929793,
+    "n_units": 5,
+    "n_items": 2
+   },
+   "n": 5,
+   "n_items": 2
+  },
+  "IX|LATE|prod|N": {
+   "flip": {
+    "point": 0.75,
+    "lo": 0.5,
+    "hi": 1.0,
+    "n_units": 4,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.753637494071045,
+    "lo": 1.2762164653821333,
+    "hi": 2.2246338322285846,
+    "n_units": 4,
+    "n_items": 2
+   },
+   "n": 4,
+   "n_items": 2
+  },
+  "IX|LATE|prod|DN": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 5,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.7656186015202089,
+    "lo": 1.321476361435937,
+    "hi": 2.128435691699302,
+    "n_units": 5,
+    "n_items": 2
+   },
+   "n": 5,
+   "n_items": 2
+  },
+  "IX|LATE|ch|D": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 0.0028141768084003196,
+    "lo": -0.005613659755587987,
+    "hi": 0.011218781935206396,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|LATE|ch|N": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 0.0018553241327274443,
+    "lo": -0.011426442657090743,
+    "hi": 0.013214869601098982,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|LATE|yn|D": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 0.028748765613038376,
+    "lo": 0.021220758742743002,
+    "hi": 0.03678018940062325,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|LATE|yn|N": {
+   "flip": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 0.05017047830422328,
+    "lo": 0.02996450700836175,
+    "hi": 0.0908925583763731,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|LATE|br|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.8894150117515147,
+    "lo": 1.8840178956941929,
+    "hi": 1.89419012939723,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  },
+  "IX|LATE|let|D": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 2.3415136077619696,
+    "lo": 2.2905030876557,
+    "hi": 2.4071727954641022,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  }
+ },
+ "readings": {
+  "R1": {
+   "n_units": 4,
+   "n_items": 2,
+   "F_desc": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 4,
+    "n_items": 2
+   },
+   "F_name": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 4,
+    "n_items": 2
+   },
+   "d": {
+    "point": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_units": 4,
+    "n_items": 2
+   },
+   "label": "UNREADABLE"
+  },
+  "R2": {
+   "F1": {
+    "flip": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 2,
+     "n_items": 2
+    },
+    "closure": {
+     "point": 2.033837729668236,
+     "lo": 1.8147292329128069,
+     "hi": 2.2501412939117644,
+     "n_units": 2,
+     "n_items": 2
+    },
+    "n": 2,
+    "n_items": 2
+   },
+   "F2": {
+    "flip": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 2,
+     "n_items": 2
+    },
+    "closure": {
+     "point": 1.955533733910593,
+     "lo": 1.5971987953864117,
+     "hi": 2.3670873169622197,
+     "n_units": 2,
+     "n_items": 2
+    },
+    "n": 2,
+    "n_items": 2
+   },
+   "F3": {
+    "flip": {
+     "point": 1.0,
+     "lo": NaN,
+     "hi": NaN,
+     "n_units": 1,
+     "n_items": 1
+    },
+    "closure": {
+     "point": 2.0486721195597295,
+     "lo": NaN,
+     "hi": NaN,
+     "n_units": 1,
+     "n_items": 1
+    },
+    "n": 1,
+    "n_items": 1
+   },
+   "label": "UNREADABLE"
+  },
+  "R3": {
+   "n_items": 2,
+   "yn": {
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 2,
+     "n_items": 2
+    },
+    "closure": {
+     "point": 0.05024630822251112,
+     "lo": 0.014511051444764701,
+     "hi": 0.08837127227810118,
+     "n_units": 2,
+     "n_items": 2
+    },
+    "n": 2,
+    "n_items": 2
+   },
+   "free": {
+    "flip": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 2,
+     "n_items": 2
+    },
+    "closure": {
+     "point": 2.033837729668236,
+     "lo": 1.8147292329128069,
+     "hi": 2.2501412939117644,
+     "n_units": 2,
+     "n_items": 2
+    },
+    "n": 2,
+    "n_items": 2
+   },
+   "label": "UNREADABLE"
+  },
+  "H": 0.3,
+  "H_branch": "any other combination (unchanged)"
+ },
+ "cos_split": {
+  "median": 0.720935,
+  "high": {
+   "flip": {
+    "point": 1.0,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 2,
+    "n_items": 1
+   },
+   "closure": {
+    "point": 2.304489025288127,
+    "lo": NaN,
+    "hi": NaN,
+    "n_units": 2,
+    "n_items": 1
+   },
+   "n": 2,
+   "n_items": 1
+  },
+  "low": {
+   "flip": {
+    "point": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "closure": {
+    "point": 1.9247614315567962,
+    "lo": 1.8147292329128069,
+    "hi": 2.0486721195597295,
+    "n_units": 2,
+    "n_items": 2
+   },
+   "n": 2,
+   "n_items": 2
+  }
+ }
+}

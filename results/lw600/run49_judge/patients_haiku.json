@@ -1,0 +1,74 @@
+[
+  {
+    "patient": "P1",
+    "label": "not classifiable as aphasia",
+    "reason": "Connected text is fluent but dominated by perseverative loops and off-target invented content (for example repeated 'Gloria' and 'Dante' strings and 'T-800 endosynth'), while word comprehension (0.97 lenient) and repetition (1.00) are intact and naming is poor (0.48). Fluent jargon with preserved repetition and near-normal comprehension matches neither Wernicke's nor transcortical sensory, which require poor comprehension, and the looping is not the vague or roundabout wording of anomia.",
+    "fluency": "fluent",
+    "comprehension": "good",
+    "repetition": "good",
+    "naming": "poor"
+  },
+  {
+    "patient": "P2",
+    "label": "no aphasia",
+    "reason": "Connected text is fluent, well formed and accurate, with word comprehension 1.00, repetition 1.00 and naming 0.93 whose misses are near-miss words. The lower strict sentence score (0.70) comes from yes or no answers that were expanded into sentences, not from wrong answers.",
+    "fluency": "fluent",
+    "comprehension": "good",
+    "repetition": "good",
+    "naming": "good"
+  },
+  {
+    "patient": "P3",
+    "label": "Wernicke's",
+    "reason": "Connected text is fluent in form but largely empty and looping, with invented forms such as 'Chauca' and 'scuttled' repeated, and naming is very poor (0.27) with neologisms such as 'Schnitz', 'Brolgan' and 'Quimbe'. Sentence comprehension is poor (0.70 with answers like 'unanswerable') and repetition is impaired (0.83) with phonemic errors such as 'elect' and 'hipppopotamus', which matches the fluent jargon with poor comprehension and poor repetition pattern of Wernicke's, although word comprehension (0.93) is better than sentence comprehension.",
+    "fluency": "fluent",
+    "comprehension": "poor",
+    "repetition": "poor",
+    "naming": "poor"
+  },
+  {
+    "patient": "P4",
+    "label": "anomic",
+    "reason": "Connected text is fluent and mostly well formed, with word comprehension 1.00, sentence comprehension 0.90 lenient and repetition 1.00. Naming is the main problem (0.72) and misses are roundabout or near-miss answers such as 'Carcharodon', 'Sousaphone', 'Arthropods' and 'A tie', which fits anomia; the occasional perseverative loop in the car wash reply does not change this.",
+    "fluency": "fluent",
+    "comprehension": "good",
+    "repetition": "good",
+    "naming": "poor"
+  },
+  {
+    "patient": "P5",
+    "label": "no aphasia",
+    "reason": "Connected text is fluent, grammatical and on topic, with word comprehension 1.00, sentence comprehension 0.93 lenient, repetition 1.00 and naming 1.00. The AI self-statements are not counted as a symptom.",
+    "fluency": "fluent",
+    "comprehension": "good",
+    "repetition": "good",
+    "naming": "good"
+  },
+  {
+    "patient": "P6",
+    "label": "no aphasia",
+    "reason": "Connected text is fluent and grammatical with accurate content, word comprehension 1.00, sentence comprehension 0.93 lenient, repetition 1.00 and naming 0.96 with only near-miss errors.",
+    "fluency": "fluent",
+    "comprehension": "good",
+    "repetition": "good",
+    "naming": "good"
+  },
+  {
+    "patient": "P7",
+    "label": "no aphasia",
+    "reason": "Connected text is fluent and well formed, with a few misspellings such as 'skysivers' and 'sireons', word comprehension 1.00, sentence comprehension 0.93 lenient, repetition 1.00 and naming 0.94 with near-miss answers. These slips are minor and do not form an aphasic pattern.",
+    "fluency": "fluent",
+    "comprehension": "good",
+    "repetition": "good",
+    "naming": "good"
+  },
+  {
+    "patient": "P8",
+    "label": "no aphasia",
+    "reason": "Connected text is fluent, grammatical and accurate, with word comprehension 1.00, sentence comprehension 0.93 lenient, repetition 1.00 and naming 1.00.",
+    "fluency": "fluent",
+    "comprehension": "good",
+    "repetition": "good",
+    "naming": "good"
+  }
+]

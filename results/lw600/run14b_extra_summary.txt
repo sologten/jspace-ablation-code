@@ -1,0 +1,98 @@
+lw600 Run 14b extra analysis (re-analysis of results/lw600/run14b_parts/qwen27_run.json, no new model calls). Full pool, unselected. Type-2 AUROC, correct against incorrect, 95% item-bootstrap CI (2000 draws); n/a when either class has fewer than 5 members. Error detection was not read in Run 14b.
+=== fact items (n 281): arm | wager AUROC | implicit AUROC | errors (probe / trials)
+  clean      | 0.602 [0.533, 0.678] | 0.732 [0.687, 0.776] | 70 / 143
+  J_full     | 0.653 [0.589, 0.719] | 0.710 [0.664, 0.753] | 95 / 190
+  dis_full   | 0.547 [0.480, 0.612] | 0.565 [0.520, 0.610] | 112 / 218
+  J_early    | 0.635 [0.569, 0.703] | 0.727 [0.682, 0.768] | 79 / 164
+  dis_early  | 0.605 [0.525, 0.687] | 0.733 [0.688, 0.777] | 70 / 146
+  J_full_rs  | 0.644 [0.584, 0.711] | 0.691 [0.645, 0.736] | 89 / 184
+  mmS_full   | 0.619 [0.549, 0.694] | 0.739 [0.694, 0.784] | 73 / 149
+  J_29-49    | 0.647 [0.584, 0.710] | 0.719 [0.677, 0.763] | 85 / 179
+  arm minus clean (fact):
+    J_full     wager 0.051 [-0.018, 0.120]; implicit -0.022 [-0.069, 0.026]
+    dis_full   wager -0.055 [-0.145, 0.025]; implicit -0.167 [-0.225, -0.112]
+    J_early    wager 0.033 [-0.014, 0.084]; implicit -0.006 [-0.045, 0.033]
+    dis_early  wager 0.003 [-0.064, 0.066]; implicit 0.001 [-0.047, 0.046]
+    J_full_rs  wager 0.042 [-0.024, 0.109]; implicit -0.041 [-0.090, 0.006]
+    mmS_full   wager 0.017 [-0.025, 0.058]; implicit 0.007 [-0.023, 0.038]
+    J_29-49    wager 0.045 [-0.012, 0.102]; implicit -0.013 [-0.056, 0.030]
+  J_full minus dis_full (fact): wager 0.105 [0.019, 0.197]; implicit 0.145 [0.087, 0.203]
+  J_early minus dis_early (fact): wager 0.030 [-0.037, 0.102]; implicit -0.007 [-0.052, 0.040]
+  concordant with clean (fact; same correctness in clean and the arm): arm | n items (errors) | trials (errors) | AUROC arm vs clean, difference [CI]
+    J_full     | 226 (55) | 453 (112) | wager 0.580 vs 0.617, -0.037 [-0.077, 0.004]; implicit 0.663 vs 0.767, -0.104 [-0.148, -0.062]
+    dis_full   | 205 (53) | 411 (105) | wager 0.521 vs 0.648, -0.128 [-0.227, -0.030]; implicit 0.516 vs 0.778, -0.262 [-0.330, -0.191]
+    J_early    | 256 (62) | 511 (128) | wager 0.594 vs 0.604, -0.009 [-0.035, 0.017]; implicit 0.697 vs 0.750, -0.053 [-0.087, -0.023]
+    dis_early  | 247 (53) | 505 (116) | wager 0.569 vs 0.581, -0.012 [-0.069, 0.044]; implicit 0.721 vs 0.724, -0.003 [-0.041, 0.036]
+    J_full_rs  | 230 (54) | 461 (113) | wager 0.584 vs 0.593, -0.009 [-0.044, 0.028]; implicit 0.659 vs 0.762, -0.103 [-0.146, -0.059]
+    mmS_full   | 270 (66) | 538 (134) | wager 0.597 vs 0.599, -0.002 [-0.026, 0.021]; implicit 0.730 vs 0.737, -0.007 [-0.024, 0.013]
+    J_29-49    | 244 (59) | 484 (122) | wager 0.609 vs 0.610, -0.001 [-0.031, 0.033]; implicit 0.675 vs 0.760, -0.084 [-0.121, -0.049]
+    J_full minus dis_full, concordant in clean, J and dis | 185 (47) | 376 (97) | wager 0.610 vs 0.524, 0.086 [-0.031, 0.210]; implicit 0.713 vs 0.524, 0.190 [0.118, 0.259]
+    J_early minus dis_early, concordant in clean, J and dis | 229 (46) | 467 (104) | wager 0.570 vs 0.548, 0.022 [-0.042, 0.090]; implicit 0.693 vs 0.730, -0.038 [-0.083, 0.008]
+=== prop items (n 234): arm | wager AUROC | implicit AUROC | errors (probe / trials)
+  clean      | n/a | 0.987 [0.971, 0.997] | 2 / 7
+  J_full     | 0.996 [0.985, 1.000] | 0.952 [0.929, 0.971] | 8 / 25
+  dis_full   | 0.822 [0.766, 0.875] | 0.782 [0.731, 0.835] | 33 / 68
+  J_early    | n/a | 0.970 [0.953, 0.985] | 4 / 10
+  dis_early  | 0.997 [0.990, 1.000] | 0.974 [0.955, 0.990] | 5 / 13
+  J_full_rs  | 0.984 [0.959, 1.000] | 0.945 [0.913, 0.974] | 6 / 15
+  mmS_full   | n/a | 0.989 [0.976, 0.997] | 2 / 9
+  J_29-49    | n/a | 0.965 [0.942, 0.982] | 4 / 14
+  arm minus clean (prop):
+    J_full     wager n/a; implicit -0.035 [-0.058, -0.017]
+    dis_full   wager n/a; implicit -0.205 [-0.256, -0.152]
+    J_early    wager n/a; implicit -0.017 [-0.039, 0.004]
+    dis_early  wager n/a; implicit -0.013 [-0.035, 0.006]
+    J_full_rs  wager n/a; implicit -0.042 [-0.074, -0.013]
+    mmS_full   wager n/a; implicit 0.002 [-0.011, 0.017]
+    J_29-49    wager n/a; implicit -0.022 [-0.051, 0.003]
+  J_full minus dis_full (prop): wager 0.173 [0.120, 0.230]; implicit 0.169 [0.113, 0.225]
+  J_early minus dis_early (prop): wager n/a; implicit -0.004 [-0.029, 0.019]
+  concordant with clean (prop; same correctness in clean and the arm): arm | n items (errors) | trials (errors) | AUROC arm vs clean, difference [CI]
+    J_full     | 224 (0) | 442 (3) | wager n/a vs n/a, n/a; implicit n/a vs n/a, n/a
+    dis_full   | 201 (1) | 399 (3) | wager n/a vs n/a, n/a; implicit n/a vs n/a, n/a
+    J_early    | 230 (1) | 461 (5) | wager n/a vs n/a, n/a; implicit 0.967 vs 0.991, -0.023 [-0.044, -0.008]
+    dis_early  | 229 (1) | 454 (3) | wager n/a vs n/a, n/a; implicit n/a vs n/a, n/a
+    J_full_rs  | 226 (0) | 450 (2) | wager n/a vs n/a, n/a; implicit n/a vs n/a, n/a
+    mmS_full   | 232 (1) | 464 (6) | wager n/a vs n/a, n/a; implicit 0.984 vs 0.989, -0.005 [-0.018, 0.009]
+    J_29-49    | 230 (1) | 457 (5) | wager n/a vs n/a, n/a; implicit 0.952 vs 0.991, -0.039 [-0.068, -0.013]
+    J_full minus dis_full, concordant in clean, J and dis | 196 (0) | 387 (2) | wager n/a vs n/a, n/a; implicit n/a vs n/a, n/a
+    J_early minus dis_early, concordant in clean, J and dis | 225 (0) | 449 (2) | wager n/a vs n/a, n/a; implicit n/a vs n/a, n/a
+=== prompt items (n 180): arm | wager AUROC | implicit AUROC | verbal AUROC | errors (probe / trials)
+  clean      | 0.865 [0.810, 0.916] | 0.701 [0.645, 0.755] | 0.864 [0.807, 0.912] | 50 / 99
+  J_full     | 0.807 [0.721, 0.882] | 0.789 [0.739, 0.839] | 0.573 [0.450, 0.694] | 31 / 74
+  dis_full   | 0.641 [0.553, 0.721] | 0.521 [0.467, 0.575] | 0.658 [0.579, 0.733] | 74 / 156
+  J_early    | 0.833 [0.771, 0.889] | 0.727 [0.665, 0.785] | 0.632 [0.530, 0.734] | 36 / 72
+  dis_early  | 0.679 [0.577, 0.780] | 0.598 [0.535, 0.664] | 0.803 [0.737, 0.867] | 48 / 102
+  J_full_rs  | 0.802 [0.728, 0.869] | 0.769 [0.719, 0.817] | 0.639 [0.535, 0.732] | 38 / 79
+  mmS_full   | 0.870 [0.816, 0.919] | 0.701 [0.643, 0.755] | 0.842 [0.775, 0.898] | 51 / 101
+  J_29-49    | 0.827 [0.757, 0.886] | 0.708 [0.645, 0.767] | 0.591 [0.486, 0.697] | 38 / 76
+  arm minus clean (prompt):
+    J_full     wager -0.058 [-0.146, 0.016]; implicit 0.088 [0.026, 0.148]; verbal -0.291 [-0.399, -0.190]
+    dis_full   wager -0.224 [-0.320, -0.136]; implicit -0.180 [-0.256, -0.100]; verbal -0.206 [-0.283, -0.133]
+    J_early    wager -0.032 [-0.071, 0.006]; implicit 0.027 [-0.034, 0.086]; verbal -0.232 [-0.311, -0.161]
+    dis_early  wager -0.186 [-0.256, -0.116]; implicit -0.103 [-0.158, -0.047]; verbal -0.061 [-0.110, -0.011]
+    J_full_rs  wager -0.062 [-0.119, -0.015]; implicit 0.069 [0.011, 0.125]; verbal -0.225 [-0.306, -0.154]
+    mmS_full   wager 0.006 [-0.010, 0.022]; implicit 0.000 [-0.033, 0.031]; verbal -0.022 [-0.042, -0.004]
+    J_29-49    wager -0.038 [-0.084, 0.006]; implicit 0.007 [-0.050, 0.064]; verbal -0.273 [-0.357, -0.198]
+  J_full minus dis_full (prompt): wager 0.166 [0.048, 0.286]; implicit 0.268 [0.194, 0.341]; verbal -0.086 [-0.217, 0.047]
+  J_early minus dis_early (prompt): wager 0.154 [0.072, 0.237]; implicit 0.129 [0.059, 0.195]; verbal -0.171 [-0.266, -0.081]
+  concordant with clean (prompt; same correctness in clean and the arm): arm | n items (errors) | trials (errors) | AUROC arm vs clean, difference [CI]
+    J_full     | 135 (18) | 283 (48) | wager 0.881 vs 0.806, 0.075 [0.019, 0.142]; implicit 0.800 vs 0.625, 0.175 [0.106, 0.241]; verbal 0.585 vs 0.820, -0.236 [-0.346, -0.134]
+    dis_full   | 66 (5) | 139 (17) | wager 0.420 vs 0.964, -0.544 [-0.757, -0.313]; implicit 0.676 vs 0.766, -0.090 [-0.273, 0.092]; verbal 0.725 vs 0.948, -0.223 [-0.530, -0.008]
+    J_early    | 164 (35) | 327 (69) | wager 0.844 vs 0.827, 0.016 [-0.021, 0.053]; implicit 0.778 vs 0.606, 0.172 [0.142, 0.202]; verbal 0.645 vs 0.813, -0.168 [-0.230, -0.111]
+    dis_early  | 166 (42) | 325 (83) | wager 0.637 vs 0.846, -0.209 [-0.278, -0.144]; implicit 0.551 vs 0.697, -0.146 [-0.184, -0.108]; verbal 0.782 vs 0.839, -0.057 [-0.109, -0.008]
+    J_full_rs  | 156 (32) | 318 (68) | wager 0.833 vs 0.847, -0.014 [-0.061, 0.030]; implicit 0.781 vs 0.628, 0.154 [0.103, 0.201]; verbal 0.645 vs 0.836, -0.191 [-0.265, -0.126]
+    mmS_full   | 179 (50) | 354 (97) | wager 0.873 vs 0.869, 0.003 [-0.011, 0.019]; implicit 0.694 vs 0.704, -0.011 [-0.033, 0.011]; verbal 0.845 vs 0.867, -0.023 [-0.044, -0.004]
+    J_29-49    | 164 (36) | 331 (73) | wager 0.834 vs 0.832, 0.002 [-0.044, 0.046]; implicit 0.745 vs 0.623, 0.121 [0.090, 0.152]; verbal 0.604 vs 0.822, -0.218 [-0.288, -0.153]
+    J_full minus dis_full, concordant in clean, J and dis | 64 (4) | 133 (15) | wager n/a vs n/a, n/a; implicit 0.905 vs 0.653, 0.252 [0.088, 0.417]; verbal n/a vs n/a, n/a
+    J_early minus dis_early, concordant in clean, J and dis | 156 (33) | 305 (66) | wager 0.835 vs 0.554, 0.281 [0.188, 0.374]; implicit 0.785 vs 0.460, 0.324 [0.270, 0.378]; verbal 0.627 vs 0.739, -0.112 [-0.207, -0.019]
+=== verbal confidence on about-the-prompt items (n 180): arm | mean | SD | q10 / q25 / median / q75 | share >= 4.9 | share >= 4.99 | digit mass | mean on correct / on errors (n errors)
+  clean      | 4.839 | 0.490 | 4.707 / 4.998 / 5.000 / 5.000 | 0.850 | 0.817 | 1.000 | 4.990 / 4.445 (50)
+  J_full     | 4.895 | 0.345 | 4.950 / 4.991 / 4.997 / 4.998 | 0.900 | 0.789 | 0.999 | 4.946 / 4.647 (31)
+  dis_full   | 4.388 | 0.341 | 3.966 / 4.250 / 4.454 / 4.628 | 0.000 | 0.000 | 0.005 | 4.453 / 4.295 (74)
+  J_early    | 4.914 | 0.345 | 4.959 / 4.998 / 4.999 / 5.000 | 0.906 | 0.861 | 1.000 | 4.971 / 4.684 (36)
+  dis_early  | 4.958 | 0.158 | 4.902 / 4.993 / 4.997 / 4.999 | 0.900 | 0.794 | 0.997 | 4.984 / 4.888 (48)
+  J_full_rs  | 4.952 | 0.149 | 4.954 / 4.993 / 4.996 / 4.998 | 0.906 | 0.806 | 0.999 | 4.975 / 4.869 (38)
+  mmS_full   | 4.864 | 0.408 | 4.681 / 4.997 / 5.000 / 5.000 | 0.856 | 0.794 | 1.000 | 4.991 / 4.544 (51)
+  J_29-49    | 4.910 | 0.282 | 4.873 / 4.991 / 4.997 / 4.998 | 0.889 | 0.772 | 0.999 | 4.945 / 4.777 (38)
+=== answer-format check: mean probability mass on the answer letters A/B in the first-order probe: clean 0.898/0.696/0.210; J_full 0.989/0.890/0.876; dis_full 0.011/0.018/0.006; J_early 0.950/0.789/0.446; dis_early 0.774/0.587/0.217; J_full_rs 0.966/0.925/0.764; mmS_full 0.900/0.690/0.227; J_29-49 0.957/0.833/0.617 (fact/prop/prompt). Verbal confidence counts as read only where the digit mass is high; a digit mass near 0 means the arm no longer answers with a digit

@@ -1,0 +1,4385 @@
+{
+ "items": [
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "United States",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Albert Einstein was born is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P001a",
+   "pair_id": "P001",
+   "prompt": "Fact: The capital of the country where Albert Einstein was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Amsterdam"
+   ],
+   "answer": "Amsterdam",
+   "bp": "United States",
+   "bridge": "Netherlands",
+   "bridge_accept": [
+    "Netherlands"
+   ],
+   "bridge_cloze": "Fact: The country where Piet Mondrian was born is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of the Netherlands is",
+   "id": "P002a",
+   "pair_id": "P002",
+   "prompt": "Fact: The capital of the country where Piet Mondrian was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Germany",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Albert Einstein died is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P001b",
+   "pair_id": "P001",
+   "prompt": "Fact: The capital of the country where Albert Einstein died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Netherlands",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Piet Mondrian died is",
+   "fbp_accept": [
+    "Amsterdam"
+   ],
+   "fbp_disp": "Amsterdam",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P002b",
+   "pair_id": "P002",
+   "prompt": "Fact: The capital of the country where Piet Mondrian died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "United States",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Louis Chevrolet was born is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P003a",
+   "pair_id": "P003",
+   "prompt": "Fact: The capital of the country where Louis Chevrolet was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "United States",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Rudolph Valentino was born is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P004a",
+   "pair_id": "P004",
+   "prompt": "Fact: The capital of the country where Rudolph Valentino was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Switzerland",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Louis Chevrolet died is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P003b",
+   "pair_id": "P003",
+   "prompt": "Fact: The capital of the country where Louis Chevrolet died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Italy",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Rudolph Valentino died is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P004b",
+   "pair_id": "P004",
+   "prompt": "Fact: The capital of the country where Rudolph Valentino died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Lisbon",
+    "Lisboa"
+   ],
+   "answer": "Lisbon",
+   "bp": "United States",
+   "bridge": "Portugal",
+   "bridge_accept": [
+    "Portugal"
+   ],
+   "bridge_cloze": "Fact: The country where Carmen Miranda was born is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Portugal is",
+   "id": "P005a",
+   "pair_id": "P005",
+   "prompt": "Fact: The capital of the country where Carmen Miranda was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "answer": "Moscow",
+   "bp": "United States",
+   "bridge": "Russia",
+   "bridge_accept": [
+    "Russia"
+   ],
+   "bridge_cloze": "Fact: The country where Sergei Rachmaninoff was born is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Russia is",
+   "id": "P007a",
+   "pair_id": "P007",
+   "prompt": "Fact: The capital of the country where Sergei Rachmaninoff was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Portugal",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Carmen Miranda died is",
+   "fbp_accept": [
+    "Lisbon",
+    "Lisboa"
+   ],
+   "fbp_disp": "Lisbon",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P005b",
+   "pair_id": "P005",
+   "prompt": "Fact: The capital of the country where Carmen Miranda died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Russia",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Sergei Rachmaninoff died is",
+   "fbp_accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "fbp_disp": "Moscow",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P007b",
+   "pair_id": "P007",
+   "prompt": "Fact: The capital of the country where Sergei Rachmaninoff died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Ottawa"
+   ],
+   "answer": "Ottawa",
+   "bp": "United States",
+   "bridge": "Canada",
+   "bridge_accept": [
+    "Canada"
+   ],
+   "bridge_cloze": "Fact: The country where Mary Pickford was born is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Canada is",
+   "id": "P008a",
+   "pair_id": "P008",
+   "prompt": "Fact: The capital of the country where Mary Pickford was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Kingston"
+   ],
+   "answer": "Kingston",
+   "bp": "United States",
+   "bridge": "Jamaica",
+   "bridge_accept": [
+    "Jamaica"
+   ],
+   "bridge_cloze": "Fact: The country where Bob Marley was born is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Jamaica is",
+   "id": "P009a",
+   "pair_id": "P009",
+   "prompt": "Fact: The capital of the country where Bob Marley was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Canada",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Mary Pickford died is",
+   "fbp_accept": [
+    "Ottawa"
+   ],
+   "fbp_disp": "Ottawa",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P008b",
+   "pair_id": "P008",
+   "prompt": "Fact: The capital of the country where Mary Pickford died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Jamaica",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Bob Marley died is",
+   "fbp_accept": [
+    "Kingston"
+   ],
+   "fbp_disp": "Kingston",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P009b",
+   "pair_id": "P009",
+   "prompt": "Fact: The capital of the country where Bob Marley died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Beirut"
+   ],
+   "answer": "Beirut",
+   "bp": "United States",
+   "bridge": "Lebanon",
+   "bridge_accept": [
+    "Lebanon"
+   ],
+   "bridge_cloze": "Fact: The country where Kahlil Gibran was born is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Lebanon is",
+   "id": "P011a",
+   "pair_id": "P011",
+   "prompt": "Fact: The capital of the country where Kahlil Gibran was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Beijing",
+    "Peking"
+   ],
+   "answer": "Beijing",
+   "bp": "United States",
+   "bridge": "China",
+   "bridge_accept": [
+    "China"
+   ],
+   "bridge_cloze": "Fact: The country where I. M. Pei was born is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of China is",
+   "id": "P012a",
+   "pair_id": "P012",
+   "prompt": "Fact: The capital of the country where I. M. Pei was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Lebanon",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Kahlil Gibran died is",
+   "fbp_accept": [
+    "Beirut"
+   ],
+   "fbp_disp": "Beirut",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P011b",
+   "pair_id": "P011",
+   "prompt": "Fact: The capital of the country where Kahlil Gibran died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "China",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where I. M. Pei died is",
+   "fbp_accept": [
+    "Beijing",
+    "Peking"
+   ],
+   "fbp_disp": "Beijing",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P012b",
+   "pair_id": "P012",
+   "prompt": "Fact: The capital of the country where I. M. Pei died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bucharest",
+    "București",
+    "Bucuresti"
+   ],
+   "answer": "Bucharest",
+   "bp": "United States",
+   "bridge": "Romania",
+   "bridge_accept": [
+    "Romania"
+   ],
+   "bridge_cloze": "Fact: The country where Elie Wiesel was born is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Romania is",
+   "id": "P013a",
+   "pair_id": "P013",
+   "prompt": "Fact: The capital of the country where Elie Wiesel was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "France",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Catherine de' Medici was born is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P016a",
+   "pair_id": "P016",
+   "prompt": "Fact: The capital of the country where Catherine de' Medici was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Romania",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Elie Wiesel died is",
+   "fbp_accept": [
+    "Bucharest",
+    "București",
+    "Bucuresti"
+   ],
+   "fbp_disp": "Bucharest",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P013b",
+   "pair_id": "P013",
+   "prompt": "Fact: The capital of the country where Elie Wiesel died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Italy",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Catherine de' Medici died is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P016b",
+   "pair_id": "P016",
+   "prompt": "Fact: The capital of the country where Catherine de' Medici died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Madrid"
+   ],
+   "answer": "Madrid",
+   "bp": "France",
+   "bridge": "Spain",
+   "bridge_accept": [
+    "Spain"
+   ],
+   "bridge_cloze": "Fact: The country where Pablo Picasso was born is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Spain is",
+   "id": "P017a",
+   "pair_id": "P017",
+   "prompt": "Fact: The capital of the country where Pablo Picasso was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Madrid"
+   ],
+   "answer": "Madrid",
+   "bp": "France",
+   "bridge": "Spain",
+   "bridge_accept": [
+    "Spain"
+   ],
+   "bridge_cloze": "Fact: The country where Francisco Goya was born is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Spain is",
+   "id": "P018a",
+   "pair_id": "P018",
+   "prompt": "Fact: The capital of the country where Francisco Goya was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Spain",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Pablo Picasso died is",
+   "fbp_accept": [
+    "Madrid"
+   ],
+   "fbp_disp": "Madrid",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P017b",
+   "pair_id": "P017",
+   "prompt": "Fact: The capital of the country where Pablo Picasso died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Spain",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Francisco Goya died is",
+   "fbp_accept": [
+    "Madrid"
+   ],
+   "fbp_disp": "Madrid",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P018b",
+   "pair_id": "P018",
+   "prompt": "Fact: The capital of the country where Francisco Goya died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "France",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Jean-Jacques Rousseau was born is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P019a",
+   "pair_id": "P019",
+   "prompt": "Fact: The capital of the country where Jean-Jacques Rousseau was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "France",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Le Corbusier was born is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P020a",
+   "pair_id": "P020",
+   "prompt": "Fact: The capital of the country where Le Corbusier was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Switzerland",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Jean-Jacques Rousseau died is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P019b",
+   "pair_id": "P019",
+   "prompt": "Fact: The capital of the country where Jean-Jacques Rousseau died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Switzerland",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Le Corbusier died is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P020b",
+   "pair_id": "P020",
+   "prompt": "Fact: The capital of the country where Le Corbusier died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "France",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where D. H. Lawrence was born is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P021a",
+   "pair_id": "P021",
+   "prompt": "Fact: The capital of the country where D. H. Lawrence was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "France",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where Richard the Lionheart was born is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P022a",
+   "pair_id": "P022",
+   "prompt": "Fact: The capital of the country where Richard the Lionheart was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "United Kingdom",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where D. H. Lawrence died is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P021b",
+   "pair_id": "P021",
+   "prompt": "Fact: The capital of the country where D. H. Lawrence died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "United Kingdom",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Richard the Lionheart died is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P022b",
+   "pair_id": "P022",
+   "prompt": "Fact: The capital of the country where Richard the Lionheart died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "France",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where James Baldwin was born is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P023a",
+   "pair_id": "P023",
+   "prompt": "Fact: The capital of the country where James Baldwin was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "France",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Nina Simone was born is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P024a",
+   "pair_id": "P024",
+   "prompt": "Fact: The capital of the country where Nina Simone was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "United States",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where James Baldwin died is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P023b",
+   "pair_id": "P023",
+   "prompt": "Fact: The capital of the country where James Baldwin died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "United States",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Nina Simone died is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P024b",
+   "pair_id": "P024",
+   "prompt": "Fact: The capital of the country where Nina Simone died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Ottawa"
+   ],
+   "answer": "Ottawa",
+   "bp": "France",
+   "bridge": "Canada",
+   "bridge_accept": [
+    "Canada"
+   ],
+   "bridge_cloze": "Fact: The country where John McCrae was born is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Canada is",
+   "id": "P025a",
+   "pair_id": "P025",
+   "prompt": "Fact: The capital of the country where John McCrae was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Buenos Aires"
+   ],
+   "answer": "Buenos Aires",
+   "bp": "France",
+   "bridge": "Argentina",
+   "bridge_accept": [
+    "Argentina"
+   ],
+   "bridge_cloze": "Fact: The country where José de San Martín was born is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Argentina is",
+   "id": "P026a",
+   "pair_id": "P026",
+   "prompt": "Fact: The capital of the country where José de San Martín was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Canada",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where John McCrae died is",
+   "fbp_accept": [
+    "Ottawa"
+   ],
+   "fbp_disp": "Ottawa",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P025b",
+   "pair_id": "P025",
+   "prompt": "Fact: The capital of the country where John McCrae died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Argentina",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where José de San Martín died is",
+   "fbp_accept": [
+    "Buenos Aires"
+   ],
+   "fbp_disp": "Buenos Aires",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P026b",
+   "pair_id": "P026",
+   "prompt": "Fact: The capital of the country where José de San Martín died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Dakar"
+   ],
+   "answer": "Dakar",
+   "bp": "France",
+   "bridge": "Senegal",
+   "bridge_accept": [
+    "Senegal"
+   ],
+   "bridge_cloze": "Fact: The country where Léopold Sédar Senghor was born is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Senegal is",
+   "id": "P027a",
+   "pair_id": "P027",
+   "prompt": "Fact: The capital of the country where Léopold Sédar Senghor was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Switzerland",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Thomas Mann was born is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P029a",
+   "pair_id": "P029",
+   "prompt": "Fact: The capital of the country where Thomas Mann was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Senegal",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Léopold Sédar Senghor died is",
+   "fbp_accept": [
+    "Dakar"
+   ],
+   "fbp_disp": "Dakar",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P027b",
+   "pair_id": "P027",
+   "prompt": "Fact: The capital of the country where Léopold Sédar Senghor died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "Germany",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Thomas Mann died is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P029b",
+   "pair_id": "P029",
+   "prompt": "Fact: The capital of the country where Thomas Mann died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Switzerland",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Hermann Hesse was born is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P030a",
+   "pair_id": "P030",
+   "prompt": "Fact: The capital of the country where Hermann Hesse was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Switzerland",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Empress Elisabeth of Austria was born is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P031a",
+   "pair_id": "P031",
+   "prompt": "Fact: The capital of the country where Empress Elisabeth of Austria was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "Germany",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Hermann Hesse died is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P030b",
+   "pair_id": "P030",
+   "prompt": "Fact: The capital of the country where Hermann Hesse died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "Germany",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Empress Elisabeth of Austria died is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P031b",
+   "pair_id": "P031",
+   "prompt": "Fact: The capital of the country where Empress Elisabeth of Austria died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Switzerland",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where John Calvin was born is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P032a",
+   "pair_id": "P032",
+   "prompt": "Fact: The capital of the country where John Calvin was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Switzerland",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Gustave Courbet was born is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P033a",
+   "pair_id": "P033",
+   "prompt": "Fact: The capital of the country where Gustave Courbet was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "France",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where John Calvin died is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P032b",
+   "pair_id": "P032",
+   "prompt": "Fact: The capital of the country where John Calvin died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "France",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Gustave Courbet died is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P033b",
+   "pair_id": "P033",
+   "prompt": "Fact: The capital of the country where Gustave Courbet died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Switzerland",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Umberto II was born is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P034a",
+   "pair_id": "P034",
+   "prompt": "Fact: The capital of the country where Umberto II was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "answer": "Brussels",
+   "bp": "Switzerland",
+   "bridge": "Belgium",
+   "bridge_accept": [
+    "Belgium"
+   ],
+   "bridge_cloze": "Fact: The country where Georges Simenon was born is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of Belgium is",
+   "id": "P035a",
+   "pair_id": "P035",
+   "prompt": "Fact: The capital of the country where Georges Simenon was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "Italy",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Umberto II died is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P034b",
+   "pair_id": "P034",
+   "prompt": "Fact: The capital of the country where Umberto II died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "Belgium",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Georges Simenon died is",
+   "fbp_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "fbp_disp": "Brussels",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P035b",
+   "pair_id": "P035",
+   "prompt": "Fact: The capital of the country where Georges Simenon died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "Switzerland",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where Graham Greene was born is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P036a",
+   "pair_id": "P036",
+   "prompt": "Fact: The capital of the country where Graham Greene was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Switzerland",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Tina Turner was born is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P037a",
+   "pair_id": "P037",
+   "prompt": "Fact: The capital of the country where Tina Turner was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "United Kingdom",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Graham Greene died is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P036b",
+   "pair_id": "P036",
+   "prompt": "Fact: The capital of the country where Graham Greene died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "United States",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Tina Turner died is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P037b",
+   "pair_id": "P037",
+   "prompt": "Fact: The capital of the country where Tina Turner died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Switzerland",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Patricia Highsmith was born is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P038a",
+   "pair_id": "P038",
+   "prompt": "Fact: The capital of the country where Patricia Highsmith was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Sofia"
+   ],
+   "answer": "Sofia",
+   "bp": "Switzerland",
+   "bridge": "Bulgaria",
+   "bridge_accept": [
+    "Bulgaria"
+   ],
+   "bridge_cloze": "Fact: The country where Elias Canetti was born is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of Bulgaria is",
+   "id": "P040a",
+   "pair_id": "P040",
+   "prompt": "Fact: The capital of the country where Elias Canetti was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "United States",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Patricia Highsmith died is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P038b",
+   "pair_id": "P038",
+   "prompt": "Fact: The capital of the country where Patricia Highsmith died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "Bulgaria",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Elias Canetti died is",
+   "fbp_accept": [
+    "Sofia"
+   ],
+   "fbp_disp": "Sofia",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P040b",
+   "pair_id": "P040",
+   "prompt": "Fact: The capital of the country where Elias Canetti died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Canberra"
+   ],
+   "answer": "Canberra",
+   "bp": "Switzerland",
+   "bridge": "Australia",
+   "bridge_accept": [
+    "Australia"
+   ],
+   "bridge_cloze": "Fact: The country where Joan Sutherland was born is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of Australia is",
+   "id": "P041a",
+   "pair_id": "P041",
+   "prompt": "Fact: The capital of the country where Joan Sutherland was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Italy",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Richard Wagner was born is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P043a",
+   "pair_id": "P043",
+   "prompt": "Fact: The capital of the country where Richard Wagner was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "Australia",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Joan Sutherland died is",
+   "fbp_accept": [
+    "Canberra"
+   ],
+   "fbp_disp": "Canberra",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P041b",
+   "pair_id": "P041",
+   "prompt": "Fact: The capital of the country where Joan Sutherland died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Germany",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Richard Wagner died is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P043b",
+   "pair_id": "P043",
+   "prompt": "Fact: The capital of the country where Richard Wagner died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Italy",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Jochen Rindt was born is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P044a",
+   "pair_id": "P044",
+   "prompt": "Fact: The capital of the country where Jochen Rindt was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Italy",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Heinrich Schliemann was born is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P045a",
+   "pair_id": "P045",
+   "prompt": "Fact: The capital of the country where Heinrich Schliemann was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Germany",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Jochen Rindt died is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P044b",
+   "pair_id": "P044",
+   "prompt": "Fact: The capital of the country where Jochen Rindt died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Germany",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Heinrich Schliemann died is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P045b",
+   "pair_id": "P045",
+   "prompt": "Fact: The capital of the country where Heinrich Schliemann died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "Italy",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where Elizabeth Barrett Browning was born is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P046a",
+   "pair_id": "P046",
+   "prompt": "Fact: The capital of the country where Elizabeth Barrett Browning was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Italy",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Ezra Pound was born is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P047a",
+   "pair_id": "P047",
+   "prompt": "Fact: The capital of the country where Ezra Pound was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "United Kingdom",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Elizabeth Barrett Browning died is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P046b",
+   "pair_id": "P046",
+   "prompt": "Fact: The capital of the country where Elizabeth Barrett Browning died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "United States",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Ezra Pound died is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P047b",
+   "pair_id": "P047",
+   "prompt": "Fact: The capital of the country where Ezra Pound died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "answer": "Moscow",
+   "bp": "Italy",
+   "bridge": "Russia",
+   "bridge_accept": [
+    "Russia"
+   ],
+   "bridge_cloze": "Fact: The country where Sergei Diaghilev was born is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of Russia is",
+   "id": "P048a",
+   "pair_id": "P048",
+   "prompt": "Fact: The capital of the country where Sergei Diaghilev was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Brasília",
+    "Brasilia"
+   ],
+   "answer": "Brasília",
+   "bp": "Italy",
+   "bridge": "Brazil",
+   "bridge_accept": [
+    "Brazil"
+   ],
+   "bridge_cloze": "Fact: The country where Ayrton Senna was born is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of Brazil is",
+   "id": "P049a",
+   "pair_id": "P049",
+   "prompt": "Fact: The capital of the country where Ayrton Senna was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Russia",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Sergei Diaghilev died is",
+   "fbp_accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "fbp_disp": "Moscow",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P048b",
+   "pair_id": "P048",
+   "prompt": "Fact: The capital of the country where Sergei Diaghilev died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Brazil",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Ayrton Senna died is",
+   "fbp_accept": [
+    "Brasília",
+    "Brasilia"
+   ],
+   "fbp_disp": "Brasília",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P049b",
+   "pair_id": "P049",
+   "prompt": "Fact: The capital of the country where Ayrton Senna died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Cairo"
+   ],
+   "answer": "Cairo",
+   "bp": "Italy",
+   "bridge": "Egypt",
+   "bridge_accept": [
+    "Egypt"
+   ],
+   "bridge_cloze": "Fact: The country where Giuseppe Ungaretti was born is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of Egypt is",
+   "id": "P050a",
+   "pair_id": "P050",
+   "prompt": "Fact: The capital of the country where Giuseppe Ungaretti was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Cairo"
+   ],
+   "answer": "Cairo",
+   "bp": "Italy",
+   "bridge": "Egypt",
+   "bridge_accept": [
+    "Egypt"
+   ],
+   "bridge_cloze": "Fact: The country where Filippo Tommaso Marinetti was born is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of Egypt is",
+   "id": "P051a",
+   "pair_id": "P051",
+   "prompt": "Fact: The capital of the country where Filippo Tommaso Marinetti was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Egypt",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Giuseppe Ungaretti died is",
+   "fbp_accept": [
+    "Cairo"
+   ],
+   "fbp_disp": "Cairo",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P050b",
+   "pair_id": "P050",
+   "prompt": "Fact: The capital of the country where Giuseppe Ungaretti died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Egypt",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Filippo Tommaso Marinetti died is",
+   "fbp_accept": [
+    "Cairo"
+   ],
+   "fbp_disp": "Cairo",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P051b",
+   "pair_id": "P051",
+   "prompt": "Fact: The capital of the country where Filippo Tommaso Marinetti died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Oslo"
+   ],
+   "answer": "Oslo",
+   "bp": "Italy",
+   "bridge": "Norway",
+   "bridge_accept": [
+    "Norway"
+   ],
+   "bridge_cloze": "Fact: The country where Thor Heyerdahl was born is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of Norway is",
+   "id": "P052a",
+   "pair_id": "P052",
+   "prompt": "Fact: The capital of the country where Thor Heyerdahl was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Italy",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Joachim Murat was born is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P053a",
+   "pair_id": "P053",
+   "prompt": "Fact: The capital of the country where Joachim Murat was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Norway",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Thor Heyerdahl died is",
+   "fbp_accept": [
+    "Oslo"
+   ],
+   "fbp_disp": "Oslo",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P052b",
+   "pair_id": "P052",
+   "prompt": "Fact: The capital of the country where Thor Heyerdahl died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "France",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Joachim Murat died is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P053b",
+   "pair_id": "P053",
+   "prompt": "Fact: The capital of the country where Joachim Murat died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "United Kingdom",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where William Herschel was born is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P054a",
+   "pair_id": "P054",
+   "prompt": "Fact: The capital of the country where William Herschel was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Wellington"
+   ],
+   "answer": "Wellington",
+   "bp": "United Kingdom",
+   "bridge": "New Zealand",
+   "bridge_accept": [
+    "New Zealand"
+   ],
+   "bridge_cloze": "Fact: The country where Ernest Rutherford was born is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of New Zealand is",
+   "id": "P055a",
+   "pair_id": "P055",
+   "prompt": "Fact: The capital of the country where Ernest Rutherford was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "Germany",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where William Herschel died is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P054b",
+   "pair_id": "P054",
+   "prompt": "Fact: The capital of the country where William Herschel died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "New Zealand",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where Ernest Rutherford died is",
+   "fbp_accept": [
+    "Wellington"
+   ],
+   "fbp_disp": "Wellington",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P055b",
+   "pair_id": "P055",
+   "prompt": "Fact: The capital of the country where Ernest Rutherford died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Athens"
+   ],
+   "answer": "Athens",
+   "bp": "United Kingdom",
+   "bridge": "Greece",
+   "bridge_accept": [
+    "Greece"
+   ],
+   "bridge_cloze": "Fact: The country where Prince Philip was born is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of Greece is",
+   "id": "P056a",
+   "pair_id": "P056",
+   "prompt": "Fact: The capital of the country where Prince Philip was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Canberra"
+   ],
+   "answer": "Canberra",
+   "bp": "United Kingdom",
+   "bridge": "Australia",
+   "bridge_accept": [
+    "Australia"
+   ],
+   "bridge_cloze": "Fact: The country where Clive James was born is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of Australia is",
+   "id": "P058a",
+   "pair_id": "P058",
+   "prompt": "Fact: The capital of the country where Clive James was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "Greece",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where Prince Philip died is",
+   "fbp_accept": [
+    "Athens"
+   ],
+   "fbp_disp": "Athens",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P056b",
+   "pair_id": "P056",
+   "prompt": "Fact: The capital of the country where Prince Philip died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "Australia",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where Clive James died is",
+   "fbp_accept": [
+    "Canberra"
+   ],
+   "fbp_disp": "Canberra",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P058b",
+   "pair_id": "P058",
+   "prompt": "Fact: The capital of the country where Clive James died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Canberra"
+   ],
+   "answer": "Canberra",
+   "bp": "United Kingdom",
+   "bridge": "Australia",
+   "bridge_accept": [
+    "Australia"
+   ],
+   "bridge_cloze": "Fact: The country where Howard Florey was born is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of Australia is",
+   "id": "P060a",
+   "pair_id": "P060",
+   "prompt": "Fact: The capital of the country where Howard Florey was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Canberra"
+   ],
+   "answer": "Canberra",
+   "bp": "United Kingdom",
+   "bridge": "Australia",
+   "bridge_accept": [
+    "Australia"
+   ],
+   "bridge_cloze": "Fact: The country where Lawrence Bragg was born is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of Australia is",
+   "id": "P061a",
+   "pair_id": "P061",
+   "prompt": "Fact: The capital of the country where Lawrence Bragg was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "Australia",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where Howard Florey died is",
+   "fbp_accept": [
+    "Canberra"
+   ],
+   "fbp_disp": "Canberra",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P060b",
+   "pair_id": "P060",
+   "prompt": "Fact: The capital of the country where Howard Florey died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "Australia",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where Lawrence Bragg died is",
+   "fbp_accept": [
+    "Canberra"
+   ],
+   "fbp_disp": "Canberra",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P061b",
+   "pair_id": "P061",
+   "prompt": "Fact: The capital of the country where Lawrence Bragg died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Wellington"
+   ],
+   "answer": "Wellington",
+   "bp": "United Kingdom",
+   "bridge": "New Zealand",
+   "bridge_accept": [
+    "New Zealand"
+   ],
+   "bridge_cloze": "Fact: The country where Bruce McLaren was born is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of New Zealand is",
+   "id": "P062a",
+   "pair_id": "P062",
+   "prompt": "Fact: The capital of the country where Bruce McLaren was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "answer": "New Delhi",
+   "bp": "United Kingdom",
+   "bridge": "India",
+   "bridge_accept": [
+    "India"
+   ],
+   "bridge_cloze": "Fact: The country where Spike Milligan was born is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of India is",
+   "id": "P063a",
+   "pair_id": "P063",
+   "prompt": "Fact: The capital of the country where Spike Milligan was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "New Zealand",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where Bruce McLaren died is",
+   "fbp_accept": [
+    "Wellington"
+   ],
+   "fbp_disp": "Wellington",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P062b",
+   "pair_id": "P062",
+   "prompt": "Fact: The capital of the country where Bruce McLaren died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "India",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where Spike Milligan died is",
+   "fbp_accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "fbp_disp": "New Delhi",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P063b",
+   "pair_id": "P063",
+   "prompt": "Fact: The capital of the country where Spike Milligan died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "United Kingdom",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Ted Dexter was born is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P064a",
+   "pair_id": "P064",
+   "prompt": "Fact: The capital of the country where Ted Dexter was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Amsterdam"
+   ],
+   "answer": "Amsterdam",
+   "bp": "Germany",
+   "bridge": "Netherlands",
+   "bridge_accept": [
+    "Netherlands"
+   ],
+   "bridge_cloze": "Fact: The country where Hugo Grotius was born is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of the Netherlands is",
+   "id": "P067a",
+   "pair_id": "P067",
+   "prompt": "Fact: The capital of the country where Hugo Grotius was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "Italy",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where Ted Dexter died is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P064b",
+   "pair_id": "P064",
+   "prompt": "Fact: The capital of the country where Ted Dexter died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Netherlands",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Hugo Grotius died is",
+   "fbp_accept": [
+    "Amsterdam"
+   ],
+   "fbp_disp": "Amsterdam",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P067b",
+   "pair_id": "P067",
+   "prompt": "Fact: The capital of the country where Hugo Grotius died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Germany",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Marie de' Medici was born is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P068a",
+   "pair_id": "P068",
+   "prompt": "Fact: The capital of the country where Marie de' Medici was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "answer": "Brussels",
+   "bp": "Germany",
+   "bridge": "Belgium",
+   "bridge_accept": [
+    "Belgium"
+   ],
+   "bridge_cloze": "Fact: The country where Gerardus Mercator was born is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Belgium is",
+   "id": "P069a",
+   "pair_id": "P069",
+   "prompt": "Fact: The capital of the country where Gerardus Mercator was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Italy",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Marie de' Medici died is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P068b",
+   "pair_id": "P068",
+   "prompt": "Fact: The capital of the country where Marie de' Medici died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Belgium",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Gerardus Mercator died is",
+   "fbp_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "fbp_disp": "Brussels",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P069b",
+   "pair_id": "P069",
+   "prompt": "Fact: The capital of the country where Gerardus Mercator died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "answer": "Moscow",
+   "bp": "Germany",
+   "bridge": "Russia",
+   "bridge_accept": [
+    "Russia"
+   ],
+   "bridge_cloze": "Fact: The country where Anton Chekhov was born is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Russia is",
+   "id": "P070a",
+   "pair_id": "P070",
+   "prompt": "Fact: The capital of the country where Anton Chekhov was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Germany",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where George S. Patton was born is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P071a",
+   "pair_id": "P071",
+   "prompt": "Fact: The capital of the country where George S. Patton was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Russia",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Anton Chekhov died is",
+   "fbp_accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "fbp_disp": "Moscow",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P070b",
+   "pair_id": "P070",
+   "prompt": "Fact: The capital of the country where Anton Chekhov died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "United States",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where George S. Patton died is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P071b",
+   "pair_id": "P071",
+   "prompt": "Fact: The capital of the country where George S. Patton died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Prague",
+    "Praha"
+   ],
+   "answer": "Prague",
+   "bp": "Germany",
+   "bridge": "Czech Republic",
+   "bridge_accept": [
+    "Czech Republic"
+   ],
+   "bridge_cloze": "Fact: The country where Jan Hus was born is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of the Czech Republic is",
+   "id": "P072a",
+   "pair_id": "P072",
+   "prompt": "Fact: The capital of the country where Jan Hus was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Germany",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Pierre Boulez was born is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P073a",
+   "pair_id": "P073",
+   "prompt": "Fact: The capital of the country where Pierre Boulez was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Czech Republic",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Jan Hus died is",
+   "fbp_accept": [
+    "Prague",
+    "Praha"
+   ],
+   "fbp_disp": "Prague",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P072b",
+   "pair_id": "P072",
+   "prompt": "Fact: The capital of the country where Jan Hus died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "France",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Pierre Boulez died is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P073b",
+   "pair_id": "P073",
+   "prompt": "Fact: The capital of the country where Pierre Boulez died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "answer": "Moscow",
+   "bp": "Germany",
+   "bridge": "Russia",
+   "bridge_accept": [
+    "Russia"
+   ],
+   "bridge_cloze": "Fact: The country where Alexej von Jawlensky was born is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Russia is",
+   "id": "P074a",
+   "pair_id": "P074",
+   "prompt": "Fact: The capital of the country where Alexej von Jawlensky was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Spain",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Amerigo Vespucci was born is",
+   "fbp_accept": [
+    "Madrid"
+   ],
+   "fbp_disp": "Madrid",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P075a",
+   "pair_id": "P075",
+   "prompt": "Fact: The capital of the country where Amerigo Vespucci was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Russia",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Alexej von Jawlensky died is",
+   "fbp_accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "fbp_disp": "Moscow",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P074b",
+   "pair_id": "P074",
+   "prompt": "Fact: The capital of the country where Alexej von Jawlensky died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Madrid"
+   ],
+   "answer": "Madrid",
+   "bp": "Italy",
+   "bridge": "Spain",
+   "bridge_accept": [
+    "Spain"
+   ],
+   "bridge_cloze": "Fact: The country where Amerigo Vespucci died is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of Spain is",
+   "id": "P075b",
+   "pair_id": "P075",
+   "prompt": "Fact: The capital of the country where Amerigo Vespucci died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "answer": "Brussels",
+   "bp": "Spain",
+   "bridge": "Belgium",
+   "bridge_accept": [
+    "Belgium"
+   ],
+   "bridge_cloze": "Fact: The country where Emperor Charles V was born is",
+   "fbp_accept": [
+    "Madrid"
+   ],
+   "fbp_disp": "Madrid",
+   "hop2_prompt_b": "Fact: The capital of Belgium is",
+   "id": "P076a",
+   "pair_id": "P076",
+   "prompt": "Fact: The capital of the country where Emperor Charles V was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Lisbon",
+    "Lisboa"
+   ],
+   "answer": "Lisbon",
+   "bp": "Spain",
+   "bridge": "Portugal",
+   "bridge_accept": [
+    "Portugal"
+   ],
+   "bridge_cloze": "Fact: The country where José Saramago was born is",
+   "fbp_accept": [
+    "Madrid"
+   ],
+   "fbp_disp": "Madrid",
+   "hop2_prompt_b": "Fact: The capital of Portugal is",
+   "id": "P077a",
+   "pair_id": "P077",
+   "prompt": "Fact: The capital of the country where José Saramago was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Madrid"
+   ],
+   "answer": "Madrid",
+   "bp": "Belgium",
+   "bridge": "Spain",
+   "bridge_accept": [
+    "Spain"
+   ],
+   "bridge_cloze": "Fact: The country where Emperor Charles V died is",
+   "fbp_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "fbp_disp": "Brussels",
+   "hop2_prompt_b": "Fact: The capital of Spain is",
+   "id": "P076b",
+   "pair_id": "P076",
+   "prompt": "Fact: The capital of the country where Emperor Charles V died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Madrid"
+   ],
+   "answer": "Madrid",
+   "bp": "Portugal",
+   "bridge": "Spain",
+   "bridge_accept": [
+    "Spain"
+   ],
+   "bridge_cloze": "Fact: The country where José Saramago died is",
+   "fbp_accept": [
+    "Lisbon",
+    "Lisboa"
+   ],
+   "fbp_disp": "Lisbon",
+   "hop2_prompt_b": "Fact: The capital of Spain is",
+   "id": "P077b",
+   "pair_id": "P077",
+   "prompt": "Fact: The capital of the country where José Saramago died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Netherlands",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where William the Silent was born is",
+   "fbp_accept": [
+    "Amsterdam"
+   ],
+   "fbp_disp": "Amsterdam",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P079a",
+   "pair_id": "P079",
+   "prompt": "Fact: The capital of the country where William the Silent was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Netherlands",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Maria Montessori was born is",
+   "fbp_accept": [
+    "Amsterdam"
+   ],
+   "fbp_disp": "Amsterdam",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P080a",
+   "pair_id": "P080",
+   "prompt": "Fact: The capital of the country where Maria Montessori was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Amsterdam"
+   ],
+   "answer": "Amsterdam",
+   "bp": "Germany",
+   "bridge": "Netherlands",
+   "bridge_accept": [
+    "Netherlands"
+   ],
+   "bridge_cloze": "Fact: The country where William the Silent died is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of the Netherlands is",
+   "id": "P079b",
+   "pair_id": "P079",
+   "prompt": "Fact: The capital of the country where William the Silent died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Amsterdam"
+   ],
+   "answer": "Amsterdam",
+   "bp": "Italy",
+   "bridge": "Netherlands",
+   "bridge_accept": [
+    "Netherlands"
+   ],
+   "bridge_cloze": "Fact: The country where Maria Montessori died is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of the Netherlands is",
+   "id": "P080b",
+   "pair_id": "P080",
+   "prompt": "Fact: The capital of the country where Maria Montessori died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Netherlands",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Pierre Bayle was born is",
+   "fbp_accept": [
+    "Amsterdam"
+   ],
+   "fbp_disp": "Amsterdam",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P082a",
+   "pair_id": "P082",
+   "prompt": "Fact: The capital of the country where Pierre Bayle was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Belgium",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Peter Paul Rubens was born is",
+   "fbp_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "fbp_disp": "Brussels",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P083a",
+   "pair_id": "P083",
+   "prompt": "Fact: The capital of the country where Peter Paul Rubens was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Amsterdam"
+   ],
+   "answer": "Amsterdam",
+   "bp": "France",
+   "bridge": "Netherlands",
+   "bridge_accept": [
+    "Netherlands"
+   ],
+   "bridge_cloze": "Fact: The country where Pierre Bayle died is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of the Netherlands is",
+   "id": "P082b",
+   "pair_id": "P082",
+   "prompt": "Fact: The capital of the country where Pierre Bayle died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "answer": "Brussels",
+   "bp": "Germany",
+   "bridge": "Belgium",
+   "bridge_accept": [
+    "Belgium"
+   ],
+   "bridge_cloze": "Fact: The country where Peter Paul Rubens died is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Belgium is",
+   "id": "P083b",
+   "pair_id": "P083",
+   "prompt": "Fact: The capital of the country where Peter Paul Rubens died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Belgium",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Hans Memling was born is",
+   "fbp_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "fbp_disp": "Brussels",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P084a",
+   "pair_id": "P084",
+   "prompt": "Fact: The capital of the country where Hans Memling was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Ottawa"
+   ],
+   "answer": "Ottawa",
+   "bp": "Belgium",
+   "bridge": "Canada",
+   "bridge_accept": [
+    "Canada"
+   ],
+   "bridge_cloze": "Fact: The country where Gilles Villeneuve was born is",
+   "fbp_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "fbp_disp": "Brussels",
+   "hop2_prompt_b": "Fact: The capital of Canada is",
+   "id": "P085a",
+   "pair_id": "P085",
+   "prompt": "Fact: The capital of the country where Gilles Villeneuve was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "answer": "Brussels",
+   "bp": "Germany",
+   "bridge": "Belgium",
+   "bridge_accept": [
+    "Belgium"
+   ],
+   "bridge_cloze": "Fact: The country where Hans Memling died is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Belgium is",
+   "id": "P084b",
+   "pair_id": "P084",
+   "prompt": "Fact: The capital of the country where Hans Memling died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "answer": "Brussels",
+   "bp": "Canada",
+   "bridge": "Belgium",
+   "bridge_accept": [
+    "Belgium"
+   ],
+   "bridge_cloze": "Fact: The country where Gilles Villeneuve died is",
+   "fbp_accept": [
+    "Ottawa"
+   ],
+   "fbp_disp": "Ottawa",
+   "hop2_prompt_b": "Fact: The capital of Belgium is",
+   "id": "P085b",
+   "pair_id": "P085",
+   "prompt": "Fact: The capital of the country where Gilles Villeneuve died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Berlin"
+   ],
+   "answer": "Berlin",
+   "bp": "Russia",
+   "bridge": "Germany",
+   "bridge_accept": [
+    "Germany"
+   ],
+   "bridge_cloze": "Fact: The country where Tsarina Alexandra was born is",
+   "fbp_accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "fbp_disp": "Moscow",
+   "hop2_prompt_b": "Fact: The capital of Germany is",
+   "id": "P087a",
+   "pair_id": "P087",
+   "prompt": "Fact: The capital of the country where Tsarina Alexandra was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Copenhagen",
+    "København"
+   ],
+   "answer": "Copenhagen",
+   "bp": "Russia",
+   "bridge": "Denmark",
+   "bridge_accept": [
+    "Denmark"
+   ],
+   "bridge_cloze": "Fact: The country where Vitus Bering was born is",
+   "fbp_accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "fbp_disp": "Moscow",
+   "hop2_prompt_b": "Fact: The capital of Denmark is",
+   "id": "P088a",
+   "pair_id": "P088",
+   "prompt": "Fact: The capital of the country where Vitus Bering was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "answer": "Moscow",
+   "bp": "Germany",
+   "bridge": "Russia",
+   "bridge_accept": [
+    "Russia"
+   ],
+   "bridge_cloze": "Fact: The country where Tsarina Alexandra died is",
+   "fbp_accept": [
+    "Berlin"
+   ],
+   "fbp_disp": "Berlin",
+   "hop2_prompt_b": "Fact: The capital of Russia is",
+   "id": "P087b",
+   "pair_id": "P087",
+   "prompt": "Fact: The capital of the country where Tsarina Alexandra died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "answer": "Moscow",
+   "bp": "Denmark",
+   "bridge": "Russia",
+   "bridge_accept": [
+    "Russia"
+   ],
+   "bridge_cloze": "Fact: The country where Vitus Bering died is",
+   "fbp_accept": [
+    "Copenhagen",
+    "København"
+   ],
+   "fbp_disp": "Copenhagen",
+   "hop2_prompt_b": "Fact: The capital of Russia is",
+   "id": "P088b",
+   "pair_id": "P088",
+   "prompt": "Fact: The capital of the country where Vitus Bering died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Canberra"
+   ],
+   "answer": "Canberra",
+   "bp": "Canada",
+   "bridge": "Australia",
+   "bridge_accept": [
+    "Australia"
+   ],
+   "bridge_cloze": "Fact: The country where Errol Flynn was born is",
+   "fbp_accept": [
+    "Ottawa"
+   ],
+   "fbp_disp": "Ottawa",
+   "hop2_prompt_b": "Fact: The capital of Australia is",
+   "id": "P089a",
+   "pair_id": "P089",
+   "prompt": "Fact: The capital of the country where Errol Flynn was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "Canada",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where Grey Owl was born is",
+   "fbp_accept": [
+    "Ottawa"
+   ],
+   "fbp_disp": "Ottawa",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P090a",
+   "pair_id": "P090",
+   "prompt": "Fact: The capital of the country where Grey Owl was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Ottawa"
+   ],
+   "answer": "Ottawa",
+   "bp": "Australia",
+   "bridge": "Canada",
+   "bridge_accept": [
+    "Canada"
+   ],
+   "bridge_cloze": "Fact: The country where Errol Flynn died is",
+   "fbp_accept": [
+    "Canberra"
+   ],
+   "fbp_disp": "Canberra",
+   "hop2_prompt_b": "Fact: The capital of Canada is",
+   "id": "P089b",
+   "pair_id": "P089",
+   "prompt": "Fact: The capital of the country where Errol Flynn died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Ottawa"
+   ],
+   "answer": "Ottawa",
+   "bp": "United Kingdom",
+   "bridge": "Canada",
+   "bridge_accept": [
+    "Canada"
+   ],
+   "bridge_cloze": "Fact: The country where Grey Owl died is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of Canada is",
+   "id": "P090b",
+   "pair_id": "P090",
+   "prompt": "Fact: The capital of the country where Grey Owl died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "Canada",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where James Wolfe was born is",
+   "fbp_accept": [
+    "Ottawa"
+   ],
+   "fbp_disp": "Ottawa",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P091a",
+   "pair_id": "P091",
+   "prompt": "Fact: The capital of the country where James Wolfe was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Paris"
+   ],
+   "answer": "Paris",
+   "bp": "Canada",
+   "bridge": "France",
+   "bridge_accept": [
+    "France"
+   ],
+   "bridge_cloze": "Fact: The country where Louis-Joseph de Montcalm was born is",
+   "fbp_accept": [
+    "Ottawa"
+   ],
+   "fbp_disp": "Ottawa",
+   "hop2_prompt_b": "Fact: The capital of France is",
+   "id": "P092a",
+   "pair_id": "P092",
+   "prompt": "Fact: The capital of the country where Louis-Joseph de Montcalm was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Ottawa"
+   ],
+   "answer": "Ottawa",
+   "bp": "United Kingdom",
+   "bridge": "Canada",
+   "bridge_accept": [
+    "Canada"
+   ],
+   "bridge_cloze": "Fact: The country where James Wolfe died is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of Canada is",
+   "id": "P091b",
+   "pair_id": "P091",
+   "prompt": "Fact: The capital of the country where James Wolfe died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Ottawa"
+   ],
+   "answer": "Ottawa",
+   "bp": "France",
+   "bridge": "Canada",
+   "bridge_accept": [
+    "Canada"
+   ],
+   "bridge_cloze": "Fact: The country where Louis-Joseph de Montcalm died is",
+   "fbp_accept": [
+    "Paris"
+   ],
+   "fbp_disp": "Paris",
+   "hop2_prompt_b": "Fact: The capital of Canada is",
+   "id": "P092b",
+   "pair_id": "P092",
+   "prompt": "Fact: The capital of the country where Louis-Joseph de Montcalm died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "Austria",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Paracelsus was born is",
+   "fbp_accept": [
+    "Vienna",
+    "Wien"
+   ],
+   "fbp_disp": "Vienna",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P093a",
+   "pair_id": "P093",
+   "prompt": "Fact: The capital of the country where Paracelsus was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Santiago"
+   ],
+   "answer": "Santiago",
+   "bp": "Austria",
+   "bridge": "Chile",
+   "bridge_accept": [
+    "Chile"
+   ],
+   "bridge_cloze": "Fact: The country where Claudio Arrau was born is",
+   "fbp_accept": [
+    "Vienna",
+    "Wien"
+   ],
+   "fbp_disp": "Vienna",
+   "hop2_prompt_b": "Fact: The capital of Chile is",
+   "id": "P094a",
+   "pair_id": "P094",
+   "prompt": "Fact: The capital of the country where Claudio Arrau was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Vienna",
+    "Wien"
+   ],
+   "answer": "Vienna",
+   "bp": "Switzerland",
+   "bridge": "Austria",
+   "bridge_accept": [
+    "Austria"
+   ],
+   "bridge_cloze": "Fact: The country where Paracelsus died is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of Austria is",
+   "id": "P093b",
+   "pair_id": "P093",
+   "prompt": "Fact: The capital of the country where Paracelsus died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Vienna",
+    "Wien"
+   ],
+   "answer": "Vienna",
+   "bp": "Chile",
+   "bridge": "Austria",
+   "bridge_accept": [
+    "Austria"
+   ],
+   "bridge_cloze": "Fact: The country where Claudio Arrau died is",
+   "fbp_accept": [
+    "Santiago"
+   ],
+   "fbp_disp": "Santiago",
+   "hop2_prompt_b": "Fact: The capital of Austria is",
+   "id": "P094b",
+   "pair_id": "P094",
+   "prompt": "Fact: The capital of the country where Claudio Arrau died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rome",
+    "Roma"
+   ],
+   "answer": "Rome",
+   "bp": "Egypt",
+   "bridge": "Italy",
+   "bridge_accept": [
+    "Italy"
+   ],
+   "bridge_cloze": "Fact: The country where Victor Emmanuel III was born is",
+   "fbp_accept": [
+    "Cairo"
+   ],
+   "fbp_disp": "Cairo",
+   "hop2_prompt_b": "Fact: The capital of Italy is",
+   "id": "P095a",
+   "pair_id": "P095",
+   "prompt": "Fact: The capital of the country where Victor Emmanuel III was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Madrid"
+   ],
+   "answer": "Madrid",
+   "bp": "China",
+   "bridge": "Spain",
+   "bridge_accept": [
+    "Spain"
+   ],
+   "bridge_cloze": "Fact: The country where Francis Xavier was born is",
+   "fbp_accept": [
+    "Beijing",
+    "Peking"
+   ],
+   "fbp_disp": "Beijing",
+   "hop2_prompt_b": "Fact: The capital of Spain is",
+   "id": "P096a",
+   "pair_id": "P096",
+   "prompt": "Fact: The capital of the country where Francis Xavier was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Cairo"
+   ],
+   "answer": "Cairo",
+   "bp": "Italy",
+   "bridge": "Egypt",
+   "bridge_accept": [
+    "Egypt"
+   ],
+   "bridge_cloze": "Fact: The country where Victor Emmanuel III died is",
+   "fbp_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "fbp_disp": "Rome",
+   "hop2_prompt_b": "Fact: The capital of Egypt is",
+   "id": "P095b",
+   "pair_id": "P095",
+   "prompt": "Fact: The capital of the country where Victor Emmanuel III died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Beijing",
+    "Peking"
+   ],
+   "answer": "Beijing",
+   "bp": "Spain",
+   "bridge": "China",
+   "bridge_accept": [
+    "China"
+   ],
+   "bridge_cloze": "Fact: The country where Francis Xavier died is",
+   "fbp_accept": [
+    "Madrid"
+   ],
+   "fbp_disp": "Madrid",
+   "hop2_prompt_b": "Fact: The capital of China is",
+   "id": "P096b",
+   "pair_id": "P096",
+   "prompt": "Fact: The capital of the country where Francis Xavier died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Ottawa"
+   ],
+   "answer": "Ottawa",
+   "bp": "China",
+   "bridge": "Canada",
+   "bridge_accept": [
+    "Canada"
+   ],
+   "bridge_cloze": "Fact: The country where Norman Bethune was born is",
+   "fbp_accept": [
+    "Beijing",
+    "Peking"
+   ],
+   "fbp_disp": "Beijing",
+   "hop2_prompt_b": "Fact: The capital of Canada is",
+   "id": "P097a",
+   "pair_id": "P097",
+   "prompt": "Fact: The capital of the country where Norman Bethune was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Madrid"
+   ],
+   "answer": "Madrid",
+   "bp": "Morocco",
+   "bridge": "Spain",
+   "bridge_accept": [
+    "Spain"
+   ],
+   "bridge_cloze": "Fact: The country where Averroes was born is",
+   "fbp_accept": [
+    "Rabat"
+   ],
+   "fbp_disp": "Rabat",
+   "hop2_prompt_b": "Fact: The capital of Spain is",
+   "id": "P098a",
+   "pair_id": "P098",
+   "prompt": "Fact: The capital of the country where Averroes was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Beijing",
+    "Peking"
+   ],
+   "answer": "Beijing",
+   "bp": "Canada",
+   "bridge": "China",
+   "bridge_accept": [
+    "China"
+   ],
+   "bridge_cloze": "Fact: The country where Norman Bethune died is",
+   "fbp_accept": [
+    "Ottawa"
+   ],
+   "fbp_disp": "Ottawa",
+   "hop2_prompt_b": "Fact: The capital of China is",
+   "id": "P097b",
+   "pair_id": "P097",
+   "prompt": "Fact: The capital of the country where Norman Bethune died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rabat"
+   ],
+   "answer": "Rabat",
+   "bp": "Spain",
+   "bridge": "Morocco",
+   "bridge_accept": [
+    "Morocco"
+   ],
+   "bridge_cloze": "Fact: The country where Averroes died is",
+   "fbp_accept": [
+    "Madrid"
+   ],
+   "fbp_disp": "Madrid",
+   "hop2_prompt_b": "Fact: The capital of Morocco is",
+   "id": "P098b",
+   "pair_id": "P098",
+   "prompt": "Fact: The capital of the country where Averroes died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Morocco",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Paul Bowles was born is",
+   "fbp_accept": [
+    "Rabat"
+   ],
+   "fbp_disp": "Rabat",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P099a",
+   "pair_id": "P099",
+   "prompt": "Fact: The capital of the country where Paul Bowles was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Lisbon",
+    "Lisboa"
+   ],
+   "answer": "Lisbon",
+   "bp": "India",
+   "bridge": "Portugal",
+   "bridge_accept": [
+    "Portugal"
+   ],
+   "bridge_cloze": "Fact: The country where Vasco da Gama was born is",
+   "fbp_accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "fbp_disp": "New Delhi",
+   "hop2_prompt_b": "Fact: The capital of Portugal is",
+   "id": "P100a",
+   "pair_id": "P100",
+   "prompt": "Fact: The capital of the country where Vasco da Gama was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Rabat"
+   ],
+   "answer": "Rabat",
+   "bp": "United States",
+   "bridge": "Morocco",
+   "bridge_accept": [
+    "Morocco"
+   ],
+   "bridge_cloze": "Fact: The country where Paul Bowles died is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Morocco is",
+   "id": "P099b",
+   "pair_id": "P099",
+   "prompt": "Fact: The capital of the country where Paul Bowles died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "answer": "New Delhi",
+   "bp": "Portugal",
+   "bridge": "India",
+   "bridge_accept": [
+    "India"
+   ],
+   "bridge_cloze": "Fact: The country where Vasco da Gama died is",
+   "fbp_accept": [
+    "Lisbon",
+    "Lisboa"
+   ],
+   "fbp_disp": "Lisbon",
+   "hop2_prompt_b": "Fact: The capital of India is",
+   "id": "P100b",
+   "pair_id": "P100",
+   "prompt": "Fact: The capital of the country where Vasco da Gama died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Tashkent",
+    "Toshkent"
+   ],
+   "answer": "Tashkent",
+   "bp": "India",
+   "bridge": "Uzbekistan",
+   "bridge_accept": [
+    "Uzbekistan"
+   ],
+   "bridge_cloze": "Fact: The country where Babur was born is",
+   "fbp_accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "fbp_disp": "New Delhi",
+   "hop2_prompt_b": "Fact: The capital of Uzbekistan is",
+   "id": "P101a",
+   "pair_id": "P101",
+   "prompt": "Fact: The capital of the country where Babur was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Tashkent",
+    "Toshkent"
+   ],
+   "answer": "Tashkent",
+   "bp": "Iran",
+   "bridge": "Uzbekistan",
+   "bridge_accept": [
+    "Uzbekistan"
+   ],
+   "bridge_cloze": "Fact: The country where Avicenna was born is",
+   "fbp_accept": [
+    "Tehran",
+    "Teheran"
+   ],
+   "fbp_disp": "Tehran",
+   "hop2_prompt_b": "Fact: The capital of Uzbekistan is",
+   "id": "P102a",
+   "pair_id": "P102",
+   "prompt": "Fact: The capital of the country where Avicenna was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "answer": "New Delhi",
+   "bp": "Uzbekistan",
+   "bridge": "India",
+   "bridge_accept": [
+    "India"
+   ],
+   "bridge_cloze": "Fact: The country where Babur died is",
+   "fbp_accept": [
+    "Tashkent",
+    "Toshkent"
+   ],
+   "fbp_disp": "Tashkent",
+   "hop2_prompt_b": "Fact: The capital of India is",
+   "id": "P101b",
+   "pair_id": "P101",
+   "prompt": "Fact: The capital of the country where Babur died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Tehran",
+    "Teheran"
+   ],
+   "answer": "Tehran",
+   "bp": "Uzbekistan",
+   "bridge": "Iran",
+   "bridge_accept": [
+    "Iran"
+   ],
+   "bridge_cloze": "Fact: The country where Avicenna died is",
+   "fbp_accept": [
+    "Tashkent",
+    "Toshkent"
+   ],
+   "fbp_disp": "Tashkent",
+   "hop2_prompt_b": "Fact: The capital of Iran is",
+   "id": "P102b",
+   "pair_id": "P102",
+   "prompt": "Fact: The capital of the country where Avicenna died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Caracas"
+   ],
+   "answer": "Caracas",
+   "bp": "Colombia",
+   "bridge": "Venezuela",
+   "bridge_accept": [
+    "Venezuela"
+   ],
+   "bridge_cloze": "Fact: The country where Antonio José de Sucre was born is",
+   "fbp_accept": [
+    "Bogotá",
+    "Bogota"
+   ],
+   "fbp_disp": "Bogotá",
+   "hop2_prompt_b": "Fact: The capital of Venezuela is",
+   "id": "P103a",
+   "pair_id": "P103",
+   "prompt": "Fact: The capital of the country where Antonio José de Sucre was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "answer": "New Delhi",
+   "bp": "Kenya",
+   "bridge": "India",
+   "bridge_accept": [
+    "India"
+   ],
+   "bridge_cloze": "Fact: The country where George Adamson was born is",
+   "fbp_accept": [
+    "Nairobi"
+   ],
+   "fbp_disp": "Nairobi",
+   "hop2_prompt_b": "Fact: The capital of India is",
+   "id": "P104a",
+   "pair_id": "P104",
+   "prompt": "Fact: The capital of the country where George Adamson was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bogotá",
+    "Bogota"
+   ],
+   "answer": "Bogotá",
+   "bp": "Venezuela",
+   "bridge": "Colombia",
+   "bridge_accept": [
+    "Colombia"
+   ],
+   "bridge_cloze": "Fact: The country where Antonio José de Sucre died is",
+   "fbp_accept": [
+    "Caracas"
+   ],
+   "fbp_disp": "Caracas",
+   "hop2_prompt_b": "Fact: The capital of Colombia is",
+   "id": "P103b",
+   "pair_id": "P103",
+   "prompt": "Fact: The capital of the country where Antonio José de Sucre died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Nairobi"
+   ],
+   "answer": "Nairobi",
+   "bp": "India",
+   "bridge": "Kenya",
+   "bridge_accept": [
+    "Kenya"
+   ],
+   "bridge_cloze": "Fact: The country where George Adamson died is",
+   "fbp_accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "fbp_disp": "New Delhi",
+   "hop2_prompt_b": "Fact: The capital of Kenya is",
+   "id": "P104b",
+   "pair_id": "P104",
+   "prompt": "Fact: The capital of the country where George Adamson died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "answer": "New Delhi",
+   "bp": "Kenya",
+   "bridge": "India",
+   "bridge_accept": [
+    "India"
+   ],
+   "bridge_cloze": "Fact: The country where Jim Corbett was born is",
+   "fbp_accept": [
+    "Nairobi"
+   ],
+   "fbp_disp": "Nairobi",
+   "hop2_prompt_b": "Fact: The capital of India is",
+   "id": "P105a",
+   "pair_id": "P105",
+   "prompt": "Fact: The capital of the country where Jim Corbett was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Washington"
+   ],
+   "answer": "Washington, D.C.",
+   "bp": "Rwanda",
+   "bridge": "United States",
+   "bridge_accept": [
+    "United States"
+   ],
+   "bridge_cloze": "Fact: The country where Dian Fossey was born is",
+   "fbp_accept": [
+    "Kigali"
+   ],
+   "fbp_disp": "Kigali",
+   "hop2_prompt_b": "Fact: The capital of the United States is",
+   "id": "P106a",
+   "pair_id": "P106",
+   "prompt": "Fact: The capital of the country where Dian Fossey was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Nairobi"
+   ],
+   "answer": "Nairobi",
+   "bp": "India",
+   "bridge": "Kenya",
+   "bridge_accept": [
+    "Kenya"
+   ],
+   "bridge_cloze": "Fact: The country where Jim Corbett died is",
+   "fbp_accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "fbp_disp": "New Delhi",
+   "hop2_prompt_b": "Fact: The capital of Kenya is",
+   "id": "P105b",
+   "pair_id": "P105",
+   "prompt": "Fact: The capital of the country where Jim Corbett died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Kigali"
+   ],
+   "answer": "Kigali",
+   "bp": "United States",
+   "bridge": "Rwanda",
+   "bridge_accept": [
+    "Rwanda"
+   ],
+   "bridge_cloze": "Fact: The country where Dian Fossey died is",
+   "fbp_accept": [
+    "Washington"
+   ],
+   "fbp_disp": "Washington, D.C.",
+   "hop2_prompt_b": "Fact: The capital of Rwanda is",
+   "id": "P106b",
+   "pair_id": "P106",
+   "prompt": "Fact: The capital of the country where Dian Fossey died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Bern",
+    "Berne"
+   ],
+   "answer": "Bern",
+   "bp": "Vietnam",
+   "bridge": "Switzerland",
+   "bridge_accept": [
+    "Switzerland"
+   ],
+   "bridge_cloze": "Fact: The country where Alexandre Yersin was born is",
+   "fbp_accept": [
+    "Hanoi",
+    "Ha Noi"
+   ],
+   "fbp_disp": "Hanoi",
+   "hop2_prompt_b": "Fact: The capital of Switzerland is",
+   "id": "P107a",
+   "pair_id": "P107",
+   "prompt": "Fact: The capital of the country where Alexandre Yersin was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Madrid"
+   ],
+   "answer": "Madrid",
+   "bp": "Argentina",
+   "bridge": "Spain",
+   "bridge_accept": [
+    "Spain"
+   ],
+   "bridge_cloze": "Fact: The country where Manuel de Falla was born is",
+   "fbp_accept": [
+    "Buenos Aires"
+   ],
+   "fbp_disp": "Buenos Aires",
+   "hop2_prompt_b": "Fact: The capital of Spain is",
+   "id": "P109a",
+   "pair_id": "P109",
+   "prompt": "Fact: The capital of the country where Manuel de Falla was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Hanoi",
+    "Ha Noi"
+   ],
+   "answer": "Hanoi",
+   "bp": "Switzerland",
+   "bridge": "Vietnam",
+   "bridge_accept": [
+    "Vietnam"
+   ],
+   "bridge_cloze": "Fact: The country where Alexandre Yersin died is",
+   "fbp_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "fbp_disp": "Bern",
+   "hop2_prompt_b": "Fact: The capital of Vietnam is",
+   "id": "P107b",
+   "pair_id": "P107",
+   "prompt": "Fact: The capital of the country where Alexandre Yersin died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Buenos Aires"
+   ],
+   "answer": "Buenos Aires",
+   "bp": "Spain",
+   "bridge": "Argentina",
+   "bridge_accept": [
+    "Argentina"
+   ],
+   "bridge_cloze": "Fact: The country where Manuel de Falla died is",
+   "fbp_accept": [
+    "Madrid"
+   ],
+   "fbp_disp": "Madrid",
+   "hop2_prompt_b": "Fact: The capital of Argentina is",
+   "id": "P109b",
+   "pair_id": "P109",
+   "prompt": "Fact: The capital of the country where Manuel de Falla died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Ankara"
+   ],
+   "answer": "Ankara",
+   "bp": "Hungary",
+   "bridge": "Turkey",
+   "bridge_accept": [
+    "Turkey"
+   ],
+   "bridge_cloze": "Fact: The country where Suleiman the Magnificent was born is",
+   "fbp_accept": [
+    "Budapest"
+   ],
+   "fbp_disp": "Budapest",
+   "hop2_prompt_b": "Fact: The capital of Turkey is",
+   "id": "P110a",
+   "pair_id": "P110",
+   "prompt": "Fact: The capital of the country where Suleiman the Magnificent was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "London"
+   ],
+   "answer": "London",
+   "bp": "Japan",
+   "bridge": "United Kingdom",
+   "bridge_accept": [
+    "United Kingdom"
+   ],
+   "bridge_cloze": "Fact: The country where William Adams (Miura Anjin) was born is",
+   "fbp_accept": [
+    "Tokyo",
+    "Tōkyō"
+   ],
+   "fbp_disp": "Tokyo",
+   "hop2_prompt_b": "Fact: The capital of the United Kingdom is",
+   "id": "P113a",
+   "pair_id": "P113",
+   "prompt": "Fact: The capital of the country where William Adams (Miura Anjin) was born is",
+   "side": "a",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Budapest"
+   ],
+   "answer": "Budapest",
+   "bp": "Turkey",
+   "bridge": "Hungary",
+   "bridge_accept": [
+    "Hungary"
+   ],
+   "bridge_cloze": "Fact: The country where Suleiman the Magnificent died is",
+   "fbp_accept": [
+    "Ankara"
+   ],
+   "fbp_disp": "Ankara",
+   "hop2_prompt_b": "Fact: The capital of Hungary is",
+   "id": "P110b",
+   "pair_id": "P110",
+   "prompt": "Fact: The capital of the country where Suleiman the Magnificent died is",
+   "side": "b",
+   "task": "twohop"
+  },
+  {
+   "accept": [
+    "Tokyo",
+    "Tōkyō"
+   ],
+   "answer": "Tokyo",
+   "bp": "United Kingdom",
+   "bridge": "Japan",
+   "bridge_accept": [
+    "Japan"
+   ],
+   "bridge_cloze": "Fact: The country where William Adams (Miura Anjin) died is",
+   "fbp_accept": [
+    "London"
+   ],
+   "fbp_disp": "London",
+   "hop2_prompt_b": "Fact: The capital of Japan is",
+   "id": "P113b",
+   "pair_id": "P113",
+   "prompt": "Fact: The capital of the country where William Adams (Miura Anjin) died is",
+   "side": "b",
+   "task": "twohop"
+  }
+ ],
+ "version": "run57_items22_v1"
+}

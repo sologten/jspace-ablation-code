@@ -1,0 +1,24 @@
+{
+ "source": "modal billing report --for <period> --json (UTC days), the app lw600-r47",
+ "checks": [
+  {
+   "utc": "2026-12-03T00:47:52Z",
+   "periods": [
+    "yesterday",
+    "today"
+   ],
+   "run47_usd": 0.65031092,
+   "lw600_usd": 16.87313469,
+   "by_period": {
+    "yesterday": {
+     "run47_usd": 0,
+     "lw600_usd": 15.687448600000002
+    },
+    "today": {
+     "run47_usd": 0.65031092,
+     "lw600_usd": 1.18568609
+    }
+   }
+  }
+ ]
+}

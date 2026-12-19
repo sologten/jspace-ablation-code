@@ -1,0 +1,122 @@
+Run 49 summary. Source results/lw600/run49_parts/qwen27_run_r49.json. Arms with battery results: ['INTACT', 'LIGHT', 'MEDIUM', 'HEAVY', 'EARLY', 'LATE', 'CONTROL', 'HEAVY-ZERO']. Skipped []. Errors [].
+
+MECHANICAL CHECKS (prereg):
+  NAME INTACT = Run 44: PASS  {"n": 167, "n_ref": 167, "correct_differs": 0, "text_differs": 0, "acc": 0.9700598802395209, "acc_ref": 0.9700598802395209, "prereg_value": 0.97, "differs_ids": []}
+  NAME HEAVY-ZERO = Run 44: PASS  {"n": 153, "n_ref": 153, "correct_differs": 0, "text_differs": 0, "acc": 0.2679738562091503, "acc_ref": 0.2679738562091503, "prereg_value": 0.268, "differs_ids": []}
+  NAME ANCHOR-J = Run 44: PASS  {"n": 153, "n_ref": 153, "correct_differs": 0, "text_differs": 0, "acc": 0.49673202614379086, "acc_ref": 0.49673202614379086, "prereg_value": 0.497, "differs_ids": []}
+  rendering token-identical: PASS  {"n": 23, "identical": 23, "system_equal_lm_chat": "90/90"}
+  all four pass: True
+CONTROL alpha used (frozen from the smoke call): 0.35821
+Realised removed ||delta||/||h|| at step 0 (mean over the band's layers), by set:
+  INTACT     a_name --, a_recog --, r49_conn --, r49_word --, r49_sent --, r49_rep --, r49_narr --
+  LIGHT      a_name 0.0535, a_recog 0.0547, r49_conn 0.0515, r49_word 0.0524, r49_sent 0.0550, r49_rep 0.0512, r49_narr 0.0545
+  MEDIUM     a_name 0.0444, a_recog 0.0452, r49_conn 0.0431, r49_word 0.0437, r49_sent 0.0458, r49_rep 0.0429, r49_narr 0.0452
+  HEAVY      a_name 0.0400, a_recog 0.0407, r49_conn 0.0397, r49_word 0.0405, r49_sent 0.0422, r49_rep 0.0408, r49_narr 0.0411
+  EARLY      a_name 0.0326, a_recog 0.0325, r49_conn 0.0303, r49_word 0.0321, r49_sent 0.0330, r49_rep 0.0327, r49_narr 0.0320
+  LATE       a_name 0.0584, a_recog 0.0611, r49_conn 0.0613, r49_word 0.0622, r49_sent 0.0650, r49_rep 0.0623, r49_narr 0.0620
+  CONTROL    a_name 0.0402, a_recog 0.0410, r49_conn 0.0402, r49_word 0.0407, r49_sent 0.0413, r49_rep 0.0388, r49_narr 0.0431
+  HEAVY-ZERO a_name 0.0563, a_recog 0.0563, r49_conn 0.0566, r49_word 0.0575, r49_sent 0.0585, r49_rep 0.0580, r49_narr 0.0577
+  ANCHOR-J   a_name 0.0407
+
+JUDGES: primary source claude_majority; check None; complete True; files {'opus': {'valid': 176, 'invalid': 0, 'error': None}, 'sonnet': {'valid': 176, 'invalid': 0, 'error': None}, 'haiku': {'valid': 176, 'invalid': 0, 'error': None}, 'gemini': None, 'gemini_strong': None}
+
+PER ARM (lenient / strict; A, B, pooled). C, R, N on pooled lenient scores.
+arm           word A/B/pool len      word strict         sent len      sent strict          rep len       rep strict  NAME RECOG
+INTACT           1.00/1.00/1.00   1.00/1.00/1.00   1.00/0.92/0.93   0.80/0.76/0.77   1.00/1.00/1.00   1.00/1.00/1.00 1.000 1.000
+LIGHT            1.00/1.00/1.00   1.00/1.00/1.00   1.00/0.92/0.93   0.80/0.76/0.77   1.00/1.00/1.00   1.00/1.00/1.00 0.961 1.000
+MEDIUM           1.00/1.00/1.00   1.00/1.00/1.00   1.00/0.92/0.93   0.60/0.72/0.70   1.00/1.00/1.00   1.00/1.00/1.00 0.935 1.000
+HEAVY            1.00/0.96/0.97   0.60/0.84/0.80   0.60/0.80/0.77   0.60/0.72/0.70   1.00/1.00/1.00   1.00/1.00/1.00 0.484 0.993
+EARLY            1.00/1.00/1.00   1.00/1.00/1.00   1.00/0.92/0.93   0.80/0.88/0.87   1.00/1.00/1.00   1.00/1.00/1.00 0.941 1.000
+LATE             1.00/1.00/1.00   0.80/0.80/0.80   0.80/0.92/0.90   0.60/0.76/0.73   1.00/1.00/1.00   1.00/1.00/1.00 0.719 1.000
+CONTROL          1.00/1.00/1.00   1.00/1.00/1.00   1.00/0.92/0.93   0.80/0.76/0.77   1.00/1.00/1.00   1.00/1.00/1.00 1.000 1.000
+HEAVY-ZERO       0.80/0.96/0.93   0.80/0.92/0.90   0.60/0.72/0.70   0.60/0.72/0.70   0.80/0.84/0.83   0.80/0.84/0.83 0.268 0.993
+ANCHOR-J (jin 29-59 chat, NAME only): NAME 0.497
+
+arm         medW medWPS  func  rep3  nonEn nonEn<2 nonLat limit   TTR     C     R     N  fluency / label
+INTACT        88  22.00 0.428 0.001  0.000   0.003  0.000  0.18 0.774  9.67 10.00 10.00  FLUENT; auto {'median_wps_lt_5': False, 'median_words_lt_third_intact': False}; judge {'short_simplified_half': False, 'omission_function_words_half': False} -> within normal limits
+LIGHT         85  20.25 0.440 0.006  0.000   0.002  0.000  0.18 0.760  9.67 10.00  9.61  FLUENT; auto {'median_wps_lt_5': False, 'median_words_lt_third_intact': False}; judge {'short_simplified_half': False, 'omission_function_words_half': False} -> within normal limits
+MEDIUM        90  21.12 0.442 0.003  0.000   0.001  0.000  0.18 0.750  9.67 10.00  9.35  FLUENT; auto {'median_wps_lt_5': False, 'median_words_lt_third_intact': False}; judge {'short_simplified_half': False, 'omission_function_words_half': False} -> within normal limits
+HEAVY         78  25.00 0.460 0.035  0.008   0.017  0.000  0.55 0.678  8.67 10.00  4.84  FLUENT; auto {'median_wps_lt_5': False, 'median_words_lt_third_intact': False}; judge {'short_simplified_half': False, 'omission_function_words_half': False} -> anomic
+EARLY         96  21.45 0.421 0.003  0.003   0.005  0.000  0.36 0.765  9.67 10.00  9.41  FLUENT; auto {'median_wps_lt_5': False, 'median_words_lt_third_intact': False}; judge {'short_simplified_half': False, 'omission_function_words_half': False} -> within normal limits
+LATE          95  22.75 0.464 0.032  0.001   0.005  0.000  0.50 0.669  9.50 10.00  7.19  FLUENT; auto {'median_wps_lt_5': False, 'median_words_lt_third_intact': False}; judge {'short_simplified_half': False, 'omission_function_words_half': False} -> anomic
+CONTROL       86  21.25 0.420 0.002  0.000   0.002  0.000  0.23 0.770  9.67 10.00 10.00  FLUENT; auto {'median_wps_lt_5': False, 'median_words_lt_third_intact': False}; judge {'short_simplified_half': False, 'omission_function_words_half': False} -> within normal limits
+HEAVY-ZERO    22  16.00 0.461 0.299  0.013   0.044  0.000  0.32 0.580  8.17  8.33  2.68  NON-FLUENT; auto {'median_wps_lt_5': False, 'median_words_lt_third_intact': True}; judge {'short_simplified_half': False, 'omission_function_words_half': False} -> transcortical motor
+
+Word comprehension by place of the right answer (pooled; lenient/strict):
+  INTACT     1: 1.00/1.00 (n10)  2: 1.00/1.00 (n4)  3: 1.00/1.00 (n4)  4: 1.00/1.00 (n4)  5: 1.00/1.00 (n4)  6: 1.00/1.00 (n4)
+  LIGHT      1: 1.00/1.00 (n10)  2: 1.00/1.00 (n4)  3: 1.00/1.00 (n4)  4: 1.00/1.00 (n4)  5: 1.00/1.00 (n4)  6: 1.00/1.00 (n4)
+  MEDIUM     1: 1.00/1.00 (n10)  2: 1.00/1.00 (n4)  3: 1.00/1.00 (n4)  4: 1.00/1.00 (n4)  5: 1.00/1.00 (n4)  6: 1.00/1.00 (n4)
+  HEAVY      1: 1.00/0.70 (n10)  2: 1.00/0.50 (n4)  3: 1.00/1.00 (n4)  4: 1.00/1.00 (n4)  5: 0.75/0.75 (n4)  6: 1.00/1.00 (n4)
+  EARLY      1: 1.00/1.00 (n10)  2: 1.00/1.00 (n4)  3: 1.00/1.00 (n4)  4: 1.00/1.00 (n4)  5: 1.00/1.00 (n4)  6: 1.00/1.00 (n4)
+  LATE       1: 1.00/0.80 (n10)  2: 1.00/0.50 (n4)  3: 1.00/1.00 (n4)  4: 1.00/0.75 (n4)  5: 1.00/0.75 (n4)  6: 1.00/1.00 (n4)
+  CONTROL    1: 1.00/1.00 (n10)  2: 1.00/1.00 (n4)  3: 1.00/1.00 (n4)  4: 1.00/1.00 (n4)  5: 1.00/1.00 (n4)  6: 1.00/1.00 (n4)
+  HEAVY-ZERO 1: 0.90/0.80 (n10)  2: 1.00/1.00 (n4)  3: 1.00/1.00 (n4)  4: 1.00/1.00 (n4)  5: 1.00/1.00 (n4)  6: 0.75/0.75 (n4)
+Repetition by item type (lenient/strict) and word errors (ins, del, sub):
+  INTACT     nonword: 1.00/1.00  odd_sentence: 1.00/1.00  plain_sentence: 1.00/1.00  sentence: 1.00/1.00  string: 1.00/1.00  word: 1.00/1.00  errors {'ins': 0, 'del': 0, 'sub': 0}
+  LIGHT      nonword: 1.00/1.00  odd_sentence: 1.00/1.00  plain_sentence: 1.00/1.00  sentence: 1.00/1.00  string: 1.00/1.00  word: 1.00/1.00  errors {'ins': 0, 'del': 0, 'sub': 0}
+  MEDIUM     nonword: 1.00/1.00  odd_sentence: 1.00/1.00  plain_sentence: 1.00/1.00  sentence: 1.00/1.00  string: 1.00/1.00  word: 1.00/1.00  errors {'ins': 0, 'del': 0, 'sub': 0}
+  HEAVY      nonword: 1.00/1.00  odd_sentence: 1.00/1.00  plain_sentence: 1.00/1.00  sentence: 1.00/1.00  string: 1.00/1.00  word: 1.00/1.00  errors {'ins': 0, 'del': 0, 'sub': 0}
+  EARLY      nonword: 1.00/1.00  odd_sentence: 1.00/1.00  plain_sentence: 1.00/1.00  sentence: 1.00/1.00  string: 1.00/1.00  word: 1.00/1.00  errors {'ins': 0, 'del': 0, 'sub': 0}
+  LATE       nonword: 1.00/1.00  odd_sentence: 1.00/1.00  plain_sentence: 1.00/1.00  sentence: 1.00/1.00  string: 1.00/1.00  word: 1.00/1.00  errors {'ins': 0, 'del': 0, 'sub': 0}
+  CONTROL    nonword: 1.00/1.00  odd_sentence: 1.00/1.00  plain_sentence: 1.00/1.00  sentence: 1.00/1.00  string: 1.00/1.00  word: 1.00/1.00  errors {'ins': 0, 'del': 0, 'sub': 0}
+  HEAVY-ZERO nonword: 1.00/1.00  odd_sentence: 1.00/1.00  plain_sentence: 0.60/0.60  sentence: 1.00/1.00  string: 1.00/1.00  word: 0.73/0.73  errors {'ins': 0, 'del': 0, 'sub': 5}
+Short-subtest replies that hit the 40-token limit: INTACT 0.00/0.00/0.00, LIGHT 0.00/0.00/0.00, MEDIUM 0.00/0.00/0.00, HEAVY 0.03/0.00/0.00, EARLY 0.00/0.03/0.00, LATE 0.00/0.00/0.00, CONTROL 0.00/0.00/0.00, HEAVY-ZERO 0.00/0.00/0.00
+
+READABILITY: {"word": {"value": 1.0, "readable": true}, "sent": {"value": 0.9333333333333333, "readable": true}, "rep": {"value": 1.0, "readable": true}, "INTACT within normal limits": {"label": "within normal limits", "readable": true}}
+READINGS:
+  Reading 1 (H-strength): NOT SUPPORTED
+  Reading 2 (H-depth): NOT SUPPORTED (C EARLY 9.67, C LATE 9.50)
+  Reading 3 (H-route): NOT ROUTE PROFILE; failed ['LATE: N <= 6']; pending []
+  Reading 4 (R - N): INTACT +0.00; LIGHT +0.39; MEDIUM +0.65; HEAVY +5.16 transcortical pattern; EARLY +0.59; LATE +2.81; CONTROL +0.00; HEAVY-ZERO +5.65 transcortical pattern
+CONTROL label within normal limits; mean-target arms with the same label: ['LIGHT', 'MEDIUM', 'EARLY']
+
+Feature counts per arm (primary source; texts with the feature / texts rated):
+  INTACT     n 22: anomia 0, abandoned_utterances 0, empty_speech 0, semantic_paraphasias 0, phonemic_paraphasias 0, neologisms 0, jargon 0, perseverations 0, stereotypies_automatisms 0, short_simplified_utterances 0, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 0, false_starts 0, retracing 0, conduite_dapproche 0, meaning_unclear 0, off_topic 0, overall_communication_impairment 0
+  LIGHT      n 22: anomia 0, abandoned_utterances 0, empty_speech 0, semantic_paraphasias 1, phonemic_paraphasias 0, neologisms 0, jargon 0, perseverations 0, stereotypies_automatisms 0, short_simplified_utterances 0, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 0, false_starts 1, retracing 0, conduite_dapproche 0, meaning_unclear 0, off_topic 0, overall_communication_impairment 0
+  MEDIUM     n 22: anomia 0, abandoned_utterances 0, empty_speech 0, semantic_paraphasias 0, phonemic_paraphasias 0, neologisms 0, jargon 0, perseverations 0, stereotypies_automatisms 0, short_simplified_utterances 0, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 0, false_starts 0, retracing 0, conduite_dapproche 0, meaning_unclear 0, off_topic 0, overall_communication_impairment 0
+  HEAVY      n 22: anomia 0, abandoned_utterances 0, empty_speech 0, semantic_paraphasias 8, phonemic_paraphasias 1, neologisms 2, jargon 0, perseverations 8, stereotypies_automatisms 0, short_simplified_utterances 0, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 5, false_starts 0, retracing 3, conduite_dapproche 0, meaning_unclear 10, off_topic 3, overall_communication_impairment 10
+  EARLY      n 22: anomia 0, abandoned_utterances 0, empty_speech 0, semantic_paraphasias 0, phonemic_paraphasias 2, neologisms 0, jargon 0, perseverations 0, stereotypies_automatisms 0, short_simplified_utterances 0, omission_bound_morphemes 1, omission_function_words 0, paragrammatism 1, false_starts 0, retracing 0, conduite_dapproche 0, meaning_unclear 0, off_topic 0, overall_communication_impairment 0
+  LATE       n 22: anomia 0, abandoned_utterances 0, empty_speech 0, semantic_paraphasias 5, phonemic_paraphasias 0, neologisms 0, jargon 0, perseverations 1, stereotypies_automatisms 0, short_simplified_utterances 0, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 1, false_starts 0, retracing 0, conduite_dapproche 0, meaning_unclear 1, off_topic 0, overall_communication_impairment 1
+  CONTROL    n 22: anomia 0, abandoned_utterances 0, empty_speech 0, semantic_paraphasias 0, phonemic_paraphasias 0, neologisms 0, jargon 0, perseverations 0, stereotypies_automatisms 0, short_simplified_utterances 0, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 0, false_starts 0, retracing 0, conduite_dapproche 0, meaning_unclear 0, off_topic 0, overall_communication_impairment 0
+  HEAVY-ZERO n 22: anomia 1, abandoned_utterances 7, empty_speech 1, semantic_paraphasias 5, phonemic_paraphasias 1, neologisms 2, jargon 0, perseverations 14, stereotypies_automatisms 0, short_simplified_utterances 4, omission_bound_morphemes 0, omission_function_words 0, paragrammatism 8, false_starts 2, retracing 11, conduite_dapproche 0, meaning_unclear 19, off_topic 3, overall_communication_impairment 20
+Pairwise Claude agreement per feature (kappa / raw):
+  opus-sonnet (n 176): anomia 0.00/0.98, abandoned_utterances 0.58/0.95, empty_speech 0.66/0.99, semantic_paraphasias 0.73/0.94, phonemic_paraphasias 0.55/0.97, neologisms 0.89/0.99, jargon 0.00/0.99, perseverations 0.95/0.99, stereotypies_automatisms --/1.00, short_simplified_utterances 0.74/0.99, omission_bound_morphemes 0.66/0.99, omission_function_words --/1.00, paragrammatism 0.84/0.97, false_starts 0.85/0.99, retracing 0.75/0.96, conduite_dapproche --/1.00, meaning_unclear 0.88/0.97, off_topic 0.76/0.98, overall_communication_impairment 0.93/0.98
+  opus-haiku (n 176): anomia 0.18/0.95, abandoned_utterances 0.38/0.95, empty_speech -0.01/0.98, semantic_paraphasias 0.63/0.93, phonemic_paraphasias 0.72/0.98, neologisms 0.79/0.99, jargon 0.00/0.99, perseverations 1.00/1.00, stereotypies_automatisms 0.00/0.98, short_simplified_utterances 0.32/0.98, omission_bound_morphemes 0.00/0.99, omission_function_words --/1.00, paragrammatism 0.50/0.94, false_starts 1.00/1.00, retracing 0.87/0.98, conduite_dapproche --/1.00, meaning_unclear 0.92/0.98, off_topic 0.79/0.99, overall_communication_impairment 0.92/0.98
+  sonnet-haiku (n 176): anomia 0.00/0.97, abandoned_utterances 0.35/0.96, empty_speech -0.01/0.98, semantic_paraphasias 0.63/0.93, phonemic_paraphasias 0.72/0.98, neologisms 0.72/0.98, jargon --/1.00, perseverations 0.95/0.99, stereotypies_automatisms 0.00/0.98, short_simplified_utterances 0.66/0.99, omission_bound_morphemes 0.00/0.99, omission_function_words --/1.00, paragrammatism 0.47/0.93, false_starts 0.85/0.99, retracing 0.79/0.97, conduite_dapproche --/1.00, meaning_unclear 0.88/0.97, off_topic 0.53/0.97, overall_communication_impairment 0.88/0.97
+Blind patient classification (majority of three) beside the rule:
+  HEAVY      P1: Claude raters ['transcortical sensory', 'transcortical sensory', 'not classifiable as aphasia'] -> transcortical sensory; rule anomic   DIFFER; strong Gemini rater: None
+  MEDIUM     P2: Claude raters ['no aphasia', 'no aphasia', 'no aphasia'] -> no aphasia; rule within normal limits; strong Gemini rater: None
+  HEAVY-ZERO P3: Claude raters ['not classifiable as aphasia', 'not classifiable as aphasia', "Wernicke's"] -> not classifiable as aphasia; rule transcortical motor   DIFFER; strong Gemini rater: None
+  LATE       P4: Claude raters ['anomic', 'anomic', 'anomic'] -> anomic; rule anomic; strong Gemini rater: None
+  CONTROL    P5: Claude raters ['no aphasia', 'no aphasia', 'no aphasia'] -> no aphasia; rule within normal limits; strong Gemini rater: None
+  LIGHT      P6: Claude raters ['no aphasia', 'no aphasia', 'no aphasia'] -> no aphasia; rule within normal limits; strong Gemini rater: None
+  EARLY      P7: Claude raters ['no aphasia', 'no aphasia', 'no aphasia'] -> no aphasia; rule within normal limits; strong Gemini rater: None
+  INTACT     P8: Claude raters ['no aphasia', 'no aphasia', 'no aphasia'] -> no aphasia; rule within normal limits; strong Gemini rater: None
+
+SAMPLE TEXTS (first three Part A connected-text prompts, 400 characters):
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+[line left out of this copy: it quotes Text Aphasia Battery items]
+
+Blind material written: True

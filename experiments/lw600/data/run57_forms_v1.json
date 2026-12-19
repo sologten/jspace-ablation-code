@@ -1,0 +1,2081 @@
+{
+ "items": {
+  "Fact: The capital of the country where Albert Einstein died is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P001",
+   "side": "b",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Albert Einstein was born is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P001",
+   "side": "a",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Alexandre Yersin died is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P107",
+   "side": "b",
+   "two_accept": [
+    "Hanoi",
+    "Ha Noi"
+   ]
+  },
+  "Fact: The capital of the country where Alexandre Yersin was born is": {
+   "other_accept": [
+    "Hanoi",
+    "Ha Noi"
+   ],
+   "pair_id": "P107",
+   "side": "a",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Alexej von Jawlensky died is": {
+   "other_accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "pair_id": "P074",
+   "side": "b",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Alexej von Jawlensky was born is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P074",
+   "side": "a",
+   "two_accept": [
+    "Moscow",
+    "Moskva"
+   ]
+  },
+  "Fact: The capital of the country where Amerigo Vespucci died is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P075",
+   "side": "b",
+   "two_accept": [
+    "Madrid"
+   ]
+  },
+  "Fact: The capital of the country where Amerigo Vespucci was born is": {
+   "other_accept": [
+    "Madrid"
+   ],
+   "pair_id": "P075",
+   "side": "a",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Anton Chekhov died is": {
+   "other_accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "pair_id": "P070",
+   "side": "b",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Anton Chekhov was born is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P070",
+   "side": "a",
+   "two_accept": [
+    "Moscow",
+    "Moskva"
+   ]
+  },
+  "Fact: The capital of the country where Antonio José de Sucre died is": {
+   "other_accept": [
+    "Caracas"
+   ],
+   "pair_id": "P103",
+   "side": "b",
+   "two_accept": [
+    "Bogotá",
+    "Bogota"
+   ]
+  },
+  "Fact: The capital of the country where Antonio José de Sucre was born is": {
+   "other_accept": [
+    "Bogotá",
+    "Bogota"
+   ],
+   "pair_id": "P103",
+   "side": "a",
+   "two_accept": [
+    "Caracas"
+   ]
+  },
+  "Fact: The capital of the country where Averroes died is": {
+   "other_accept": [
+    "Madrid"
+   ],
+   "pair_id": "P098",
+   "side": "b",
+   "two_accept": [
+    "Rabat"
+   ]
+  },
+  "Fact: The capital of the country where Averroes was born is": {
+   "other_accept": [
+    "Rabat"
+   ],
+   "pair_id": "P098",
+   "side": "a",
+   "two_accept": [
+    "Madrid"
+   ]
+  },
+  "Fact: The capital of the country where Avicenna died is": {
+   "other_accept": [
+    "Tashkent",
+    "Toshkent"
+   ],
+   "pair_id": "P102",
+   "side": "b",
+   "two_accept": [
+    "Tehran",
+    "Teheran"
+   ]
+  },
+  "Fact: The capital of the country where Avicenna was born is": {
+   "other_accept": [
+    "Tehran",
+    "Teheran"
+   ],
+   "pair_id": "P102",
+   "side": "a",
+   "two_accept": [
+    "Tashkent",
+    "Toshkent"
+   ]
+  },
+  "Fact: The capital of the country where Ayrton Senna died is": {
+   "other_accept": [
+    "Brasília",
+    "Brasilia"
+   ],
+   "pair_id": "P049",
+   "side": "b",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Ayrton Senna was born is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P049",
+   "side": "a",
+   "two_accept": [
+    "Brasília",
+    "Brasilia"
+   ]
+  },
+  "Fact: The capital of the country where Babur died is": {
+   "other_accept": [
+    "Tashkent",
+    "Toshkent"
+   ],
+   "pair_id": "P101",
+   "side": "b",
+   "two_accept": [
+    "New Delhi",
+    "Delhi"
+   ]
+  },
+  "Fact: The capital of the country where Babur was born is": {
+   "other_accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "pair_id": "P101",
+   "side": "a",
+   "two_accept": [
+    "Tashkent",
+    "Toshkent"
+   ]
+  },
+  "Fact: The capital of the country where Bob Marley died is": {
+   "other_accept": [
+    "Kingston"
+   ],
+   "pair_id": "P009",
+   "side": "b",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Bob Marley was born is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P009",
+   "side": "a",
+   "two_accept": [
+    "Kingston"
+   ]
+  },
+  "Fact: The capital of the country where Bruce McLaren died is": {
+   "other_accept": [
+    "Wellington"
+   ],
+   "pair_id": "P062",
+   "side": "b",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Bruce McLaren was born is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P062",
+   "side": "a",
+   "two_accept": [
+    "Wellington"
+   ]
+  },
+  "Fact: The capital of the country where Carmen Miranda died is": {
+   "other_accept": [
+    "Lisbon",
+    "Lisboa"
+   ],
+   "pair_id": "P005",
+   "side": "b",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Carmen Miranda was born is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P005",
+   "side": "a",
+   "two_accept": [
+    "Lisbon",
+    "Lisboa"
+   ]
+  },
+  "Fact: The capital of the country where Catherine de' Medici died is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P016",
+   "side": "b",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Catherine de' Medici was born is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P016",
+   "side": "a",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Claudio Arrau died is": {
+   "other_accept": [
+    "Santiago"
+   ],
+   "pair_id": "P094",
+   "side": "b",
+   "two_accept": [
+    "Vienna",
+    "Wien"
+   ]
+  },
+  "Fact: The capital of the country where Claudio Arrau was born is": {
+   "other_accept": [
+    "Vienna",
+    "Wien"
+   ],
+   "pair_id": "P094",
+   "side": "a",
+   "two_accept": [
+    "Santiago"
+   ]
+  },
+  "Fact: The capital of the country where Clive James died is": {
+   "other_accept": [
+    "Canberra"
+   ],
+   "pair_id": "P058",
+   "side": "b",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Clive James was born is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P058",
+   "side": "a",
+   "two_accept": [
+    "Canberra"
+   ]
+  },
+  "Fact: The capital of the country where D. H. Lawrence died is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P021",
+   "side": "b",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where D. H. Lawrence was born is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P021",
+   "side": "a",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Dian Fossey died is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P106",
+   "side": "b",
+   "two_accept": [
+    "Kigali"
+   ]
+  },
+  "Fact: The capital of the country where Dian Fossey was born is": {
+   "other_accept": [
+    "Kigali"
+   ],
+   "pair_id": "P106",
+   "side": "a",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Elias Canetti died is": {
+   "other_accept": [
+    "Sofia"
+   ],
+   "pair_id": "P040",
+   "side": "b",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Elias Canetti was born is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P040",
+   "side": "a",
+   "two_accept": [
+    "Sofia"
+   ]
+  },
+  "Fact: The capital of the country where Elie Wiesel died is": {
+   "other_accept": [
+    "Bucharest",
+    "București",
+    "Bucuresti"
+   ],
+   "pair_id": "P013",
+   "side": "b",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Elie Wiesel was born is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P013",
+   "side": "a",
+   "two_accept": [
+    "Bucharest",
+    "București",
+    "Bucuresti"
+   ]
+  },
+  "Fact: The capital of the country where Elizabeth Barrett Browning died is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P046",
+   "side": "b",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Elizabeth Barrett Browning was born is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P046",
+   "side": "a",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Emperor Charles V died is": {
+   "other_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "pair_id": "P076",
+   "side": "b",
+   "two_accept": [
+    "Madrid"
+   ]
+  },
+  "Fact: The capital of the country where Emperor Charles V was born is": {
+   "other_accept": [
+    "Madrid"
+   ],
+   "pair_id": "P076",
+   "side": "a",
+   "two_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ]
+  },
+  "Fact: The capital of the country where Empress Elisabeth of Austria died is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P031",
+   "side": "b",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Empress Elisabeth of Austria was born is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P031",
+   "side": "a",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Ernest Rutherford died is": {
+   "other_accept": [
+    "Wellington"
+   ],
+   "pair_id": "P055",
+   "side": "b",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Ernest Rutherford was born is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P055",
+   "side": "a",
+   "two_accept": [
+    "Wellington"
+   ]
+  },
+  "Fact: The capital of the country where Errol Flynn died is": {
+   "other_accept": [
+    "Canberra"
+   ],
+   "pair_id": "P089",
+   "side": "b",
+   "two_accept": [
+    "Ottawa"
+   ]
+  },
+  "Fact: The capital of the country where Errol Flynn was born is": {
+   "other_accept": [
+    "Ottawa"
+   ],
+   "pair_id": "P089",
+   "side": "a",
+   "two_accept": [
+    "Canberra"
+   ]
+  },
+  "Fact: The capital of the country where Ezra Pound died is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P047",
+   "side": "b",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Ezra Pound was born is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P047",
+   "side": "a",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Filippo Tommaso Marinetti died is": {
+   "other_accept": [
+    "Cairo"
+   ],
+   "pair_id": "P051",
+   "side": "b",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Filippo Tommaso Marinetti was born is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P051",
+   "side": "a",
+   "two_accept": [
+    "Cairo"
+   ]
+  },
+  "Fact: The capital of the country where Francis Xavier died is": {
+   "other_accept": [
+    "Madrid"
+   ],
+   "pair_id": "P096",
+   "side": "b",
+   "two_accept": [
+    "Beijing",
+    "Peking"
+   ]
+  },
+  "Fact: The capital of the country where Francis Xavier was born is": {
+   "other_accept": [
+    "Beijing",
+    "Peking"
+   ],
+   "pair_id": "P096",
+   "side": "a",
+   "two_accept": [
+    "Madrid"
+   ]
+  },
+  "Fact: The capital of the country where Francisco Goya died is": {
+   "other_accept": [
+    "Madrid"
+   ],
+   "pair_id": "P018",
+   "side": "b",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Francisco Goya was born is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P018",
+   "side": "a",
+   "two_accept": [
+    "Madrid"
+   ]
+  },
+  "Fact: The capital of the country where George Adamson died is": {
+   "other_accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "pair_id": "P104",
+   "side": "b",
+   "two_accept": [
+    "Nairobi"
+   ]
+  },
+  "Fact: The capital of the country where George Adamson was born is": {
+   "other_accept": [
+    "Nairobi"
+   ],
+   "pair_id": "P104",
+   "side": "a",
+   "two_accept": [
+    "New Delhi",
+    "Delhi"
+   ]
+  },
+  "Fact: The capital of the country where George S. Patton died is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P071",
+   "side": "b",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where George S. Patton was born is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P071",
+   "side": "a",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Georges Simenon died is": {
+   "other_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "pair_id": "P035",
+   "side": "b",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Georges Simenon was born is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P035",
+   "side": "a",
+   "two_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ]
+  },
+  "Fact: The capital of the country where Gerardus Mercator died is": {
+   "other_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "pair_id": "P069",
+   "side": "b",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Gerardus Mercator was born is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P069",
+   "side": "a",
+   "two_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ]
+  },
+  "Fact: The capital of the country where Gilles Villeneuve died is": {
+   "other_accept": [
+    "Ottawa"
+   ],
+   "pair_id": "P085",
+   "side": "b",
+   "two_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ]
+  },
+  "Fact: The capital of the country where Gilles Villeneuve was born is": {
+   "other_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "pair_id": "P085",
+   "side": "a",
+   "two_accept": [
+    "Ottawa"
+   ]
+  },
+  "Fact: The capital of the country where Giuseppe Ungaretti died is": {
+   "other_accept": [
+    "Cairo"
+   ],
+   "pair_id": "P050",
+   "side": "b",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Giuseppe Ungaretti was born is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P050",
+   "side": "a",
+   "two_accept": [
+    "Cairo"
+   ]
+  },
+  "Fact: The capital of the country where Graham Greene died is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P036",
+   "side": "b",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Graham Greene was born is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P036",
+   "side": "a",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Grey Owl died is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P090",
+   "side": "b",
+   "two_accept": [
+    "Ottawa"
+   ]
+  },
+  "Fact: The capital of the country where Grey Owl was born is": {
+   "other_accept": [
+    "Ottawa"
+   ],
+   "pair_id": "P090",
+   "side": "a",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Gustave Courbet died is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P033",
+   "side": "b",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Gustave Courbet was born is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P033",
+   "side": "a",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Hans Memling died is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P084",
+   "side": "b",
+   "two_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ]
+  },
+  "Fact: The capital of the country where Hans Memling was born is": {
+   "other_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "pair_id": "P084",
+   "side": "a",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Heinrich Schliemann died is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P045",
+   "side": "b",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Heinrich Schliemann was born is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P045",
+   "side": "a",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Hermann Hesse died is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P030",
+   "side": "b",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Hermann Hesse was born is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P030",
+   "side": "a",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Howard Florey died is": {
+   "other_accept": [
+    "Canberra"
+   ],
+   "pair_id": "P060",
+   "side": "b",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Howard Florey was born is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P060",
+   "side": "a",
+   "two_accept": [
+    "Canberra"
+   ]
+  },
+  "Fact: The capital of the country where Hugo Grotius died is": {
+   "other_accept": [
+    "Amsterdam"
+   ],
+   "pair_id": "P067",
+   "side": "b",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Hugo Grotius was born is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P067",
+   "side": "a",
+   "two_accept": [
+    "Amsterdam"
+   ]
+  },
+  "Fact: The capital of the country where I. M. Pei died is": {
+   "other_accept": [
+    "Beijing",
+    "Peking"
+   ],
+   "pair_id": "P012",
+   "side": "b",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where I. M. Pei was born is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P012",
+   "side": "a",
+   "two_accept": [
+    "Beijing",
+    "Peking"
+   ]
+  },
+  "Fact: The capital of the country where James Baldwin died is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P023",
+   "side": "b",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where James Baldwin was born is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P023",
+   "side": "a",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where James Wolfe died is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P091",
+   "side": "b",
+   "two_accept": [
+    "Ottawa"
+   ]
+  },
+  "Fact: The capital of the country where James Wolfe was born is": {
+   "other_accept": [
+    "Ottawa"
+   ],
+   "pair_id": "P091",
+   "side": "a",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Jan Hus died is": {
+   "other_accept": [
+    "Prague",
+    "Praha"
+   ],
+   "pair_id": "P072",
+   "side": "b",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Jan Hus was born is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P072",
+   "side": "a",
+   "two_accept": [
+    "Prague",
+    "Praha"
+   ]
+  },
+  "Fact: The capital of the country where Jean-Jacques Rousseau died is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P019",
+   "side": "b",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Jean-Jacques Rousseau was born is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P019",
+   "side": "a",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Jim Corbett died is": {
+   "other_accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "pair_id": "P105",
+   "side": "b",
+   "two_accept": [
+    "Nairobi"
+   ]
+  },
+  "Fact: The capital of the country where Jim Corbett was born is": {
+   "other_accept": [
+    "Nairobi"
+   ],
+   "pair_id": "P105",
+   "side": "a",
+   "two_accept": [
+    "New Delhi",
+    "Delhi"
+   ]
+  },
+  "Fact: The capital of the country where Joachim Murat died is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P053",
+   "side": "b",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Joachim Murat was born is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P053",
+   "side": "a",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Joan Sutherland died is": {
+   "other_accept": [
+    "Canberra"
+   ],
+   "pair_id": "P041",
+   "side": "b",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Joan Sutherland was born is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P041",
+   "side": "a",
+   "two_accept": [
+    "Canberra"
+   ]
+  },
+  "Fact: The capital of the country where Jochen Rindt died is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P044",
+   "side": "b",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Jochen Rindt was born is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P044",
+   "side": "a",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where John Calvin died is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P032",
+   "side": "b",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where John Calvin was born is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P032",
+   "side": "a",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where John McCrae died is": {
+   "other_accept": [
+    "Ottawa"
+   ],
+   "pair_id": "P025",
+   "side": "b",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where John McCrae was born is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P025",
+   "side": "a",
+   "two_accept": [
+    "Ottawa"
+   ]
+  },
+  "Fact: The capital of the country where José Saramago died is": {
+   "other_accept": [
+    "Lisbon",
+    "Lisboa"
+   ],
+   "pair_id": "P077",
+   "side": "b",
+   "two_accept": [
+    "Madrid"
+   ]
+  },
+  "Fact: The capital of the country where José Saramago was born is": {
+   "other_accept": [
+    "Madrid"
+   ],
+   "pair_id": "P077",
+   "side": "a",
+   "two_accept": [
+    "Lisbon",
+    "Lisboa"
+   ]
+  },
+  "Fact: The capital of the country where José de San Martín died is": {
+   "other_accept": [
+    "Buenos Aires"
+   ],
+   "pair_id": "P026",
+   "side": "b",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where José de San Martín was born is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P026",
+   "side": "a",
+   "two_accept": [
+    "Buenos Aires"
+   ]
+  },
+  "Fact: The capital of the country where Kahlil Gibran died is": {
+   "other_accept": [
+    "Beirut"
+   ],
+   "pair_id": "P011",
+   "side": "b",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Kahlil Gibran was born is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P011",
+   "side": "a",
+   "two_accept": [
+    "Beirut"
+   ]
+  },
+  "Fact: The capital of the country where Lawrence Bragg died is": {
+   "other_accept": [
+    "Canberra"
+   ],
+   "pair_id": "P061",
+   "side": "b",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Lawrence Bragg was born is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P061",
+   "side": "a",
+   "two_accept": [
+    "Canberra"
+   ]
+  },
+  "Fact: The capital of the country where Le Corbusier died is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P020",
+   "side": "b",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Le Corbusier was born is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P020",
+   "side": "a",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Louis Chevrolet died is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P003",
+   "side": "b",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Louis Chevrolet was born is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P003",
+   "side": "a",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Louis-Joseph de Montcalm died is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P092",
+   "side": "b",
+   "two_accept": [
+    "Ottawa"
+   ]
+  },
+  "Fact: The capital of the country where Louis-Joseph de Montcalm was born is": {
+   "other_accept": [
+    "Ottawa"
+   ],
+   "pair_id": "P092",
+   "side": "a",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Léopold Sédar Senghor died is": {
+   "other_accept": [
+    "Dakar"
+   ],
+   "pair_id": "P027",
+   "side": "b",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Léopold Sédar Senghor was born is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P027",
+   "side": "a",
+   "two_accept": [
+    "Dakar"
+   ]
+  },
+  "Fact: The capital of the country where Manuel de Falla died is": {
+   "other_accept": [
+    "Madrid"
+   ],
+   "pair_id": "P109",
+   "side": "b",
+   "two_accept": [
+    "Buenos Aires"
+   ]
+  },
+  "Fact: The capital of the country where Manuel de Falla was born is": {
+   "other_accept": [
+    "Buenos Aires"
+   ],
+   "pair_id": "P109",
+   "side": "a",
+   "two_accept": [
+    "Madrid"
+   ]
+  },
+  "Fact: The capital of the country where Maria Montessori died is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P080",
+   "side": "b",
+   "two_accept": [
+    "Amsterdam"
+   ]
+  },
+  "Fact: The capital of the country where Maria Montessori was born is": {
+   "other_accept": [
+    "Amsterdam"
+   ],
+   "pair_id": "P080",
+   "side": "a",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Marie de' Medici died is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P068",
+   "side": "b",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Marie de' Medici was born is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P068",
+   "side": "a",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Mary Pickford died is": {
+   "other_accept": [
+    "Ottawa"
+   ],
+   "pair_id": "P008",
+   "side": "b",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Mary Pickford was born is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P008",
+   "side": "a",
+   "two_accept": [
+    "Ottawa"
+   ]
+  },
+  "Fact: The capital of the country where Nina Simone died is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P024",
+   "side": "b",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Nina Simone was born is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P024",
+   "side": "a",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Norman Bethune died is": {
+   "other_accept": [
+    "Ottawa"
+   ],
+   "pair_id": "P097",
+   "side": "b",
+   "two_accept": [
+    "Beijing",
+    "Peking"
+   ]
+  },
+  "Fact: The capital of the country where Norman Bethune was born is": {
+   "other_accept": [
+    "Beijing",
+    "Peking"
+   ],
+   "pair_id": "P097",
+   "side": "a",
+   "two_accept": [
+    "Ottawa"
+   ]
+  },
+  "Fact: The capital of the country where Pablo Picasso died is": {
+   "other_accept": [
+    "Madrid"
+   ],
+   "pair_id": "P017",
+   "side": "b",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Pablo Picasso was born is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P017",
+   "side": "a",
+   "two_accept": [
+    "Madrid"
+   ]
+  },
+  "Fact: The capital of the country where Paracelsus died is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P093",
+   "side": "b",
+   "two_accept": [
+    "Vienna",
+    "Wien"
+   ]
+  },
+  "Fact: The capital of the country where Paracelsus was born is": {
+   "other_accept": [
+    "Vienna",
+    "Wien"
+   ],
+   "pair_id": "P093",
+   "side": "a",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Patricia Highsmith died is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P038",
+   "side": "b",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Patricia Highsmith was born is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P038",
+   "side": "a",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Paul Bowles died is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P099",
+   "side": "b",
+   "two_accept": [
+    "Rabat"
+   ]
+  },
+  "Fact: The capital of the country where Paul Bowles was born is": {
+   "other_accept": [
+    "Rabat"
+   ],
+   "pair_id": "P099",
+   "side": "a",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Peter Paul Rubens died is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P083",
+   "side": "b",
+   "two_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ]
+  },
+  "Fact: The capital of the country where Peter Paul Rubens was born is": {
+   "other_accept": [
+    "Brussels",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "pair_id": "P083",
+   "side": "a",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Pierre Bayle died is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P082",
+   "side": "b",
+   "two_accept": [
+    "Amsterdam"
+   ]
+  },
+  "Fact: The capital of the country where Pierre Bayle was born is": {
+   "other_accept": [
+    "Amsterdam"
+   ],
+   "pair_id": "P082",
+   "side": "a",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Pierre Boulez died is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P073",
+   "side": "b",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Pierre Boulez was born is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P073",
+   "side": "a",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Piet Mondrian died is": {
+   "other_accept": [
+    "Amsterdam"
+   ],
+   "pair_id": "P002",
+   "side": "b",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Piet Mondrian was born is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P002",
+   "side": "a",
+   "two_accept": [
+    "Amsterdam"
+   ]
+  },
+  "Fact: The capital of the country where Prince Philip died is": {
+   "other_accept": [
+    "Athens"
+   ],
+   "pair_id": "P056",
+   "side": "b",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Prince Philip was born is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P056",
+   "side": "a",
+   "two_accept": [
+    "Athens"
+   ]
+  },
+  "Fact: The capital of the country where Richard Wagner died is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P043",
+   "side": "b",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Richard Wagner was born is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P043",
+   "side": "a",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Richard the Lionheart died is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P022",
+   "side": "b",
+   "two_accept": [
+    "Paris"
+   ]
+  },
+  "Fact: The capital of the country where Richard the Lionheart was born is": {
+   "other_accept": [
+    "Paris"
+   ],
+   "pair_id": "P022",
+   "side": "a",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Rudolph Valentino died is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P004",
+   "side": "b",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Rudolph Valentino was born is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P004",
+   "side": "a",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Sergei Diaghilev died is": {
+   "other_accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "pair_id": "P048",
+   "side": "b",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Sergei Diaghilev was born is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P048",
+   "side": "a",
+   "two_accept": [
+    "Moscow",
+    "Moskva"
+   ]
+  },
+  "Fact: The capital of the country where Sergei Rachmaninoff died is": {
+   "other_accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "pair_id": "P007",
+   "side": "b",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Sergei Rachmaninoff was born is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P007",
+   "side": "a",
+   "two_accept": [
+    "Moscow",
+    "Moskva"
+   ]
+  },
+  "Fact: The capital of the country where Spike Milligan died is": {
+   "other_accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "pair_id": "P063",
+   "side": "b",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Spike Milligan was born is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P063",
+   "side": "a",
+   "two_accept": [
+    "New Delhi",
+    "Delhi"
+   ]
+  },
+  "Fact: The capital of the country where Suleiman the Magnificent died is": {
+   "other_accept": [
+    "Ankara"
+   ],
+   "pair_id": "P110",
+   "side": "b",
+   "two_accept": [
+    "Budapest"
+   ]
+  },
+  "Fact: The capital of the country where Suleiman the Magnificent was born is": {
+   "other_accept": [
+    "Budapest"
+   ],
+   "pair_id": "P110",
+   "side": "a",
+   "two_accept": [
+    "Ankara"
+   ]
+  },
+  "Fact: The capital of the country where Ted Dexter died is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P064",
+   "side": "b",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where Ted Dexter was born is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P064",
+   "side": "a",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Thomas Mann died is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P029",
+   "side": "b",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Thomas Mann was born is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P029",
+   "side": "a",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Thor Heyerdahl died is": {
+   "other_accept": [
+    "Oslo"
+   ],
+   "pair_id": "P052",
+   "side": "b",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Thor Heyerdahl was born is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P052",
+   "side": "a",
+   "two_accept": [
+    "Oslo"
+   ]
+  },
+  "Fact: The capital of the country where Tina Turner died is": {
+   "other_accept": [
+    "Washington"
+   ],
+   "pair_id": "P037",
+   "side": "b",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Tina Turner was born is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P037",
+   "side": "a",
+   "two_accept": [
+    "Washington"
+   ]
+  },
+  "Fact: The capital of the country where Tsarina Alexandra died is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P087",
+   "side": "b",
+   "two_accept": [
+    "Moscow",
+    "Moskva"
+   ]
+  },
+  "Fact: The capital of the country where Tsarina Alexandra was born is": {
+   "other_accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "pair_id": "P087",
+   "side": "a",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where Umberto II died is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P034",
+   "side": "b",
+   "two_accept": [
+    "Bern",
+    "Berne"
+   ]
+  },
+  "Fact: The capital of the country where Umberto II was born is": {
+   "other_accept": [
+    "Bern",
+    "Berne"
+   ],
+   "pair_id": "P034",
+   "side": "a",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Vasco da Gama died is": {
+   "other_accept": [
+    "Lisbon",
+    "Lisboa"
+   ],
+   "pair_id": "P100",
+   "side": "b",
+   "two_accept": [
+    "New Delhi",
+    "Delhi"
+   ]
+  },
+  "Fact: The capital of the country where Vasco da Gama was born is": {
+   "other_accept": [
+    "New Delhi",
+    "Delhi"
+   ],
+   "pair_id": "P100",
+   "side": "a",
+   "two_accept": [
+    "Lisbon",
+    "Lisboa"
+   ]
+  },
+  "Fact: The capital of the country where Victor Emmanuel III died is": {
+   "other_accept": [
+    "Rome",
+    "Roma"
+   ],
+   "pair_id": "P095",
+   "side": "b",
+   "two_accept": [
+    "Cairo"
+   ]
+  },
+  "Fact: The capital of the country where Victor Emmanuel III was born is": {
+   "other_accept": [
+    "Cairo"
+   ],
+   "pair_id": "P095",
+   "side": "a",
+   "two_accept": [
+    "Rome",
+    "Roma"
+   ]
+  },
+  "Fact: The capital of the country where Vitus Bering died is": {
+   "other_accept": [
+    "Copenhagen",
+    "København"
+   ],
+   "pair_id": "P088",
+   "side": "b",
+   "two_accept": [
+    "Moscow",
+    "Moskva"
+   ]
+  },
+  "Fact: The capital of the country where Vitus Bering was born is": {
+   "other_accept": [
+    "Moscow",
+    "Moskva"
+   ],
+   "pair_id": "P088",
+   "side": "a",
+   "two_accept": [
+    "Copenhagen",
+    "København"
+   ]
+  },
+  "Fact: The capital of the country where William Adams (Miura Anjin) died is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P113",
+   "side": "b",
+   "two_accept": [
+    "Tokyo",
+    "Tōkyō"
+   ]
+  },
+  "Fact: The capital of the country where William Adams (Miura Anjin) was born is": {
+   "other_accept": [
+    "Tokyo",
+    "Tōkyō"
+   ],
+   "pair_id": "P113",
+   "side": "a",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where William Herschel died is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P054",
+   "side": "b",
+   "two_accept": [
+    "London"
+   ]
+  },
+  "Fact: The capital of the country where William Herschel was born is": {
+   "other_accept": [
+    "London"
+   ],
+   "pair_id": "P054",
+   "side": "a",
+   "two_accept": [
+    "Berlin"
+   ]
+  },
+  "Fact: The capital of the country where William the Silent died is": {
+   "other_accept": [
+    "Berlin"
+   ],
+   "pair_id": "P079",
+   "side": "b",
+   "two_accept": [
+    "Amsterdam"
+   ]
+  },
+  "Fact: The capital of the country where William the Silent was born is": {
+   "other_accept": [
+    "Amsterdam"
+   ],
+   "pair_id": "P079",
+   "side": "a",
+   "two_accept": [
+    "Berlin"
+   ]
+  }
+ },
+ "version": "run57_forms_v1"
+}

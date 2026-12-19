@@ -1,0 +1,123 @@
+{
+ "source": "results/lw600/run54_parts/qwen27_run_r54_partial2.json",
+ "written_utc": "2026-12-03T09:15:53Z",
+ "alpha_band": {
+  "28-59": 0.35820584602675737,
+  "48-59": 0.42564780104317484
+ },
+ "arms": {
+  "N28|mean_28_59": {
+   "lesion": "RAND-NOISE",
+   "band": "28-59",
+   "target": "mean_28_59",
+   "target_naming": 0.48366013071895425,
+   "status": "MATCHED",
+   "search_status": "complete",
+   "doses": [
+    {
+     "dose": 8.0,
+     "arm_name": "r54|N|28-59|m8",
+     "naming_all": 0.45098039215686275,
+     "naming_choose": 0.45454545454545453,
+     "naming_report": 0.4473684210526316,
+     "removed_over_norm_a_name": 0.2522823525671817,
+     "spec": {
+      "mode": "mms",
+      "band": "28-59",
+      "k": 10,
+      "mu": "chat",
+      "alpha": 2.865646768214059,
+      "seed": 0,
+      "alpha_band": 0.35820584602675737,
+      "multiplier": 8.0,
+      "harness": "run44_probe.A20('mms', '28-59', 10, 'chat', 'B', alpha=2.865646768214059); run_set(..., stream=STREAMS[set]) (seed 0)"
+     }
+    }
+   ]
+  },
+  "N28|zero_28_59": {
+   "lesion": "RAND-NOISE",
+   "band": "28-59",
+   "target": "zero_28_59",
+   "target_naming": 0.2679738562091503,
+   "status": "MATCHED",
+   "search_status": "complete",
+   "doses": [
+    {
+     "dose": 8.7241,
+     "arm_name": "r54|N|28-59|m8.7241",
+     "naming_all": 0.3333333333333333,
+     "naming_choose": 0.3116883116883117,
+     "naming_report": 0.35526315789473684,
+     "removed_over_norm_a_name": 0.2684650242030377,
+     "spec": {
+      "mode": "mms",
+      "band": "28-59",
+      "k": 10,
+      "mu": "chat",
+      "alpha": 3.125023621322034,
+      "seed": 0,
+      "alpha_band": 0.35820584602675737,
+      "multiplier": 8.7241,
+      "harness": "run44_probe.A20('mms', '28-59', 10, 'chat', 'B', alpha=3.125023621322034); run_set(..., stream=STREAMS[set]) (seed 0)"
+     }
+    }
+   ]
+  },
+  "B28|mean_28_59": {
+   "lesion": "RAND-BASIS",
+   "band": "28-59",
+   "target": "mean_28_59",
+   "target_naming": 0.48366013071895425,
+   "status": "MATCHED",
+   "search_status": "complete",
+   "doses": [
+    {
+     "dose": 19,
+     "arm_name": "r54|B|28-59|k19",
+     "naming_all": 0.5032679738562091,
+     "naming_choose": 0.4675324675324675,
+     "naming_report": 0.5394736842105263,
+     "removed_over_norm_a_name": 0.12176595042532712,
+     "spec": {
+      "mode": "dis",
+      "band": "28-59",
+      "kd": 19,
+      "mu": "chat",
+      "seed": 0,
+      "harness": "run44_probe.A20('dis', '28-59', None, 'chat', 'B', kd=19, seed=0); Q = qrot(BANDS['28-59'], 0) passed to run_set / make_edits"
+     }
+    }
+   ]
+  },
+  "B28|zero_28_59": {
+   "lesion": "RAND-BASIS",
+   "band": "28-59",
+   "target": "zero_28_59",
+   "target_naming": 0.2679738562091503,
+   "status": "MATCHED",
+   "search_status": "complete",
+   "doses": [
+    {
+     "dose": 21,
+     "arm_name": "r54|B|28-59|k21",
+     "naming_all": 0.21568627450980393,
+     "naming_choose": 0.22077922077922077,
+     "naming_report": 0.21052631578947367,
+     "removed_over_norm_a_name": 0.12456357765644545,
+     "spec": {
+      "mode": "dis",
+      "band": "28-59",
+      "kd": 21,
+      "mu": "chat",
+      "seed": 0,
+      "harness": "run44_probe.A20('dis', '28-59', None, 'chat', 'B', kd=21, seed=0); Q = qrot(BANDS['28-59'], 0) passed to run_set / make_edits"
+     }
+    }
+   ]
+  }
+ },
+ "removed_norm_note": "removed = realised mean ||delta|| / ||h|| at step 0 over the band's layers, on the 153 naming prompts (run_set's stats)",
+ "naming_note": "first word right on the 153 kept items (all), the 77-item choosing half (seed 54) and the 76 reported items",
+ "seed_rule": "RAND-NOISE seed s: the stream passed to run_set raised by 10000 * s; RAND-BASIS seed s: rotation R2._rotation(D, s, layer)"
+}

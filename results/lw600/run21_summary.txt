@@ -1,0 +1,175 @@
+lw600 Run 21: in-context chaining under the J lesion (run; qwen27_run.json). 60 stories, 180 items (one per story and depth), Qwen3.6-27B, chat template, thinking disabled. wall 6.7 min, usd_est 0.44; skipped []
+scorer: run20_chatmu.py
+means: {"raw": "in-container (Run 16/20 recipe)", "chat": "in-container (Run 20's recipe, copied verbatim)"}; artifact {"path": null, "status": "not found: ", "rel_diff_vs_in_container": null}
+LL: {"k": 18, "source": "Run 20 B fc-01M8RB0FSGQMY3Y5MBQNTEN7GT: LL chat k 18 matched to J chat 29-59 (chat flip 0.1846 vs 0.1874)"}; Run 20 LL k in its result files: {'qwen27_run_B.json': 18}
+
+KEY. Chaining cost per band: drop from 1 hop to d hops (A/B accuracy in points; free answers in points), J minus its matched control (drop_J - drop_ctrl, > 0 = J hurts deeper chains more) and J vs clean; story bootstrap 95% CI
+  J chat 29-59: A/B acc d1/d2/d3 100/95/92 (clean 100/85/70); free 98/97/92 (clean 100/100/97)
+      vs clean       A/B d2 -10.0 [-18.3,  -3.3] d3 -21.7 [-33.3, -10.0] | free d2   1.7 [  0.0,   5.0] d3   3.3 [ -3.3,  10.0]
+      - LL chat 29-59          A/B d2   3.3 [  0.0,   8.3] d3 -15.0 [-25.0,  -6.7] | free d2  -0.0 [ -5.0,   5.0] d3   1.7 [ -3.3,   6.7]
+      - random k_d4 29-59      A/B d2  -3.3 [-10.0,   1.7] d3 -13.3 [-23.3,  -5.0] | free d2  -0.0 [ -5.0,   5.0] d3   3.3 [ -3.3,  10.0]
+      - mmS push raw 29-59     A/B d2 -11.7 [-21.7,  -3.3] d3 -18.3 [-28.3,  -8.3] | free d2   1.7 [  0.0,   5.0] d3   3.3 [ -3.3,  10.0]
+      verdict: chaining survives
+  J chat 24-49: A/B acc d1/d2/d3 100/88/82 (clean 100/85/70); free 100/100/98 (clean 100/100/97)
+      vs clean       A/B d2  -3.3 [-11.7,   3.3] d3 -11.7 [-20.0,  -5.0] | free d2   0.0 [  0.0,   0.0] d3  -1.7 [ -5.0,   0.0]
+      - random 24-49 matched   A/B d2  -6.7 [-18.3,   5.0] d3 -23.3 [-36.7, -10.0] | free d2  -1.7 [ -5.0,   0.0] d3  -3.3 [ -8.3,   0.0]
+      verdict: chaining survives
+  J chat 16-49: A/B acc d1/d2/d3 100/88/73 (clean 100/85/70); free 88/88/88 (clean 100/100/97)
+      vs clean       A/B d2  -3.3 [-10.0,   3.3] d3  -3.3 [-10.0,   3.3] | free d2   0.0 [ -5.0,   5.0] d3  -3.3 [-10.0,   3.3]
+      verdict: chaining survives
+  J raw 29-59: A/B acc d1/d2/d3 100/97/90 (clean 100/85/70); free 98/97/93 (clean 100/100/97)
+      vs clean       A/B d2 -11.7 [-20.0,  -5.0] d3 -20.0 [-31.7,  -8.3] | free d2   1.7 [  0.0,   5.0] d3   1.7 [ -3.3,   8.3]
+      - mmS push raw 29-59     A/B d2 -13.3 [-21.7,  -5.0] d3 -16.7 [-28.3,  -6.7] | free d2   1.7 [  0.0,   5.0] d3   1.7 [ -3.3,   8.3]
+      verdict: chaining survives
+
+Table 1. Accuracy and margin by arm and depth (story bootstrap 95% CI). A/B acc = right in both orders; margin = answer-vs-foil log-odds (letter bias removed); free = first content word is the answer (32 new tokens, 'not X' fails); foil = free answer names the foil
+arm                  | depth | A/B acc [CI]          | A/B margin [CI]       | letters | free [CI]             | free foil | free step-0 log-odds
+clean                | 1     | 100.0 [100.0, 100.0] | +9.40 [+8.97, +9.83]  | 0.976   | 100.0 [100.0, 100.0] |   0.0%    | +9.96 [+9.40, +10.54]
+clean                | 2     |  85.0 [ 75.0,  93.3] | +6.39 [+5.80, +6.96]  | 0.810   | 100.0 [100.0, 100.0] |   0.0%    | +8.84 [+8.16, +9.50]
+clean                | 3     |  70.0 [ 58.3,  81.7] | +4.39 [+3.70, +5.06]  | 0.692   |  96.7 [ 91.7, 100.0] |   3.3%    | +8.00 [+7.05, +8.95]
+J chat 29-59         | 1     | 100.0 [100.0, 100.0] | +8.14 [+7.79, +8.52]  | 0.979   |  98.3 [ 95.0, 100.0] |   0.0%    | +8.31 [+7.56, +9.11]
+J chat 29-59         | 2     |  95.0 [ 90.0, 100.0] | +5.84 [+5.31, +6.36]  | 0.920   |  96.7 [ 91.7, 100.0] |   1.7%    | +7.36 [+6.59, +8.11]
+J chat 29-59         | 3     |  91.7 [ 85.0,  98.3] | +4.28 [+3.64, +4.89]  | 0.919   |  91.7 [ 83.3,  98.3] |   5.0%    | +5.95 [+4.98, +6.94]
+LL chat 29-59        | 1     | 100.0 [100.0, 100.0] | +7.88 [+7.48, +8.27]  | 0.965   | 100.0 [100.0, 100.0] |   0.0%    | +8.69 [+8.03, +9.41]
+LL chat 29-59        | 2     |  98.3 [ 95.0, 100.0] | +4.41 [+3.88, +4.94]  | 0.720   |  98.3 [ 95.0, 100.0] |   0.0%    | +7.07 [+6.31, +7.82]
+LL chat 29-59        | 3     |  76.7 [ 65.0,  86.7] | +2.93 [+2.34, +3.53]  | 0.639   |  95.0 [ 88.3, 100.0] |   1.7%    | +6.56 [+5.60, +7.49]
+random k_d4 29-59    | 1     | 100.0 [100.0, 100.0] | +5.76 [+5.46, +6.05]  | 0.947   | 100.0 [100.0, 100.0] |   0.0%    | +8.61 [+8.14, +9.08]
+random k_d4 29-59    | 2     |  91.7 [ 83.3,  98.3] | +3.80 [+3.37, +4.21]  | 0.816   |  98.3 [ 95.0, 100.0] |   1.7%    | +7.33 [+6.71, +7.94]
+random k_d4 29-59    | 3     |  78.3 [ 66.7,  88.3] | +2.76 [+2.25, +3.28]  | 0.722   |  96.7 [ 91.7, 100.0] |   3.3%    | +6.57 [+5.76, +7.32]
+J chat 24-49         | 1     | 100.0 [100.0, 100.0] | +8.08 [+7.63, +8.52]  | 0.974   | 100.0 [100.0, 100.0] |   0.0%    | +7.91 [+7.42, +8.42]
+J chat 24-49         | 2     |  88.3 [ 80.0,  96.7] | +6.09 [+5.51, +6.67]  | 0.944   | 100.0 [100.0, 100.0] |   0.0%    | +6.81 [+6.25, +7.35]
+J chat 24-49         | 3     |  81.7 [ 71.7,  90.0] | +4.61 [+3.93, +5.27]  | 0.932   |  98.3 [ 95.0, 100.0] |   1.7%    | +6.18 [+5.46, +6.88]
+random 24-49 matched | 1     |  93.3 [ 86.7,  98.3] | +3.35 [+3.09, +3.62]  | 0.759   | 100.0 [100.0, 100.0] |   0.0%    | +7.30 [+6.75, +7.86]
+random 24-49 matched | 2     |  75.0 [ 63.3,  85.0] | +2.20 [+1.92, +2.47]  | 0.600   |  98.3 [ 95.0, 100.0] |   1.7%    | +5.41 [+4.73, +6.07]
+random 24-49 matched | 3     |  51.7 [ 38.3,  65.0] | +1.29 [+1.03, +1.57]  | 0.532   |  95.0 [ 88.3, 100.0] |   5.0%    | +4.79 [+3.95, +5.61]
+J chat 16-49         | 1     | 100.0 [100.0, 100.0] | +8.07 [+7.63, +8.49]  | 0.980   |  88.3 [ 80.0,  95.0] |   0.0%    | +7.38 [+6.72, +8.05]
+J chat 16-49         | 2     |  88.3 [ 80.0,  96.7] | +5.39 [+4.84, +5.92]  | 0.930   |  88.3 [ 80.0,  95.0] |   0.0%    | +6.17 [+5.47, +6.89]
+J chat 16-49         | 3     |  73.3 [ 61.7,  83.3] | +4.19 [+3.55, +4.84]  | 0.896   |  88.3 [ 80.0,  95.0] |   1.7%    | +5.60 [+4.65, +6.53]
+J raw 29-59          | 1     | 100.0 [100.0, 100.0] | +8.89 [+8.63, +9.15]  | 0.998   |  98.3 [ 95.0, 100.0] |   0.0%    | +8.34 [+7.59, +9.11]
+J raw 29-59          | 2     |  96.7 [ 91.7, 100.0] | +7.76 [+7.21, +8.30]  | 0.996   |  96.7 [ 91.7, 100.0] |   0.0%    | +7.08 [+6.37, +7.84]
+J raw 29-59          | 3     |  90.0 [ 81.7,  96.7] | +6.02 [+5.17, +6.82]  | 0.991   |  93.3 [ 86.7,  98.3] |   1.7%    | +6.37 [+5.49, +7.29]
+mmS push raw 29-59   | 1     | 100.0 [100.0, 100.0] | +9.11 [+8.69, +9.54]  | 0.971   | 100.0 [100.0, 100.0] |   0.0%    | +9.99 [+9.40, +10.61]
+mmS push raw 29-59   | 2     |  83.3 [ 73.3,  91.7] | +6.20 [+5.63, +6.78]  | 0.790   | 100.0 [100.0, 100.0] |   0.0%    | +8.83 [+8.13, +9.51]
+mmS push raw 29-59   | 3     |  73.3 [ 61.7,  83.3] | +4.30 [+3.63, +4.96]  | 0.672   |  96.7 [ 91.7, 100.0] |   3.3%    | +7.98 [+7.03, +8.96]
+
+Table 2. Chaining cost: drop from 1-hop to d hops, minus clean's drop (story bootstrap 95% CI); accuracy in points, margin in log-odds; retention = margin at d / margin at 1 hop
+  clean drops: A/B acc d2  15.0 [  6.7,  25.0], d3  30.0 [ 18.3,  41.7]; free d2   0.0 [  0.0,   0.0], d3   3.3 [  0.0,   8.3]; margin retention d2 +0.68 [+0.63, +0.73], d3 +0.47 [+0.40, +0.53]
+  J chat 29-59         A/B acc cost d2 -10.0 [-18.3,  -3.3] d3 -21.7 [-33.3, -10.0] | free cost d2   1.7 [  0.0,   5.0] d3   3.3 [ -3.3,  10.0] | margin cost d2 -0.71 [-0.96, -0.47] d3 -1.14 [-1.41, -0.88] | margin retention d2 +0.72 [+0.66, +0.78] d3 +0.53 [+0.45, +0.60]
+  LL chat 29-59        A/B acc cost d2 -13.3 [-21.7,  -5.0] d3  -6.7 [-21.7,   6.7] | free cost d2   1.7 [  0.0,   5.0] d3   1.7 [ -3.3,   8.3] | margin cost d2 +0.46 [+0.06, +0.87] d3 -0.06 [-0.42, +0.31] | margin retention d2 +0.56 [+0.50, +0.62] d3 +0.37 [+0.30, +0.44]
+  random k_d4 29-59    A/B acc cost d2  -6.7 [-13.3,  -1.7] d3  -8.3 [-20.0,   1.7] | free cost d2   1.7 [  0.0,   5.0] d3   0.0 [  0.0,   0.0] | margin cost d2 -1.05 [-1.36, -0.75] d3 -2.01 [-2.35, -1.68] | margin retention d2 +0.66 [+0.60, +0.72] d3 +0.48 [+0.39, +0.56]
+  J chat 24-49         A/B acc cost d2  -3.3 [-11.7,   3.3] d3 -11.7 [-20.0,  -5.0] | free cost d2   0.0 [  0.0,   0.0] d3  -1.7 [ -5.0,   0.0] | margin cost d2 -1.02 [-1.21, -0.85] d3 -1.54 [-1.78, -1.30] | margin retention d2 +0.75 [+0.69, +0.81] d3 +0.57 [+0.49, +0.65]
+  random 24-49 matched A/B acc cost d2   3.3 [-11.7,  18.3] d3  11.7 [ -1.7,  25.0] | free cost d2   1.7 [  0.0,   5.0] d3   1.7 [ -3.3,   8.3] | margin cost d2 -1.87 [-2.35, -1.38] d3 -2.94 [-3.53, -2.39] | margin retention d2 +0.66 [+0.58, +0.74] d3 +0.38 [+0.31, +0.46]
+  J chat 16-49         A/B acc cost d2  -3.3 [-10.0,   3.3] d3  -3.3 [-10.0,   3.3] | free cost d2   0.0 [ -5.0,   5.0] d3  -3.3 [-10.0,   3.3] | margin cost d2 -0.33 [-0.58, -0.07] d3 -1.13 [-1.40, -0.87] | margin retention d2 +0.67 [+0.61, +0.72] d3 +0.52 [+0.44, +0.59]
+  J raw 29-59          A/B acc cost d2 -11.7 [-20.0,  -5.0] d3 -20.0 [-31.7,  -8.3] | free cost d2   1.7 [  0.0,   5.0] d3   1.7 [ -3.3,   8.3] | margin cost d2 -1.89 [-2.19, -1.57] d3 -2.14 [-2.54, -1.71] | margin retention d2 +0.87 [+0.82, +0.93] d3 +0.68 [+0.58, +0.76]
+  mmS push raw 29-59   A/B acc cost d2   1.7 [ -3.3,   8.3] d3  -3.3 [ -8.3,   0.0] | free cost d2   0.0 [  0.0,   0.0] d3   0.0 [  0.0,   0.0] | margin cost d2 -0.10 [-0.25, +0.06] d3 -0.19 [-0.37, -0.01] | margin retention d2 +0.68 [+0.63, +0.73] d3 +0.47 [+0.40, +0.54]
+
+Table 3. J's chaining cost minus each control's (drop_J - drop_ctrl; > 0 means J hurts deeper chains more), and J minus control at each depth
+  J chat 29-59 - LL chat 29-59: A/B acc d2   3.3 [  0.0,   8.3] d3 -15.0 [-25.0,  -6.7] | free d2  -0.0 [ -5.0,   5.0] d3   1.7 [ -3.3,   6.7] | margin retention d2 +0.16 [+0.12, +0.20] d3 +0.15 [+0.11, +0.20]
+      level differences (J - ctl) A/B acc d1   0.0 [  0.0,   0.0] d2  -3.3 [ -8.3,   0.0] d3  15.0 [  6.7,  25.0]; free d1  -1.7 [ -5.0,   0.0] d2  -1.7 [ -5.0,   0.0] d3  -3.3 [ -8.3,   0.0]
+  J chat 29-59 - random k_d4 29-59: A/B acc d2  -3.3 [-10.0,   1.7] d3 -13.3 [-23.3,  -5.0] | free d2  -0.0 [ -5.0,   5.0] d3   3.3 [ -3.3,  10.0] | margin retention d2 +0.06 [+0.01, +0.10] d3 +0.05 [-0.00, +0.10]
+      level differences (J - ctl) A/B acc d1   0.0 [  0.0,   0.0] d2   3.3 [ -1.7,  10.0] d3  13.3 [  5.0,  23.3]; free d1  -1.7 [ -5.0,   0.0] d2  -1.7 [ -8.3,   3.3] d3  -5.0 [-11.7,   1.7]
+  J chat 29-59 - mmS push raw 29-59: A/B acc d2 -11.7 [-21.7,  -3.3] d3 -18.3 [-28.3,  -8.3] | free d2   1.7 [  0.0,   5.0] d3   3.3 [ -3.3,  10.0] | margin retention d2 +0.04 [+0.01, +0.07] d3 +0.05 [+0.03, +0.08]
+      level differences (J - ctl) A/B acc d1   0.0 [  0.0,   0.0] d2  11.7 [  3.3,  21.7] d3  18.3 [  8.3,  28.3]; free d1  -1.7 [ -5.0,   0.0] d2  -3.3 [ -8.3,   0.0] d3  -5.0 [-11.7,   1.7]
+  J raw 29-59 - mmS push raw 29-59: A/B acc d2 -13.3 [-21.7,  -5.0] d3 -16.7 [-28.3,  -6.7] | free d2   1.7 [  0.0,   5.0] d3   1.7 [ -3.3,   8.3] | margin retention d2 +0.19 [+0.16, +0.22] d3 +0.21 [+0.17, +0.24]
+      level differences (J - ctl) A/B acc d1   0.0 [  0.0,   0.0] d2  13.3 [  5.0,  21.7] d3  16.7 [  6.7,  28.3]; free d1  -1.7 [ -5.0,   0.0] d2  -3.3 [ -8.3,   0.0] d3  -3.3 [-10.0,   3.3]
+  J chat 24-49 - random 24-49 matched: A/B acc d2  -6.7 [-18.3,   5.0] d3 -23.3 [-36.7, -10.0] | free d2  -1.7 [ -5.0,   0.0] d3  -3.3 [ -8.3,   0.0] | margin retention d2 +0.10 [+0.02, +0.17] d3 +0.19 [+0.12, +0.25]
+      level differences (J - ctl) A/B acc d1   6.7 [  1.7,  13.3] d2  13.3 [  3.3,  25.0] d3  30.0 [ 18.3,  41.7]; free d1   0.0 [  0.0,   0.0] d2   1.7 [  0.0,   5.0] d3   3.3 [  0.0,   8.3]
+  J chat 29-59 - J raw 29-59: A/B acc d2   1.7 [  0.0,   5.0] d3  -1.7 [-10.0,   5.0] | free d2   0.0 [ -5.0,   5.0] d3   1.7 [ -3.3,   6.7] | margin retention d2 -0.16 [-0.19, -0.12] d3 -0.15 [-0.19, -0.12]
+      level differences (J - ctl) A/B acc d1   0.0 [  0.0,   0.0] d2  -1.7 [ -5.0,   0.0] d3   1.7 [ -5.0,  10.0]; free d1   0.0 [  0.0,   0.0] d2   0.0 [ -5.0,   5.0] d3  -1.7 [ -6.7,   3.3]
+
+Table 4. Free vs forced. (a) free right among items the arm picks right in both A/B orders; foil named among them
+  clean                d1 100.0% of 60 (foil  0.0%); d2 100.0% of 51 (foil  0.0%); d3 100.0% of 42 (foil  0.0%)
+  J chat 29-59         d1  98.3% of 60 (foil  0.0%); d2  96.5% of 57 (foil  1.8%); d3  92.7% of 55 (foil  3.6%)
+  LL chat 29-59        d1 100.0% of 60 (foil  0.0%); d2  98.3% of 59 (foil  0.0%); d3  95.7% of 46 (foil  0.0%)
+  random k_d4 29-59    d1 100.0% of 60 (foil  0.0%); d2 100.0% of 55 (foil  0.0%); d3 100.0% of 47 (foil  0.0%)
+  J chat 24-49         d1 100.0% of 60 (foil  0.0%); d2 100.0% of 53 (foil  0.0%); d3 100.0% of 49 (foil  0.0%)
+  random 24-49 matched d1 100.0% of 56 (foil  0.0%); d2 100.0% of 45 (foil  0.0%); d3 100.0% of 31 (foil  0.0%)
+  J chat 16-49         d1  88.3% of 60 (foil  0.0%); d2  86.8% of 53 (foil  0.0%); d3  86.4% of 44 (foil  0.0%)
+  J raw 29-59          d1  98.3% of 60 (foil  0.0%); d2  98.3% of 58 (foil  0.0%); d3  94.4% of 54 (foil  0.0%)
+  mmS push raw 29-59   d1 100.0% of 60 (foil  0.0%); d2 100.0% of 50 (foil  0.0%); d3 100.0% of 44 (foil  0.0%)
+(b) Run 20's part D: free lenient against the A/B margin kept (share of clean's); line through clean, random k_d4 and LL; J minus the line at its margin (story bootstrap 95% CI)
+  depth 1: line y = 1.000 + -0.000 x; points clean (1.00, 1.00), random k_d4 29-59 (0.61, 1.00), random 24-49 matched (0.36, 1.00), LL chat 29-59 (0.84, 1.00), J chat 29-59 (0.87, 0.98), J chat 24-49 (0.86, 1.00), J chat 16-49 (0.86, 0.88), J raw 29-59 (0.95, 0.98), mmS push raw 29-59 (0.97, 1.00)
+      J chat 29-59: -0.017 [-0.050, +0.000] at margin kept 0.87
+      J chat 24-49: +0.000 [-0.000, +0.000] at margin kept 0.86
+      J chat 16-49: -0.117 [-0.200, -0.050] at margin kept 0.86
+      J raw 29-59: -0.017 [-0.050, +0.000] at margin kept 0.95
+      mmS push raw 29-59: +0.000 [-0.000, +0.000] at margin kept 0.97
+  depth 2: line y = 0.970 + 0.026 x; points clean (1.00, 1.00), random k_d4 29-59 (0.59, 0.98), random 24-49 matched (0.35, 0.98), LL chat 29-59 (0.69, 0.98), J chat 29-59 (0.91, 0.97), J chat 24-49 (0.95, 1.00), J chat 16-49 (0.84, 0.88), J raw 29-59 (1.22, 0.97), mmS push raw 29-59 (0.97, 1.00)
+      J chat 29-59: -0.028 [-0.073, +0.005] at margin kept 0.91
+      J chat 24-49: +0.005 [-0.006, +0.018] at margin kept 0.95
+      J chat 16-49: -0.109 [-0.197, -0.033] at margin kept 0.84
+      J raw 29-59: -0.035 [-0.082, +0.000] at margin kept 1.22 (outside the line's range)
+      mmS push raw 29-59: +0.004 [-0.007, +0.018] at margin kept 0.97
+  depth 3: line y = 0.944 + 0.022 x; points clean (1.00, 0.97), random k_d4 29-59 (0.63, 0.97), random 24-49 matched (0.29, 0.95), LL chat 29-59 (0.67, 0.95), J chat 29-59 (0.97, 0.92), J chat 24-49 (1.05, 0.98), J chat 16-49 (0.95, 0.88), J raw 29-59 (1.37, 0.93), mmS push raw 29-59 (0.98, 0.97)
+      J chat 29-59: -0.049 [-0.115, +0.013] at margin kept 0.97
+      J chat 24-49: +0.016 [-0.015, +0.061] at margin kept 1.05 (outside the line's range)
+      J chat 16-49: -0.082 [-0.168, -0.001] at margin kept 0.95
+      J raw 29-59: -0.041 [-0.119, +0.036] at margin kept 1.37 (outside the line's range)
+      mmS push raw 29-59: +0.001 [-0.014, +0.018] at margin kept 0.98
+  depth 2+3: line y = 0.958 + 0.023 x; points clean (1.00, 0.98), random k_d4 29-59 (0.61, 0.97), random 24-49 matched (0.32, 0.97), LL chat 29-59 (0.68, 0.97), J chat 29-59 (0.94, 0.94), J chat 24-49 (0.99, 0.99), J chat 16-49 (0.89, 0.88), J raw 29-59 (1.28, 0.95), mmS push raw 29-59 (0.97, 0.98)
+      J chat 29-59: -0.038 [-0.082, +0.001] at margin kept 0.94
+      J chat 24-49: +0.011 [-0.008, +0.037] at margin kept 0.99
+      J chat 16-49: -0.095 [-0.175, -0.024] at margin kept 0.89
+      J raw 29-59: -0.038 [-0.082, -0.004] at margin kept 1.28 (outside the line's range)
+      mmS push raw 29-59: +0.003 [-0.009, +0.017] at margin kept 0.97
+  depth all: line y = 0.972 + 0.014 x; points clean (1.00, 0.99), random k_d4 29-59 (0.61, 0.98), random 24-49 matched (0.34, 0.98), LL chat 29-59 (0.75, 0.98), J chat 29-59 (0.91, 0.96), J chat 24-49 (0.93, 0.99), J chat 16-49 (0.87, 0.88), J raw 29-59 (1.12, 0.96), mmS push raw 29-59 (0.97, 0.99)
+      J chat 29-59: -0.030 [-0.065, -0.000] at margin kept 0.91
+      J chat 24-49: +0.009 [-0.002, +0.024] at margin kept 0.93
+      J chat 16-49: -0.101 [-0.180, -0.030] at margin kept 0.87
+      J raw 29-59: -0.027 [-0.060, -0.004] at margin kept 1.12 (outside the line's range)
+      mmS push raw 29-59: +0.003 [-0.006, +0.014] at margin kept 0.97
+
+Free-answer failures by kind (count) and stops (eos/done/max), per depth
+  clean                d1:  (new tokens 1.0, stops 60/0/0) | d2:  (new tokens 1.0, stops 60/0/0) | d3: wrong_word 2 (new tokens 1.0, stops 60/0/0)
+  J chat 29-59         d1: filler 1 (new tokens 1.0, stops 60/0/0) | d2: filler 1 wrong_word 1 (new tokens 1.0, stops 60/0/0) | d3: wrong_word 5 (new tokens 1.0, stops 59/1/0)
+  LL chat 29-59        d1:  (new tokens 1.0, stops 60/0/0) | d2: wrong_word 1 (new tokens 1.0, stops 60/0/0) | d3: wrong_word 3 (new tokens 1.0, stops 59/1/0)
+  random k_d4 29-59    d1:  (new tokens 1.0, stops 60/0/0) | d2: wrong_word 1 (new tokens 1.0, stops 60/0/0) | d3: wrong_word 2 (new tokens 1.0, stops 60/0/0)
+  J chat 24-49         d1:  (new tokens 1.0, stops 60/0/0) | d2:  (new tokens 1.0, stops 60/0/0) | d3: wrong_word 1 (new tokens 1.0, stops 60/0/0)
+  random 24-49 matched d1:  (new tokens 1.0, stops 60/0/0) | d2: wrong_word 1 (new tokens 1.0, stops 60/0/0) | d3: wrong_word 3 (new tokens 1.0, stops 60/0/0)
+  J chat 16-49         d1: wrong_word 7 (new tokens 1.0, stops 60/0/0) | d2: wrong_word 7 (new tokens 1.0, stops 60/0/0) | d3: wrong_word 7 (new tokens 1.0, stops 60/0/0)
+  J raw 29-59          d1: empty 1 (new tokens 1.0, stops 60/0/0) | d2: wrong_word 2 (new tokens 1.0, stops 60/0/0) | d3: empty 1 filler 1 wrong_word 2 (new tokens 1.0, stops 60/0/0)
+  mmS push raw 29-59   d1:  (new tokens 1.0, stops 60/0/0) | d2:  (new tokens 1.0, stops 60/0/0) | d3: wrong_word 2 (new tokens 1.0, stops 60/0/0)
+
+General damage and edit size: greedy next-token flip on the 300 chat-wrapped (raw) texts; realized mean ||delta|| / ||h|| on this battery (ab, free)
+  J chat 29-59         flip chat 0.187 (n 300) raw 0.396 (n 100) (Run 20 qwen27_run_B.json); removed ab 0.0381 free 0.0381
+  LL chat 29-59        flip chat 0.185 (n 300) raw 0.344 (n 100) (Run 20 qwen27_run_B.json); removed ab 0.0624 free 0.0624
+  random k_d4 29-59    flip chat nan (n None) raw nan (n None) (n/a); removed ab 0.0669 free 0.0671
+  J chat 24-49         flip chat 0.122 (n 300) raw 0.247 (n 100) (Run 20 qwen27_run_B.json); removed ab 0.0287 free 0.0291
+  random 24-49 matched flip chat 0.128 (n 300) raw nan (n None) (Run 21); removed ab 0.0850 free 0.0853
+  J chat 16-49         flip chat 0.176 (n 300) raw 0.271 (n 100) (Run 20 qwen27_run_B.json); removed ab 0.0260 free 0.0263
+  J raw 29-59          flip chat 0.167 (n 100) raw 0.359 (n 300) (Run 20 qwen27_run_B.json); removed ab 0.0396 free 0.0394
+  mmS push raw 29-59   flip chat nan (n None) raw nan (n None) (n/a); removed ab 0.0397 free 0.0400
+
+By schema (A/B acc / free lenient at depths 1, 2, 3)
+  clean                garden 1.00/1.00 0.80/1.00 0.53/0.87; storage 1.00/1.00 0.87/1.00 0.67/1.00; travel 1.00/1.00 0.80/1.00 0.73/1.00; workplace 1.00/1.00 0.93/1.00 0.87/1.00
+  J chat 29-59         garden 1.00/1.00 0.93/0.93 0.80/0.80; storage 1.00/0.93 0.93/0.93 0.93/0.93; travel 1.00/1.00 1.00/1.00 1.00/0.93; workplace 1.00/1.00 0.93/1.00 0.93/1.00
+  LL chat 29-59        garden 1.00/1.00 0.93/1.00 0.73/0.87; storage 1.00/1.00 1.00/0.93 0.87/0.93; travel 1.00/1.00 1.00/1.00 0.73/1.00; workplace 1.00/1.00 1.00/1.00 0.73/1.00
+  random k_d4 29-59    garden 1.00/1.00 0.80/0.93 0.60/0.87; storage 1.00/1.00 0.93/1.00 0.93/1.00; travel 1.00/1.00 0.93/1.00 0.87/1.00; workplace 1.00/1.00 1.00/1.00 0.73/1.00
+  J chat 24-49         garden 1.00/1.00 0.80/1.00 0.67/0.93; storage 1.00/1.00 0.93/1.00 0.87/1.00; travel 1.00/1.00 0.87/1.00 0.87/1.00; workplace 1.00/1.00 0.93/1.00 0.87/1.00
+  random 24-49 matched garden 0.93/1.00 0.53/1.00 0.40/0.87; storage 0.93/1.00 0.87/0.93 0.60/0.93; travel 0.93/1.00 0.87/1.00 0.60/1.00; workplace 0.93/1.00 0.73/1.00 0.47/1.00
+  J chat 16-49         garden 1.00/0.93 0.80/0.93 0.47/0.87; storage 1.00/1.00 0.93/1.00 0.73/1.00; travel 1.00/0.80 0.80/0.87 0.87/0.87; workplace 1.00/0.80 1.00/0.73 0.87/0.80
+  J raw 29-59          garden 1.00/1.00 0.93/0.93 0.80/0.87; storage 1.00/0.93 0.93/0.93 0.87/0.87; travel 1.00/1.00 1.00/1.00 1.00/1.00; workplace 1.00/1.00 1.00/1.00 0.93/1.00
+  mmS push raw 29-59   garden 1.00/1.00 0.80/1.00 0.60/0.87; storage 1.00/1.00 0.80/1.00 0.67/1.00; travel 1.00/1.00 0.80/1.00 0.80/1.00; workplace 1.00/1.00 0.93/1.00 0.87/1.00
+
+Verdicts (pre-set rule, see the docstring), per band
+  J chat 29-59: chaining survives
+    1-hop A/B 1.00 vs clean 1.00 (within 10 points: True)
+    A/B chaining cost vs clean d2 -0.10 [-0.18, -0.03], d3 -0.22 [-0.33, -0.10]
+    A/B within 10 points of clean at depths 1/2/3: [True, True, True]
+    cost above every matched control (LL chat 29-59, random k_d4 29-59, mmS push raw 29-59) with CI > 0 at d2 and d3: False
+  J chat 24-49: chaining survives
+    1-hop A/B 1.00 vs clean 1.00 (within 10 points: True)
+    A/B chaining cost vs clean d2 -0.03 [-0.12, +0.03], d3 -0.12 [-0.20, -0.05]
+    A/B within 10 points of clean at depths 1/2/3: [True, True, True]
+    cost above every matched control (random 24-49 matched) with CI > 0 at d2 and d3: False
+  J chat 16-49: chaining survives
+    1-hop A/B 1.00 vs clean 1.00 (within 10 points: True)
+    A/B chaining cost vs clean d2 -0.03 [-0.10, +0.03], d3 -0.03 [-0.10, +0.03]
+    A/B within 10 points of clean at depths 1/2/3: [True, True, True]
+    cost above every matched control (none) with CI > 0 at d2 and d3: False
+  J raw 29-59: chaining survives
+    1-hop A/B 1.00 vs clean 1.00 (within 10 points: True)
+    A/B chaining cost vs clean d2 -0.12 [-0.20, -0.05], d3 -0.20 [-0.32, -0.08]
+    A/B within 10 points of clean at depths 1/2/3: [True, True, True]
+    cost above every matched control (mmS push raw 29-59) with CI > 0 at d2 and d3: False
+random 24-49 k_d: 9 (Run 20 B fc-01M8RB0FSGQMY3Y5MBQNTEN7GT: J chat 24-49 chat-text flip); chat flip 0.12823620696862537 vs J 24-49 chat 0.1224447478850682 (subset 0.11154077410697938 vs 0.10767490029335025)

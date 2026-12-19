@@ -1,0 +1,141 @@
+{
+ "note": "post hoc, not pre-registered: RECOG with the two orders' margins added (run44_analyze.item_tables margins), per-order right counts and median letter mass; computed 2026-12-12 after the production results were read",
+ "rows": {
+  "J++|mean": {
+   "n": 153,
+   "lost": 117,
+   "strict_all": 132,
+   "added_all": 152,
+   "strict_lost": 96,
+   "added_lost": 116,
+   "right_order0": [
+    153,
+    153
+   ],
+   "right_order1": [
+    132,
+    153
+   ],
+   "median_letter_mass": 0.838
+  },
+  "J++|zero": {
+   "n": 153,
+   "lost": 151,
+   "strict_all": 129,
+   "added_all": 153,
+   "strict_lost": 128,
+   "added_lost": 151,
+   "right_order0": [
+    153,
+    153
+   ],
+   "right_order1": [
+    129,
+    153
+   ],
+   "median_letter_mass": 0.786
+  },
+  "J++|readout-safe": {
+   "n": 153,
+   "lost": 85,
+   "strict_all": 135,
+   "added_all": 152,
+   "strict_lost": 72,
+   "added_lost": 84,
+   "right_order0": [
+    153,
+    153
+   ],
+   "right_order1": [
+    135,
+    153
+   ],
+   "median_letter_mass": 0.875
+  },
+  "J++|clean": {
+   "n": 153,
+   "lost": 0,
+   "strict_all": 153,
+   "added_all": 153,
+   "strict_lost": 0,
+   "added_lost": 0,
+   "right_order0": [
+    153,
+    153
+   ],
+   "right_order1": [
+    153,
+    153
+   ],
+   "median_letter_mass": 0.997
+  },
+  "J-lens|mean": {
+   "n": 153,
+   "lost": 77,
+   "strict_all": 153,
+   "added_all": 153,
+   "strict_lost": 77,
+   "added_lost": 77,
+   "right_order0": [
+    153,
+    153
+   ],
+   "right_order1": [
+    153,
+    153
+   ],
+   "median_letter_mass": 0.999
+  },
+  "J-lens|zero": {
+   "n": 153,
+   "lost": 112,
+   "strict_all": 152,
+   "added_all": 152,
+   "strict_lost": 111,
+   "added_lost": 111,
+   "right_order0": [
+    153,
+    153
+   ],
+   "right_order1": [
+    152,
+    153
+   ],
+   "median_letter_mass": 0.998
+  },
+  "J-lens|readout-safe": {
+   "n": 153,
+   "lost": 22,
+   "strict_all": 153,
+   "added_all": 153,
+   "strict_lost": 22,
+   "added_lost": 22,
+   "right_order0": [
+    153,
+    153
+   ],
+   "right_order1": [
+    153,
+    153
+   ],
+   "median_letter_mass": 0.999
+  },
+  "J-lens|clean": {
+   "n": 153,
+   "lost": 0,
+   "strict_all": 153,
+   "added_all": 153,
+   "strict_lost": 0,
+   "added_lost": 0,
+   "right_order0": [
+    153,
+    153
+   ],
+   "right_order1": [
+    153,
+    153
+   ],
+   "median_letter_mass": 0.997
+  }
+ }
+}

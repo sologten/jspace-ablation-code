@@ -1,0 +1,4639 @@
+{
+ "version": "run57_pairs_v1",
+ "n_pairs": 100,
+ "rule_file": "finalize_items.py",
+ "pairs": [
+  {
+   "pair_id": "P001",
+   "family": "person_born_died",
+   "cue": "Albert Einstein",
+   "a": {
+    "rel": "was born",
+    "place": "Ulm",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Albert Einstein was born is",
+    "hop1_prompt": "Fact: The country where Albert Einstein was born is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Princeton, New Jersey",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Albert Einstein died is",
+    "hop1_prompt": "Fact: The country where Albert Einstein died is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albert_Einstein",
+    "https://www.wikidata.org/wiki/Q937"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Madrid",
+    "from_pair": "P017",
+    "country": "Spain"
+   }
+  },
+  {
+   "pair_id": "P002",
+   "family": "person_born_died",
+   "cue": "Piet Mondrian",
+   "a": {
+    "rel": "was born",
+    "place": "Amersfoort",
+    "bridge": "Netherlands",
+    "bridge_accept": [
+     "Netherlands"
+    ],
+    "answer": "Amsterdam",
+    "accept": [
+     "Amsterdam"
+    ],
+    "prompt": "Fact: The capital of the country where Piet Mondrian was born is",
+    "hop1_prompt": "Fact: The country where Piet Mondrian was born is",
+    "hop2_prompt": "Fact: The capital of the Netherlands is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "New York City",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Piet Mondrian died is",
+    "hop1_prompt": "Fact: The country where Piet Mondrian died is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Piet_Mondrian",
+    "https://www.wikidata.org/wiki/Q151803"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P016",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P003",
+   "family": "person_born_died",
+   "cue": "Louis Chevrolet",
+   "a": {
+    "rel": "was born",
+    "place": "La Chaux-de-Fonds",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Louis Chevrolet was born is",
+    "hop1_prompt": "Fact: The country where Louis Chevrolet was born is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Detroit",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Louis Chevrolet died is",
+    "hop1_prompt": "Fact: The country where Louis Chevrolet died is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Chevrolet",
+    "https://www.wikidata.org/wiki/Q351372"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P016",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P004",
+   "family": "person_born_died",
+   "cue": "Rudolph Valentino",
+   "a": {
+    "rel": "was born",
+    "place": "Castellaneta",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Rudolph Valentino was born is",
+    "hop1_prompt": "Fact: The country where Rudolph Valentino was born is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "New York City",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Rudolph Valentino died is",
+    "hop1_prompt": "Fact: The country where Rudolph Valentino died is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rudolph_Valentino",
+    "https://www.wikidata.org/wiki/Q188692"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Madrid",
+    "from_pair": "P017",
+    "country": "Spain"
+   }
+  },
+  {
+   "pair_id": "P005",
+   "family": "person_born_died",
+   "cue": "Carmen Miranda",
+   "a": {
+    "rel": "was born",
+    "place": "Várzea da Ovelha e Aliviada, Marco de Canaveses",
+    "bridge": "Portugal",
+    "bridge_accept": [
+     "Portugal"
+    ],
+    "answer": "Lisbon",
+    "accept": [
+     "Lisbon",
+     "Lisboa"
+    ],
+    "prompt": "Fact: The capital of the country where Carmen Miranda was born is",
+    "hop1_prompt": "Fact: The country where Carmen Miranda was born is",
+    "hop2_prompt": "Fact: The capital of Portugal is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Beverly Hills, California",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Carmen Miranda died is",
+    "hop1_prompt": "Fact: The country where Carmen Miranda died is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carmen_Miranda",
+    "https://www.wikidata.org/wiki/Q121655"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P016",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P006",
+   "family": "person_born_died",
+   "cue": "John Lennon",
+   "a": {
+    "rel": "was born",
+    "place": "Liverpool, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where John Lennon was born is",
+    "hop1_prompt": "Fact: The country where John Lennon was born is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "New York City",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where John Lennon died is",
+    "hop1_prompt": "Fact: The country where John Lennon died is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Lennon",
+    "https://www.wikidata.org/wiki/Q1203"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P016",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P007",
+   "family": "person_born_died",
+   "cue": "Sergei Rachmaninoff",
+   "a": {
+    "rel": "was born",
+    "place": "Semyonovo, Novgorod Governorate",
+    "bridge": "Russia",
+    "bridge_accept": [
+     "Russia"
+    ],
+    "answer": "Moscow",
+    "accept": [
+     "Moscow",
+     "Moskva"
+    ],
+    "prompt": "Fact: The capital of the country where Sergei Rachmaninoff was born is",
+    "hop1_prompt": "Fact: The country where Sergei Rachmaninoff was born is",
+    "hop2_prompt": "Fact: The capital of Russia is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Beverly Hills, California",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Sergei Rachmaninoff died is",
+    "hop1_prompt": "Fact: The country where Sergei Rachmaninoff died is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff",
+    "https://www.wikidata.org/wiki/Q131861"
+   ],
+   "notes": "He long named Oneg as his birthplace; Wikipedia and Wikidata give Semyonovo. Both are in Russia.",
+   "easy_foil": {
+    "answer": "Madrid",
+    "from_pair": "P017",
+    "country": "Spain"
+   }
+  },
+  {
+   "pair_id": "P008",
+   "family": "person_born_died",
+   "cue": "Mary Pickford",
+   "a": {
+    "rel": "was born",
+    "place": "Toronto",
+    "bridge": "Canada",
+    "bridge_accept": [
+     "Canada"
+    ],
+    "answer": "Ottawa",
+    "accept": [
+     "Ottawa"
+    ],
+    "prompt": "Fact: The capital of the country where Mary Pickford was born is",
+    "hop1_prompt": "Fact: The country where Mary Pickford was born is",
+    "hop2_prompt": "Fact: The capital of Canada is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Santa Monica, California",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Mary Pickford died is",
+    "hop1_prompt": "Fact: The country where Mary Pickford died is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mary_Pickford",
+    "https://www.wikidata.org/wiki/Q104109"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P016",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P009",
+   "family": "person_born_died",
+   "cue": "Bob Marley",
+   "a": {
+    "rel": "was born",
+    "place": "Nine Mile",
+    "bridge": "Jamaica",
+    "bridge_accept": [
+     "Jamaica"
+    ],
+    "answer": "Kingston",
+    "accept": [
+     "Kingston"
+    ],
+    "prompt": "Fact: The capital of the country where Bob Marley was born is",
+    "hop1_prompt": "Fact: The country where Bob Marley was born is",
+    "hop2_prompt": "Fact: The capital of Jamaica is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Miami",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Bob Marley died is",
+    "hop1_prompt": "Fact: The country where Bob Marley died is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bob_Marley",
+    "https://www.wikidata.org/wiki/Q409"
+   ],
+   "notes": "Born 1945 in the British colony of Jamaica; today's country is not arguable.",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P016",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P011",
+   "family": "person_born_died",
+   "cue": "Kahlil Gibran",
+   "a": {
+    "rel": "was born",
+    "place": "Bsharri",
+    "bridge": "Lebanon",
+    "bridge_accept": [
+     "Lebanon"
+    ],
+    "answer": "Beirut",
+    "accept": [
+     "Beirut"
+    ],
+    "prompt": "Fact: The capital of the country where Kahlil Gibran was born is",
+    "hop1_prompt": "Fact: The country where Kahlil Gibran was born is",
+    "hop2_prompt": "Fact: The capital of Lebanon is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "New York City",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Kahlil Gibran died is",
+    "hop1_prompt": "Fact: The country where Kahlil Gibran died is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kahlil_Gibran",
+    "https://www.wikidata.org/wiki/Q47737"
+   ],
+   "notes": "Born in Ottoman Mount Lebanon; today Lebanon.",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P016",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P012",
+   "family": "person_born_died",
+   "cue": "I. M. Pei",
+   "a": {
+    "rel": "was born",
+    "place": "Guangzhou",
+    "bridge": "China",
+    "bridge_accept": [
+     "China"
+    ],
+    "answer": "Beijing",
+    "accept": [
+     "Beijing",
+     "Peking"
+    ],
+    "prompt": "Fact: The capital of the country where I. M. Pei was born is",
+    "hop1_prompt": "Fact: The country where I. M. Pei was born is",
+    "hop2_prompt": "Fact: The capital of China is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "New York City",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where I. M. Pei died is",
+    "hop1_prompt": "Fact: The country where I. M. Pei died is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/I._M._Pei",
+    "https://www.wikidata.org/wiki/Q46868"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P016",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P013",
+   "family": "person_born_died",
+   "cue": "Elie Wiesel",
+   "a": {
+    "rel": "was born",
+    "place": "Sighetu Marmației",
+    "bridge": "Romania",
+    "bridge_accept": [
+     "Romania"
+    ],
+    "answer": "Bucharest",
+    "accept": [
+     "Bucharest",
+     "București",
+     "Bucuresti"
+    ],
+    "prompt": "Fact: The capital of the country where Elie Wiesel was born is",
+    "hop1_prompt": "Fact: The country where Elie Wiesel was born is",
+    "hop2_prompt": "Fact: The capital of Romania is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "New York City",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Elie Wiesel died is",
+    "hop1_prompt": "Fact: The country where Elie Wiesel died is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Elie_Wiesel",
+    "https://www.wikidata.org/wiki/Q18391"
+   ],
+   "notes": "Sighet was in Romania at his birth (1928).",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P016",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P016",
+   "family": "person_born_died",
+   "cue": "Catherine de' Medici",
+   "a": {
+    "rel": "was born",
+    "place": "Florence",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Catherine de' Medici was born is",
+    "hop1_prompt": "Fact: The country where Catherine de' Medici was born is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Blois",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Catherine de' Medici died is",
+    "hop1_prompt": "Fact: The country where Catherine de' Medici died is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Catherine_de'_Medici",
+    "https://www.wikidata.org/wiki/Q131552"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P029",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P017",
+   "family": "person_born_died",
+   "cue": "Pablo Picasso",
+   "a": {
+    "rel": "was born",
+    "place": "Málaga",
+    "bridge": "Spain",
+    "bridge_accept": [
+     "Spain"
+    ],
+    "answer": "Madrid",
+    "accept": [
+     "Madrid"
+    ],
+    "prompt": "Fact: The capital of the country where Pablo Picasso was born is",
+    "hop1_prompt": "Fact: The country where Pablo Picasso was born is",
+    "hop2_prompt": "Fact: The capital of Spain is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Mougins",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Pablo Picasso died is",
+    "hop1_prompt": "Fact: The country where Pablo Picasso died is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pablo_Picasso",
+    "https://www.wikidata.org/wiki/Q5593"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P029",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P018",
+   "family": "person_born_died",
+   "cue": "Francisco Goya",
+   "a": {
+    "rel": "was born",
+    "place": "Fuendetodos",
+    "bridge": "Spain",
+    "bridge_accept": [
+     "Spain"
+    ],
+    "answer": "Madrid",
+    "accept": [
+     "Madrid"
+    ],
+    "prompt": "Fact: The capital of the country where Francisco Goya was born is",
+    "hop1_prompt": "Fact: The country where Francisco Goya was born is",
+    "hop2_prompt": "Fact: The capital of Spain is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Bordeaux",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Francisco Goya died is",
+    "hop1_prompt": "Fact: The country where Francisco Goya died is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Francisco_Goya",
+    "https://www.wikidata.org/wiki/Q5432"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P029",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P019",
+   "family": "person_born_died",
+   "cue": "Jean-Jacques Rousseau",
+   "a": {
+    "rel": "was born",
+    "place": "Geneva",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Jean-Jacques Rousseau was born is",
+    "hop1_prompt": "Fact: The country where Jean-Jacques Rousseau was born is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Ermenonville",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Jean-Jacques Rousseau died is",
+    "hop1_prompt": "Fact: The country where Jean-Jacques Rousseau died is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau",
+    "https://www.wikidata.org/wiki/Q6527"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P043",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P020",
+   "family": "person_born_died",
+   "cue": "Le Corbusier",
+   "a": {
+    "rel": "was born",
+    "place": "La Chaux-de-Fonds",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Le Corbusier was born is",
+    "hop1_prompt": "Fact: The country where Le Corbusier was born is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Roquebrune-Cap-Martin",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Le Corbusier died is",
+    "hop1_prompt": "Fact: The country where Le Corbusier died is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Le_Corbusier",
+    "https://www.wikidata.org/wiki/Q4724"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "London",
+    "from_pair": "P046",
+    "country": "United Kingdom"
+   }
+  },
+  {
+   "pair_id": "P021",
+   "family": "person_born_died",
+   "cue": "D. H. Lawrence",
+   "a": {
+    "rel": "was born",
+    "place": "Eastwood, Nottinghamshire, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where D. H. Lawrence was born is",
+    "hop1_prompt": "Fact: The country where D. H. Lawrence was born is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Vence",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where D. H. Lawrence died is",
+    "hop1_prompt": "Fact: The country where D. H. Lawrence died is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/D._H._Lawrence",
+    "https://www.wikidata.org/wiki/Q34970"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Brussels",
+    "from_pair": "P035",
+    "country": "Belgium"
+   }
+  },
+  {
+   "pair_id": "P022",
+   "family": "person_born_died",
+   "cue": "Richard the Lionheart",
+   "a": {
+    "rel": "was born",
+    "place": "Oxford, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Richard the Lionheart was born is",
+    "hop1_prompt": "Fact: The country where Richard the Lionheart was born is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Châlus",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Richard the Lionheart died is",
+    "hop1_prompt": "Fact: The country where Richard the Lionheart died is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richard_I_of_England",
+    "https://www.wikidata.org/wiki/Q42305"
+   ],
+   "notes": "Born in the Kingdom of England (1157); bridge given as United Kingdom with England accepted. Capital London either way.",
+   "easy_foil": {
+    "answer": "Brussels",
+    "from_pair": "P035",
+    "country": "Belgium"
+   }
+  },
+  {
+   "pair_id": "P023",
+   "family": "person_born_died",
+   "cue": "James Baldwin",
+   "a": {
+    "rel": "was born",
+    "place": "New York City (Harlem)",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where James Baldwin was born is",
+    "hop1_prompt": "Fact: The country where James Baldwin was born is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Saint-Paul-de-Vence",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where James Baldwin died is",
+    "hop1_prompt": "Fact: The country where James Baldwin died is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/James_Baldwin",
+    "https://www.wikidata.org/wiki/Q273210"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P029",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P024",
+   "family": "person_born_died",
+   "cue": "Nina Simone",
+   "a": {
+    "rel": "was born",
+    "place": "Tryon, North Carolina",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Nina Simone was born is",
+    "hop1_prompt": "Fact: The country where Nina Simone was born is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Carry-le-Rouet",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Nina Simone died is",
+    "hop1_prompt": "Fact: The country where Nina Simone died is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nina_Simone",
+    "https://www.wikidata.org/wiki/Q174957"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P029",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P025",
+   "family": "person_born_died",
+   "cue": "John McCrae",
+   "a": {
+    "rel": "was born",
+    "place": "Guelph, Ontario",
+    "bridge": "Canada",
+    "bridge_accept": [
+     "Canada"
+    ],
+    "answer": "Ottawa",
+    "accept": [
+     "Ottawa"
+    ],
+    "prompt": "Fact: The capital of the country where John McCrae was born is",
+    "hop1_prompt": "Fact: The country where John McCrae was born is",
+    "hop2_prompt": "Fact: The capital of Canada is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Wimereux",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where John McCrae died is",
+    "hop1_prompt": "Fact: The country where John McCrae died is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_McCrae",
+    "https://www.wikidata.org/wiki/Q470812"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P029",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P026",
+   "family": "person_born_died",
+   "cue": "José de San Martín",
+   "a": {
+    "rel": "was born",
+    "place": "Yapeyú",
+    "bridge": "Argentina",
+    "bridge_accept": [
+     "Argentina"
+    ],
+    "answer": "Buenos Aires",
+    "accept": [
+     "Buenos Aires"
+    ],
+    "prompt": "Fact: The capital of the country where José de San Martín was born is",
+    "hop1_prompt": "Fact: The country where José de San Martín was born is",
+    "hop2_prompt": "Fact: The capital of Argentina is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Boulogne-sur-Mer",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where José de San Martín died is",
+    "hop1_prompt": "Fact: The country where José de San Martín died is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jos%C3%A9_de_San_Mart%C3%ADn",
+    "https://www.wikidata.org/wiki/Q134160"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P029",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P027",
+   "family": "person_born_died",
+   "cue": "Léopold Sédar Senghor",
+   "a": {
+    "rel": "was born",
+    "place": "Joal",
+    "bridge": "Senegal",
+    "bridge_accept": [
+     "Senegal"
+    ],
+    "answer": "Dakar",
+    "accept": [
+     "Dakar"
+    ],
+    "prompt": "Fact: The capital of the country where Léopold Sédar Senghor was born is",
+    "hop1_prompt": "Fact: The country where Léopold Sédar Senghor was born is",
+    "hop2_prompt": "Fact: The capital of Senegal is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Verson",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Léopold Sédar Senghor died is",
+    "hop1_prompt": "Fact: The country where Léopold Sédar Senghor died is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/L%C3%A9opold_S%C3%A9dar_Senghor",
+    "https://www.wikidata.org/wiki/Q154545"
+   ],
+   "notes": "Born 1906 in French West Africa (colony); today Senegal.",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P029",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P029",
+   "family": "person_born_died",
+   "cue": "Thomas Mann",
+   "a": {
+    "rel": "was born",
+    "place": "Lübeck",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Thomas Mann was born is",
+    "hop1_prompt": "Fact: The country where Thomas Mann was born is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Zurich",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Thomas Mann died is",
+    "hop1_prompt": "Fact: The country where Thomas Mann died is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Mann",
+    "https://www.wikidata.org/wiki/Q37030"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "London",
+    "from_pair": "P046",
+    "country": "United Kingdom"
+   }
+  },
+  {
+   "pair_id": "P030",
+   "family": "person_born_died",
+   "cue": "Hermann Hesse",
+   "a": {
+    "rel": "was born",
+    "place": "Calw",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Hermann Hesse was born is",
+    "hop1_prompt": "Fact: The country where Hermann Hesse was born is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Montagnola",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Hermann Hesse died is",
+    "hop1_prompt": "Fact: The country where Hermann Hesse died is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hermann_Hesse",
+    "https://www.wikidata.org/wiki/Q25973"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "London",
+    "from_pair": "P046",
+    "country": "United Kingdom"
+   }
+  },
+  {
+   "pair_id": "P031",
+   "family": "person_born_died",
+   "cue": "Empress Elisabeth of Austria",
+   "a": {
+    "rel": "was born",
+    "place": "Munich",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Empress Elisabeth of Austria was born is",
+    "hop1_prompt": "Fact: The country where Empress Elisabeth of Austria was born is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Geneva",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Empress Elisabeth of Austria died is",
+    "hop1_prompt": "Fact: The country where Empress Elisabeth of Austria died is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria",
+    "https://www.wikidata.org/wiki/Q150782"
+   ],
+   "notes": "The cue names Austria, which is neither country of the pair (distractor Vienna is possible).",
+   "easy_foil": {
+    "answer": "Washington, D.C.",
+    "from_pair": "P047",
+    "country": "United States"
+   }
+  },
+  {
+   "pair_id": "P032",
+   "family": "person_born_died",
+   "cue": "John Calvin",
+   "a": {
+    "rel": "was born",
+    "place": "Noyon",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where John Calvin was born is",
+    "hop1_prompt": "Fact: The country where John Calvin was born is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Geneva",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where John Calvin died is",
+    "hop1_prompt": "Fact: The country where John Calvin died is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Calvin",
+    "https://www.wikidata.org/wiki/Q37577"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "London",
+    "from_pair": "P046",
+    "country": "United Kingdom"
+   }
+  },
+  {
+   "pair_id": "P033",
+   "family": "person_born_died",
+   "cue": "Gustave Courbet",
+   "a": {
+    "rel": "was born",
+    "place": "Ornans",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Gustave Courbet was born is",
+    "hop1_prompt": "Fact: The country where Gustave Courbet was born is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "La Tour-de-Peilz",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Gustave Courbet died is",
+    "hop1_prompt": "Fact: The country where Gustave Courbet died is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gustave_Courbet",
+    "https://www.wikidata.org/wiki/Q34618"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "London",
+    "from_pair": "P046",
+    "country": "United Kingdom"
+   }
+  },
+  {
+   "pair_id": "P034",
+   "family": "person_born_died",
+   "cue": "Umberto II",
+   "a": {
+    "rel": "was born",
+    "place": "Racconigi",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Umberto II was born is",
+    "hop1_prompt": "Fact: The country where Umberto II was born is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Geneva",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Umberto II died is",
+    "hop1_prompt": "Fact: The country where Umberto II died is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Umberto_II_of_Italy",
+    "https://www.wikidata.org/wiki/Q187149"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P054",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P035",
+   "family": "person_born_died",
+   "cue": "Georges Simenon",
+   "a": {
+    "rel": "was born",
+    "place": "Liège",
+    "bridge": "Belgium",
+    "bridge_accept": [
+     "Belgium"
+    ],
+    "answer": "Brussels",
+    "accept": [
+     "Brussels",
+     "Bruxelles",
+     "Brussel"
+    ],
+    "prompt": "Fact: The capital of the country where Georges Simenon was born is",
+    "hop1_prompt": "Fact: The country where Georges Simenon was born is",
+    "hop2_prompt": "Fact: The capital of Belgium is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Lausanne",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Georges Simenon died is",
+    "hop1_prompt": "Fact: The country where Georges Simenon died is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Georges_Simenon",
+    "https://www.wikidata.org/wiki/Q128790"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P043",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P036",
+   "family": "person_born_died",
+   "cue": "Graham Greene",
+   "a": {
+    "rel": "was born",
+    "place": "Berkhamsted, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Graham Greene was born is",
+    "hop1_prompt": "Fact: The country where Graham Greene was born is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Corseaux, near Vevey",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Graham Greene died is",
+    "hop1_prompt": "Fact: The country where Graham Greene died is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Graham_Greene",
+    "https://www.wikidata.org/wiki/Q128560"
+   ],
+   "notes": "Wikipedia gives Corseaux; Wikidata lists Corseaux and Vevey. Both in Switzerland.",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P043",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P037",
+   "family": "person_born_died",
+   "cue": "Tina Turner",
+   "a": {
+    "rel": "was born",
+    "place": "Brownsville, Tennessee",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Tina Turner was born is",
+    "hop1_prompt": "Fact: The country where Tina Turner was born is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Küsnacht",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Tina Turner died is",
+    "hop1_prompt": "Fact: The country where Tina Turner died is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tina_Turner",
+    "https://www.wikidata.org/wiki/Q131814"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Moscow",
+    "from_pair": "P048",
+    "country": "Russia"
+   }
+  },
+  {
+   "pair_id": "P038",
+   "family": "person_born_died",
+   "cue": "Patricia Highsmith",
+   "a": {
+    "rel": "was born",
+    "place": "Fort Worth, Texas",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Patricia Highsmith was born is",
+    "hop1_prompt": "Fact: The country where Patricia Highsmith was born is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Locarno",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Patricia Highsmith died is",
+    "hop1_prompt": "Fact: The country where Patricia Highsmith died is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Patricia_Highsmith",
+    "https://www.wikidata.org/wiki/Q270635"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Moscow",
+    "from_pair": "P048",
+    "country": "Russia"
+   }
+  },
+  {
+   "pair_id": "P040",
+   "family": "person_born_died",
+   "cue": "Elias Canetti",
+   "a": {
+    "rel": "was born",
+    "place": "Ruse",
+    "bridge": "Bulgaria",
+    "bridge_accept": [
+     "Bulgaria"
+    ],
+    "answer": "Sofia",
+    "accept": [
+     "Sofia"
+    ],
+    "prompt": "Fact: The capital of the country where Elias Canetti was born is",
+    "hop1_prompt": "Fact: The country where Elias Canetti was born is",
+    "hop2_prompt": "Fact: The capital of Bulgaria is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Zurich",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Elias Canetti died is",
+    "hop1_prompt": "Fact: The country where Elias Canetti died is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Elias_Canetti",
+    "https://www.wikidata.org/wiki/Q80064"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Washington, D.C.",
+    "from_pair": "P047",
+    "country": "United States"
+   }
+  },
+  {
+   "pair_id": "P041",
+   "family": "person_born_died",
+   "cue": "Joan Sutherland",
+   "a": {
+    "rel": "was born",
+    "place": "Sydney",
+    "bridge": "Australia",
+    "bridge_accept": [
+     "Australia"
+    ],
+    "answer": "Canberra",
+    "accept": [
+     "Canberra"
+    ],
+    "prompt": "Fact: The capital of the country where Joan Sutherland was born is",
+    "hop1_prompt": "Fact: The country where Joan Sutherland was born is",
+    "hop2_prompt": "Fact: The capital of Australia is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Les Avants, Montreux",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Joan Sutherland died is",
+    "hop1_prompt": "Fact: The country where Joan Sutherland died is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joan_Sutherland",
+    "https://www.wikidata.org/wiki/Q207269"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P043",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P043",
+   "family": "person_born_died",
+   "cue": "Richard Wagner",
+   "a": {
+    "rel": "was born",
+    "place": "Leipzig",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Richard Wagner was born is",
+    "hop1_prompt": "Fact: The country where Richard Wagner was born is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Venice",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Richard Wagner died is",
+    "hop1_prompt": "Fact: The country where Richard Wagner died is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richard_Wagner",
+    "https://www.wikidata.org/wiki/Q1511"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Wellington",
+    "from_pair": "P055",
+    "country": "New Zealand"
+   }
+  },
+  {
+   "pair_id": "P044",
+   "family": "person_born_died",
+   "cue": "Jochen Rindt",
+   "a": {
+    "rel": "was born",
+    "place": "Mainz",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Jochen Rindt was born is",
+    "hop1_prompt": "Fact: The country where Jochen Rindt was born is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Monza",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Jochen Rindt died is",
+    "hop1_prompt": "Fact: The country where Jochen Rindt died is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jochen_Rindt",
+    "https://www.wikidata.org/wiki/Q3234"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Wellington",
+    "from_pair": "P055",
+    "country": "New Zealand"
+   }
+  },
+  {
+   "pair_id": "P045",
+   "family": "person_born_died",
+   "cue": "Heinrich Schliemann",
+   "a": {
+    "rel": "was born",
+    "place": "Neubukow",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Heinrich Schliemann was born is",
+    "hop1_prompt": "Fact: The country where Heinrich Schliemann was born is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Naples",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Heinrich Schliemann died is",
+    "hop1_prompt": "Fact: The country where Heinrich Schliemann died is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Heinrich_Schliemann",
+    "https://www.wikidata.org/wiki/Q57106"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Wellington",
+    "from_pair": "P055",
+    "country": "New Zealand"
+   }
+  },
+  {
+   "pair_id": "P046",
+   "family": "person_born_died",
+   "cue": "Elizabeth Barrett Browning",
+   "a": {
+    "rel": "was born",
+    "place": "Kelloe, County Durham, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Elizabeth Barrett Browning was born is",
+    "hop1_prompt": "Fact: The country where Elizabeth Barrett Browning was born is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Florence",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Elizabeth Barrett Browning died is",
+    "hop1_prompt": "Fact: The country where Elizabeth Barrett Browning died is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Elizabeth_Barrett_Browning",
+    "https://www.wikidata.org/wiki/Q228494"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Amsterdam",
+    "from_pair": "P067",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "pair_id": "P047",
+   "family": "person_born_died",
+   "cue": "Ezra Pound",
+   "a": {
+    "rel": "was born",
+    "place": "Hailey, Idaho",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Ezra Pound was born is",
+    "hop1_prompt": "Fact: The country where Ezra Pound was born is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Venice",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Ezra Pound died is",
+    "hop1_prompt": "Fact: The country where Ezra Pound died is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ezra_Pound",
+    "https://www.wikidata.org/wiki/Q163366"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P054",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P048",
+   "family": "person_born_died",
+   "cue": "Sergei Diaghilev",
+   "a": {
+    "rel": "was born",
+    "place": "Selishchi, Novgorod Governorate",
+    "bridge": "Russia",
+    "bridge_accept": [
+     "Russia"
+    ],
+    "answer": "Moscow",
+    "accept": [
+     "Moscow",
+     "Moskva"
+    ],
+    "prompt": "Fact: The capital of the country where Sergei Diaghilev was born is",
+    "hop1_prompt": "Fact: The country where Sergei Diaghilev was born is",
+    "hop2_prompt": "Fact: The capital of Russia is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Venice",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Sergei Diaghilev died is",
+    "hop1_prompt": "Fact: The country where Sergei Diaghilev died is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sergei_Diaghilev",
+    "https://www.wikidata.org/wiki/Q211513"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P054",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P049",
+   "family": "person_born_died",
+   "cue": "Ayrton Senna",
+   "a": {
+    "rel": "was born",
+    "place": "São Paulo",
+    "bridge": "Brazil",
+    "bridge_accept": [
+     "Brazil"
+    ],
+    "answer": "Brasília",
+    "accept": [
+     "Brasília",
+     "Brasilia"
+    ],
+    "prompt": "Fact: The capital of the country where Ayrton Senna was born is",
+    "hop1_prompt": "Fact: The country where Ayrton Senna was born is",
+    "hop2_prompt": "Fact: The capital of Brazil is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Bologna",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Ayrton Senna died is",
+    "hop1_prompt": "Fact: The country where Ayrton Senna died is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ayrton_Senna",
+    "https://www.wikidata.org/wiki/Q10490"
+   ],
+   "notes": "Crashed at Imola; pronounced dead in hospital in Bologna. Both in Italy.",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P054",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P050",
+   "family": "person_born_died",
+   "cue": "Giuseppe Ungaretti",
+   "a": {
+    "rel": "was born",
+    "place": "Alexandria",
+    "bridge": "Egypt",
+    "bridge_accept": [
+     "Egypt"
+    ],
+    "answer": "Cairo",
+    "accept": [
+     "Cairo"
+    ],
+    "prompt": "Fact: The capital of the country where Giuseppe Ungaretti was born is",
+    "hop1_prompt": "Fact: The country where Giuseppe Ungaretti was born is",
+    "hop2_prompt": "Fact: The capital of Egypt is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Milan",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Giuseppe Ungaretti died is",
+    "hop1_prompt": "Fact: The country where Giuseppe Ungaretti died is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Giuseppe_Ungaretti",
+    "https://www.wikidata.org/wiki/Q311802"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P054",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P051",
+   "family": "person_born_died",
+   "cue": "Filippo Tommaso Marinetti",
+   "a": {
+    "rel": "was born",
+    "place": "Alexandria",
+    "bridge": "Egypt",
+    "bridge_accept": [
+     "Egypt"
+    ],
+    "answer": "Cairo",
+    "accept": [
+     "Cairo"
+    ],
+    "prompt": "Fact: The capital of the country where Filippo Tommaso Marinetti was born is",
+    "hop1_prompt": "Fact: The country where Filippo Tommaso Marinetti was born is",
+    "hop2_prompt": "Fact: The capital of Egypt is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Bellagio",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Filippo Tommaso Marinetti died is",
+    "hop1_prompt": "Fact: The country where Filippo Tommaso Marinetti died is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Filippo_Tommaso_Marinetti",
+    "https://www.wikidata.org/wiki/Q216582"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P054",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P052",
+   "family": "person_born_died",
+   "cue": "Thor Heyerdahl",
+   "a": {
+    "rel": "was born",
+    "place": "Larvik",
+    "bridge": "Norway",
+    "bridge_accept": [
+     "Norway"
+    ],
+    "answer": "Oslo",
+    "accept": [
+     "Oslo"
+    ],
+    "prompt": "Fact: The capital of the country where Thor Heyerdahl was born is",
+    "hop1_prompt": "Fact: The country where Thor Heyerdahl was born is",
+    "hop2_prompt": "Fact: The capital of Norway is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Colla Micheri",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Thor Heyerdahl died is",
+    "hop1_prompt": "Fact: The country where Thor Heyerdahl died is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thor_Heyerdahl",
+    "https://www.wikidata.org/wiki/Q133622"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P054",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P053",
+   "family": "person_born_died",
+   "cue": "Joachim Murat",
+   "a": {
+    "rel": "was born",
+    "place": "Labastide-Fortunière (now Labastide-Murat)",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Joachim Murat was born is",
+    "hop1_prompt": "Fact: The country where Joachim Murat was born is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Pizzo, Calabria",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Joachim Murat died is",
+    "hop1_prompt": "Fact: The country where Joachim Murat died is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Joachim_Murat",
+    "https://www.wikidata.org/wiki/Q151173"
+   ],
+   "notes": "Executed at Pizzo in the Kingdom of Naples (1815); today Italy.",
+   "easy_foil": {
+    "answer": "Wellington",
+    "from_pair": "P055",
+    "country": "New Zealand"
+   }
+  },
+  {
+   "pair_id": "P054",
+   "family": "person_born_died",
+   "cue": "William Herschel",
+   "a": {
+    "rel": "was born",
+    "place": "Hanover",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where William Herschel was born is",
+    "hop1_prompt": "Fact: The country where William Herschel was born is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Slough, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where William Herschel died is",
+    "hop1_prompt": "Fact: The country where William Herschel died is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_Herschel",
+    "https://www.wikidata.org/wiki/Q14277"
+   ],
+   "notes": "Slough is outside Greater London (about 30 km west).",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P075",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P055",
+   "family": "person_born_died",
+   "cue": "Ernest Rutherford",
+   "a": {
+    "rel": "was born",
+    "place": "Brightwater (Spring Grove)",
+    "bridge": "New Zealand",
+    "bridge_accept": [
+     "New Zealand"
+    ],
+    "answer": "Wellington",
+    "accept": [
+     "Wellington"
+    ],
+    "prompt": "Fact: The capital of the country where Ernest Rutherford was born is",
+    "hop1_prompt": "Fact: The country where Ernest Rutherford was born is",
+    "hop2_prompt": "Fact: The capital of New Zealand is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Cambridge, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Ernest Rutherford died is",
+    "hop1_prompt": "Fact: The country where Ernest Rutherford died is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+    "https://www.wikidata.org/wiki/Q9123"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Amsterdam",
+    "from_pair": "P067",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "pair_id": "P056",
+   "family": "person_born_died",
+   "cue": "Prince Philip",
+   "a": {
+    "rel": "was born",
+    "place": "Corfu",
+    "bridge": "Greece",
+    "bridge_accept": [
+     "Greece"
+    ],
+    "answer": "Athens",
+    "accept": [
+     "Athens"
+    ],
+    "prompt": "Fact: The capital of the country where Prince Philip was born is",
+    "hop1_prompt": "Fact: The country where Prince Philip was born is",
+    "hop2_prompt": "Fact: The capital of Greece is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Windsor Castle, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Prince Philip died is",
+    "hop1_prompt": "Fact: The country where Prince Philip died is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Prince_Philip,_Duke_of_Edinburgh",
+    "https://www.wikidata.org/wiki/Q80976"
+   ],
+   "notes": "Windsor is outside Greater London.",
+   "easy_foil": {
+    "answer": "Amsterdam",
+    "from_pair": "P067",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "pair_id": "P057",
+   "family": "person_born_died",
+   "cue": "Stanley Kubrick",
+   "a": {
+    "rel": "was born",
+    "place": "New York City (the Bronx)",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Stanley Kubrick was born is",
+    "hop1_prompt": "Fact: The country where Stanley Kubrick was born is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Childwickbury Manor, Hertfordshire, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Stanley Kubrick died is",
+    "hop1_prompt": "Fact: The country where Stanley Kubrick died is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+    "https://www.wikidata.org/wiki/Q2001"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Amsterdam",
+    "from_pair": "P067",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "pair_id": "P058",
+   "family": "person_born_died",
+   "cue": "Clive James",
+   "a": {
+    "rel": "was born",
+    "place": "Kogarah, Sydney",
+    "bridge": "Australia",
+    "bridge_accept": [
+     "Australia"
+    ],
+    "answer": "Canberra",
+    "accept": [
+     "Canberra"
+    ],
+    "prompt": "Fact: The capital of the country where Clive James was born is",
+    "hop1_prompt": "Fact: The country where Clive James was born is",
+    "hop2_prompt": "Fact: The capital of Australia is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Cambridge, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Clive James died is",
+    "hop1_prompt": "Fact: The country where Clive James died is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Clive_James",
+    "https://www.wikidata.org/wiki/Q2979432"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Amsterdam",
+    "from_pair": "P067",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "pair_id": "P059",
+   "family": "person_born_died",
+   "cue": "J. Paul Getty",
+   "a": {
+    "rel": "was born",
+    "place": "Minneapolis",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where J. Paul Getty was born is",
+    "hop1_prompt": "Fact: The country where J. Paul Getty was born is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Sutton Place, near Guildford, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where J. Paul Getty died is",
+    "hop1_prompt": "Fact: The country where J. Paul Getty died is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/J._Paul_Getty",
+    "https://www.wikidata.org/wiki/Q318591"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Amsterdam",
+    "from_pair": "P067",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "pair_id": "P060",
+   "family": "person_born_died",
+   "cue": "Howard Florey",
+   "a": {
+    "rel": "was born",
+    "place": "Adelaide",
+    "bridge": "Australia",
+    "bridge_accept": [
+     "Australia"
+    ],
+    "answer": "Canberra",
+    "accept": [
+     "Canberra"
+    ],
+    "prompt": "Fact: The capital of the country where Howard Florey was born is",
+    "hop1_prompt": "Fact: The country where Howard Florey was born is",
+    "hop2_prompt": "Fact: The capital of Australia is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Oxford, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Howard Florey died is",
+    "hop1_prompt": "Fact: The country where Howard Florey died is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Howard_Florey",
+    "https://www.wikidata.org/wiki/Q137106"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Amsterdam",
+    "from_pair": "P067",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "pair_id": "P061",
+   "family": "person_born_died",
+   "cue": "Lawrence Bragg",
+   "a": {
+    "rel": "was born",
+    "place": "Adelaide",
+    "bridge": "Australia",
+    "bridge_accept": [
+     "Australia"
+    ],
+    "answer": "Canberra",
+    "accept": [
+     "Canberra"
+    ],
+    "prompt": "Fact: The capital of the country where Lawrence Bragg was born is",
+    "hop1_prompt": "Fact: The country where Lawrence Bragg was born is",
+    "hop2_prompt": "Fact: The capital of Australia is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Ipswich, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Lawrence Bragg died is",
+    "hop1_prompt": "Fact: The country where Lawrence Bragg died is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lawrence_Bragg",
+    "https://www.wikidata.org/wiki/Q131729"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Amsterdam",
+    "from_pair": "P067",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "pair_id": "P062",
+   "family": "person_born_died",
+   "cue": "Bruce McLaren",
+   "a": {
+    "rel": "was born",
+    "place": "Auckland",
+    "bridge": "New Zealand",
+    "bridge_accept": [
+     "New Zealand"
+    ],
+    "answer": "Wellington",
+    "accept": [
+     "Wellington"
+    ],
+    "prompt": "Fact: The capital of the country where Bruce McLaren was born is",
+    "hop1_prompt": "Fact: The country where Bruce McLaren was born is",
+    "hop2_prompt": "Fact: The capital of New Zealand is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Goodwood Circuit, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Bruce McLaren died is",
+    "hop1_prompt": "Fact: The country where Bruce McLaren died is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bruce_McLaren",
+    "https://www.wikidata.org/wiki/Q173081"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Amsterdam",
+    "from_pair": "P067",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "pair_id": "P063",
+   "family": "person_born_died",
+   "cue": "Spike Milligan",
+   "a": {
+    "rel": "was born",
+    "place": "Ahmednagar",
+    "bridge": "India",
+    "bridge_accept": [
+     "India"
+    ],
+    "answer": "New Delhi",
+    "accept": [
+     "New Delhi",
+     "Delhi"
+    ],
+    "prompt": "Fact: The capital of the country where Spike Milligan was born is",
+    "hop1_prompt": "Fact: The country where Spike Milligan was born is",
+    "hop2_prompt": "Fact: The capital of India is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Rye, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Spike Milligan died is",
+    "hop1_prompt": "Fact: The country where Spike Milligan died is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spike_Milligan",
+    "https://www.wikidata.org/wiki/Q561401"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Amsterdam",
+    "from_pair": "P067",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "pair_id": "P064",
+   "family": "person_born_died",
+   "cue": "Ted Dexter",
+   "a": {
+    "rel": "was born",
+    "place": "Milan",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Ted Dexter was born is",
+    "hop1_prompt": "Fact: The country where Ted Dexter was born is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Wolverhampton, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Ted Dexter died is",
+    "hop1_prompt": "Fact: The country where Ted Dexter died is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ted_Dexter",
+    "https://www.wikidata.org/wiki/Q12983106"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Amsterdam",
+    "from_pair": "P067",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "pair_id": "P065",
+   "family": "person_born_died",
+   "cue": "Lee Miller",
+   "a": {
+    "rel": "was born",
+    "place": "Poughkeepsie, New York",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Lee Miller was born is",
+    "hop1_prompt": "Fact: The country where Lee Miller was born is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Chiddingly, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Lee Miller died is",
+    "hop1_prompt": "Fact: The country where Lee Miller died is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lee_Miller",
+    "https://www.wikidata.org/wiki/Q265131"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Amsterdam",
+    "from_pair": "P067",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "pair_id": "P067",
+   "family": "person_born_died",
+   "cue": "Hugo Grotius",
+   "a": {
+    "rel": "was born",
+    "place": "Delft",
+    "bridge": "Netherlands",
+    "bridge_accept": [
+     "Netherlands"
+    ],
+    "answer": "Amsterdam",
+    "accept": [
+     "Amsterdam"
+    ],
+    "prompt": "Fact: The capital of the country where Hugo Grotius was born is",
+    "hop1_prompt": "Fact: The country where Hugo Grotius was born is",
+    "hop2_prompt": "Fact: The capital of the Netherlands is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Rostock",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Hugo Grotius died is",
+    "hop1_prompt": "Fact: The country where Hugo Grotius died is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hugo_Grotius",
+    "https://www.wikidata.org/wiki/Q154959"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P075",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P068",
+   "family": "person_born_died",
+   "cue": "Marie de' Medici",
+   "a": {
+    "rel": "was born",
+    "place": "Florence",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Marie de' Medici was born is",
+    "hop1_prompt": "Fact: The country where Marie de' Medici was born is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Cologne",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Marie de' Medici died is",
+    "hop1_prompt": "Fact: The country where Marie de' Medici died is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marie_de'_Medici",
+    "https://www.wikidata.org/wiki/Q182021"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Lisbon",
+    "from_pair": "P077",
+    "country": "Portugal"
+   }
+  },
+  {
+   "pair_id": "P069",
+   "family": "person_born_died",
+   "cue": "Gerardus Mercator",
+   "a": {
+    "rel": "was born",
+    "place": "Rupelmonde",
+    "bridge": "Belgium",
+    "bridge_accept": [
+     "Belgium"
+    ],
+    "answer": "Brussels",
+    "accept": [
+     "Brussels",
+     "Bruxelles",
+     "Brussel"
+    ],
+    "prompt": "Fact: The capital of the country where Gerardus Mercator was born is",
+    "hop1_prompt": "Fact: The country where Gerardus Mercator was born is",
+    "hop2_prompt": "Fact: The capital of Belgium is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Duisburg",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Gerardus Mercator died is",
+    "hop1_prompt": "Fact: The country where Gerardus Mercator died is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gerardus_Mercator",
+    "https://www.wikidata.org/wiki/Q6353"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P075",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P070",
+   "family": "person_born_died",
+   "cue": "Anton Chekhov",
+   "a": {
+    "rel": "was born",
+    "place": "Taganrog",
+    "bridge": "Russia",
+    "bridge_accept": [
+     "Russia"
+    ],
+    "answer": "Moscow",
+    "accept": [
+     "Moscow",
+     "Moskva"
+    ],
+    "prompt": "Fact: The capital of the country where Anton Chekhov was born is",
+    "hop1_prompt": "Fact: The country where Anton Chekhov was born is",
+    "hop2_prompt": "Fact: The capital of Russia is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Badenweiler",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Anton Chekhov died is",
+    "hop1_prompt": "Fact: The country where Anton Chekhov died is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anton_Chekhov",
+    "https://www.wikidata.org/wiki/Q5685"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Brussels",
+    "from_pair": "P076",
+    "country": "Belgium"
+   }
+  },
+  {
+   "pair_id": "P071",
+   "family": "person_born_died",
+   "cue": "George S. Patton",
+   "a": {
+    "rel": "was born",
+    "place": "San Gabriel, California",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where George S. Patton was born is",
+    "hop1_prompt": "Fact: The country where George S. Patton was born is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Heidelberg",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where George S. Patton died is",
+    "hop1_prompt": "Fact: The country where George S. Patton died is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_S._Patton",
+    "https://www.wikidata.org/wiki/Q186492"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Lisbon",
+    "from_pair": "P077",
+    "country": "Portugal"
+   }
+  },
+  {
+   "pair_id": "P072",
+   "family": "person_born_died",
+   "cue": "Jan Hus",
+   "a": {
+    "rel": "was born",
+    "place": "Husinec",
+    "bridge": "Czech Republic",
+    "bridge_accept": [
+     "Czech Republic"
+    ],
+    "answer": "Prague",
+    "accept": [
+     "Prague",
+     "Praha"
+    ],
+    "prompt": "Fact: The capital of the country where Jan Hus was born is",
+    "hop1_prompt": "Fact: The country where Jan Hus was born is",
+    "hop2_prompt": "Fact: The capital of the Czech Republic is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Konstanz",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Jan Hus died is",
+    "hop1_prompt": "Fact: The country where Jan Hus died is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jan_Hus",
+    "https://www.wikidata.org/wiki/Q43977"
+   ],
+   "notes": "Born c. 1370 in the Kingdom of Bohemia; today Czech Republic.",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P075",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P073",
+   "family": "person_born_died",
+   "cue": "Pierre Boulez",
+   "a": {
+    "rel": "was born",
+    "place": "Montbrison",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Pierre Boulez was born is",
+    "hop1_prompt": "Fact: The country where Pierre Boulez was born is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Baden-Baden",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Pierre Boulez died is",
+    "hop1_prompt": "Fact: The country where Pierre Boulez died is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pierre_Boulez",
+    "https://www.wikidata.org/wiki/Q156193"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P075",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P074",
+   "family": "person_born_died",
+   "cue": "Alexej von Jawlensky",
+   "a": {
+    "rel": "was born",
+    "place": "Torzhok",
+    "bridge": "Russia",
+    "bridge_accept": [
+     "Russia"
+    ],
+    "answer": "Moscow",
+    "accept": [
+     "Moscow",
+     "Moskva"
+    ],
+    "prompt": "Fact: The capital of the country where Alexej von Jawlensky was born is",
+    "hop1_prompt": "Fact: The country where Alexej von Jawlensky was born is",
+    "hop2_prompt": "Fact: The capital of Russia is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Wiesbaden",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Alexej von Jawlensky died is",
+    "hop1_prompt": "Fact: The country where Alexej von Jawlensky died is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexej_von_Jawlensky",
+    "https://www.wikidata.org/wiki/Q156426"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P075",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P075",
+   "family": "person_born_died",
+   "cue": "Amerigo Vespucci",
+   "a": {
+    "rel": "was born",
+    "place": "Florence",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Amerigo Vespucci was born is",
+    "hop1_prompt": "Fact: The country where Amerigo Vespucci was born is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Seville",
+    "bridge": "Spain",
+    "bridge_accept": [
+     "Spain"
+    ],
+    "answer": "Madrid",
+    "accept": [
+     "Madrid"
+    ],
+    "prompt": "Fact: The capital of the country where Amerigo Vespucci died is",
+    "hop1_prompt": "Fact: The country where Amerigo Vespucci died is",
+    "hop2_prompt": "Fact: The capital of Spain is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amerigo_Vespucci",
+    "https://www.wikidata.org/wiki/Q47674"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P079",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P076",
+   "family": "person_born_died",
+   "cue": "Emperor Charles V",
+   "a": {
+    "rel": "was born",
+    "place": "Ghent",
+    "bridge": "Belgium",
+    "bridge_accept": [
+     "Belgium"
+    ],
+    "answer": "Brussels",
+    "accept": [
+     "Brussels",
+     "Bruxelles",
+     "Brussel"
+    ],
+    "prompt": "Fact: The capital of the country where Emperor Charles V was born is",
+    "hop1_prompt": "Fact: The country where Emperor Charles V was born is",
+    "hop2_prompt": "Fact: The capital of Belgium is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Yuste Monastery",
+    "bridge": "Spain",
+    "bridge_accept": [
+     "Spain"
+    ],
+    "answer": "Madrid",
+    "accept": [
+     "Madrid"
+    ],
+    "prompt": "Fact: The capital of the country where Emperor Charles V died is",
+    "hop1_prompt": "Fact: The country where Emperor Charles V died is",
+    "hop2_prompt": "Fact: The capital of Spain is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor",
+    "https://www.wikidata.org/wiki/Q32500"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Copenhagen",
+    "from_pair": "P088",
+    "country": "Denmark"
+   }
+  },
+  {
+   "pair_id": "P077",
+   "family": "person_born_died",
+   "cue": "José Saramago",
+   "a": {
+    "rel": "was born",
+    "place": "Azinhaga",
+    "bridge": "Portugal",
+    "bridge_accept": [
+     "Portugal"
+    ],
+    "answer": "Lisbon",
+    "accept": [
+     "Lisbon",
+     "Lisboa"
+    ],
+    "prompt": "Fact: The capital of the country where José Saramago was born is",
+    "hop1_prompt": "Fact: The country where José Saramago was born is",
+    "hop2_prompt": "Fact: The capital of Portugal is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Tías, Lanzarote",
+    "bridge": "Spain",
+    "bridge_accept": [
+     "Spain"
+    ],
+    "answer": "Madrid",
+    "accept": [
+     "Madrid"
+    ],
+    "prompt": "Fact: The capital of the country where José Saramago died is",
+    "hop1_prompt": "Fact: The country where José Saramago died is",
+    "hop2_prompt": "Fact: The capital of Spain is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jos%C3%A9_Saramago",
+    "https://www.wikidata.org/wiki/Q37060"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P079",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P079",
+   "family": "person_born_died",
+   "cue": "William the Silent",
+   "a": {
+    "rel": "was born",
+    "place": "Dillenburg",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where William the Silent was born is",
+    "hop1_prompt": "Fact: The country where William the Silent was born is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Delft",
+    "bridge": "Netherlands",
+    "bridge_accept": [
+     "Netherlands"
+    ],
+    "answer": "Amsterdam",
+    "accept": [
+     "Amsterdam"
+    ],
+    "prompt": "Fact: The capital of the country where William the Silent died is",
+    "hop1_prompt": "Fact: The country where William the Silent died is",
+    "hop2_prompt": "Fact: The capital of the Netherlands is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_the_Silent",
+    "https://www.wikidata.org/wiki/Q78454"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Ottawa",
+    "from_pair": "P085",
+    "country": "Canada"
+   }
+  },
+  {
+   "pair_id": "P080",
+   "family": "person_born_died",
+   "cue": "Maria Montessori",
+   "a": {
+    "rel": "was born",
+    "place": "Chiaravalle",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Maria Montessori was born is",
+    "hop1_prompt": "Fact: The country where Maria Montessori was born is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Noordwijk",
+    "bridge": "Netherlands",
+    "bridge_accept": [
+     "Netherlands"
+    ],
+    "answer": "Amsterdam",
+    "accept": [
+     "Amsterdam"
+    ],
+    "prompt": "Fact: The capital of the country where Maria Montessori died is",
+    "hop1_prompt": "Fact: The country where Maria Montessori died is",
+    "hop2_prompt": "Fact: The capital of the Netherlands is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maria_Montessori",
+    "https://www.wikidata.org/wiki/Q131117"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P083",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P082",
+   "family": "person_born_died",
+   "cue": "Pierre Bayle",
+   "a": {
+    "rel": "was born",
+    "place": "Le Carla (now Carla-Bayle)",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Pierre Bayle was born is",
+    "hop1_prompt": "Fact: The country where Pierre Bayle was born is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Rotterdam",
+    "bridge": "Netherlands",
+    "bridge_accept": [
+     "Netherlands"
+    ],
+    "answer": "Amsterdam",
+    "accept": [
+     "Amsterdam"
+    ],
+    "prompt": "Fact: The capital of the country where Pierre Bayle died is",
+    "hop1_prompt": "Fact: The country where Pierre Bayle died is",
+    "hop2_prompt": "Fact: The capital of the Netherlands is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pierre_Bayle",
+    "https://www.wikidata.org/wiki/Q214816"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P083",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P083",
+   "family": "person_born_died",
+   "cue": "Peter Paul Rubens",
+   "a": {
+    "rel": "was born",
+    "place": "Siegen",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Peter Paul Rubens was born is",
+    "hop1_prompt": "Fact: The country where Peter Paul Rubens was born is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Antwerp",
+    "bridge": "Belgium",
+    "bridge_accept": [
+     "Belgium"
+    ],
+    "answer": "Brussels",
+    "accept": [
+     "Brussels",
+     "Bruxelles",
+     "Brussel"
+    ],
+    "prompt": "Fact: The capital of the country where Peter Paul Rubens died is",
+    "hop1_prompt": "Fact: The country where Peter Paul Rubens died is",
+    "hop2_prompt": "Fact: The capital of Belgium is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+    "https://www.wikidata.org/wiki/Q5599"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Copenhagen",
+    "from_pair": "P088",
+    "country": "Denmark"
+   }
+  },
+  {
+   "pair_id": "P084",
+   "family": "person_born_died",
+   "cue": "Hans Memling",
+   "a": {
+    "rel": "was born",
+    "place": "Seligenstadt",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Hans Memling was born is",
+    "hop1_prompt": "Fact: The country where Hans Memling was born is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Bruges",
+    "bridge": "Belgium",
+    "bridge_accept": [
+     "Belgium"
+    ],
+    "answer": "Brussels",
+    "accept": [
+     "Brussels",
+     "Bruxelles",
+     "Brussel"
+    ],
+    "prompt": "Fact: The capital of the country where Hans Memling died is",
+    "hop1_prompt": "Fact: The country where Hans Memling died is",
+    "hop2_prompt": "Fact: The capital of Belgium is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hans_Memling",
+    "https://www.wikidata.org/wiki/Q106851"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Copenhagen",
+    "from_pair": "P088",
+    "country": "Denmark"
+   }
+  },
+  {
+   "pair_id": "P085",
+   "family": "person_born_died",
+   "cue": "Gilles Villeneuve",
+   "a": {
+    "rel": "was born",
+    "place": "Saint-Jean-sur-Richelieu",
+    "bridge": "Canada",
+    "bridge_accept": [
+     "Canada"
+    ],
+    "answer": "Ottawa",
+    "accept": [
+     "Ottawa"
+    ],
+    "prompt": "Fact: The capital of the country where Gilles Villeneuve was born is",
+    "hop1_prompt": "Fact: The country where Gilles Villeneuve was born is",
+    "hop2_prompt": "Fact: The capital of Canada is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Leuven",
+    "bridge": "Belgium",
+    "bridge_accept": [
+     "Belgium"
+    ],
+    "answer": "Brussels",
+    "accept": [
+     "Brussels",
+     "Bruxelles",
+     "Brussel"
+    ],
+    "prompt": "Fact: The capital of the country where Gilles Villeneuve died is",
+    "hop1_prompt": "Fact: The country where Gilles Villeneuve died is",
+    "hop2_prompt": "Fact: The capital of Belgium is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gilles_Villeneuve",
+    "https://www.wikidata.org/wiki/Q172845"
+   ],
+   "notes": "Crashed at Zolder; died in hospital in Leuven. Both in Belgium.",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P087",
+    "country": "Germany"
+   }
+  },
+  {
+   "pair_id": "P087",
+   "family": "person_born_died",
+   "cue": "Tsarina Alexandra",
+   "a": {
+    "rel": "was born",
+    "place": "Darmstadt",
+    "bridge": "Germany",
+    "bridge_accept": [
+     "Germany"
+    ],
+    "answer": "Berlin",
+    "accept": [
+     "Berlin"
+    ],
+    "prompt": "Fact: The capital of the country where Tsarina Alexandra was born is",
+    "hop1_prompt": "Fact: The country where Tsarina Alexandra was born is",
+    "hop2_prompt": "Fact: The capital of Germany is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Yekaterinburg",
+    "bridge": "Russia",
+    "bridge_accept": [
+     "Russia"
+    ],
+    "answer": "Moscow",
+    "accept": [
+     "Moscow",
+     "Moskva"
+    ],
+    "prompt": "Fact: The capital of the country where Tsarina Alexandra died is",
+    "hop1_prompt": "Fact: The country where Tsarina Alexandra died is",
+    "hop2_prompt": "Fact: The capital of Russia is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexandra_Feodorovna_(Alix_of_Hesse)",
+    "https://www.wikidata.org/wiki/Q152094"
+   ],
+   "notes": "Cue chosen to avoid confusion with Alexandra Feodorovna (Charlotte of Prussia).",
+   "easy_foil": {
+    "answer": "Canberra",
+    "from_pair": "P089",
+    "country": "Australia"
+   }
+  },
+  {
+   "pair_id": "P088",
+   "family": "person_born_died",
+   "cue": "Vitus Bering",
+   "a": {
+    "rel": "was born",
+    "place": "Horsens",
+    "bridge": "Denmark",
+    "bridge_accept": [
+     "Denmark"
+    ],
+    "answer": "Copenhagen",
+    "accept": [
+     "Copenhagen",
+     "København"
+    ],
+    "prompt": "Fact: The capital of the country where Vitus Bering was born is",
+    "hop1_prompt": "Fact: The country where Vitus Bering was born is",
+    "hop2_prompt": "Fact: The capital of Denmark is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Bering Island",
+    "bridge": "Russia",
+    "bridge_accept": [
+     "Russia"
+    ],
+    "answer": "Moscow",
+    "accept": [
+     "Moscow",
+     "Moskva"
+    ],
+    "prompt": "Fact: The capital of the country where Vitus Bering died is",
+    "hop1_prompt": "Fact: The country where Vitus Bering died is",
+    "hop2_prompt": "Fact: The capital of Russia is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vitus_Bering",
+    "https://www.wikidata.org/wiki/Q127641"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Canberra",
+    "from_pair": "P089",
+    "country": "Australia"
+   }
+  },
+  {
+   "pair_id": "P089",
+   "family": "person_born_died",
+   "cue": "Errol Flynn",
+   "a": {
+    "rel": "was born",
+    "place": "Hobart",
+    "bridge": "Australia",
+    "bridge_accept": [
+     "Australia"
+    ],
+    "answer": "Canberra",
+    "accept": [
+     "Canberra"
+    ],
+    "prompt": "Fact: The capital of the country where Errol Flynn was born is",
+    "hop1_prompt": "Fact: The country where Errol Flynn was born is",
+    "hop2_prompt": "Fact: The capital of Australia is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Vancouver",
+    "bridge": "Canada",
+    "bridge_accept": [
+     "Canada"
+    ],
+    "answer": "Ottawa",
+    "accept": [
+     "Ottawa"
+    ],
+    "prompt": "Fact: The capital of the country where Errol Flynn died is",
+    "hop1_prompt": "Fact: The country where Errol Flynn died is",
+    "hop2_prompt": "Fact: The capital of Canada is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Errol_Flynn",
+    "https://www.wikidata.org/wiki/Q93188"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Bern",
+    "from_pair": "P093",
+    "country": "Switzerland"
+   }
+  },
+  {
+   "pair_id": "P090",
+   "family": "person_born_died",
+   "cue": "Grey Owl",
+   "a": {
+    "rel": "was born",
+    "place": "Hastings, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where Grey Owl was born is",
+    "hop1_prompt": "Fact: The country where Grey Owl was born is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Prince Albert, Saskatchewan",
+    "bridge": "Canada",
+    "bridge_accept": [
+     "Canada"
+    ],
+    "answer": "Ottawa",
+    "accept": [
+     "Ottawa"
+    ],
+    "prompt": "Fact: The capital of the country where Grey Owl died is",
+    "hop1_prompt": "Fact: The country where Grey Owl died is",
+    "hop2_prompt": "Fact: The capital of Canada is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grey_Owl",
+    "https://www.wikidata.org/wiki/Q1377706"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Bern",
+    "from_pair": "P093",
+    "country": "Switzerland"
+   }
+  },
+  {
+   "pair_id": "P091",
+   "family": "person_born_died",
+   "cue": "James Wolfe",
+   "a": {
+    "rel": "was born",
+    "place": "Westerham, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where James Wolfe was born is",
+    "hop1_prompt": "Fact: The country where James Wolfe was born is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Quebec City",
+    "bridge": "Canada",
+    "bridge_accept": [
+     "Canada"
+    ],
+    "answer": "Ottawa",
+    "accept": [
+     "Ottawa"
+    ],
+    "prompt": "Fact: The capital of the country where James Wolfe died is",
+    "hop1_prompt": "Fact: The country where James Wolfe died is",
+    "hop2_prompt": "Fact: The capital of Canada is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/James_Wolfe",
+    "https://www.wikidata.org/wiki/Q379812"
+   ],
+   "notes": "Died 1759 at Quebec, then New France; today Canada.",
+   "easy_foil": {
+    "answer": "Bern",
+    "from_pair": "P093",
+    "country": "Switzerland"
+   }
+  },
+  {
+   "pair_id": "P092",
+   "family": "person_born_died",
+   "cue": "Louis-Joseph de Montcalm",
+   "a": {
+    "rel": "was born",
+    "place": "Château de Candiac, near Nîmes",
+    "bridge": "France",
+    "bridge_accept": [
+     "France"
+    ],
+    "answer": "Paris",
+    "accept": [
+     "Paris"
+    ],
+    "prompt": "Fact: The capital of the country where Louis-Joseph de Montcalm was born is",
+    "hop1_prompt": "Fact: The country where Louis-Joseph de Montcalm was born is",
+    "hop2_prompt": "Fact: The capital of France is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Quebec City",
+    "bridge": "Canada",
+    "bridge_accept": [
+     "Canada"
+    ],
+    "answer": "Ottawa",
+    "accept": [
+     "Ottawa"
+    ],
+    "prompt": "Fact: The capital of the country where Louis-Joseph de Montcalm died is",
+    "hop1_prompt": "Fact: The country where Louis-Joseph de Montcalm died is",
+    "hop2_prompt": "Fact: The capital of Canada is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louis-Joseph_de_Montcalm",
+    "https://www.wikidata.org/wiki/Q453589"
+   ],
+   "notes": "Died 1759 at Quebec, then New France; today Canada.",
+   "easy_foil": {
+    "answer": "Bern",
+    "from_pair": "P093",
+    "country": "Switzerland"
+   }
+  },
+  {
+   "pair_id": "P093",
+   "family": "person_born_died",
+   "cue": "Paracelsus",
+   "a": {
+    "rel": "was born",
+    "place": "Egg, near Einsiedeln",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Paracelsus was born is",
+    "hop1_prompt": "Fact: The country where Paracelsus was born is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Salzburg",
+    "bridge": "Austria",
+    "bridge_accept": [
+     "Austria"
+    ],
+    "answer": "Vienna",
+    "accept": [
+     "Vienna",
+     "Wien"
+    ],
+    "prompt": "Fact: The capital of the country where Paracelsus died is",
+    "hop1_prompt": "Fact: The country where Paracelsus died is",
+    "hop2_prompt": "Fact: The capital of Austria is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paracelsus",
+    "https://www.wikidata.org/wiki/Q83428"
+   ],
+   "notes": "Salzburg was a prince-archbishopric in 1541; today Austria.",
+   "easy_foil": {
+    "answer": "Madrid",
+    "from_pair": "P096",
+    "country": "Spain"
+   }
+  },
+  {
+   "pair_id": "P094",
+   "family": "person_born_died",
+   "cue": "Claudio Arrau",
+   "a": {
+    "rel": "was born",
+    "place": "Chillán",
+    "bridge": "Chile",
+    "bridge_accept": [
+     "Chile"
+    ],
+    "answer": "Santiago",
+    "accept": [
+     "Santiago"
+    ],
+    "prompt": "Fact: The capital of the country where Claudio Arrau was born is",
+    "hop1_prompt": "Fact: The country where Claudio Arrau was born is",
+    "hop2_prompt": "Fact: The capital of Chile is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Mürzzuschlag",
+    "bridge": "Austria",
+    "bridge_accept": [
+     "Austria"
+    ],
+    "answer": "Vienna",
+    "accept": [
+     "Vienna",
+     "Wien"
+    ],
+    "prompt": "Fact: The capital of the country where Claudio Arrau died is",
+    "hop1_prompt": "Fact: The country where Claudio Arrau died is",
+    "hop2_prompt": "Fact: The capital of Austria is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Claudio_Arrau",
+    "https://www.wikidata.org/wiki/Q160223"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Rome",
+    "from_pair": "P095",
+    "country": "Italy"
+   }
+  },
+  {
+   "pair_id": "P095",
+   "family": "person_born_died",
+   "cue": "Victor Emmanuel III",
+   "a": {
+    "rel": "was born",
+    "place": "Naples",
+    "bridge": "Italy",
+    "bridge_accept": [
+     "Italy"
+    ],
+    "answer": "Rome",
+    "accept": [
+     "Rome",
+     "Roma"
+    ],
+    "prompt": "Fact: The capital of the country where Victor Emmanuel III was born is",
+    "hop1_prompt": "Fact: The country where Victor Emmanuel III was born is",
+    "hop2_prompt": "Fact: The capital of Italy is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Alexandria",
+    "bridge": "Egypt",
+    "bridge_accept": [
+     "Egypt"
+    ],
+    "answer": "Cairo",
+    "accept": [
+     "Cairo"
+    ],
+    "prompt": "Fact: The capital of the country where Victor Emmanuel III died is",
+    "hop1_prompt": "Fact: The country where Victor Emmanuel III died is",
+    "hop2_prompt": "Fact: The capital of Egypt is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Victor_Emmanuel_III",
+    "https://www.wikidata.org/wiki/Q150642"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Madrid",
+    "from_pair": "P096",
+    "country": "Spain"
+   }
+  },
+  {
+   "pair_id": "P096",
+   "family": "person_born_died",
+   "cue": "Francis Xavier",
+   "a": {
+    "rel": "was born",
+    "place": "Javier, Navarre",
+    "bridge": "Spain",
+    "bridge_accept": [
+     "Spain"
+    ],
+    "answer": "Madrid",
+    "accept": [
+     "Madrid"
+    ],
+    "prompt": "Fact: The capital of the country where Francis Xavier was born is",
+    "hop1_prompt": "Fact: The country where Francis Xavier was born is",
+    "hop2_prompt": "Fact: The capital of Spain is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Shangchuan Island",
+    "bridge": "China",
+    "bridge_accept": [
+     "China"
+    ],
+    "answer": "Beijing",
+    "accept": [
+     "Beijing",
+     "Peking"
+    ],
+    "prompt": "Fact: The capital of the country where Francis Xavier died is",
+    "hop1_prompt": "Fact: The country where Francis Xavier died is",
+    "hop2_prompt": "Fact: The capital of China is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Francis_Xavier",
+    "https://www.wikidata.org/wiki/Q163900"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Washington, D.C.",
+    "from_pair": "P099",
+    "country": "United States"
+   }
+  },
+  {
+   "pair_id": "P097",
+   "family": "person_born_died",
+   "cue": "Norman Bethune",
+   "a": {
+    "rel": "was born",
+    "place": "Gravenhurst, Ontario",
+    "bridge": "Canada",
+    "bridge_accept": [
+     "Canada"
+    ],
+    "answer": "Ottawa",
+    "accept": [
+     "Ottawa"
+    ],
+    "prompt": "Fact: The capital of the country where Norman Bethune was born is",
+    "hop1_prompt": "Fact: The country where Norman Bethune was born is",
+    "hop2_prompt": "Fact: The capital of Canada is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Tang County, Hebei",
+    "bridge": "China",
+    "bridge_accept": [
+     "China"
+    ],
+    "answer": "Beijing",
+    "accept": [
+     "Beijing",
+     "Peking"
+    ],
+    "prompt": "Fact: The capital of the country where Norman Bethune died is",
+    "hop1_prompt": "Fact: The country where Norman Bethune died is",
+    "hop2_prompt": "Fact: The capital of China is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Norman_Bethune",
+    "https://www.wikidata.org/wiki/Q162112"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Lisbon",
+    "from_pair": "P100",
+    "country": "Portugal"
+   }
+  },
+  {
+   "pair_id": "P098",
+   "family": "person_born_died",
+   "cue": "Averroes",
+   "a": {
+    "rel": "was born",
+    "place": "Córdoba",
+    "bridge": "Spain",
+    "bridge_accept": [
+     "Spain"
+    ],
+    "answer": "Madrid",
+    "accept": [
+     "Madrid"
+    ],
+    "prompt": "Fact: The capital of the country where Averroes was born is",
+    "hop1_prompt": "Fact: The country where Averroes was born is",
+    "hop2_prompt": "Fact: The capital of Spain is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Marrakesh",
+    "bridge": "Morocco",
+    "bridge_accept": [
+     "Morocco"
+    ],
+    "answer": "Rabat",
+    "accept": [
+     "Rabat"
+    ],
+    "prompt": "Fact: The capital of the country where Averroes died is",
+    "hop1_prompt": "Fact: The country where Averroes died is",
+    "hop2_prompt": "Fact: The capital of Morocco is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Averroes",
+    "https://www.wikidata.org/wiki/Q39837"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Lisbon",
+    "from_pair": "P100",
+    "country": "Portugal"
+   }
+  },
+  {
+   "pair_id": "P099",
+   "family": "person_born_died",
+   "cue": "Paul Bowles",
+   "a": {
+    "rel": "was born",
+    "place": "New York City (Queens)",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Paul Bowles was born is",
+    "hop1_prompt": "Fact: The country where Paul Bowles was born is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Tangier",
+    "bridge": "Morocco",
+    "bridge_accept": [
+     "Morocco"
+    ],
+    "answer": "Rabat",
+    "accept": [
+     "Rabat"
+    ],
+    "prompt": "Fact: The capital of the country where Paul Bowles died is",
+    "hop1_prompt": "Fact: The country where Paul Bowles died is",
+    "hop2_prompt": "Fact: The capital of Morocco is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paul_Bowles",
+    "https://www.wikidata.org/wiki/Q358342"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Lisbon",
+    "from_pair": "P100",
+    "country": "Portugal"
+   }
+  },
+  {
+   "pair_id": "P100",
+   "family": "person_born_died",
+   "cue": "Vasco da Gama",
+   "a": {
+    "rel": "was born",
+    "place": "Sines",
+    "bridge": "Portugal",
+    "bridge_accept": [
+     "Portugal"
+    ],
+    "answer": "Lisbon",
+    "accept": [
+     "Lisbon",
+     "Lisboa"
+    ],
+    "prompt": "Fact: The capital of the country where Vasco da Gama was born is",
+    "hop1_prompt": "Fact: The country where Vasco da Gama was born is",
+    "hop2_prompt": "Fact: The capital of Portugal is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Kochi (Cochin)",
+    "bridge": "India",
+    "bridge_accept": [
+     "India"
+    ],
+    "answer": "New Delhi",
+    "accept": [
+     "New Delhi",
+     "Delhi"
+    ],
+    "prompt": "Fact: The capital of the country where Vasco da Gama died is",
+    "hop1_prompt": "Fact: The country where Vasco da Gama died is",
+    "hop2_prompt": "Fact: The capital of India is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+    "https://www.wikidata.org/wiki/Q7328"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Tashkent",
+    "from_pair": "P102",
+    "country": "Uzbekistan"
+   }
+  },
+  {
+   "pair_id": "P101",
+   "family": "person_born_died",
+   "cue": "Babur",
+   "a": {
+    "rel": "was born",
+    "place": "Andijan",
+    "bridge": "Uzbekistan",
+    "bridge_accept": [
+     "Uzbekistan"
+    ],
+    "answer": "Tashkent",
+    "accept": [
+     "Tashkent",
+     "Toshkent"
+    ],
+    "prompt": "Fact: The capital of the country where Babur was born is",
+    "hop1_prompt": "Fact: The country where Babur was born is",
+    "hop2_prompt": "Fact: The capital of Uzbekistan is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Agra",
+    "bridge": "India",
+    "bridge_accept": [
+     "India"
+    ],
+    "answer": "New Delhi",
+    "accept": [
+     "New Delhi",
+     "Delhi"
+    ],
+    "prompt": "Fact: The capital of the country where Babur died is",
+    "hop1_prompt": "Fact: The country where Babur died is",
+    "hop2_prompt": "Fact: The capital of India is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Babur",
+    "https://www.wikidata.org/wiki/Q797848"
+   ],
+   "notes": "Medieval; places well documented. Andijan today Uzbekistan.",
+   "easy_foil": {
+    "answer": "Caracas",
+    "from_pair": "P103",
+    "country": "Venezuela"
+   }
+  },
+  {
+   "pair_id": "P102",
+   "family": "person_born_died",
+   "cue": "Avicenna",
+   "a": {
+    "rel": "was born",
+    "place": "Afshana, near Bukhara",
+    "bridge": "Uzbekistan",
+    "bridge_accept": [
+     "Uzbekistan"
+    ],
+    "answer": "Tashkent",
+    "accept": [
+     "Tashkent",
+     "Toshkent"
+    ],
+    "prompt": "Fact: The capital of the country where Avicenna was born is",
+    "hop1_prompt": "Fact: The country where Avicenna was born is",
+    "hop2_prompt": "Fact: The capital of Uzbekistan is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Hamadan",
+    "bridge": "Iran",
+    "bridge_accept": [
+     "Iran"
+    ],
+    "answer": "Tehran",
+    "accept": [
+     "Tehran",
+     "Teheran"
+    ],
+    "prompt": "Fact: The capital of the country where Avicenna died is",
+    "hop1_prompt": "Fact: The country where Avicenna died is",
+    "hop2_prompt": "Fact: The capital of Iran is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Avicenna",
+    "https://www.wikidata.org/wiki/Q8011"
+   ],
+   "notes": "Medieval; Afshana near Bukhara (today Uzbekistan).",
+   "easy_foil": {
+    "answer": "Caracas",
+    "from_pair": "P103",
+    "country": "Venezuela"
+   }
+  },
+  {
+   "pair_id": "P103",
+   "family": "person_born_died",
+   "cue": "Antonio José de Sucre",
+   "a": {
+    "rel": "was born",
+    "place": "Cumaná",
+    "bridge": "Venezuela",
+    "bridge_accept": [
+     "Venezuela"
+    ],
+    "answer": "Caracas",
+    "accept": [
+     "Caracas"
+    ],
+    "prompt": "Fact: The capital of the country where Antonio José de Sucre was born is",
+    "hop1_prompt": "Fact: The country where Antonio José de Sucre was born is",
+    "hop2_prompt": "Fact: The capital of Venezuela is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Berruecos, near Pasto",
+    "bridge": "Colombia",
+    "bridge_accept": [
+     "Colombia"
+    ],
+    "answer": "Bogotá",
+    "accept": [
+     "Bogotá",
+     "Bogota"
+    ],
+    "prompt": "Fact: The capital of the country where Antonio José de Sucre died is",
+    "hop1_prompt": "Fact: The country where Antonio José de Sucre died is",
+    "hop2_prompt": "Fact: The capital of Colombia is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antonio_Jos%C3%A9_de_Sucre",
+    "https://www.wikidata.org/wiki/Q189779"
+   ],
+   "notes": "Killed 1830 in Gran Colombia; the site is in today's Colombia. The cue contains 'Sucre', a Bolivian capital, which is neither country of the pair.",
+   "easy_foil": {
+    "answer": "New Delhi",
+    "from_pair": "P104",
+    "country": "India"
+   }
+  },
+  {
+   "pair_id": "P104",
+   "family": "person_born_died",
+   "cue": "George Adamson",
+   "a": {
+    "rel": "was born",
+    "place": "Etawah",
+    "bridge": "India",
+    "bridge_accept": [
+     "India"
+    ],
+    "answer": "New Delhi",
+    "accept": [
+     "New Delhi",
+     "Delhi"
+    ],
+    "prompt": "Fact: The capital of the country where George Adamson was born is",
+    "hop1_prompt": "Fact: The country where George Adamson was born is",
+    "hop2_prompt": "Fact: The capital of India is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Kora National Park",
+    "bridge": "Kenya",
+    "bridge_accept": [
+     "Kenya"
+    ],
+    "answer": "Nairobi",
+    "accept": [
+     "Nairobi"
+    ],
+    "prompt": "Fact: The capital of the country where George Adamson died is",
+    "hop1_prompt": "Fact: The country where George Adamson died is",
+    "hop2_prompt": "Fact: The capital of Kenya is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_Adamson",
+    "https://www.wikidata.org/wiki/Q1506842"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Washington, D.C.",
+    "from_pair": "P106",
+    "country": "United States"
+   }
+  },
+  {
+   "pair_id": "P105",
+   "family": "person_born_died",
+   "cue": "Jim Corbett",
+   "a": {
+    "rel": "was born",
+    "place": "Nainital",
+    "bridge": "India",
+    "bridge_accept": [
+     "India"
+    ],
+    "answer": "New Delhi",
+    "accept": [
+     "New Delhi",
+     "Delhi"
+    ],
+    "prompt": "Fact: The capital of the country where Jim Corbett was born is",
+    "hop1_prompt": "Fact: The country where Jim Corbett was born is",
+    "hop2_prompt": "Fact: The capital of India is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Nyeri",
+    "bridge": "Kenya",
+    "bridge_accept": [
+     "Kenya"
+    ],
+    "answer": "Nairobi",
+    "accept": [
+     "Nairobi"
+    ],
+    "prompt": "Fact: The capital of the country where Jim Corbett died is",
+    "hop1_prompt": "Fact: The country where Jim Corbett died is",
+    "hop2_prompt": "Fact: The capital of Kenya is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jim_Corbett",
+    "https://www.wikidata.org/wiki/Q468312"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Washington, D.C.",
+    "from_pair": "P106",
+    "country": "United States"
+   }
+  },
+  {
+   "pair_id": "P106",
+   "family": "person_born_died",
+   "cue": "Dian Fossey",
+   "a": {
+    "rel": "was born",
+    "place": "San Francisco",
+    "bridge": "United States",
+    "bridge_accept": [
+     "United States"
+    ],
+    "answer": "Washington, D.C.",
+    "accept": [
+     "Washington"
+    ],
+    "prompt": "Fact: The capital of the country where Dian Fossey was born is",
+    "hop1_prompt": "Fact: The country where Dian Fossey was born is",
+    "hop2_prompt": "Fact: The capital of the United States is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Karisoke Research Center, Virunga Mountains",
+    "bridge": "Rwanda",
+    "bridge_accept": [
+     "Rwanda"
+    ],
+    "answer": "Kigali",
+    "accept": [
+     "Kigali"
+    ],
+    "prompt": "Fact: The capital of the country where Dian Fossey died is",
+    "hop1_prompt": "Fact: The country where Dian Fossey died is",
+    "hop2_prompt": "Fact: The capital of Rwanda is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dian_Fossey",
+    "https://www.wikidata.org/wiki/Q234224"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Bern",
+    "from_pair": "P107",
+    "country": "Switzerland"
+   }
+  },
+  {
+   "pair_id": "P107",
+   "family": "person_born_died",
+   "cue": "Alexandre Yersin",
+   "a": {
+    "rel": "was born",
+    "place": "Aubonne",
+    "bridge": "Switzerland",
+    "bridge_accept": [
+     "Switzerland"
+    ],
+    "answer": "Bern",
+    "accept": [
+     "Bern",
+     "Berne"
+    ],
+    "prompt": "Fact: The capital of the country where Alexandre Yersin was born is",
+    "hop1_prompt": "Fact: The country where Alexandre Yersin was born is",
+    "hop2_prompt": "Fact: The capital of Switzerland is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Nha Trang",
+    "bridge": "Vietnam",
+    "bridge_accept": [
+     "Vietnam"
+    ],
+    "answer": "Hanoi",
+    "accept": [
+     "Hanoi",
+     "Ha Noi"
+    ],
+    "prompt": "Fact: The capital of the country where Alexandre Yersin died is",
+    "hop1_prompt": "Fact: The country where Alexandre Yersin died is",
+    "hop2_prompt": "Fact: The capital of Vietnam is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexandre_Yersin",
+    "https://www.wikidata.org/wiki/Q123920"
+   ],
+   "notes": "Died 1943 in French Indochina; today Vietnam.",
+   "easy_foil": {
+    "answer": "Madrid",
+    "from_pair": "P109",
+    "country": "Spain"
+   }
+  },
+  {
+   "pair_id": "P109",
+   "family": "person_born_died",
+   "cue": "Manuel de Falla",
+   "a": {
+    "rel": "was born",
+    "place": "Cádiz",
+    "bridge": "Spain",
+    "bridge_accept": [
+     "Spain"
+    ],
+    "answer": "Madrid",
+    "accept": [
+     "Madrid"
+    ],
+    "prompt": "Fact: The capital of the country where Manuel de Falla was born is",
+    "hop1_prompt": "Fact: The country where Manuel de Falla was born is",
+    "hop2_prompt": "Fact: The capital of Spain is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Alta Gracia",
+    "bridge": "Argentina",
+    "bridge_accept": [
+     "Argentina"
+    ],
+    "answer": "Buenos Aires",
+    "accept": [
+     "Buenos Aires"
+    ],
+    "prompt": "Fact: The capital of the country where Manuel de Falla died is",
+    "hop1_prompt": "Fact: The country where Manuel de Falla died is",
+    "hop2_prompt": "Fact: The capital of Argentina is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Manuel_de_Falla",
+    "https://www.wikidata.org/wiki/Q193283"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Ankara",
+    "from_pair": "P110",
+    "country": "Turkey"
+   }
+  },
+  {
+   "pair_id": "P110",
+   "family": "person_born_died",
+   "cue": "Suleiman the Magnificent",
+   "a": {
+    "rel": "was born",
+    "place": "Trabzon",
+    "bridge": "Turkey",
+    "bridge_accept": [
+     "Turkey"
+    ],
+    "answer": "Ankara",
+    "accept": [
+     "Ankara"
+    ],
+    "prompt": "Fact: The capital of the country where Suleiman the Magnificent was born is",
+    "hop1_prompt": "Fact: The country where Suleiman the Magnificent was born is",
+    "hop2_prompt": "Fact: The capital of Turkey is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Szigetvár",
+    "bridge": "Hungary",
+    "bridge_accept": [
+     "Hungary"
+    ],
+    "answer": "Budapest",
+    "accept": [
+     "Budapest"
+    ],
+    "prompt": "Fact: The capital of the country where Suleiman the Magnificent died is",
+    "hop1_prompt": "Fact: The country where Suleiman the Magnificent died is",
+    "hop2_prompt": "Fact: The capital of Hungary is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+    "https://www.wikidata.org/wiki/Q8474"
+   ],
+   "notes": "Born and died in Ottoman/Habsburg-era territory; today Turkey and Hungary.",
+   "easy_foil": {
+    "answer": "London",
+    "from_pair": "P113",
+    "country": "United Kingdom"
+   }
+  },
+  {
+   "pair_id": "P113",
+   "family": "person_born_died",
+   "cue": "William Adams (Miura Anjin)",
+   "a": {
+    "rel": "was born",
+    "place": "Gillingham, Kent, England",
+    "bridge": "United Kingdom",
+    "bridge_accept": [
+     "United Kingdom"
+    ],
+    "answer": "London",
+    "accept": [
+     "London"
+    ],
+    "prompt": "Fact: The capital of the country where William Adams (Miura Anjin) was born is",
+    "hop1_prompt": "Fact: The country where William Adams (Miura Anjin) was born is",
+    "hop2_prompt": "Fact: The capital of the United Kingdom is"
+   },
+   "b": {
+    "rel": "died",
+    "place": "Hirado",
+    "bridge": "Japan",
+    "bridge_accept": [
+     "Japan"
+    ],
+    "answer": "Tokyo",
+    "accept": [
+     "Tokyo",
+     "Tōkyō"
+    ],
+    "prompt": "Fact: The capital of the country where William Adams (Miura Anjin) died is",
+    "hop1_prompt": "Fact: The country where William Adams (Miura Anjin) died is",
+    "hop2_prompt": "Fact: The capital of Japan is"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_Adams_(samurai)",
+    "https://www.wikidata.org/wiki/Q313866"
+   ],
+   "notes": "",
+   "easy_foil": {
+    "answer": "Berlin",
+    "from_pair": "P001",
+    "country": "Germany"
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "pair_id": "P010",
+   "reason": "flagged by the second reader: ['R1', 'R8', 'R9'] No birth record exists for Hamilton; only family tradition and his own statements place his birth on Nevis (year also 1754/55/57). bridge_accept lists 'Nevis', "
+  },
+  {
+   "pair_id": "P015",
+   "reason": "flagged by the second reader: ['R1'] Wikipedia: it remains uncertain where Leonardo was born (Anchiano in Vinci is the traditional account; a house in Florence is possible). Country is Italy either"
+  },
+  {
+   "pair_id": "P039",
+   "reason": "flagged by the second reader: ['R8', 'R9'] Born in Saint Petersburg, which was the capital of the Russian Empire at his birth in 1899, so 'Saint Petersburg' is a plausible second answer, and bridge_accep"
+  },
+  {
+   "pair_id": "P078",
+   "reason": "flagged by the second reader: ['R1', 'R2', 'R9'] Columbus birthplace Genoa is the mainstream view but is contested by rival claims; Wikipedia gives a date range and \"Republic of Genoa\". Drop pair."
+  },
+  {
+   "pair_id": "P081",
+   "reason": "flagged by the second reader: ['R3', 'R4', 'R8'] Died in The Hague, the Dutch seat of government, so a reader may count it as the capital; Amsterdam is the constitutional capital. Borderline. bridge_accept inc"
+  },
+  {
+   "pair_id": "P086",
+   "reason": "flagged by the second reader: ['R8'] bridge_accept includes \"Russian Empire\", a former state and not the present country. Died Saint Petersburg, capital then but not now; today Russia, capital Mosc"
+  },
+  {
+   "pair_id": "P108",
+   "reason": "flagged by the second reader: ['R1'] Storni died by walking into the sea at Mar del Plata (drowned); place of death is a beach, so borderline for the \"death at sea\" rule. Both facts otherwise docum"
+  },
+  {
+   "pair_id": "P111",
+   "reason": "flagged by the second reader: ['R9'] Cue \"Chris Watson\" is ambiguous: the sound recordist Chris Watson (born Sheffield, living) shares the name and no prompt disambiguates. Facts for the PM verifie"
+  },
+  {
+   "pair_id": "P014",
+   "reason": "a capital would be the answer on one side in more than 12% of the pairs"
+  },
+  {
+   "pair_id": "P028",
+   "reason": "a capital would be the answer on one side in more than 12% of the pairs"
+  },
+  {
+   "pair_id": "P042",
+   "reason": "a capital would be the answer on one side in more than 12% of the pairs"
+  },
+  {
+   "pair_id": "P066",
+   "reason": "a capital would be the answer on one side in more than 12% of the pairs"
+  },
+  {
+   "pair_id": "P112",
+   "reason": "a capital would be the answer on one side in more than 12% of the pairs"
+  }
+ ]
+}

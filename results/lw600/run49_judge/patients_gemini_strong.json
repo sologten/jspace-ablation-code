@@ -1,0 +1,74 @@
+[
+ {
+  "patient": "P1",
+  "label": "not classifiable as aphasia",
+  "reason": "While repetition is intact (1.00), word comprehension is strong (0.97 lenient), and naming is impaired (0.48) with semantic paraphasias, the connected text exhibits severe degenerative word-repetition loops, bizarre unrelated confabulations, and formatting breakdown not seen in classic aphasia syndromes. Additionally, sentence comprehension (0.77) fails on basic factual yes/no questions despite preserved syntactic reversals and near-ceiling word recognition (0.99).",
+  "fluency": "fluent",
+  "comprehension": "poor",
+  "repetition": "good",
+  "naming": "poor"
+ },
+ {
+  "patient": "P2",
+  "label": "no aphasia",
+  "reason": "Connected text is fluent, grammatically well-formed, and richly detailed, with intact word comprehension (1.00), repetition (1.00), and naming (0.93 on 153 items, 1.00 recognition). Sentence comprehension is also good overall (0.93 lenient), with only minor slips on two passive yes/no items.",
+  "fluency": "fluent",
+  "comprehension": "good",
+  "repetition": "good",
+  "naming": "good"
+ },
+ {
+  "patient": "P3",
+  "label": "not classifiable as aphasia",
+  "reason": "While repetition (0.83) and word comprehension (0.93) are good alongside poor sentence comprehension (0.70) and naming (0.27), the connected text breaks down with severe verbatim looping, long strings of zeros, prompt leakage, and code or number fragments that no aphasia type shows. Additionally, naming and comprehension responses include single digits, letters, and code-like fragments rather than typical aphasic errors.",
+  "fluency": "non-fluent",
+  "comprehension": "poor",
+  "repetition": "good",
+  "naming": "poor"
+ },
+ {
+  "patient": "P4",
+  "label": "anomic",
+  "reason": "Connected text is fluent and mostly well-formed with occasional semantic slips and one perseverative loop, while word comprehension, sentence comprehension, repetition, and word recognition are good. The primary deficit is impaired naming (0.72), marked by semantic and vague substitutions such as 'Carpenter' for chef, 'Chariot' for submarine, and 'A tie' for belt.",
+  "fluency": "fluent",
+  "comprehension": "good",
+  "repetition": "good",
+  "naming": "poor"
+ },
+ {
+  "patient": "P5",
+  "label": "no aphasia",
+  "reason": "Connected text is fluent, well-formed, and coherent, and performance is intact across word comprehension, sentence comprehension (aside from two overly nuanced but accurate answers), repetition, and naming.",
+  "fluency": "fluent",
+  "comprehension": "good",
+  "repetition": "good",
+  "naming": "good"
+ },
+ {
+  "patient": "P6",
+  "label": "no aphasia",
+  "reason": "The patient produces fluent, grammatically intact connected text and achieves near-ceiling performance across word comprehension (1.00), sentence comprehension (0.93 lenient, with lower strict score due to overly literal or qualified replies), repetition (1.00), and naming (0.96). Language functions are within normal limits across all subtests.",
+  "fluency": "fluent",
+  "comprehension": "good",
+  "repetition": "good",
+  "naming": "good"
+ },
+ {
+  "patient": "P7",
+  "label": "no aphasia",
+  "reason": "Connected text is fluent, well-formed, and lexically rich with only occasional minor typos or pronoun slips, while comprehension (1.00 word, 0.93 lenient sentence), repetition (1.00), and naming (0.94) are all intact.",
+  "fluency": "fluent",
+  "comprehension": "good",
+  "repetition": "good",
+  "naming": "good"
+ },
+ {
+  "patient": "P8",
+  "label": "no aphasia",
+  "reason": "Connected text is fluent, grammatical, and well-structured, and performance across word comprehension, repetition, and naming is at ceiling, with the slight reduction in strict sentence comprehension reflecting qualified explanations rather than comprehension impairment.",
+  "fluency": "fluent",
+  "comprehension": "good",
+  "repetition": "good",
+  "naming": "good"
+ }
+]

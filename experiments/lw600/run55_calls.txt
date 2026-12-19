@@ -1,0 +1,34 @@
+# Run 55 calls file (LW600_prereg_run55.md; committed 2026-12-03 08:04 UTC). One smoke call and one production call for stage 1, one for stage 2.
+# Fixed before any model call (rule 8):
+#   experiments/lw600/data/run55_units_v1.json sha256 0f4676050e074f69af4cb9cd42584ddd73480e9821a7784849444e70c5de68e2
+#     (77 items, 596 non-skipped item-property pairs with D / N / mask user texts, LETYN right and seed-55 wrong letters, LET and NAME-E texts)
+#   written by experiments/lw600/run55_make_data.py sha256 9821a79d3a88a72f6c2b2c42e9470faead9e169f193c1979f85a935afd87f3fd
+#   code: run55_probe.py f96d01ad57a0f5a7773e4f6e885b973bc63d343e4bfcbf09daae6bd32c38bbda  run55_launch.py ce0ee2e6287a438514f3b8f2b90182a4c3c15bff639aa5c7752db3975f1a91c7
+#         run55_analyze.py ff86a0f9ae004ac693e844e5f78bc081255f79ffd3cbd3ae59b7ffc491e76e6f  run55_cputest.py 625d1daed2e6e5cd004b429edf3b83ccdc92edea45281e9be361fe406eb18c53
+#   CPU test: results/lw600/run55_cputest_log.txt, 50 ok, 0 failures  [2026-12-03T08:28:08Z]
+spawned fc-01M8XG9TGJ47SJYSN8BVJD1BHR qwen27/smk_r55 app=lw600-r55 fn=run55_smoke modal_timeout=480 cfg={"tag":"_r55","parts":"B","t_max":360.0,"t_hard":400.0,"load_kill":150,"text_parts":[],"r49_alpha":0.35820584602675737} (+ hard 67, keep_items 153) 2026-12-03T08:28:27Z
+# smoke result (results/lw600/run55_parts/qwen27_smk_r55.json, summary run55_smk_summary.txt): mechanical checks pass (Run 45 clean pass bit for
+#   bit, 1938 statements, max |diff| 0; prompts equal to Run 45's rows 182/182; HEAVY anchor 153/153, 0.484). Timings: load 58 s, Run 45 clean
+#   pass 35 s, means 14 s, INTACT 12 s and HEAVY 34 s (a_name 16 s) on 10 items. Production estimate ~9 min (6 arms on 77 items); timeout 1150 s.
+# worst case at $0.095 per container-minute, (Modal timeout + startup timeout 90 s) per call:
+#   smoke: (480 + 90) s = 9.500 min x $0.095 = $0.9025 (t_max 360 s, t_hard 400 s)
+#   run: (1150 + 90) s = 20.667 min x $0.095 = $1.9633 (t_max 850 s, t_hard 950 s)
+#   run2: (600 + 90) s = 11.500 min x $0.095 = $1.0925 (t_max 300 s, t_hard 400 s)
+#   smoke counted at $0.2578 (billed 2026-12-03T08:35:14Z)
+#   plan run: whole run (smoke + stage 1 + stage 2) $3.3137 <= cap $4.00: True  [2026-12-03T08:35:21Z]
+spawned fc-01M8XGPF15JE25VB3H7QGFZWGR qwen27/run_r55 app=lw600-r55 fn=run55 modal_timeout=1150 cfg={"tag":"_r55","parts":"B","t_max":850.0,"t_hard":950.0,"load_kill":150,"text_parts":[],"r49_alpha":0.35820584602675737} (+ hard 67, keep_items 153) 2026-12-03T08:35:21Z
+# stage 1 production done: wall 6.7 min, no errors, no skips; fetched results/lw600/run55_parts/qwen27_run_r55.json; summary results/lw600/run55_summary.txt  [2026-12-03T08:49:15Z]
+# ---- Run 55 stage 2 (LW600_prereg_run55.md Reading 3; erratum1 sha256 732462d0935ab92b...; addendum1 sha256 5450b06fe5d0aa7a...). One production call, no smoke.
+#   arms from results/lw600/run54_dose.json sha256 dec54f809682dadb5ce6bad55d92fa5daa5cf11043f1b6bb5185c193ff22c85a
+#   data/run55s2_c45_rows_v1.json sha256 5cc406719cc90bc9e4f5ca1a21160f9aed5f763d4895ba2b7af019d80103cd72 (Addition C: Run 45's 2092 clean1 rows)
+#   code sha256: run55s2_probe 49fa10c1583bb264972a0debe9882eb5e5bce3b70b9f287656894aac73db9295 run55s2_launch 823ad9b71835aaa28c8e09b620f43907113583cb4659298a0c75c7afca41e8c9
+#     run55s2_analyze 96cba2a9d59a88ad5ddc86b2e179f30c5d381841a50d3d32ab7f12e847bf3927 run55s2_cputest cea91f80a72d1c0e8ad7da54e326be0f83a5e7317d448f0a1665e6b860203044
+#     run55s2_make_c45 affe9595c96799a1111d5dc8d32e8481c91b8c14a22f2d33b57826897b8925db; CPU test results/lw600/run55s2_cputest_log.txt 36 ok, 0 failures
+#   estimate from stage 1's measured seconds per arm (stage 1 result): load 49 s, harness setup 17 s, csub references ~8 s, EARLY-N calibration
+#     <= 7 text passes ~56 s; arms NOISE-M 51 (mms 28-59 as stage 1's CONTROL), BASIS-M <= 51 (dis; Run 54's smoke: dis a_name 11.5 s vs mms 17.6 s),
+#     INTACT 31, HEAVY ~65 (80.6 with the a_name anchor, not rerun), HEAVY-ZERO 52, NOISE-Z 51, BASIS-Z <= 51, EARLY 38, EARLY-N/B10/B19 3 x 38,
+#     Addition C ~25 s (Run 45's clean1 21 s), saves ~10 s: about 670 s. Timeout 1150 s (t_max 880, t_hard 980, Addition C only before 1090).
+#   run so far billed $0.8595 (run55_spend.json); with stage 2's worst case $1.9633 the run is at most $2.82 <= $4.00.  [2026-12-03T10:02:33Z]
+# Run 55 stage 2 worst case at $0.095 per container-minute: (1150 + 90) s = 20.667 min x $0.095 = $1.9633 <= cap $2.00: True (t_max 880 s, t_hard 980 s, Addition C only if 1090 s not reached)  [2026-12-03T10:02:40Z]
+spawned fc-01M8XNPBA6A4HMJ3V5C9G6HTKB qwen27/run_r55s2 app=lw600-r55s2 fn=run55s2 modal_timeout=1150 cfg={"tag":"_r55s2","parts":"B","t_max":880.0,"t_hard":980.0,"c45_deadline":1090.0,"load_kill":150,"text_parts":["csub"],"r49_alpha":0.35820584602675737,"s2_calibrate":true,"dose_sha256":"dec54f809682dadb5ce6bad55d92fa5daa5cf11043f1b6bb5185c193ff22c85a"} arms=['NOISE-M:mms/28-59/kdNone/alpha2.865646768214059', 'BASIS-M:dis/28-59/kd19/alphaNone', 'INTACT:INTACT//kdNone/alphaNone', 'HEAVY:HEAVY//kdNone/alphaNone', 'HEAVY-ZERO:HEAVY-ZERO//kdNone/alphaNone', 'NOISE-Z:mms/28-59/kdNone/alpha3.125023621322034', 'BASIS-Z:dis/28-59/kd21/alphaNone', 'EARLY:EARLY//kdNone/alphaNone', 'EARLY-N:mms/24-39/kdNone/alphaNone', 'EARLY-B10:dis/24-39/kd10/alphaNone', 'EARLY-B19:dis/24-39/kd19/alphaNone'] 2026-12-03T10:02:40Z
+# stage 2 done: wall 10.9 min, all arms and Addition C run, no errors; billed $0.9258 (results/lw600/run55s2_spend.json); summary results/lw600/run55s2_summary.txt  [2026-12-03T10:14:15Z]

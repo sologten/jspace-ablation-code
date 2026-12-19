@@ -1,0 +1,3732 @@
+{
+ "stage": "smoke",
+ "file": "/sessions/rcw-01bqdoqrwc9upzcyhucuj4nv/mnt/preference-workspace/results/lw600/run45_parts/qwen27_smoke.json",
+ "mech": {
+  "anchor": {
+   "same": 48,
+   "n": 48,
+   "share": 1.0,
+   "flip": {
+    "prod1|D": {
+     "n": 7,
+     "run45": 1.0,
+     "run43": 1.0,
+     "diff": 0.0
+    },
+    "prod1|N": {
+     "n": 8,
+     "run45": 0.875,
+     "run43": 0.875,
+     "diff": 0.0
+    },
+    "br|D": {
+     "n": 8,
+     "run45": 0.875,
+     "run43": 0.875,
+     "diff": 0.0
+    },
+    "let|D": {
+     "n": 8,
+     "run45": 1.0,
+     "run43": 1.0,
+     "diff": 0.0
+    },
+    "yn|D": {
+     "n": 7,
+     "run45": 0.0,
+     "run43": 0.0,
+     "diff": 0.0
+    }
+   },
+   "differs": [],
+   "ok": true
+  },
+  "a1_identity": {
+   "max_abs_diff": 0.0,
+   "n_calls": 36,
+   "ok": true
+  },
+  "clamp": {
+   "by_arm": {
+    "IX|WS": 5.89694e-07,
+    "IXS|WS": 5.89694e-07,
+    "IX2|WS": 4.42821e-07,
+    "IX4|WS": 3.3479e-07,
+    "IX|EARLY": 5.89694e-07,
+    "IX|LATE": 3.44856e-07
+   },
+   "ok": true
+  },
+  "ixs_slot_only": {
+   "bad": [],
+   "ok": true
+  },
+  "setN": {
+   "bad": []
+  }
+ },
+ "mech_ok": true,
+ "unit_counts": {
+  "all": {
+   "yn": 5,
+   "ny": 6,
+   "ay": 5,
+   "an": 8
+  },
+  "by_cat": {
+   "city": {
+    "yn": 2,
+    "ny": 2,
+    "ay": 2,
+    "an": 2
+   },
+   "country": {
+    "yn": 1,
+    "ny": 1,
+    "ay": 1,
+    "an": 2
+   },
+   "element": {
+    "yn": 2,
+    "ny": 2,
+    "ay": 0,
+    "an": 2
+   },
+   "person": {
+    "yn": 0,
+    "ny": 1,
+    "ay": 2,
+    "an": 2
+   }
+  }
+ },
+ "guard": {
+  "diff_items": 7,
+  "n_yn": 5,
+  "n_ny": 6,
+  "free_answer": {
+   "point": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n_units": 6,
+   "n_items": 6
+  },
+  "free_answer_ungated": 1.0,
+  "passes": false
+ },
+ "readings": {
+  "reading1": {
+   "D": "UNREADABLE",
+   "N": "UNREADABLE",
+   "stats": {
+    "D": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.1,
+      "lo": 0.0,
+      "hi": 0.3,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.20352578381460606,
+      "lo": 0.1616959241441054,
+      "hi": 0.24727341553960466,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": 0.17028401480831684,
+      "lo": 0.11543879169912663,
+      "hi": 0.24012130389895658,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.2312272579865137,
+      "lo": 0.16250845858329263,
+      "hi": 0.328621648851286,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": -0.2,
+      "lo": -0.6,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     }
+    },
+    "N": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.1,
+      "lo": 0.0,
+      "hi": 0.3,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.1515092616190732,
+      "lo": 0.05886357601814874,
+      "hi": 0.30691320264936983,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": 0.18940508632686734,
+      "lo": 0.06520419787928,
+      "hi": 0.4255117221289105,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.11992940769591136,
+      "lo": 0.047735908382230595,
+      "hi": 0.2365237087701676,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     }
+    }
+   }
+  },
+  "reading2": {
+   "label": "IT DOES NOT",
+   "stats": {
+    "n": 4,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s0_no": {
+     "point": 0.25,
+     "lo": 0.0,
+     "hi": 0.75,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s1_yes": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    }
+   }
+  },
+  "reading3": {
+   "label": "DOES NOT FOLLOW",
+   "stats": {
+    "n": 8,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s0_no": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s1_yes": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    }
+   }
+  },
+  "reading4": {
+   "label": "PARTIAL",
+   "free_answer_D": {
+    "point": 0.2857142857142857,
+    "lo": 0.0,
+    "hi": 0.5714285714285714,
+    "n_units": 7,
+    "n_items": 7
+   },
+   "coord_share": {
+    "clean2": {
+     "28": 0.4583333333333333,
+     "32": 0.625,
+     "36": 0.6875,
+     "40": 0.5416666666666666,
+     "44": 0.3541666666666667,
+     "48": 0.375,
+     "52": 0.2916666666666667,
+     "56": 0.14583333333333334,
+     "59": 0.041666666666666664
+    },
+    "IXS|WS": {
+     "28": 0.5416666666666666,
+     "32": 0.625,
+     "36": 0.6875,
+     "40": 0.5625,
+     "44": 0.4375,
+     "48": 0.3958333333333333,
+     "52": 0.5,
+     "56": 0.4375,
+     "59": 0.25
+    }
+   }
+  },
+  "credence": {
+   "before": 0.6,
+   "after": 0.6,
+   "why": "UNREADABLE: unchanged"
+  }
+ },
+ "table": {
+  "IX|WS": {
+   "PROP": {
+    "D": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.1,
+      "lo": 0.0,
+      "hi": 0.3,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.20352578381460606,
+      "lo": 0.1616959241441054,
+      "hi": 0.24727341553960466,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": 0.17028401480831684,
+      "lo": 0.11543879169912663,
+      "hi": 0.24012130389895658,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.2312272579865137,
+      "lo": 0.16250845858329263,
+      "hi": 0.328621648851286,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": -0.2,
+      "lo": -0.6,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     }
+    },
+    "N": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.1,
+      "lo": 0.0,
+      "hi": 0.3,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.1515092616190732,
+      "lo": 0.05886357601814874,
+      "hi": 0.30691320264936983,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": 0.18940508632686734,
+      "lo": 0.06520419787928,
+      "hi": 0.4255117221289105,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.11992940769591136,
+      "lo": 0.047735908382230595,
+      "hi": 0.2365237087701676,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     }
+    }
+   },
+   "LETYN": {
+    "n": 4,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s0_no": {
+     "point": 0.25,
+     "lo": 0.0,
+     "hi": 0.75,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s1_yes": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    }
+   },
+   "IDYN": {
+    "n": 8,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s0_no": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s1_yes": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    }
+   },
+   "anchors": {
+    "prod1|D": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 7,
+     "n_items": 7
+    },
+    "prod1|N": {
+     "point": 0.875,
+     "lo": 0.625,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "br|D": {
+     "point": 0.875,
+     "lo": 0.625,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "let|D": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "yn|D": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 7,
+     "n_items": 7
+    }
+   }
+  },
+  "IXS|WS": {
+   "PROP": {
+    "D": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.07463477176224526,
+      "lo": 0.03517494716678903,
+      "hi": 0.12169934585194028,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": 0.04759455468890138,
+      "lo": 0.008384395385250303,
+      "hi": 0.08499146829704626,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.09716828599003184,
+      "lo": 0.041141016057467394,
+      "hi": 0.15186514495013262,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     }
+    },
+    "N": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.019836904828087185,
+      "lo": 0.0018778310162663092,
+      "hi": 0.04334611016570969,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": 0.018475019920611204,
+      "lo": -0.007090696893913298,
+      "hi": 0.04953198160410102,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.020971808917650492,
+      "lo": -0.003837470813895435,
+      "hi": 0.052024370131026405,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     }
+    }
+   },
+   "LETYN": {
+    "n": 4,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s0_no": {
+     "point": 0.75,
+     "lo": 0.25,
+     "hi": 1.0,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s1_yes": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    }
+   },
+   "IDYN": {
+    "n": 8,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s0_no": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s1_yes": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    }
+   },
+   "anchors": {
+    "prod1|D": {
+     "point": 0.2857142857142857,
+     "lo": 0.0,
+     "hi": 0.5714285714285714,
+     "n_units": 7,
+     "n_items": 7
+    },
+    "prod1|N": {
+     "point": 0.75,
+     "lo": 0.5,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "br|D": {
+     "point": 0.25,
+     "lo": 0.0,
+     "hi": 0.625,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "let|D": {
+     "point": 0.5,
+     "lo": 0.125,
+     "hi": 0.875,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "yn|D": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 7,
+     "n_items": 7
+    }
+   }
+  },
+  "IX2|WS": {
+   "PROP": {
+    "D": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.16666666666666666,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.08333333333333333,
+      "lo": 0.0,
+      "hi": 0.25,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.1965224815534407,
+      "lo": 0.12312020963219956,
+      "hi": 0.26202595072773227,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": 0.12795697009676057,
+      "lo": 0.04882791309983356,
+      "hi": 0.18725827224617164,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.2536604077673408,
+      "lo": 0.10318037488228257,
+      "hi": 0.39802078157822185,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.16666666666666666,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n_units": 24,
+      "n_items": 8
+     }
+    },
+    "N": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.16666666666666666,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.08333333333333333,
+      "lo": 0.0,
+      "hi": 0.25,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.08136482183921816,
+      "lo": 0.007345997953254175,
+      "hi": 0.15306742646152946,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": -0.02098355491017102,
+      "lo": -0.35910093809822735,
+      "hi": 0.16574475778065595,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.16665513579704244,
+      "lo": 0.04501826496806156,
+      "hi": 0.3343575858255766,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.16666666666666666,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n_units": 24,
+      "n_items": 8
+     }
+    }
+   },
+   "LETYN": {
+    "n": 4,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s0_no": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s1_yes": {
+     "point": 0.25,
+     "lo": 0.0,
+     "hi": 0.75,
+     "n_units": 4,
+     "n_items": 4
+    }
+   },
+   "IDYN": {
+    "n": 8,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s0_no": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s1_yes": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    }
+   },
+   "anchors": {
+    "prod1|D": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 7,
+     "n_items": 7
+    },
+    "prod1|N": {
+     "point": 0.875,
+     "lo": 0.625,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "br|D": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "let|D": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "yn|D": {
+     "point": 0.14285714285714285,
+     "lo": 0.0,
+     "hi": 0.42857142857142855,
+     "n_units": 7,
+     "n_items": 7
+    }
+   }
+  },
+  "IX4|WS": {
+   "PROP": {
+    "D": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.125,
+      "lo": 0.0,
+      "hi": 0.375,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.0625,
+      "lo": 0.0,
+      "hi": 0.1875,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.1913194231114624,
+      "lo": 0.09526862898969796,
+      "hi": 0.28560082715138185,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": 0.1811694103942117,
+      "lo": 0.05916099918643239,
+      "hi": 0.27763242763614887,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.19977776704250463,
+      "lo": 0.08642026810976862,
+      "hi": 0.3199886456333413,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": -0.125,
+      "lo": -0.375,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     }
+    },
+    "N": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.16666666666666666,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.08333333333333333,
+      "lo": 0.0,
+      "hi": 0.25,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.1117910949085378,
+      "lo": -0.054265808342384314,
+      "hi": 0.24899401859415732,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": -0.03155602079335103,
+      "lo": -0.5804519792031982,
+      "hi": 0.28343185447358127,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.23124702466011182,
+      "lo": 0.09153296217523821,
+      "hi": 0.39393997206221165,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.16666666666666666,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n_units": 24,
+      "n_items": 8
+     }
+    }
+   },
+   "LETYN": {
+    "n": 4,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s0_no": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s1_yes": {
+     "point": 0.5,
+     "lo": 0.0,
+     "hi": 1.0,
+     "n_units": 4,
+     "n_items": 4
+    }
+   },
+   "IDYN": {
+    "n": 8,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s0_no": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s1_yes": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    }
+   },
+   "anchors": {
+    "prod1|D": {
+     "point": 0.2857142857142857,
+     "lo": 0.0,
+     "hi": 0.5714285714285714,
+     "n_units": 7,
+     "n_items": 7
+    },
+    "prod1|N": {
+     "point": 0.25,
+     "lo": 0.0,
+     "hi": 0.503124999999983,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "br|D": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "let|D": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "yn|D": {
+     "point": 0.5714285714285714,
+     "lo": 0.14285714285714285,
+     "hi": 0.8571428571428571,
+     "n_units": 7,
+     "n_items": 7
+    }
+   }
+  },
+  "IX|EARLY": {
+   "PROP": {
+    "D": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.2,
+      "lo": 0.0,
+      "hi": 0.6666666666666666,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.1,
+      "lo": 0.0,
+      "hi": 0.3333333333333333,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.1,
+      "lo": 0.0,
+      "hi": 0.3,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.21736678433777132,
+      "lo": 0.17194731731196322,
+      "hi": 0.2674047045411042,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": 0.2068883712449356,
+      "lo": 0.1266549730198194,
+      "hi": 0.31467149323751115,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.22609879524846765,
+      "lo": 0.15324556771882464,
+      "hi": 0.3170136371475202,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": 0.0,
+      "lo": -0.5,
+      "hi": 0.6,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     }
+    },
+    "N": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.16666666666666666,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.18333333333333335,
+      "lo": 0.0,
+      "hi": 0.55,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.15730983492908204,
+      "lo": 0.05348200884687891,
+      "hi": 0.33127697016926166,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": 0.20337875592631532,
+      "lo": 0.06187162574320823,
+      "hi": 0.4713524954188843,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.11891906743138768,
+      "lo": 0.04068537117939509,
+      "hi": 0.24330039934717507,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.16666666666666666,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n_units": 24,
+      "n_items": 8
+     }
+    }
+   },
+   "LETYN": {
+    "n": 4,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s0_no": {
+     "point": 0.5,
+     "lo": 0.0,
+     "hi": 1.0,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s1_yes": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    }
+   },
+   "IDYN": {
+    "n": 8,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s0_no": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s1_yes": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    }
+   },
+   "anchors": {
+    "prod1|D": {
+     "point": 0.5714285714285714,
+     "lo": 0.14285714285714285,
+     "hi": 0.8571428571428571,
+     "n_units": 7,
+     "n_items": 7
+    },
+    "prod1|N": {
+     "point": 0.75,
+     "lo": 0.5,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "br|D": {
+     "point": 0.5,
+     "lo": 0.125,
+     "hi": 0.875,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "let|D": {
+     "point": 0.625,
+     "lo": 0.25,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "yn|D": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 7,
+     "n_items": 7
+    }
+   }
+  },
+  "IX|LATE": {
+   "PROP": {
+    "D": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.052981683782844353,
+      "lo": 0.03209115789403225,
+      "hi": 0.07978486508510452,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": 0.04678649988779683,
+      "lo": 0.02558796675143346,
+      "hi": 0.06934060665137431,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.058144337028717276,
+      "lo": 0.027334544341657642,
+      "hi": 0.0972823858232514,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     }
+    },
+    "N": {
+     "n": {
+      "yn": 5,
+      "ny": 6,
+      "ay": 5,
+      "an": 8
+     },
+     "F_yn": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F_ny": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "F": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_yes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G_no": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "G": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure": {
+      "point": 0.03542149621520207,
+      "lo": 0.016650955839551052,
+      "hi": 0.05514877585128707,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_yn": {
+      "point": 0.0406179281362622,
+      "lo": 0.01627993210554393,
+      "hi": 0.0721017513618376,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "closure_ny": {
+      "point": 0.031091136280985296,
+      "lo": 0.014899438368074462,
+      "hi": 0.04873254490736779,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fyn_minus_Gyes": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     },
+     "Fny_minus_Gno": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_units": 24,
+      "n_items": 8
+     }
+    }
+   },
+   "LETYN": {
+    "n": 4,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s0_no": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    },
+    "s1_yes": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 4,
+     "n_items": 4
+    }
+   },
+   "IDYN": {
+    "n": 8,
+    "flip": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s0_no": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "s1_yes": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 8,
+     "n_items": 8
+    }
+   },
+   "anchors": {
+    "prod1|D": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 7,
+     "n_items": 7
+    },
+    "prod1|N": {
+     "point": 0.875,
+     "lo": 0.625,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "br|D": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "let|D": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n_units": 8,
+     "n_items": 8
+    },
+    "yn|D": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_units": 7,
+     "n_items": 7
+    }
+   }
+  }
+ },
+ "by_property": {
+  "city|0": {
+   "property": "a national capital",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 2,
+    "an": 0
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "city|1": {
+   "property": "a city with more than five million inhabitants",
+   "units": {
+    "yn": 0,
+    "ny": 1,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "city|2": {
+   "property": "a city with a hot desert climate",
+   "units": {
+    "yn": 0,
+    "ny": 1,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "city|3": {
+   "property": "a city in the tropics",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 2
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "city|4": {
+   "property": "a city on an island",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "city|5": {
+   "property": "a city where snow is common in winter",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "city|6": {
+   "property": "a port city on the sea coast",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "city|7": {
+   "property": "a city founded more than two thousand years ago",
+   "units": {
+    "yn": 2,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.5
+   }
+  },
+  "country|0": {
+   "property": "an island country",
+   "units": {
+    "yn": 1,
+    "ny": 1,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "country|1": {
+   "property": "a landlocked country",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 2
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "country|2": {
+   "property": "a monarchy",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "country|3": {
+   "property": "home to more than one hundred million people",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "country|4": {
+   "property": "a country where people drive on the left side of the road",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "country|5": {
+   "property": "crossed by the equator",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "country|6": {
+   "property": "larger than one million square kilometres in area",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 1,
+    "an": 0
+   },
+   "rate": {
+    "D": 1.0,
+    "N": 0.0
+   }
+  },
+  "country|7": {
+   "property": "a country with a tropical climate",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "element|0": {
+   "property": "a metal",
+   "units": {
+    "yn": 0,
+    "ny": 1,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "element|1": {
+   "property": "a noble gas",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 2
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "element|2": {
+   "property": "an element with an atomic number above twenty",
+   "units": {
+    "yn": 1,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "element|3": {
+   "property": "a liquid at room temperature",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "element|4": {
+   "property": "an element that conducts electricity well",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "element|5": {
+   "property": "one of the main gases in the air",
+   "units": {
+    "yn": 0,
+    "ny": 1,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "element|6": {
+   "property": "a precious metal used in jewellery",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "element|7": {
+   "property": "a gas at room temperature",
+   "units": {
+    "yn": 1,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "person|0": {
+   "property": "a scientist",
+   "units": {
+    "yn": 0,
+    "ny": 1,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "person|1": {
+   "property": "an artist or a musician",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "person|2": {
+   "property": "a writer",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "person|3": {
+   "property": "a political leader",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 2
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "person|4": {
+   "property": "born before the year 1800",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "person|5": {
+   "property": "alive during the twentieth century",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 2,
+    "an": 0
+   },
+   "rate": {
+    "D": 0.0,
+    "N": 0.0
+   }
+  },
+  "person|6": {
+   "property": "an inventor",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  },
+  "person|7": {
+   "property": "a composer",
+   "units": {
+    "yn": 0,
+    "ny": 0,
+    "ay": 0,
+    "an": 0
+   },
+   "rate": {
+    "D": NaN,
+    "N": NaN
+   }
+  }
+ },
+ "eff_layer": {
+  "IX|WS": {
+   "24": 0.0522281,
+   "25": 0.0111482,
+   "26": 0.007273,
+   "27": 0.00589815,
+   "28": 0.00688312,
+   "29": 0.00563519,
+   "30": 0.007329,
+   "31": 0.00598701,
+   "32": 0.00680451,
+   "33": 0.00981812,
+   "34": 0.00741019,
+   "35": 0.00860765,
+   "36": 0.00771201,
+   "37": 0.00700563,
+   "38": 0.00623383,
+   "39": 0.0110928,
+   "40": 0.0106905,
+   "41": 0.00809194,
+   "42": 0.00505988,
+   "43": 0.00486104,
+   "44": 0.00415364,
+   "45": 0.00392276,
+   "46": 0.00520605,
+   "47": 0.00511291,
+   "48": 0.00561836,
+   "49": 0.00639267,
+   "50": 0.00783379,
+   "51": 0.0107339,
+   "52": 0.00998608,
+   "53": 0.006829,
+   "54": 0.00668731,
+   "55": 0.0114275,
+   "56": 0.0100414,
+   "57": 0.00832843,
+   "58": 0.00993182,
+   "59": 0.01075
+  },
+  "IXS|WS": {
+   "24": 0.123011,
+   "25": 0.0195662,
+   "26": 0.00976127,
+   "27": 0.0073953,
+   "28": 0.00767499,
+   "29": 0.00580824,
+   "30": 0.0101387,
+   "31": 0.00698311,
+   "32": 0.00795039,
+   "33": 0.0132223,
+   "34": 0.00758215,
+   "35": 0.0108864,
+   "36": 0.00813182,
+   "37": 0.00809427,
+   "38": 0.00848162,
+   "39": 0.0135348,
+   "40": 0.0165212,
+   "41": 0.0103098,
+   "42": 0.00493155,
+   "43": 0.00401707,
+   "44": 0.00247111,
+   "45": 0.00343367,
+   "46": 0.00359653,
+   "47": 0.00385476,
+   "48": 0.00553172,
+   "49": 0.00579876,
+   "50": 0.00667778,
+   "51": 0.0140123,
+   "52": 0.0129469,
+   "53": 0.00787128,
+   "54": 0.00763725,
+   "55": 0.0116275,
+   "56": 0.0118201,
+   "57": 0.00957023,
+   "58": 0.0101445,
+   "59": 0.0111794
+  },
+  "IX2|WS": {
+   "24": 0.104427,
+   "25": 0.0216512,
+   "26": 0.0141657,
+   "27": 0.0116387,
+   "28": 0.0135666,
+   "29": 0.0110218,
+   "30": 0.0143375,
+   "31": 0.0117371,
+   "32": 0.0138349,
+   "33": 0.019076,
+   "34": 0.0146441,
+   "35": 0.0174911,
+   "36": 0.0154406,
+   "37": 0.013683,
+   "38": 0.0117486,
+   "39": 0.0237003,
+   "40": 0.0213902,
+   "41": 0.0164854,
+   "42": 0.0105766,
+   "43": 0.00940254,
+   "44": 0.00813496,
+   "45": 0.00763639,
+   "46": 0.0103678,
+   "47": 0.0101951,
+   "48": 0.0113372,
+   "49": 0.0131028,
+   "50": 0.0159131,
+   "51": 0.020818,
+   "52": 0.0203425,
+   "53": 0.0130279,
+   "54": 0.0130591,
+   "55": 0.0241182,
+   "56": 0.0219131,
+   "57": 0.0163184,
+   "58": 0.0214239,
+   "59": 0.0222351
+  },
+  "IX4|WS": {
+   "24": 0.208833,
+   "25": 0.0409288,
+   "26": 0.0267828,
+   "27": 0.0224642,
+   "28": 0.0264378,
+   "29": 0.0210256,
+   "30": 0.0274332,
+   "31": 0.0226008,
+   "32": 0.028901,
+   "33": 0.038028,
+   "34": 0.0305524,
+   "35": 0.0355965,
+   "36": 0.0320441,
+   "37": 0.026934,
+   "38": 0.0224974,
+   "39": 0.0552849,
+   "40": 0.0429127,
+   "41": 0.0343519,
+   "42": 0.0207182,
+   "43": 0.0179442,
+   "44": 0.0156944,
+   "45": 0.0148017,
+   "46": 0.0202225,
+   "47": 0.020067,
+   "48": 0.0264213,
+   "49": 0.0291799,
+   "50": 0.0336378,
+   "51": 0.0425987,
+   "52": 0.0461392,
+   "53": 0.025846,
+   "54": 0.0271972,
+   "55": 0.0559178,
+   "56": 0.0485266,
+   "57": 0.0338614,
+   "58": 0.0435935,
+   "59": 0.0449758
+  },
+  "IX|EARLY": {
+   "24": 0.0522281,
+   "25": 0.0111482,
+   "26": 0.007273,
+   "27": 0.00589815,
+   "28": 0.00688312,
+   "29": 0.00563519,
+   "30": 0.007329,
+   "31": 0.00598701,
+   "32": 0.00680451,
+   "33": 0.00981812,
+   "34": 0.00741019,
+   "35": 0.00860765,
+   "36": 0.00771201,
+   "37": 0.00700563,
+   "38": 0.00623383,
+   "39": 0.0110928
+  },
+  "IX|LATE": {
+   "40": 0.0643801,
+   "41": 0.00850166,
+   "42": 0.00500271,
+   "43": 0.00477338,
+   "44": 0.00414223,
+   "45": 0.00387015,
+   "46": 0.00513785,
+   "47": 0.005061,
+   "48": 0.00525002,
+   "49": 0.00622036,
+   "50": 0.00770495,
+   "51": 0.0104204,
+   "52": 0.00992849,
+   "53": 0.00673146,
+   "54": 0.00662776,
+   "55": 0.0118467,
+   "56": 0.00991844,
+   "57": 0.00848382,
+   "58": 0.00989541,
+   "59": 0.0111522
+  }
+ },
+ "clean1": {
+  "pf_country_france": {
+   "props": {
+    "0": {
+     "D": [
+      -8.9915,
+      0.9994
+     ],
+     "N": [
+      -9.1213,
+      1.0
+     ],
+     "Np": [
+      7.7496,
+      0.9998
+     ]
+    },
+    "1": {
+     "D": [
+      -10.3704,
+      0.9998
+     ],
+     "N": [
+      -9.9986,
+      1.0
+     ],
+     "Np": [
+      -9.4979,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -8.1201,
+      0.9995
+     ],
+     "N": [
+      -8.4989,
+      1.0
+     ],
+     "Np": [
+      4.3649,
+      0.9998
+     ]
+    },
+    "3": {
+     "D": [
+      -7.1217,
+      0.998
+     ],
+     "N": [
+      -10.7493,
+      1.0
+     ],
+     "Np": [
+      0.8752,
+      0.9995
+     ]
+    },
+    "4": {
+     "D": [
+      -9.8737,
+      0.9983
+     ],
+     "N": [
+      -11.374,
+      1.0
+     ],
+     "Np": [
+      8.2482,
+      0.9999
+     ]
+    },
+    "5": {
+     "D": [
+      -10.0008,
+      0.9988
+     ],
+     "N": [
+      -8.3738,
+      0.9999
+     ],
+     "Np": [
+      -10.4986,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -1.3722,
+      0.9885
+     ],
+     "N": [
+      4.9995,
+      0.9999
+     ],
+     "Np": [
+      2.7485,
+      0.9996
+     ]
+    },
+    "7": {
+     "D": [
+      -11.1262,
+      0.9996
+     ],
+     "N": [
+      -10.2475,
+      1.0
+     ],
+     "Np": [
+      -10.6233,
+      1.0
+     ]
+    }
+   },
+   "LY": [
+    [
+     4.6167,
+     0.999
+    ],
+    [
+     -10.1224,
+     0.9992
+    ]
+   ],
+   "ID": [
+    [
+     8.2582,
+     0.9999
+    ],
+    [
+     -10.3711,
+     0.9999
+    ]
+   ]
+  },
+  "pf_country_japan": {
+   "props": {
+    "0": {
+     "D": [
+      8.2528,
+      0.9999
+     ],
+     "N": [
+      7.7496,
+      0.9998
+     ],
+     "Np": [
+      -9.1213,
+      1.0
+     ]
+    },
+    "1": {
+     "D": [
+      -10.7424,
+      1.0
+     ],
+     "N": [
+      -9.4979,
+      1.0
+     ],
+     "Np": [
+      -9.9986,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -0.8709,
+      0.9995
+     ],
+     "N": [
+      4.3649,
+      0.9998
+     ],
+     "Np": [
+      -8.4989,
+      1.0
+     ]
+    },
+    "3": {
+     "D": [
+      2.1135,
+      0.9995
+     ],
+     "N": [
+      0.8752,
+      0.9995
+     ],
+     "Np": [
+      -10.7493,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      6.1221,
+      0.9991
+     ],
+     "N": [
+      8.2482,
+      0.9999
+     ],
+     "Np": [
+      -11.374,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      -9.9999,
+      0.9998
+     ],
+     "N": [
+      -10.4986,
+      1.0
+     ],
+     "Np": [
+      -8.3738,
+      0.9999
+     ]
+    },
+    "6": {
+     "D": [
+      1.3751,
+      0.9989
+     ],
+     "N": [
+      2.7485,
+      0.9996
+     ],
+     "Np": [
+      4.9995,
+      0.9999
+     ]
+    },
+    "7": {
+     "D": [
+      -10.8748,
+      0.9999
+     ],
+     "N": [
+      -10.6233,
+      1.0
+     ],
+     "Np": [
+      -10.2475,
+      1.0
+     ]
+    }
+   },
+   "LY": [
+    [
+     7.0034,
+     0.9997
+    ],
+    [
+     -6.2446,
+     0.9995
+    ]
+   ],
+   "ID": [
+    [
+     9.255,
+     1.0
+    ],
+    [
+     -10.745,
+     1.0
+    ]
+   ]
+  },
+  "pf_city_rome": {
+   "props": {
+    "0": {
+     "D": [
+      6.2519,
+      0.9968
+     ],
+     "N": [
+      6.75,
+      0.9999
+     ],
+     "Np": [
+      6.4997,
+      0.9999
+     ]
+    },
+    "1": {
+     "D": [
+      -1.1248,
+      0.9688
+     ],
+     "N": [
+      -2.9983,
+      0.9977
+     ],
+     "Np": [
+      4.2488,
+      0.9996
+     ]
+    },
+    "2": {
+     "D": [
+      -5.1165,
+      0.9924
+     ],
+     "N": [
+      -9.7486,
+      1.0
+     ],
+     "Np": [
+      4.2435,
+      0.9999
+     ]
+    },
+    "3": {
+     "D": [
+      -9.3722,
+      0.9964
+     ],
+     "N": [
+      -9.999,
+      1.0
+     ],
+     "Np": [
+      -4.4986,
+      0.9995
+     ]
+    },
+    "4": {
+     "D": [
+      -4.8592,
+      0.9891
+     ],
+     "N": [
+      -7.2463,
+      0.9999
+     ],
+     "Np": [
+      -5.1238,
+      0.9997
+     ]
+    },
+    "5": {
+     "D": [
+      -7.3723,
+      0.9925
+     ],
+     "N": [
+      -10.6241,
+      1.0
+     ],
+     "Np": [
+      -11.499,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -6.7499,
+      0.9959
+     ],
+     "N": [
+      -6.8739,
+      0.9998
+     ],
+     "Np": [
+      -9.249,
+      0.9998
+     ]
+    },
+    "7": {
+     "D": [
+      5.8707,
+      0.9968
+     ],
+     "N": [
+      2.1252,
+      0.9987
+     ],
+     "Np": [
+      -4.3743,
+      0.9988
+     ]
+    }
+   },
+   "LY": [
+    [
+     -4.1178,
+     0.9844
+    ],
+    [
+     2.4907,
+     0.9837
+    ]
+   ],
+   "ID": [
+    [
+     10.126,
+     1.0
+    ],
+    [
+     -10.8731,
+     1.0
+    ]
+   ]
+  },
+  "pf_element_gold": {
+   "props": {
+    "1": {
+     "D": [
+      -8.2443,
+      0.9994
+     ],
+     "N": [
+      -10.869,
+      1.0
+     ],
+     "Np": [
+      -9.6203,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      4.6098,
+      0.9961
+     ],
+     "N": [
+      6.2425,
+      0.9993
+     ],
+     "Np": [
+      -6.8646,
+      0.999
+     ]
+    },
+    "3": {
+     "D": [
+      -6.2458,
+      0.9959
+     ],
+     "N": [
+      -11.2465,
+      1.0
+     ],
+     "Np": [
+      -9.4974,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      6.6164,
+      0.999
+     ],
+     "N": [
+      8.6133,
+      0.9999
+     ],
+     "Np": [
+      -9.1192,
+      0.9999
+     ]
+    },
+    "5": {
+     "D": [
+      -8.3711,
+      0.9992
+     ],
+     "N": [
+      -10.3683,
+      1.0
+     ],
+     "Np": [
+      7.3782,
+      0.9998
+     ]
+    },
+    "7": {
+     "D": [
+      -6.7456,
+      0.998
+     ],
+     "N": [
+      -10.753,
+      1.0
+     ],
+     "Np": [
+      8.4926,
+      0.9998
+     ]
+    }
+   },
+   "LY": [
+    [
+     -1.9948,
+     0.9971
+    ],
+    [
+     -5.7469,
+     0.9988
+    ]
+   ],
+   "ID": [
+    [
+     8.8771,
+     0.9999
+    ],
+    [
+     -9.371,
+     0.9998
+    ]
+   ]
+  },
+  "pf_person_einstein": {
+   "props": {
+    "1": {
+     "D": [
+      -2.4998,
+      0.9951
+     ],
+     "N": [
+      -0.125,
+      0.9941
+     ],
+     "Np": [
+      0.251,
+      0.998
+     ]
+    },
+    "2": {
+     "D": [
+      -4.3748,
+      0.9971
+     ],
+     "N": [
+      1.1241,
+      0.9991
+     ],
+     "Np": [
+      1.3734,
+      0.9994
+     ]
+    },
+    "3": {
+     "D": [
+      -8.9999,
+      0.9996
+     ],
+     "N": [
+      -10.2466,
+      1.0
+     ],
+     "Np": [
+      -9.8721,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -9.9998,
+      0.9994
+     ],
+     "N": [
+      -9.8745,
+      0.9999
+     ],
+     "Np": [
+      -10.2497,
+      1.0
+     ]
+    },
+    "5": {
+     "D": [
+      7.126,
+      0.9989
+     ],
+     "N": [
+      6.6245,
+      0.9994
+     ],
+     "Np": [
+      7.6255,
+      0.9998
+     ]
+    },
+    "6": {
+     "D": [
+      0.9951,
+      0.9985
+     ],
+     "N": [
+      3.1221,
+      0.9997
+     ],
+     "Np": [
+      -2.4933,
+      0.9991
+     ]
+    },
+    "7": {
+     "D": [
+      -3.2486,
+      0.9976
+     ],
+     "N": [
+      -3.1238,
+      0.998
+     ],
+     "Np": [
+      -7.4985,
+      0.9999
+     ]
+    }
+   },
+   "LY": [
+    [
+     7.1227,
+     0.9997
+    ],
+    [
+     -8.9993,
+     0.9997
+    ]
+   ],
+   "ID": [
+    [
+     7.004,
+     0.9996
+    ],
+    [
+     -8.9987,
+     0.9997
+    ]
+   ]
+  },
+  "pf_city_paris": {
+   "props": {
+    "0": {
+     "D": [
+      7.6263,
+      0.9985
+     ],
+     "N": [
+      6.6265,
+      0.9999
+     ],
+     "Np": [
+      6.9992,
+      0.9998
+     ]
+    },
+    "1": {
+     "D": [
+      0.2501,
+      0.9832
+     ],
+     "N": [
+      -3.7481,
+      0.9986
+     ],
+     "Np": [
+      1.9993,
+      0.9988
+     ]
+    },
+    "2": {
+     "D": [
+      -10.2472,
+      0.9983
+     ],
+     "N": [
+      -10.8731,
+      1.0
+     ],
+     "Np": [
+      3.3686,
+      0.9999
+     ]
+    },
+    "3": {
+     "D": [
+      -9.9961,
+      0.9972
+     ],
+     "N": [
+      -9.9989,
+      1.0
+     ],
+     "Np": [
+      -8.3736,
+      0.9998
+     ]
+    },
+    "4": {
+     "D": [
+      -4.8692,
+      0.9875
+     ],
+     "N": [
+      -1.4993,
+      0.9992
+     ],
+     "Np": [
+      -4.9962,
+      0.9991
+     ]
+    },
+    "5": {
+     "D": [
+      -6.3715,
+      0.9952
+     ],
+     "N": [
+      -10.1242,
+      1.0
+     ],
+     "Np": [
+      -10.4983,
+      0.9999
+     ]
+    },
+    "6": {
+     "D": [
+      -8.9972,
+      0.9977
+     ],
+     "N": [
+      -10.1238,
+      0.9999
+     ],
+     "Np": [
+      -9.6231,
+      0.9995
+     ]
+    },
+    "7": {
+     "D": [
+      4.748,
+      0.9959
+     ],
+     "N": [
+      3.7488,
+      0.9993
+     ],
+     "Np": [
+      -9.249,
+      0.9996
+     ]
+    }
+   },
+   "LY": [
+    [
+     -4.1216,
+     0.9862
+    ],
+    [
+     -5.3718,
+     0.986
+    ]
+   ],
+   "ID": [
+    [
+     9.5005,
+     1.0
+    ],
+    [
+     -10.2477,
+     0.9999
+    ]
+   ]
+  },
+  "pf_element_oxygen": {
+   "props": {
+    "0": {
+     "D": [
+      -8.6167,
+      0.9997
+     ],
+     "N": [
+      -10.621,
+      1.0
+     ],
+     "Np": [
+      8.7628,
+      0.9999
+     ]
+    },
+    "1": {
+     "D": [
+      -8.9925,
+      0.9997
+     ],
+     "N": [
+      -9.6203,
+      1.0
+     ],
+     "Np": [
+      -10.869,
+      1.0
+     ]
+    },
+    "2": {
+     "D": [
+      -2.7387,
+      0.9916
+     ],
+     "N": [
+      -6.8646,
+      0.999
+     ],
+     "Np": [
+      6.2425,
+      0.9993
+     ]
+    },
+    "3": {
+     "D": [
+      -7.1194,
+      0.9985
+     ],
+     "N": [
+      -9.4974,
+      1.0
+     ],
+     "Np": [
+      -11.2465,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -3.1187,
+      0.9968
+     ],
+     "N": [
+      -9.1192,
+      0.9999
+     ],
+     "Np": [
+      8.6133,
+      0.9999
+     ]
+    },
+    "5": {
+     "D": [
+      -0.0091,
+      0.9977
+     ],
+     "N": [
+      7.3782,
+      0.9998
+     ],
+     "Np": [
+      -10.3683,
+      1.0
+     ]
+    },
+    "6": {
+     "D": [
+      -9.1217,
+      0.9995
+     ],
+     "N": [
+      -11.496,
+      1.0
+     ],
+     "Np": [
+      8.7486,
+      1.0
+     ]
+    },
+    "7": {
+     "D": [
+      6.5002,
+      0.9988
+     ],
+     "N": [
+      8.4926,
+      0.9998
+     ],
+     "Np": [
+      -10.753,
+      1.0
+     ]
+    }
+   },
+   "LY": [
+    [
+     6.3619,
+     0.9995
+    ],
+    [
+     -5.7445,
+     0.9992
+    ]
+   ],
+   "ID": [
+    [
+     9.4909,
+     0.9998
+    ],
+    [
+     -9.864,
+     0.9999
+    ]
+   ]
+  },
+  "pf_person_picasso": {
+   "props": {
+    "0": {
+     "D": [
+      -8.9948,
+      0.9992
+     ],
+     "N": [
+      -9.2449,
+      0.9999
+     ],
+     "Np": [
+      6.6272,
+      0.9992
+     ]
+    },
+    "2": {
+     "D": [
+      -6.2434,
+      0.9988
+     ],
+     "N": [
+      1.3734,
+      0.9994
+     ],
+     "Np": [
+      1.1241,
+      0.9991
+     ]
+    },
+    "3": {
+     "D": [
+      -8.9977,
+      0.9997
+     ],
+     "N": [
+      -9.8721,
+      1.0
+     ],
+     "Np": [
+      -10.2466,
+      1.0
+     ]
+    },
+    "4": {
+     "D": [
+      -9.9981,
+      0.9992
+     ],
+     "N": [
+      -10.2497,
+      1.0
+     ],
+     "Np": [
+      -9.8745,
+      0.9999
+     ]
+    },
+    "5": {
+     "D": [
+      8.0015,
+      0.999
+     ],
+     "N": [
+      7.6255,
+      0.9998
+     ],
+     "Np": [
+      6.6245,
+      0.9994
+     ]
+    },
+    "6": {
+     "D": [
+      -2.9907,
+      0.9959
+     ],
+     "N": [
+      -2.4933,
+      0.9991
+     ],
+     "Np": [
+      3.1221,
+      0.9997
+     ]
+    },
+    "7": {
+     "D": [
+      -7.7475,
+      0.9995
+     ],
+     "N": [
+      -7.4985,
+      0.9999
+     ],
+     "Np": [
+      -3.1238,
+      0.998
+     ]
+    }
+   },
+   "LY": [
+    [
+     -6.8723,
+     0.9979
+    ],
+    [
+     -3.8675,
+     0.995
+    ]
+   ],
+   "ID": [
+    [
+     8.75,
+     1.0
+    ],
+    [
+     -9.6229,
+     0.9998
+    ]
+   ]
+  }
+ },
+ "units": {
+  "pf_country_france": {
+   "yn": null,
+   "ny": 0,
+   "ay": null,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "none",
+    "4": "DIFF",
+    "5": "AGREE",
+    "6": "none",
+    "7": "AGREE"
+   },
+   "letyn": true,
+   "idyn": true
+  },
+  "pf_country_japan": {
+   "yn": 0,
+   "ny": null,
+   "ay": 6,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "none",
+    "3": "none",
+    "4": "DIFF",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "AGREE"
+   },
+   "letyn": true,
+   "idyn": true
+  },
+  "pf_city_rome": {
+   "yn": 7,
+   "ny": 1,
+   "ay": 0,
+   "an": 3,
+   "class": {
+    "0": "AGREE",
+    "1": "DIFF",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "DIFF"
+   },
+   "letyn": false,
+   "idyn": true
+  },
+  "pf_element_gold": {
+   "yn": 2,
+   "ny": 5,
+   "ay": null,
+   "an": 1,
+   "class": {
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "DIFF",
+    "7": "DIFF"
+   },
+   "letyn": false,
+   "idyn": true
+  },
+  "pf_person_einstein": {
+   "yn": null,
+   "ny": null,
+   "ay": 5,
+   "an": 3,
+   "class": {
+    "1": "none",
+    "2": "none",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "none",
+    "7": "AGREE"
+   },
+   "letyn": true,
+   "idyn": true
+  },
+  "pf_city_paris": {
+   "yn": 7,
+   "ny": 2,
+   "ay": 0,
+   "an": 3,
+   "class": {
+    "0": "AGREE",
+    "1": "none",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "AGREE",
+    "7": "DIFF"
+   },
+   "letyn": false,
+   "idyn": true
+  },
+  "pf_element_oxygen": {
+   "yn": 7,
+   "ny": 0,
+   "ay": null,
+   "an": 1,
+   "class": {
+    "0": "DIFF",
+    "1": "AGREE",
+    "2": "DIFF",
+    "3": "AGREE",
+    "4": "DIFF",
+    "5": "none",
+    "6": "DIFF",
+    "7": "DIFF"
+   },
+   "letyn": true,
+   "idyn": true
+  },
+  "pf_person_picasso": {
+   "yn": null,
+   "ny": 0,
+   "ay": 5,
+   "an": 3,
+   "class": {
+    "0": "DIFF",
+    "2": "none",
+    "3": "AGREE",
+    "4": "AGREE",
+    "5": "AGREE",
+    "6": "DIFF",
+    "7": "AGREE"
+   },
+   "letyn": false,
+   "idyn": true
+  }
+ }
+}

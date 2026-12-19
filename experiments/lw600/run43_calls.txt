@@ -1,0 +1,17 @@
+# Run 43 calls (app lw600-r43, function run43). Written before any Modal call.
+# Cost cap for the whole run, smoke included: $5.00. Rate: $0.095 per container-minute on (Modal timeout + 90 s startup timeout), the
+# run29b/run37/run39 launcher convention, above the observed $0.090-0.093 per wall-minute (Run 35 $0.665 / 7.2 min, Run 36 $0.624 / 6.75 min,
+# Run 39 $1.22 / 13.5 min; run35/36/39_spend.json and the results files' wall_s).
+# smoke: Modal timeout 540 s -> (540 + 90) / 60 * 0.095 = $0.998 (t_max 400 s, t_hard 450 s)
+# run:   Modal timeout 2340 s -> (2340 + 90) / 60 * 0.095 = $3.848 (t_max 2160 s, t_hard 2240 s)
+# both:  $4.845 <= $5.00. The Modal timeout kills the container, so neither call can exceed its line.
+# Anchor (pre-registration, mechanical): implemented as the step 'anchor' = Run 35's own rows (Run 30's ten reader prompts, br, entity choice)
+# for the Run 35 items and the Run 36 Part 1 items, each in Run 35's batches with that run's own lens-row table, PX on set N 24-59 through
+# Run 43's mask and operator code; compared item by item (prod1|chat code and text, choice1|chat order-averaged flip). Run 43's own Described
+# rows (other batch composition) are compared too and reported beside, not as the stop criterion (bf16 results depend on the batch).
+spawned fc-01M8WDT7DJHPJBWJP6FE3E3XA9 qwen27/smoke app=lw600-r43 fn=run43 modal_timeout=540 cfg={"tag":"","t_max":400.0,"t_hard":450.0,"load_kill":120} 2026-12-02T22:25:44Z
+# Smoke reviewed 22:30Z: prompts of every reader and type match the pre-registration; masks start at the filler's first token; candidate
+# tokens are the listed answers / stated value; every arm ran (no errors, no skips), 1.4 min wall; PX clamp error < 1e-6; remainder
+# |cos| with answer-form rows 2e-8; split edit equals Run 30's px_fn edit exactly; AX rows use the asked relation's answers; peak GPU 51.9 GB.
+# Production: redeploy with LW600_TIMEOUT43=2340, then one spawn.
+spawned fc-01M8WE4ZF457F9CA89XHP2BY8X qwen27/run app=lw600-r43 fn=run43 modal_timeout=2340 cfg={"tag":"","t_max":2160.0,"t_hard":2240.0,"load_kill":120} 2026-12-02T22:31:37Z

@@ -1,0 +1,67 @@
+# Code and results for the J-space ablation post
+
+Plans, scripts, item files and results for the runs named in the post "Is the “global workspace” ablation hurting reasoning, or word-finding?" ([link]).
+
+Models: Qwen3.6-27B and Gemma-3-27B-IT, with the public J-lenses hosted by Neuronpedia.
+
+## Layout
+
+| Folder | What is in it |
+|---|---|
+| `plans/` | The plan written before a planned run, with its addenda and errata. |
+| `experiments/lw600/` | Scripts. A run's own files start with `runNN_`. The remaining files are modules that those scripts import or load. |
+| `experiments/lw600/data/` | Item files written for this project. |
+| `results/lw600/` | Results. `runNN_summary.txt` is the readable summary. `runNN_parts/` holds the raw outputs that do not print other people's prompts. |
+| `paper_A/jabl/` | Six result files of the earlier ablation battery (the daggered tasks of Figure 1 and the sentiment row of Appendix A) and the scripts that wrote them. |
+| `figures/` | Figure 1 as an image. |
+
+## Where each run is
+
+Scripts are in `experiments/lw600/`, results in `results/lw600/`, plans in `plans/`.
+
+| Run | In the post | What it is | Main scripts | Summary |
+|---|---|---|---|---|
+| 16 | Section 7, Appendix C | Multi-step arithmetic | `run16_mhanomia.py`, `run16_analyze.py` | `run16_run_summary.txt` |
+| 20 | Appendices C and D | Logit-lens comparison and the property test | `run20_chatmu.py`, `run20_analyze.py` | `run20_summary.txt` |
+| 21 | Section 7, Appendix C | Story chains at one, two and three steps | `run21_chain.py`, `run21_analyze.py` | `run21_summary.txt` |
+| 43, 45, 47 | Section 6, Appendix E | Swaps on the 77 described entities | `run43_probe.py`, `run45_probe.py`, `run47_probe.py` and their `_analyze.py` | `run43_summary.txt`, `run45_summary.txt`, `run47_summary.txt` |
+| 44 | Figure 1, Appendix B | Names, including verification and writing a listed name | `run44_probe.py`, `run44_analyze.py` | `run44_summary.txt` |
+| 49 | Sections 5 and 8, Appendices C and D | Naming battery and aphasia battery | `run49_probe.py`, `run49_analyze.py`, `run49_gemini_judge_v2.py` | `run49_summary.txt`, ratings in `run49_judge/` |
+| 52c | Figure 1, Appendix B | One- and two-step facts and the middle entity | `run52c_probe.py`, `run52c_analyze.py` | `run52c_summary.txt` |
+| 53 | Sections 3 to 5, Appendix C | Two-step test, written against picked: the plan and its first build | `run53_probe.py`, `run53_foilprep.py`, `run53_analyze.py` | `run53_smoke_summary.txt` (test call only) |
+| 53c | Sections 4 and 5, Appendix C | The two-step test as run | `run53c_probe.py`, `run53c_analyze.py` | `run53c_summary.txt` |
+| 53d | Sections 4 and 5, Appendix C | Further analysis of Run 53c | `run53d_analyze.py` | `run53d_summary.txt` |
+| 54 | Section 8, Appendix D | Random damage matched on naming loss | `run54_probe.py`, `run54_analyze.py` | `run54_summary_final.txt`, ratings in `run54_judge/` |
+| 55 | Figure 1, Appendix B | Property judgments and first letters | `run55_probe.py`, `run55_analyze.py` | `run55_summary.txt` |
+| 57b | Section 5, Appendix C | Harder pairs (born and died) | `run57b_probe.py`, `run57b_analyze.py` | `run57b_summary.txt` |
+| 58, 58b | Section 2, Appendix B | J++ lens, first comparisons | `run58_probe.py`, `run58b_probe.py` and their `_analyze.py` | `run58_run_summary.txt`, `run58b_run_summary.txt` |
+| 59 | Section 2, Appendices B to D | J++ lens on the 43 tasks | `run59_tasks_a_probe.py`, `run59_tasks_b_probe.py`, `run59_ctrl_probe.py`, `run59_pairs_probe.py`, `run59_43tasks_analyze.py` | `run59_summary.txt` |
+| 61 | Section 5, Appendix C | Harder pairs with both countries stated in the prompt | `run61_bd_swap.py`, `run61_stories_probe.py`, `run61_stories_analyze.py` | `run61/`, `run61_stories/` |
+| 62c | Section 7, Appendix E | Story chains, swap of the middle step | `run62c_clamped_swap.py` | `run62/run62c_clamped_swap.json` |
+| 62d | Appendix E | Story chains, reading the middle step with the J-lens | `run62d_ic_vs_param.py` | `run62/run62d_ic_vs_param.json` |
+| 62i | Section 6, Appendix E | The 68 prompt pairs: swap, steering and transplant | `run62i_fact.py`, `run62i_fact_analysis.py` | `run62i/summary.json` |
+
+Plans exist for Runs 43, 44, 45, 47, 49, 53, 54, 55, 57b and 58.
+
+## Other sources of Figure 1 and Appendix B
+
+- The table of all 43 tasks under both lenses is section 2 of `results/lw600/run59_summary.txt`.
+- Free-text tasks: `results/lw600/run6_summary.txt`, written by `analyze_experience.py`.
+- Comparison of two named things: `run14b_*`.
+- Matrix puzzle: `run50b_*`.
+- Earlier battery: `paper_A/jabl/results/ablation_methods_qwen27_jlens.json` and `ablation_methods_gemma27_jlens.json`.
+
+## Running the scripts
+
+The scripts run on Modal with an H100 GPU. They install the lens code from `github.com/anthropics/jacobian-lens` and load the lenses from `neuronpedia/jacobian-lens` on Hugging Face. A Hugging Face token is read from a Modal secret named `huggingface-secret`. Where a run has a `runNN_calls.txt`, it records the commands of that run.
+
+Nothing was rerun from this copy, and most scripts do not run from it as it stands. Many import the harness package `jsp` from `references/jspace-preference-v1/src/`, which is not here. Many read an item file that is left out, and `REPO_NOTES.md` lists which.
+
+## Not here
+
+- The script that drew Figure 1.
+- Every file that repeats text written by other people: the paper's prompts and rubrics, the Text Aphasia Battery's items, rating prompt and rubric, the matrix puzzles, and the item files and raw outputs that print them. In six readable summaries only the quoting lines are cut.
+- The picture-naming runs (Run 51) and the files that quote their test words.
+- Logs, tensors and working notes.
+
+`THIRD_PARTY.md` says what the scripts use of other people's work, what is left out and by which rule. `REPO_NOTES.md` lists every file left out.

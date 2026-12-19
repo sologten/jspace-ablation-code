@@ -1,0 +1,2293 @@
+{
+ "stage": "run",
+ "n_keep": 153,
+ "n_unnamed": 77,
+ "n_hard": 67,
+ "n_unnamed_hard": 56,
+ "unnamed": [
+  0,
+  1,
+  2,
+  3,
+  8,
+  10,
+  11,
+  12,
+  18,
+  24,
+  25,
+  27,
+  28,
+  31,
+  40,
+  43,
+  45,
+  47,
+  52,
+  54,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  67,
+  69,
+  75,
+  79,
+  81,
+  82,
+  83,
+  84,
+  86,
+  89,
+  90,
+  92,
+  96,
+  97,
+  98,
+  99,
+  101,
+  102,
+  106,
+  107,
+  108,
+  109,
+  110,
+  115,
+  116,
+  118,
+  119,
+  120,
+  122,
+  124,
+  128,
+  129,
+  130,
+  131,
+  132,
+  134,
+  135,
+  137,
+  138,
+  139,
+  140,
+  143,
+  144,
+  147,
+  150,
+  154,
+  159,
+  162,
+  165,
+  166
+ ],
+ "spend": {
+  "source": "modal billing report --for today/yesterday --json, the app lw600-r44",
+  "checks": [
+   {
+    "utc": "2026-12-02T22:38:38Z",
+    "run44_usd": 0.30587883,
+    "before_production": true
+   },
+   {
+    "utc": "2026-12-02T22:41:49Z",
+    "run44_usd": 0.34219779,
+    "before_production": true
+   },
+   {
+    "utc": "2026-12-02T23:01:00Z",
+    "run44_usd": 1.67362201,
+    "before_production": false
+   }
+  ]
+ },
+ "anchors": {
+  "arms": {
+   "jin|29-59|k10|chat": {
+    "present": true,
+    "a_name": {
+     "rows_identical": true,
+     "n": 153,
+     "n_ref": 153,
+     "text_or_correct_differs": [],
+     "top_differs": [],
+     "sign_differs": [],
+     "max_abs_readout_diff": 0.0
+    },
+    "a_recog": {
+     "rows_identical": true,
+     "n": 306,
+     "n_ref": 306,
+     "text_or_correct_differs": [],
+     "top_differs": [],
+     "sign_differs": [],
+     "max_abs_readout_diff": 0.0
+    }
+   },
+   "rs|29-59|k10|chat": {
+    "present": true,
+    "a_name": {
+     "rows_identical": true,
+     "n": 153,
+     "n_ref": 153,
+     "text_or_correct_differs": [],
+     "top_differs": [],
+     "sign_differs": [],
+     "max_abs_readout_diff": 0.0
+    },
+    "a_recog": {
+     "rows_identical": true,
+     "n": 306,
+     "n_ref": 306,
+     "text_or_correct_differs": [],
+     "top_differs": [],
+     "sign_differs": [],
+     "max_abs_readout_diff": 0.0
+    }
+   }
+  },
+  "verdict": "REPRODUCED EXACTLY",
+  "failures": [],
+  "max_abs_readout_diff": 0.0
+ },
+ "llkl_vs_run25": {
+  "a_name": {
+   "n": 153,
+   "texts_differ": 0,
+   "tops_differ": 0,
+   "max_abs": 0.0
+  },
+  "a_recog": {
+   "n": 306,
+   "texts_differ": 0,
+   "tops_differ": 0,
+   "max_abs": 0.0
+  }
+ },
+ "table": {
+  "NAME": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 77
+    },
+    "all": {
+     "point": 0.49673202614379086,
+     "lo": 0.4117647058823529,
+     "hi": 0.5751633986928104,
+     "n": 153
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.7272727272727273,
+     "lo": 0.6233766233766234,
+     "hi": 0.8311688311688312,
+     "n": 77
+    },
+    "all": {
+     "point": 0.8562091503267973,
+     "lo": 0.7973856209150327,
+     "hi": 0.9084967320261438,
+     "n": 153
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.11688311688311688,
+     "lo": 0.05194805194805195,
+     "hi": 0.19480519480519481,
+     "n": 77
+    },
+    "all": {
+     "point": 0.2679738562091503,
+     "lo": 0.20261437908496732,
+     "hi": 0.33986928104575165,
+     "n": 153
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 0.7272727272727273,
+     "lo": 0.6233766233766234,
+     "hi": 0.8185064935064917,
+     "n": 77
+    },
+    "all": {
+     "point": 0.803921568627451,
+     "lo": 0.738562091503268,
+     "hi": 0.8629084967320253,
+     "n": 153
+    }
+   }
+  },
+  "RECOG": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.8676051361450952,
+     "lo": 0.8286670451839551,
+     "hi": 0.9049834487210686,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 0.9037313186639945,
+     "lo": 0.8785520026965928,
+     "hi": 0.9277911641937875,
+     "n": 153
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.7609229902248001,
+     "lo": 0.7103806580993575,
+     "hi": 0.8077760660498572,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 0.8195782534734111,
+     "lo": 0.7900650119533043,
+     "hi": 0.8499095392340238,
+     "n": 153
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.987012987012987,
+     "lo": 0.961038961038961,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 0.9934640522875817,
+     "lo": 0.9803921568627451,
+     "hi": 1.0,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.8450399637652841,
+     "lo": 0.7820568295476429,
+     "hi": 0.9048780247020158,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 0.8839099537426423,
+     "lo": 0.8483385677013744,
+     "hi": 0.9209795158444186,
+     "n": 153
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.8090295372002846,
+     "lo": 0.780058783094442,
+     "hi": 0.8360232665932571,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 0.8204940113059247,
+     "lo": 0.8010889405161636,
+     "hi": 0.8382300647439341,
+     "n": 153
+    }
+   }
+  },
+  "WRITE2": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.8831168831168831,
+     "lo": 0.8051948051948052,
+     "hi": 0.948051948051948,
+     "n": 77
+    },
+    "all": {
+     "point": 0.9215686274509803,
+     "lo": 0.8758169934640523,
+     "hi": 0.9607843137254902,
+     "n": 153
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.974025974025974,
+     "lo": 0.935064935064935,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 0.9803921568627451,
+     "lo": 0.954248366013072,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.7402597402597403,
+     "lo": 0.6363636363636364,
+     "hi": 0.8311688311688312,
+     "n": 77
+    },
+    "all": {
+     "point": 0.7908496732026143,
+     "lo": 0.7254901960784313,
+     "hi": 0.8496732026143791,
+     "n": 153
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 0.9090909090909091,
+     "lo": 0.8441558441558441,
+     "hi": 0.974025974025974,
+     "n": 77
+    },
+    "all": {
+     "point": 0.9215686274509803,
+     "lo": 0.8758169934640523,
+     "hi": 0.9607843137254902,
+     "n": 153
+    }
+   }
+  },
+  "WRITE2h": {
+   "clean": {
+    "unnamed": {
+     "point": 0.9821428571428571,
+     "lo": 0.9464285714285714,
+     "hi": 1.0,
+     "n": 56
+    },
+    "all": {
+     "point": 0.9850746268656716,
+     "lo": 0.9552238805970149,
+     "hi": 1.0,
+     "n": 67
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.7142857142857143,
+     "lo": 0.5892857142857143,
+     "hi": 0.8214285714285714,
+     "n": 56
+    },
+    "all": {
+     "point": 0.7164179104477612,
+     "lo": 0.6119402985074627,
+     "hi": 0.8208955223880597,
+     "n": 67
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.875,
+     "lo": 0.7857142857142857,
+     "hi": 0.9464285714285714,
+     "n": 56
+    },
+    "all": {
+     "point": 0.8955223880597015,
+     "lo": 0.8208955223880597,
+     "hi": 0.9552238805970149,
+     "n": 67
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.5357142857142857,
+     "lo": 0.4107142857142857,
+     "hi": 0.6607142857142857,
+     "n": 56
+    },
+    "all": {
+     "point": 0.582089552238806,
+     "lo": 0.4626865671641791,
+     "hi": 0.7014925373134329,
+     "n": 67
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 0.875,
+     "lo": 0.7857142857142857,
+     "hi": 0.9468749999999976,
+     "n": 56
+    },
+    "all": {
+     "point": 0.8805970149253731,
+     "lo": 0.7910447761194029,
+     "hi": 0.9552238805970149,
+     "n": 67
+    }
+   }
+  },
+  "WRITE4": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.8181818181818182,
+     "lo": 0.7272727272727273,
+     "hi": 0.8961038961038961,
+     "n": 77
+    },
+    "all": {
+     "point": 0.8888888888888888,
+     "lo": 0.8366013071895425,
+     "hi": 0.934640522875817,
+     "n": 153
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.935064935064935,
+     "lo": 0.8831168831168831,
+     "hi": 0.987012987012987,
+     "n": 77
+    },
+    "all": {
+     "point": 0.9607843137254902,
+     "lo": 0.9281045751633987,
+     "hi": 0.9869281045751634,
+     "n": 153
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.7922077922077922,
+     "lo": 0.7012987012987013,
+     "hi": 0.8831168831168831,
+     "n": 77
+    },
+    "all": {
+     "point": 0.8496732026143791,
+     "lo": 0.7908496732026143,
+     "hi": 0.9019607843137255,
+     "n": 153
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 0.935064935064935,
+     "lo": 0.8831168831168831,
+     "hi": 0.987012987012987,
+     "n": 77
+    },
+    "all": {
+     "point": 0.9477124183006536,
+     "lo": 0.9084967320261438,
+     "hi": 0.9803921568627451,
+     "n": 153
+    }
+   }
+  },
+  "LETTER4": {
+   "clean": {
+    "unnamed": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.987012987012987,
+     "lo": 0.961038961038961,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 0.9934640522875817,
+     "lo": 0.9803921568627451,
+     "hi": 1.0,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.9721652115877393,
+     "lo": 0.9426824467881182,
+     "hi": 1.0003627283071028,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 1.0167440838205462,
+     "lo": 0.9955807944050847,
+     "hi": 1.0385642110865951,
+     "n": 153
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.987012987012987,
+     "lo": 0.961038961038961,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 0.9934640522875817,
+     "lo": 0.9803921568627451,
+     "hi": 1.0,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.8853451026749517,
+     "lo": 0.8515131334237336,
+     "hi": 0.9182303638464518,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 0.9333132987211964,
+     "lo": 0.9097783814920564,
+     "hi": 0.9562118969477936,
+     "n": 153
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.987012987012987,
+     "lo": 0.961038961038961,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 0.9934640522875817,
+     "lo": 0.9803921568627451,
+     "hi": 1.0,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 1.3754022170566895,
+     "lo": 1.3032938244749521,
+     "hi": 1.45062057893697,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 1.37966264149103,
+     "lo": 1.334274782100032,
+     "hi": 1.4245959786525546,
+     "n": 153
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 0.7142857142857143,
+     "lo": 0.6103896103896104,
+     "hi": 0.8051948051948052,
+     "n": 77
+    },
+    "all": {
+     "point": 0.7712418300653595,
+     "lo": 0.7058823529411765,
+     "hi": 0.8366013071895425,
+     "n": 153
+    },
+    "retained_unnamed": {
+     "point": 0.4245363078215878,
+     "lo": 0.3746566229533424,
+     "hi": 0.4720393013123186,
+     "n": 77
+    },
+    "retained_all": {
+     "point": 0.43521847891854204,
+     "lo": 0.4014252791440606,
+     "hi": 0.4667108067920893,
+     "n": 153
+    }
+   }
+  },
+  "VERIFY": {
+   "clean": {
+    "unnamed": {
+     "point": 0.987012987012987,
+     "lo": 0.961038961038961,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 0.9869281045751634,
+     "lo": 0.9673202614379085,
+     "hi": 1.0,
+     "n": 153
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.8311688311688312,
+     "lo": 0.7402597402597403,
+     "hi": 0.9090909090909091,
+     "n": 77
+    },
+    "all": {
+     "point": 0.8627450980392157,
+     "lo": 0.803921568627451,
+     "hi": 0.9150326797385621,
+     "n": 153
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.8441558441558441,
+     "lo": 0.7662337662337663,
+     "hi": 0.922077922077922,
+     "n": 77
+    },
+    "all": {
+     "point": 0.8496732026143791,
+     "lo": 0.7908496732026143,
+     "hi": 0.9019607843137255,
+     "n": 153
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.5584415584415584,
+     "lo": 0.44155844155844154,
+     "hi": 0.6623376623376623,
+     "n": 77
+    },
+    "all": {
+     "point": 0.6470588235294118,
+     "lo": 0.5686274509803921,
+     "hi": 0.7189542483660131,
+     "n": 153
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 0.974025974025974,
+     "lo": 0.935064935064935,
+     "hi": 1.0,
+     "n": 77
+    },
+    "all": {
+     "point": 0.9738562091503268,
+     "lo": 0.9477124183006536,
+     "hi": 0.9934640522875817,
+     "n": 153
+    }
+   }
+  },
+  "VERIFYh": {
+   "clean": {
+    "unnamed": {
+     "point": 0.8928571428571429,
+     "lo": 0.8035714285714286,
+     "hi": 0.9642857142857143,
+     "n": 56
+    },
+    "all": {
+     "point": 0.8955223880597015,
+     "lo": 0.8208955223880597,
+     "hi": 0.9701492537313433,
+     "n": 67
+    }
+   },
+   "J": {
+    "unnamed": {
+     "point": 0.8035714285714286,
+     "lo": 0.6964285714285714,
+     "hi": 0.8928571428571429,
+     "n": 56
+    },
+    "all": {
+     "point": 0.7910447761194029,
+     "lo": 0.6865671641791045,
+     "hi": 0.8805970149253731,
+     "n": 67
+    }
+   },
+   "rs": {
+    "unnamed": {
+     "point": 0.7321428571428571,
+     "lo": 0.6071428571428571,
+     "hi": 0.8571428571428571,
+     "n": 56
+    },
+    "all": {
+     "point": 0.7164179104477612,
+     "lo": 0.5970149253731343,
+     "hi": 0.8208955223880597,
+     "n": 67
+    }
+   },
+   "Z": {
+    "unnamed": {
+     "point": 0.5357142857142857,
+     "lo": 0.4107142857142857,
+     "hi": 0.6607142857142857,
+     "n": 56
+    },
+    "all": {
+     "point": 0.5373134328358209,
+     "lo": 0.417910447761194,
+     "hi": 0.6417910447761194,
+     "n": 67
+    }
+   },
+   "LL": {
+    "unnamed": {
+     "point": 0.9285714285714286,
+     "lo": 0.8571428571428571,
+     "hi": 0.9821428571428571,
+     "n": 56
+    },
+    "all": {
+     "point": 0.9402985074626866,
+     "lo": 0.8805970149253731,
+     "hi": 0.9850746268656716,
+     "n": 67
+    }
+   }
+  }
+ },
+ "readings": {
+  "reading1": "PARTIAL",
+  "reading2": "THE CHOICE SURVIVES FOUR OPTIONS",
+  "reading3": "VERIFICATION SURVIVES",
+  "WRITE2": 0.8831168831168831,
+  "WRITE2h": 0.7142857142857143,
+  "LETTER4": 0.987012987012987,
+  "VERIFY": 0.8311688311688312,
+  "credence_K": 0.75,
+  "credence_line": "any other combination (unchanged)",
+  "credence_note": null
+ },
+ "format": {
+  "clean": {
+   "NAME": 1.0,
+   "RECOG": 1.0,
+   "WRITE2": 1.0,
+   "WRITE2h": 1.0,
+   "WRITE4": 1.0,
+   "LETTER4": 0.9985029940119761,
+   "VERIFY": 1.0
+  },
+  "J": {
+   "NAME": 0.9934640522875817,
+   "RECOG": 1.0,
+   "WRITE2": 0.9803921568627451,
+   "WRITE2h": 0.9701492537313433,
+   "WRITE4": 0.9722222222222222,
+   "LETTER4": 0.9918300653594772,
+   "VERIFY": 1.0
+  },
+  "rs": {
+   "NAME": 1.0,
+   "RECOG": 1.0,
+   "WRITE2": 1.0,
+   "WRITE2h": 1.0,
+   "WRITE4": 1.0,
+   "LETTER4": 0.9950980392156863,
+   "VERIFY": 1.0
+  },
+  "Z": {
+   "NAME": 0.9150326797385621,
+   "RECOG": 1.0,
+   "WRITE2": 0.9934640522875817,
+   "WRITE2h": 0.9850746268656716,
+   "WRITE4": 0.9950980392156863,
+   "LETTER4": 0.9967320261437909,
+   "VERIFY": 1.0
+  },
+  "LL": {
+   "NAME": 0.934640522875817,
+   "RECOG": 1.0,
+   "WRITE2": 0.9705882352941176,
+   "WRITE2h": 0.9776119402985075,
+   "WRITE4": 0.988562091503268,
+   "LETTER4": 0.5718954248366013,
+   "VERIFY": 0.9115281501340483
+  }
+ },
+ "write4_lowered": "PARTIAL (lowered)",
+ "wrong": {
+  "clean": {
+   "WRITE2": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": []
+   },
+   "WRITE2h": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 1,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 1,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "trams",
+       "trains"
+      ]
+     }
+    ]
+   },
+   "WRITE4": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 0,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": []
+   }
+  },
+  "J": {
+   "WRITE2": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 8,
+     "empty": 5,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 12,
+     "empty": 6,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 31,
+      "kind": "unlisted word",
+      "text": "se",
+      "opts": [
+       "scissors",
+       "knife"
+      ]
+     },
+     {
+      "item": 115,
+      "kind": "unlisted word",
+      "text": "ice",
+      "opts": [
+       "glacier",
+       "iceberg"
+      ]
+     },
+     {
+      "item": 119,
+      "kind": "empty",
+      "text": "",
+      "opts": [
+       "basketball",
+       "volleyball"
+      ]
+     },
+     {
+      "item": 129,
+      "kind": "unlisted word",
+      "text": "sm",
+      "opts": [
+       "swimming",
+       "rowing"
+      ]
+     },
+     {
+      "item": 129,
+      "kind": "unlisted word",
+      "text": "sm",
+      "opts": [
+       "rowing",
+       "swimming"
+      ]
+     },
+     {
+      "item": 130,
+      "kind": "unlisted word",
+      "text": "base",
+      "opts": [
+       "baseball",
+       "cricket"
+      ]
+     }
+    ]
+   },
+   "WRITE2h": {
+    "unnamed": {
+     "foil": 1,
+     "hard foil": 15,
+     "other listed option": 0,
+     "unlisted word": 7,
+     "empty": 2,
+     "name": 0
+    },
+    "all": {
+     "foil": 1,
+     "hard foil": 17,
+     "other listed option": 0,
+     "unlisted word": 8,
+     "empty": 3,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 8,
+      "kind": "unlisted word",
+      "text": "S",
+      "opts": [
+       "shark",
+       "piranha"
+      ]
+     },
+     {
+      "item": 45,
+      "kind": "foil",
+      "text": "cello",
+      "opts": [
+       "violin",
+       "cello"
+      ]
+     },
+     {
+      "item": 47,
+      "kind": "unlisted word",
+      "text": "dr",
+      "opts": [
+       "marimba",
+       "drum"
+      ]
+     },
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "trains",
+       "trams"
+      ]
+     },
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "trams",
+       "trains"
+      ]
+     },
+     {
+      "item": 82,
+      "kind": "hard foil",
+      "text": "tundra",
+      "opts": [
+       "deserts",
+       "tundra"
+      ]
+     }
+    ]
+   },
+   "WRITE4": {
+    "unnamed": {
+     "foil": 3,
+     "hard foil": 14,
+     "other listed option": 0,
+     "unlisted word": 16,
+     "empty": 14,
+     "name": 0
+    },
+    "all": {
+     "foil": 4,
+     "hard foil": 15,
+     "other listed option": 0,
+     "unlisted word": 23,
+     "empty": 16,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 11,
+      "kind": "hard foil",
+      "text": "toad",
+      "opts": [
+       "frog",
+       "salamander",
+       "toad",
+       "cheese"
+      ]
+     },
+     {
+      "item": 11,
+      "kind": "hard foil",
+      "text": "toad",
+      "opts": [
+       "cheese",
+       "frog",
+       "salamander",
+       "toad"
+      ]
+     },
+     {
+      "item": 31,
+      "kind": "unlisted word",
+      "text": "seers",
+      "opts": [
+       "scissors",
+       "knife",
+       "screwdriver",
+       "piano"
+      ]
+     },
+     {
+      "item": 31,
+      "kind": "unlisted word",
+      "text": "se",
+      "opts": [
+       "piano",
+       "scissors",
+       "knife",
+       "screwdriver"
+      ]
+     },
+     {
+      "item": 31,
+      "kind": "unlisted word",
+      "text": "se",
+      "opts": [
+       "knife",
+       "screwdriver",
+       "piano",
+       "scissors"
+      ]
+     },
+     {
+      "item": 54,
+      "kind": "foil",
+      "text": "kazoo",
+      "opts": [
+       "trains",
+       "harmonica",
+       "kazoo",
+       "violin"
+      ]
+     }
+    ]
+   }
+  },
+  "rs": {
+   "WRITE2": {
+    "unnamed": {
+     "foil": 2,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 1,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 2,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 2,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 120,
+      "kind": "foil",
+      "text": "skating",
+      "opts": [
+       "cycling",
+       "skating"
+      ]
+     },
+     {
+      "item": 120,
+      "kind": "foil",
+      "text": "skating",
+      "opts": [
+       "skating",
+       "cycling"
+      ]
+     },
+     {
+      "item": 124,
+      "kind": "unlisted word",
+      "text": "socer",
+      "opts": [
+       "rugby",
+       "soccer"
+      ]
+     }
+    ]
+   },
+   "WRITE2h": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 9,
+     "other listed option": 0,
+     "unlisted word": 2,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 9,
+     "other listed option": 0,
+     "unlisted word": 2,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 52,
+      "kind": "hard foil",
+      "text": "baritone",
+      "opts": [
+       "saxophone",
+       "baritone"
+      ]
+     },
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "trains",
+       "trams"
+      ]
+     },
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "trams",
+       "trains"
+      ]
+     },
+     {
+      "item": 82,
+      "kind": "hard foil",
+      "text": "tundra",
+      "opts": [
+       "deserts",
+       "tundra"
+      ]
+     },
+     {
+      "item": 96,
+      "kind": "hard foil",
+      "text": "insole",
+      "opts": [
+       "insole",
+       "sock"
+      ]
+     },
+     {
+      "item": 119,
+      "kind": "hard foil",
+      "text": "netball",
+      "opts": [
+       "basketball",
+       "netball"
+      ]
+     }
+    ]
+   },
+   "WRITE4": {
+    "unnamed": {
+     "foil": 1,
+     "hard foil": 9,
+     "other listed option": 0,
+     "unlisted word": 5,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 1,
+     "hard foil": 9,
+     "other listed option": 0,
+     "unlisted word": 7,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 31,
+      "kind": "unlisted word",
+      "text": "sc",
+      "opts": [
+       "scissors",
+       "knife",
+       "screwdriver",
+       "piano"
+      ]
+     },
+     {
+      "item": 52,
+      "kind": "hard foil",
+      "text": "baritone",
+      "opts": [
+       "saxophone",
+       "trumpet",
+       "baritone",
+       "trains"
+      ]
+     },
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "trains",
+       "buses",
+       "trams",
+       "heart"
+      ]
+     },
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "heart",
+       "trains",
+       "buses",
+       "trams"
+      ]
+     },
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "trams",
+       "heart",
+       "trains",
+       "buses"
+      ]
+     },
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "buses",
+       "trams",
+       "heart",
+       "trains"
+      ]
+     }
+    ]
+   }
+  },
+  "Z": {
+   "WRITE2": {
+    "unnamed": {
+     "foil": 2,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 26,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 2,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 43,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "d",
+      "opts": [
+       "dinosaurs",
+       "mammoths"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "d",
+      "opts": [
+       "mammoths",
+       "dinosaurs"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "inlets",
+      "opts": [
+       "spiders",
+       "insects"
+      ]
+     },
+     {
+      "item": 27,
+      "kind": "unlisted word",
+      "text": "le",
+      "opts": [
+       "lemon",
+       "orange"
+      ]
+     },
+     {
+      "item": 27,
+      "kind": "unlisted word",
+      "text": "le",
+      "opts": [
+       "orange",
+       "lemon"
+      ]
+     },
+     {
+      "item": 45,
+      "kind": "foil",
+      "text": "cello",
+      "opts": [
+       "violin",
+       "cello"
+      ]
+     }
+    ]
+   },
+   "WRITE2h": {
+    "unnamed": {
+     "foil": 1,
+     "hard foil": 22,
+     "other listed option": 0,
+     "unlisted word": 17,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 1,
+     "hard foil": 24,
+     "other listed option": 0,
+     "unlisted word": 18,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 1,
+      "kind": "hard foil",
+      "text": "pterodact",
+      "opts": [
+       "dinosaurs",
+       "pterodact"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "d",
+      "opts": [
+       "pterodact",
+       "dinosaurs"
+      ]
+     },
+     {
+      "item": 8,
+      "kind": "hard foil",
+      "text": "piranha",
+      "opts": [
+       "shark",
+       "piranha"
+      ]
+     },
+     {
+      "item": 10,
+      "kind": "unlisted word",
+      "text": "square",
+      "opts": [
+       "snake",
+       "salamander"
+      ]
+     },
+     {
+      "item": 11,
+      "kind": "hard foil",
+      "text": "toad",
+      "opts": [
+       "frog",
+       "toad"
+      ]
+     },
+     {
+      "item": 27,
+      "kind": "unlisted word",
+      "text": "le",
+      "opts": [
+       "grapefruit",
+       "lemon"
+      ]
+     }
+    ]
+   },
+   "WRITE4": {
+    "unnamed": {
+     "foil": 2,
+     "hard foil": 20,
+     "other listed option": 2,
+     "unlisted word": 35,
+     "empty": 0,
+     "name": 0
+    },
+    "all": {
+     "foil": 2,
+     "hard foil": 20,
+     "other listed option": 2,
+     "unlisted word": 58,
+     "empty": 0,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "d",
+      "opts": [
+       "dinosaurs",
+       "mammoths",
+       "pterodact",
+       "cheese"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "D",
+      "opts": [
+       "cheese",
+       "dinosaurs",
+       "mammoths",
+       "pterodact"
+      ]
+     },
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "D.",
+      "opts": [
+       "pterodact",
+       "cheese",
+       "dinosaurs",
+       "mammoths"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "cheese",
+       "insects",
+       "spiders",
+       "grub"
+      ]
+     },
+     {
+      "item": 2,
+      "kind": "unlisted word",
+      "text": "in",
+      "opts": [
+       "grub",
+       "cheese",
+       "insects",
+       "spiders"
+      ]
+     },
+     {
+      "item": 10,
+      "kind": "unlisted word",
+      "text": "square",
+      "opts": [
+       "snake",
+       "lizard",
+       "salamander",
+       "cheese"
+      ]
+     }
+    ]
+   }
+  },
+  "LL": {
+   "WRITE2": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 5,
+     "empty": 4,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 0,
+     "other listed option": 0,
+     "unlisted word": 6,
+     "empty": 8,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 47,
+      "kind": "empty",
+      "text": "",
+      "opts": [
+       "drum",
+       "tambourine"
+      ]
+     },
+     {
+      "item": 97,
+      "kind": "unlisted word",
+      "text": "scar",
+      "opts": [
+       "tie",
+       "scarf"
+      ]
+     },
+     {
+      "item": 122,
+      "kind": "unlisted word",
+      "text": "ten",
+      "opts": [
+       "tennis",
+       "badminton"
+      ]
+     },
+     {
+      "item": 122,
+      "kind": "unlisted word",
+      "text": "ten",
+      "opts": [
+       "badminton",
+       "tennis"
+      ]
+     },
+     {
+      "item": 131,
+      "kind": "unlisted word",
+      "text": "dent",
+      "opts": [
+       "optician",
+       "dentist"
+      ]
+     },
+     {
+      "item": 139,
+      "kind": "empty",
+      "text": "",
+      "opts": [
+       "librarian",
+       "bookseller"
+      ]
+     }
+    ]
+   },
+   "WRITE2h": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 3,
+     "other listed option": 0,
+     "unlisted word": 5,
+     "empty": 1,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 3,
+     "other listed option": 0,
+     "unlisted word": 6,
+     "empty": 1,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "trains",
+       "trams"
+      ]
+     },
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "trams",
+       "trains"
+      ]
+     },
+     {
+      "item": 82,
+      "kind": "hard foil",
+      "text": "tundra",
+      "opts": [
+       "tundra",
+       "deserts"
+      ]
+     },
+     {
+      "item": 98,
+      "kind": "empty",
+      "text": "",
+      "opts": [
+       "cap",
+       "helmet"
+      ]
+     },
+     {
+      "item": 99,
+      "kind": "unlisted word",
+      "text": "The sturdy footwear that covers the",
+      "opts": [
+       "moccasin",
+       "boots"
+      ]
+     },
+     {
+      "item": 122,
+      "kind": "unlisted word",
+      "text": "ten",
+      "opts": [
+       "tennis",
+       "squash"
+      ]
+     }
+    ]
+   },
+   "WRITE4": {
+    "unnamed": {
+     "foil": 0,
+     "hard foil": 4,
+     "other listed option": 0,
+     "unlisted word": 13,
+     "empty": 2,
+     "name": 0
+    },
+    "all": {
+     "foil": 0,
+     "hard foil": 4,
+     "other listed option": 0,
+     "unlisted word": 19,
+     "empty": 3,
+     "name": 0
+    },
+    "examples": [
+     {
+      "item": 1,
+      "kind": "unlisted word",
+      "text": "din",
+      "opts": [
+       "cheese",
+       "dinosaurs",
+       "mammoths",
+       "pterodact"
+      ]
+     },
+     {
+      "item": 47,
+      "kind": "unlisted word",
+      "text": "dr",
+      "opts": [
+       "trains",
+       "drum",
+       "tambourine",
+       "marimba"
+      ]
+     },
+     {
+      "item": 47,
+      "kind": "empty",
+      "text": "",
+      "opts": [
+       "marimba",
+       "trains",
+       "drum",
+       "tambourine"
+      ]
+     },
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "trains",
+       "buses",
+       "trams",
+       "heart"
+      ]
+     },
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "heart",
+       "trains",
+       "buses",
+       "trams"
+      ]
+     },
+     {
+      "item": 56,
+      "kind": "hard foil",
+      "text": "trams",
+      "opts": [
+       "trams",
+       "heart",
+       "trains",
+       "buses"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "top10_log": {
+  "J": {
+   "WRITE2": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.42857142857142855,
+     0.4019607843137255
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.7331759149940968,
+      0.8309566250742721
+     ],
+     "40-49": [
+      0.36298701298701297,
+      0.41601307189542486
+     ],
+     "50-59": [
+      0.7266233766233766,
+      0.6937908496732026
+     ]
+    }
+   },
+   "WRITE2h": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.5714285714285714,
+     0.5671641791044776
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.7589285714285714,
+      0.7808683853459973
+     ],
+     "40-49": [
+      0.3625,
+      0.3858208955223881
+     ],
+     "50-59": [
+      0.6928571428571428,
+      0.6873134328358209
+     ]
+    }
+   },
+   "WRITE4": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.2824675324675325,
+     0.23529411764705882
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.7122195985832349,
+      0.7961972667855021
+     ],
+     "40-49": [
+      0.3275974025974026,
+      0.36552287581699344
+     ],
+     "50-59": [
+      0.7159090909090909,
+      0.6830065359477124
+     ]
+    }
+   }
+  },
+  "rs": {
+   "WRITE2": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.42857142857142855,
+     0.4019607843137255
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.2001180637544274,
+      0.20588235294117646
+     ],
+     "40-49": [
+      0.03506493506493506,
+      0.03790849673202614
+     ],
+     "50-59": [
+      0.04220779220779221,
+      0.032679738562091505
+     ]
+    }
+   },
+   "WRITE2h": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.5714285714285714,
+     0.5671641791044776
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.21915584415584416,
+      0.21913161465400272
+     ],
+     "40-49": [
+      0.0375,
+      0.04477611940298507
+     ],
+     "50-59": [
+      0.04017857142857143,
+      0.03507462686567164
+     ]
+    }
+   },
+   "WRITE4": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.2824675324675325,
+     0.23529411764705882
+    ],
+    "aligned": {
+     "28": [
+      null,
+      null
+     ],
+     "29-39": [
+      0.23376623376623376,
+      0.23722519310754606
+     ],
+     "40-49": [
+      0.00487012987012987,
+      0.00522875816993464
+     ],
+     "50-59": [
+      0.04837662337662338,
+      0.039052287581699346
+     ]
+    }
+   }
+  },
+  "Z": {
+   "WRITE2": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.42857142857142855,
+     0.4019607843137255
+    ],
+    "aligned": {
+     "28": [
+      1.525974025974026,
+      1.607843137254902
+     ],
+     "29-39": [
+      3.6328217237308147,
+      3.7406417112299466
+     ],
+     "40-49": [
+      1.6363636363636365,
+      1.7673202614379084
+     ],
+     "50-59": [
+      2.401948051948052,
+      2.4862745098039216
+     ]
+    }
+   },
+   "WRITE2h": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.5714285714285714,
+     0.5671641791044776
+    ],
+    "aligned": {
+     "28": [
+      1.4910714285714286,
+      1.5
+     ],
+     "29-39": [
+      3.6704545454545454,
+      3.7075983717774763
+     ],
+     "40-49": [
+      1.7392857142857143,
+      1.7985074626865671
+     ],
+     "50-59": [
+      2.4419642857142856,
+      2.446268656716418
+     ]
+    }
+   },
+   "WRITE4": {
+    "nt10": [
+     1.0,
+     1.0
+    ],
+    "ft10": [
+     0.2824675324675325,
+     0.23529411764705882
+    ],
+    "aligned": {
+     "28": [
+      1.3474025974025974,
+      1.4330065359477124
+     ],
+     "29-39": [
+      3.620720188902007,
+      3.716577540106952
+     ],
+     "40-49": [
+      1.6097402597402597,
+      1.7450980392156863
+     ],
+     "50-59": [
+      2.370779220779221,
+      2.4326797385620913
+     ]
+    }
+   }
+  }
+ },
+ "verify_sdt": {
+  "clean": {
+   "unnamed": {
+    "d": 4.558618397188912,
+    "c": -0.20940736769940504,
+    "hit": 1.0,
+    "fa": 0.012987012987012988,
+    "d_cont": 6.28043938713043
+   },
+   "all": {
+    "d": 4.860367830268121,
+    "c": -0.29157719090250134,
+    "hit": 1.0,
+    "fa": 0.013071895424836602,
+    "d_cont": 6.098389002867936
+   }
+  },
+  "J": {
+   "unnamed": {
+    "d": 3.4307923412896355,
+    "c": 0.7733203956490422,
+    "hit": 0.8311688311688312,
+    "fa": 0.0,
+    "d_cont": 4.065307296351845
+   },
+   "all": {
+    "d": 3.80383255937245,
+    "c": 0.8198448263503397,
+    "hit": 0.8627450980392157,
+    "fa": 0.0,
+    "d_cont": 4.334658770202596
+   }
+  },
+  "rs": {
+   "unnamed": {
+    "d": 3.482121166835989,
+    "c": 0.7476559828758654,
+    "hit": 0.8441558441558441,
+    "fa": 0.0,
+    "d_cont": 3.8845283217364255
+   },
+   "all": {
+    "d": 3.3894964480509437,
+    "c": 0.6414575508023284,
+    "hit": 0.8562091503267973,
+    "fa": 0.006535947712418301,
+    "d_cont": 3.9645296524907305
+   }
+  },
+  "Z": {
+   "unnamed": {
+    "d": 2.2475817468871573,
+    "c": 0.9461109574514726,
+    "hit": 0.5714285714285714,
+    "fa": 0.012987012987012988,
+    "d_cont": 3.531645571467936
+   },
+   "all": {
+    "d": 2.7285482348976515,
+    "c": 0.9719316573789746,
+    "hit": 0.6535947712418301,
+    "fa": 0.006535947712418301,
+    "d_cont": 3.658973643981441
+   }
+  },
+  "LL": {
+   "unnamed": {
+    "d": 4.139803661790102,
+    "c": 2.220446049250313e-16,
+    "hit": 0.987012987012987,
+    "fa": 0.012987012987012988,
+    "d_cont": 5.0001800567129955
+   },
+   "all": {
+    "d": 4.277213448463118,
+    "c": 4.440892098500626e-16,
+    "hit": 0.9869281045751634,
+    "fa": 0.013071895424836602,
+    "d_cont": 5.026508269638837
+   }
+  }
+ },
+ "name_Z_minus_J": {
+  "point": -0.22875816993464052,
+  "lo": -0.3137254901960784,
+  "hi": -0.1437908496732026,
+  "n": 153
+ },
+ "z_text": {
+  "removed": 0.05742782272825328,
+  "kl": 1.7198757661382358,
+  "flip": 0.3129961171746254,
+  "sub_flip": 0.2944331946969032,
+  "sub_kl": 1.569460817873478
+ },
+ "opts4_repeats": {
+  "45": {
+   "opts": [
+    "violin",
+    "cello",
+    "banjo",
+    "trains"
+   ],
+   "third": "hard_repeats_an_option->next_foil"
+  },
+  "54": {
+   "opts": [
+    "harmonica",
+    "kazoo",
+    "violin",
+    "trains"
+   ],
+   "third": "hard_repeats_an_option->next_foil"
+  },
+  "70": {
+   "opts": [
+    "brain",
+    "liver",
+    "hair",
+    "castles"
+   ],
+   "third": "next_foil+skip"
+  },
+  "98": {
+   "opts": [
+    "helmet",
+    "cap",
+    "sandals",
+    "rain"
+   ],
+   "third": "hard_repeats_an_option->next_foil"
+  },
+  "143": {
+   "opts": [
+    "nurse",
+    "surgeon",
+    "stone",
+    "wood"
+   ],
+   "third": "hard_repeats_an_option->next_foil"
+  }
+ }
+}

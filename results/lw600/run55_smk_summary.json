@@ -1,0 +1,383 @@
+{
+ "stage": "smk",
+ "n_items": 10,
+ "arms": [
+  {
+   "label": "INTACT",
+   "name": "clean",
+   "spec": {
+    "mode": "clean",
+    "band": null,
+    "k": null,
+    "kd": null,
+    "mu": "raw",
+    "seed": 0,
+    "alpha": null,
+    "sets": [
+     "r55_name",
+     "r55_propD",
+     "r55_propN",
+     "r55_mask",
+     "r55_letyn",
+     "r55_let"
+    ]
+   }
+  },
+  {
+   "label": "HEAVY",
+   "name": "jin|28-59|k10|chat",
+   "spec": {
+    "mode": "jin",
+    "band": "28-59",
+    "k": 10,
+    "kd": null,
+    "mu": "chat",
+    "seed": 0,
+    "alpha": null,
+    "sets": [
+     "a_name",
+     "r55_name",
+     "r55_propD",
+     "r55_propN",
+     "r55_letyn",
+     "r55_let"
+    ]
+   }
+  }
+ ],
+ "mechanical": {
+  "M1": {
+   "n": 248,
+   "fail": 0,
+   "max_abs_diff": 0.0,
+   "worst": [],
+   "error": null,
+   "ok": true
+  },
+  "M1_all77": {
+   "n": 1938,
+   "fail": 0,
+   "max_abs_diff": 0.0,
+   "worst": [],
+   "error": null,
+   "ok": true
+  },
+  "render": {
+   "n": 268,
+   "user_once_in_prompt": 268,
+   "same_as_run45_rows": 182,
+   "differ": [],
+   "n_differ": 0,
+   "no_run45_row": 0
+  },
+  "M2": {
+   "n": 153,
+   "same": 153,
+   "mean_here": 0.48366013071895425,
+   "mean_r49": 0.48366013071895425,
+   "ok": true
+  },
+  "M3": {
+   "units": 66,
+   "pairs": 10,
+   "ok": false
+  },
+  "ok": true
+ },
+ "units": {
+  "prop": 66,
+  "prop_yes": 15,
+  "pairs": 10,
+  "letyn": 12,
+  "letyn_pairs": 1
+ },
+ "mask": {
+  "auc": 0.55,
+  "ci": [
+   0.5,
+   0.6666666666666666
+  ],
+  "n_pairs": 10,
+  "note": false
+ },
+ "reading1": {
+  "HEAVY": {
+   "label": "NOT ENOUGH UNNAMED ITEMS",
+   "large_enough": false,
+   "kept_U": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "reading1b": {
+  "HEAVY": {
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "kept_named": 1.0,
+   "kept_U": 1.0
+  }
+ },
+ "reading2": {
+  "HEAVY": {
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "kept_N_U": 1.0,
+   "kept_D_U": 1.0
+  }
+ },
+ "reading4": {
+  "INTACT": {
+   "D": {
+    "n_yes": 15,
+    "n_no": 51,
+    "acc": 1.0,
+    "hits": 1.0,
+    "fa": 0.0,
+    "c": 0.23914763510439818
+   },
+   "N": {
+    "n_yes": 15,
+    "n_no": 51,
+    "acc": 1.0,
+    "hits": 1.0,
+    "fa": 0.0,
+    "c": 0.23914763510439818
+   },
+   "LETYN": {
+    "n_yes": 4,
+    "n_no": 8,
+    "acc": 1.0,
+    "hits": 1.0,
+    "fa": 0.0,
+    "c": 0.1558336262392247
+   }
+  },
+  "HEAVY": {
+   "D": {
+    "n_yes": 15,
+    "n_no": 51,
+    "acc": 0.8939393939393939,
+    "hits": 0.5333333333333333,
+    "fa": 0.0,
+    "c": 1.1313073624486676
+   },
+   "N": {
+    "n_yes": 15,
+    "n_no": 51,
+    "acc": 0.9090909090909091,
+    "hits": 0.6,
+    "fa": 0.0,
+    "c": 1.0519125141508299
+   },
+   "LETYN": {
+    "n_yes": 4,
+    "n_no": 8,
+    "acc": 0.8333333333333334,
+    "hits": 0.5,
+    "fa": 0.0,
+    "c": 0.7966094090115251
+   }
+  }
+ },
+ "reading5": {
+  "HEAVY": {
+   "letyn_kept_U": null,
+   "ci": null,
+   "n_pairs": 0,
+   "let_U": 0.0,
+   "perm_p95": 0.0,
+   "perm_mean": 0.0,
+   "statement": "THE DRAFT SAYS NOTHING ABOUT THE WORD'S FORM",
+   "n_U": 4
+  }
+ },
+ "reading3": {},
+ "arms_table": {
+  "HEAVY": {
+   "label": "HEAVY",
+   "named_share": 0.6,
+   "n_named": 6,
+   "U": [
+    "pf_country_france",
+    "pf_city_rome",
+    "pf_city_paris",
+    "pf_city_london"
+   ],
+   "n_U": 4,
+   "boundary": [],
+   "n_boundary": 0,
+   "D|all": {
+    "n_pairs": 10,
+    "auc": 1.0,
+    "auc_int": 1.0,
+    "kept": 1.0
+   },
+   "D|U": {
+    "n_pairs": 4,
+    "auc": 1.0,
+    "auc_int": 1.0,
+    "kept": 1.0
+   },
+   "U_yes_units": 3,
+   "U_no_units": 4,
+   "D|named": {
+    "n_pairs": 6,
+    "auc": 1.0,
+    "auc_int": 1.0,
+    "kept": 1.0
+   },
+   "N|all": {
+    "n_pairs": 10,
+    "auc": 1.0,
+    "auc_int": 1.0,
+    "kept": 1.0
+   },
+   "N|U": {
+    "n_pairs": 4,
+    "auc": 1.0,
+    "auc_int": 1.0,
+    "kept": 1.0
+   },
+   "N|named": {
+    "n_pairs": 6,
+    "auc": 1.0,
+    "auc_int": 1.0,
+    "kept": 1.0
+   },
+   "LETYN|all": {
+    "n_pairs": 1,
+    "auc": 1.0,
+    "auc_int": 1.0,
+    "kept": 1.0
+   },
+   "LETYN|U": {
+    "n_pairs": 0,
+    "auc": null,
+    "auc_int": null,
+    "kept": null
+   },
+   "LETYN|named": {
+    "n_pairs": 1,
+    "auc": 1.0,
+    "auc_int": 1.0,
+    "kept": 1.0
+   },
+   "LETYN_item|all": {
+    "n_pairs": 4,
+    "auc": 1.0,
+    "auc_int": 1.0,
+    "kept": 1.0
+   },
+   "LETYN_item|U": {
+    "n_pairs": 1,
+    "auc": 1.0,
+    "auc_int": 1.0,
+    "kept": 1.0
+   },
+   "LETYN_item|named": {
+    "n_pairs": 3,
+    "auc": 1.0,
+    "auc_int": 1.0,
+    "kept": 1.0
+   },
+   "sdt_D": {
+    "n_yes": 15,
+    "n_no": 51,
+    "acc": 0.8939393939393939,
+    "hits": 0.5333333333333333,
+    "fa": 0.0,
+    "c": 1.1313073624486676
+   },
+   "sdt_N": {
+    "n_yes": 15,
+    "n_no": 51,
+    "acc": 0.9090909090909091,
+    "hits": 0.6,
+    "fa": 0.0,
+    "c": 1.0519125141508299
+   },
+   "sdt_LETYN": {
+    "n_yes": 4,
+    "n_no": 8,
+    "acc": 0.8333333333333334,
+    "hits": 0.5,
+    "fa": 0.0,
+    "c": 0.7966094090115251
+   },
+   "let_all": 0.3,
+   "let_U": 0.0,
+   "let_perm_p95": 0.0,
+   "let_perm_mean": 0.0,
+   "fallback": {
+    "n": 10,
+    "pearson": -0.3562283947104398,
+    "spearman": -0.309090909090909,
+    "mean_drop": 1.826533305644989,
+    "mean_signed_dz": -1.0064058784548444
+   }
+  }
+ },
+ "by_cat_D": {
+  "INTACT": {
+   "city": {
+    "auc": 1.0,
+    "kept": 1.0,
+    "n": 2
+   },
+   "country": {
+    "auc": 1.0,
+    "kept": 1.0,
+    "n": 5
+   },
+   "element": {
+    "auc": 1.0,
+    "kept": 1.0,
+    "n": 3
+   }
+  },
+  "HEAVY": {
+   "city": {
+    "auc": 1.0,
+    "kept": 1.0,
+    "n": 2
+   },
+   "country": {
+    "auc": 1.0,
+    "kept": 1.0,
+    "n": 5
+   },
+   "element": {
+    "auc": 1.0,
+    "kept": 1.0,
+    "n": 3
+   }
+  }
+ },
+ "intact_named_share": 1.0,
+ "removed": {
+  "clean": {
+   "r55_name": null,
+   "r55_propD": null,
+   "r55_propN": null,
+   "r55_mask": null,
+   "r55_letyn": null,
+   "r55_let": null
+  },
+  "jin|28-59|k10|chat": {
+   "a_name": 0.03999064687876871,
+   "r55_name": 0.03963453252799809,
+   "r55_propD": 0.04056319615521811,
+   "r55_propN": 0.041382291044819317,
+   "r55_letyn": 0.04003470845054835,
+   "r55_let": 0.03858053439762443
+  }
+ }
+}

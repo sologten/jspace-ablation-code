@@ -1,0 +1,42 @@
+{
+ "model_key": "qwen27",
+ "model_id": "Qwen/Qwen3.6-27B",
+ "results": {
+  "entity_to_letter_chat": {
+   "n_raw": 40,
+   "n": 40,
+   "mean_abs_cos_int_ans": 0.34367333136498923,
+   "int_any_layer_final_R10": 1.0,
+   "int_peak_layer": 59,
+   "int_peak_final_R10": 1.0,
+   "gen4_norm": {
+    "zero": 0.25,
+    "mean": 0.275,
+    "rand_vec_mean": 1.0,
+    "prot1_mean": 0.2,
+    "rand_vec_prot1_mean": 1.0,
+    "int_only_prot1_mean": 0.1,
+    "rand1_prot1_mean": 1.0
+   }
+  },
+  "entity_to_number": {
+   "n_raw": 40,
+   "n": 33,
+   "mean_abs_cos_int_ans": 0.09447020139601646,
+   "int_any_layer_final_R10": 0.7272727272727273,
+   "int_peak_layer": 59,
+   "int_peak_final_R10": 0.6666666666666666,
+   "gen4_norm": {
+    "zero": 0.7878787878787878,
+    "mean": 0.9696969696969697,
+    "rand_vec_mean": 0.9494949494949495,
+    "prot1_mean": 0.9090909090909091,
+    "rand_vec_prot1_mean": 0.9494949494949496,
+    "int_only_prot1_mean": 0.7878787878787878,
+    "rand1_prot1_mean": 1.0
+   }
+  }
+ },
+ "wall_s": 319.1085305213928,
+ "usd_est": 0.42902369103431703
+}

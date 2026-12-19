@@ -1,0 +1,79 @@
+Run 53 analysis (smoke). Pre-registration LW600_prereg_run53.md + addendum 1.
+
+==============================================================================================================
+Qwen3.6-27B (qwen27) stage smoke: wall 2.7 min, errors [], skipped []
+two-step rows (harness kept items, clean-correct by first token) 12; forms found for 12 (missing: [])
+CH2 rows (items with a usable NEAR foil) 12; clean SAID8 on all rows 12/12; clean CH2 accuracy 0.917 (strict 0.917), median letter mass 0.500; KEPT ITEMS 11
+  clean CH2SB: rows 8, accuracy 1.000, median letter mass 0.508
+  clean CH1: rows 12, accuracy 1.000, median letter mass 0.465
+  clean CHB: rows 12, accuracy 1.000, median letter mass 0.501
+letters {'A': [357], 'B': [417], 'single': True}; choice prefix tokens equal the source tokens: True; foil tokenizer recheck in the container: 0 mismatches
+[line left out of this copy: it quotes the paper's prompts]
+
+Reproduction (W2 = Run 52's two-step stream, W1 = its second-hop stream, item by item):
+  6 conditions compared; differing items per condition: [] ; all within rule: True
+
+Prefix activations of CH2 against W2 (largest |difference| in the model's dtype, at real prefix positions; per captured layer):
+  HEAVY|L0mean     L28: all-but-last 0.00391, last 0.408; L59: all-but-last 10, last 15.5; L63: all-but-last 17.5, last 33.5  -> FAIL (last prefix position excluded: position class differs)
+  HEAVY|L0zero     L28: all-but-last 0.00781, last 0.000977; L59: all-but-last 21.5, last 8.5; L63: all-but-last 36.2, last 30  -> FAIL
+  MID|L0mean       L40: all-but-last 0.00781, last 0.532; L47: all-but-last 0.5, last 2; L63: all-but-last 12, last 20  -> FAIL (last prefix position excluded: position class differs)
+  MID|L0zero       L40: all-but-last 0.00781, last 0.000977; L47: all-but-last 0.828, last 0.805; L63: all-but-last 15.5, last 13  -> FAIL
+  clean            L24: all-but-last 0, last 0; L59: all-but-last 0, last 0; L63: all-but-last 0, last 0  -> ok
+
+MECHANICAL CHECKS FAIL: [('prefix activations HEAVY|L0mean', 'max 17.5'), ('prefix activations HEAVY|L0zero', 'max 36.2'), ('prefix activations MID|L0mean', 'max 12'), ('prefix activations MID|L0zero', 'max 15.5')]
+
+Timings (s): clean 4 (W2+gen 2, gen 2, CH2 1, CH2SB 0, CH1 0, CHB 0), MID|L0mean 5 (W2+gen 3, gen 3, CH2 0, CH2SB 0, CH1 0, CHB 0), MID|L0zero 5 (W2+gen 3, gen 3, CH2 0, CH2SB 0, CH1 0, CHB 0), MID|rand_raw 6 (W2+gen 4, gen 4, CH2 0, CH2SB 0, CH1 0, CHB 0), HEAVY|L0mean 8 (W2+gen 4, gen 4, CH2 1, CH2SB 1, CH1 1, CHB 1), HEAVY|L0zero 8 (W2+gen 5, gen 4, CH2 1, CH2SB 1, CH1 1, CHB 1), HEAVY|rand_raw 11 (W2+gen 6, gen 6, CH2 1, CH2SB 1, CH1 1, CHB 1), HEAVY|noise2 10 (W2+gen 6, gen 5, CH2 1, CH2SB 1, CH1 1, CHB 1), HEAVY|basis8 9 (W2+gen 7, gen 3, CH2 0, CH2SB 0, CH1 0, CHB 0), HEAVY|BOUT 5 (W2+gen 3, gen 3, CH2 0, CH2SB 0, CH1 0, CHB 0)
+
+Raw accuracies on all rows (W2 FIRST, W2-8 SAID8, W1 FIRST, CH2 / CH2SB / CH1 / CHB by choice), removed norm (W2):
+  clean              W2 1.000  W2-8 1.000  W1 1.000  CH2 0.917  CH2SB 1.000  CH1 1.000  CHB 1.000  removed n/a
+  MID|L0mean         W2 0.833  W2-8 0.833  W1 1.000  CH2 0.917  CH2SB 1.000  CH1 0.917  CHB 1.000  removed 0.035
+  MID|L0zero         W2 0.750  W2-8 0.750  W1 0.917  CH2 0.917  CH2SB 1.000  CH1 0.917  CHB 1.000  removed 0.079
+  MID|rand_raw       W2 1.000  W2-8 1.000  W1 1.000  CH2 0.917  CH2SB 1.000  CH1 1.000  CHB 1.000  removed 0.145
+  HEAVY|L0mean       W2 0.417  W2-8 0.500  W1 0.583  CH2 0.917  CH2SB 1.000  CH1 0.917  CHB 1.000  removed 0.031
+  HEAVY|L0zero       W2 0.000  W2-8 0.000  W1 0.000  CH2 0.833  CH2SB 1.000  CH1 0.917  CHB 0.917  removed 0.055
+  HEAVY|rand_raw     W2 0.833  W2-8 0.917  W1 1.000  CH2 0.917  CH2SB 1.000  CH1 1.000  CHB 0.917  removed 0.143
+  HEAVY|noise2       W2 0.500  W2-8 0.583  W1 0.333  CH2 0.917  CH2SB 1.000  CH1 1.000  CHB 0.917  removed 0.249
+  HEAVY|basis8       W2 1.000  W2-8 1.000  W1 1.000  CH2 1.000  CH2SB 1.000  CH1 1.000  CHB 1.000  removed 0.079
+  HEAVY|BOUT         W2 0.417  W2-8 0.417  W1 0.833  CH2 0.917  CH2SB 1.000  CH1 1.000  CHB 1.000  removed 0.008
+
+FULL CLEAN CHECK (all candidates): 149 candidates, clean-correct by first token 107, with a CH2 foil 78; clean CH2 accuracy 0.974, median letter mass 0.484; clean SAID8 105/107; kept items (SAID8 and CH2 right) 75
+SMOKE MECHANICAL CHECKS FAIL: [('prefix activations HEAVY|L0mean', 'max 17.5'), ('prefix activations HEAVY|L0zero', 'max 36.2'), ('prefix activations MID|L0mean', 'max 12'), ('prefix activations MID|L0zero', 'max 15.5'), ('full clean median letter mass >= 0.5', '0.484')]
+
+==============================================================================================================
+Gemma-3-27B-it (gemma27) stage smoke: wall 2.8 min, errors [], skipped []
+two-step rows (harness kept items, clean-correct by first token) 12; forms found for 12 (missing: [])
+CH2 rows (items with a usable NEAR foil) 12; clean SAID8 on all rows 12/12; clean CH2 accuracy 0.917 (strict 0.750), median letter mass 0.906; KEPT ITEMS 11
+  clean CH2SB: rows 9, accuracy 0.889, median letter mass 0.948
+  clean CH1: rows 12, accuracy 1.000, median letter mass 0.951
+  clean CHB: rows 12, accuracy 1.000, median letter mass 0.946
+letters {'A': [562], 'B': [603], 'single': True}; choice prefix tokens equal the source tokens: True; foil tokenizer recheck in the container: 0 mismatches
+[line left out of this copy: it quotes the paper's prompts]
+
+Reproduction (W2 = Run 52's two-step stream, W1 = its second-hop stream, item by item):
+  6 conditions compared; differing items per condition: [] ; all within rule: True
+
+Prefix activations of CH2 against W2 (largest |difference| in the model's dtype, at real prefix positions; per captured layer):
+  EARLY|L0mean     L24: all-but-last 0.25, last 14; L38: all-but-last 2.69e+03, last 3.58e+03; L61: all-but-last 1.15e+05, last 5.38e+04  -> FAIL (last prefix position excluded: position class differs)
+  EARLY|L0zero     L24: all-but-last 0.125, last 0.0312; L38: all-but-last 3.97e+03, last 2.69e+03; L61: all-but-last 8.4e+04, last 1.09e+05  -> FAIL
+  LATE-W|L0mean    L39: all-but-last 1, last 67.2; L57: all-but-last 1.28e+04, last 1.54e+04; L61: all-but-last 5.99e+04, last 3.58e+04  -> FAIL (last prefix position excluded: position class differs)
+  LATE-W|L0zero    L39: all-but-last 1, last 0.5; L57: all-but-last 2.82e+04, last 1.28e+04; L61: all-but-last 6.4e+04, last 3.05e+04  -> FAIL
+  clean            L24: all-but-last 0, last 0; L57: all-but-last 0, last 0; L61: all-but-last 0, last 0  -> ok
+
+MECHANICAL CHECKS FAIL: [('prefix activations EARLY|L0mean', 'max 1.15e+05'), ('prefix activations EARLY|L0zero', 'max 1.09e+05'), ('prefix activations LATE-W|L0mean', 'max 5.99e+04'), ('prefix activations LATE-W|L0zero', 'max 6.4e+04')]
+
+Timings (s): clean 3 (W2+gen 2, gen 2, CH2 0, CH2SB 0, CH1 0, CHB 0), LATE-W|L0mean 6 (W2+gen 4, gen 3, CH2 1, CH2SB 0, CH1 0, CHB 0), LATE-W|L0zero 6 (W2+gen 4, gen 4, CH2 1, CH2SB 0, CH1 0, CHB 0), LATE-W|rand_raw 7 (W2+gen 5, gen 4, CH2 1, CH2SB 1, CH1 1, CHB 1), EARLY|L0mean 5 (W2+gen 4, gen 3, CH2 1, CH2SB 0, CH1 0, CHB 0), EARLY|L0zero 5 (W2+gen 4, gen 3, CH2 1, CH2SB 0, CH1 0, CHB 0), EARLY|rand_raw 6 (W2+gen 4, gen 4, CH2 1, CH2SB 1, CH1 1, CHB 1), EARLY|noise2 6 (W2+gen 4, gen 4, CH2 1, CH2SB 1, CH1 1, CHB 1), EARLY|basis8 6 (W2+gen 5, gen 3, CH2 0, CH2SB 0, CH1 0, CHB 0), EARLY|BOUT 3 (W2+gen 3, gen 3, CH2 0, CH2SB 0, CH1 0, CHB 0)
+
+Raw accuracies on all rows (W2 FIRST, W2-8 SAID8, W1 FIRST, CH2 / CH2SB / CH1 / CHB by choice), removed norm (W2):
+  clean              W2 1.000  W2-8 1.000  W1 1.000  CH2 0.917  CH2SB 0.889  CH1 1.000  CHB 1.000  removed n/a
+  LATE-W|L0mean      W2 0.333  W2-8 0.583  W1 0.333  CH2 0.833  CH2SB 0.778  CH1 1.000  CHB 1.000  removed 0.013
+  LATE-W|L0zero      W2 0.083  W2-8 0.083  W1 0.250  CH2 0.750  CH2SB 0.667  CH1 0.917  CHB 1.000  removed 0.015
+  LATE-W|rand_raw    W2 0.500  W2-8 0.833  W1 0.667  CH2 0.750  CH2SB 0.778  CH1 1.000  CHB 1.000  removed 0.032
+  EARLY|L0mean       W2 0.500  W2-8 0.667  W1 0.750  CH2 0.750  CH2SB 0.667  CH1 1.000  CHB 1.000  removed 0.007
+  EARLY|L0zero       W2 0.333  W2-8 0.333  W1 0.167  CH2 0.750  CH2SB 0.667  CH1 1.000  CHB 1.000  removed 0.012
+  EARLY|rand_raw     W2 0.917  W2-8 0.917  W1 0.917  CH2 0.750  CH2SB 0.778  CH1 1.000  CHB 1.000  removed 0.017
+  EARLY|noise2       W2 0.333  W2-8 0.417  W1 0.667  CH2 0.750  CH2SB 0.889  CH1 0.833  CHB 1.000  removed 0.032
+  EARLY|basis8       W2 0.833  W2-8 0.917  W1 0.917  CH2 0.917  CH2SB 0.889  CH1 1.000  CHB 1.000  removed 0.027
+  EARLY|BOUT         W2 0.917  W2-8 0.917  W1 1.000  CH2 0.833  CH2SB 0.889  CH1 1.000  CHB 1.000  removed 0.002
+
+FULL CLEAN CHECK (all candidates): 149 candidates, clean-correct by first token 101, with a CH2 foil 76; clean CH2 accuracy 0.961, median letter mass 0.917; clean SAID8 99/101; kept items (SAID8 and CH2 right) 71
+SMOKE MECHANICAL CHECKS FAIL: [('prefix activations EARLY|L0mean', 'max 1.15e+05'), ('prefix activations EARLY|L0zero', 'max 1.09e+05'), ('prefix activations LATE-W|L0mean', 'max 5.99e+04'), ('prefix activations LATE-W|L0zero', 'max 6.4e+04')]

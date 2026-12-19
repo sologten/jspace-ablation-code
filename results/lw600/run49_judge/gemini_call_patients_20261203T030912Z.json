@@ -1,0 +1,9 @@
+{
+ "judge": "patients",
+ "call_id": "fc-01M8WY18JRJBJGJ1QQWGWZYK3C",
+ "run_id": "d754013eb1e8",
+ "n_texts": 8,
+ "pace_s": 1.0,
+ "started_utc": "2026-12-03T03:09:12Z",
+ "system_text_sha256": "85dbdb1fc5d6e8e4e3befe18f6f23e87da47a370767f45c4feec104bf04c70ce"
+}

@@ -1,0 +1,9 @@
+spawned fc-01M8WE960BW10K1R2GVY23AHQA qwen27/smoke app=lw600-r44 fn=run44 modal_timeout=360 cfg={"tag":"","parts":"B","t_max":200.0,"t_hard":280.0,"load_kill":150,"text_parts":["csub","crest"]} (+ hard 67, keep_items 153) 2026-12-02T22:33:55Z
+note 2026-12-02T22:41Z cost arithmetic before the production spawn (cap $2.50 for the whole run, smoke included):
+note   smoke call fc-01M8WE960BW10K1R2GVY23AHQA: billed $0.3059 at 22:38Z and $0.3422 at 22:40Z (billing lags); budgeted at $0.40.
+note   production: Modal timeout 1230 s + startup timeout 90 s = 1320 s = 22.0 container-minutes x $0.095 per minute (run39_launch rate; recent
+note   runs billed about $0.09 per minute, the smoke $0.092) = $2.09 worst case. Whole run worst case $0.40 + $2.09 = $2.49 <= $2.50.
+note   t_max 900 s (no arm starts later), t_hard 1170 s (no reader starts later); order clean, J, rs, Z, LL; load watchdog 150 s.
+note   anchor rule (run44_analyze.py, fixed now): J and rs NAME texts, correctness and step-0 tops, RECOG tops and signs of z equal Run 20 B's
+note   per-prompt records (those Run 25 reports) and every margin / z within 0.05, else NOT REPRODUCED = mechanical failure.
+spawned fc-01M8WETSEJWMFAND8HNPZER63Y qwen27/run app=lw600-r44 fn=run44 modal_timeout=1230 cfg={"tag":"","parts":"B","t_max":900.0,"t_hard":1170.0,"load_kill":150,"text_parts":["csub","crest"]} (+ hard 67, keep_items 153) 2026-12-02T22:43:32Z

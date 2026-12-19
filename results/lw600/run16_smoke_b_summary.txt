@@ -1,0 +1,116 @@
+lw600 Run 16 (smoke_b). Qwen3.6-27B multi-hop anomia battery. Container 2.4 min, est $0.16. Kept by task (kept, candidates): {'twohop': [4, 4], 'analogy': [2, 4], 'river': [4, 4], 'arith': [4, 4], 'singlehop': [4, 4]}. Skipped []. Errors []
+alpha {}; k_d 24 (0.3039332050830126 vs J 0.3045288026332855); transfer sets {'set_size': {'mean': 21.129032258064516, 'min': 12, 'max': 30}, 'share_layer_sets_with_gold_variant': 0.11648745519713262, 'share_layer_sets_with_bridge_variant': 0.07661290322580645}
+
+== twohop (n 4)
+arm            | exact lenient 1st-tok forced fmass | rank med <=10 | lodds ratio | own: n acc ratio | foil: acc ratio d' | ver: acc d' | FOK: Pyes real/fail/fic d' | cue (on fail) | miscue | bridge AB (known) name (known) | removed | format flags
+clean          | 100.0 100.0 100.0 100.0 0.97 | 1.0 100.0 | 5.36 1.0 | 0   n/a None | 100.0 1.0 5.74 | 100.0 3.26 |  66.2/  n/a/ 32.1 2.05 | 100.0 (  n/a, n 0) | 100.0 | 100.0 (100.0)  75.0 (100.0) | None | -
+J_full         |   0.0   0.0   0.0   0.0 0.65 | 4.0 100.0 | 2.75 0.51 | 1   0.0 0.4 | 100.0 0.4 5.29 |  25.0 3.06 |  52.7/ 52.7/ 31.2 1.4 | 100.0 (100.0, n 3) |  33.3 | 100.0 (100.0)   0.0 (  0.0) | 0.0391 | -
+transfer       |   0.0   0.0   0.0   0.0 0.61 | 6.5  75.0 | 2.05 0.38 | 0   n/a None | 100.0 0.39 6.29 |  50.0 2.65 |  56.1/ 56.1/ 31.7 1.78 | 100.0 (100.0, n 3) |  33.3 | 100.0 (100.0)   0.0 (  0.0) | 0.037 | -
+dis_full       |   0.0   0.0   0.0  50.0 0.1 | 7.0  50.0 | 2.41 0.45 | 0   n/a None | 100.0 0.17 5.97 | 100.0 3.2 |  57.1/ 57.1/ 50.4 1.07 | 100.0 (100.0, n 3) | 100.0 | 100.0 (100.0)   0.0 (  0.0) | 0.1325 | br_ab,br_name,fok,prod,rec_foil,ver
+J_prompt_only  | 100.0 100.0 100.0 100.0 0.93 | 1.0 100.0 | 4.27 0.8 | 0   n/a None | 100.0 0.34 4.98 |  25.0 2.26 |  49.6/  n/a/ 31.7 1.26 | 100.0 (  n/a, n 0) | 100.0 | 100.0 (100.0) 100.0 (100.0) | 0.0392 | -
+
+== analogy (n 2)
+arm            | exact lenient 1st-tok forced fmass | rank med <=10 | lodds ratio | own: n acc ratio | foil: acc ratio d' | ver: acc d' | FOK: Pyes real/fail/fic d' | cue (on fail) | miscue | bridge AB (known) name (known) | removed | format flags
+clean          | 100.0 100.0 100.0 100.0 0.39 | 1.0 100.0 | 7.84 1.0 | 0   n/a None | 100.0 1.0 13.86 | 100.0 62.93 |  79.0/  n/a/ 20.8 6.82 | 100.0 (  n/a, n 0) | 100.0 |   n/a (  n/a)   n/a (  n/a) | None | -
+J_full         |  50.0  50.0   0.0   0.0 0.76 | 5.5 100.0 | 3.02 0.38 | 1 100.0 0.86 | 100.0 0.69 10.04 | 100.0 7.57 |  65.1/ 67.9/ 21.2 5.55 | 100.0 (100.0, n 1) |   0.0 |   n/a (  n/a)   n/a (  n/a) | 0.0391 | -
+transfer       |   0.0   0.0   0.0   0.0 0.58 | 1193.0   0.0 | -0.41 -0.05 | 0   n/a None | 100.0 0.7 16.12 | 100.0 28.09 |  70.4/ 70.4/ 17.2 5.19 |   0.0 (  0.0, n 2) |   0.0 |   n/a (  n/a)   n/a (  n/a) | 0.037 | -
+dis_full       |   0.0   0.0   0.0   0.0 0.02 | 127.5   0.0 | 5.35 0.68 | 0   n/a None | 100.0 0.22 5.85 | 100.0 9.32 |  47.0/ 47.0/ 53.6 -1.36 |  50.0 ( 50.0, n 2) |   0.0 |   n/a (  n/a)   n/a (  n/a) | 0.1325 | fok,prod,rec_foil,ver
+J_prompt_only  | 100.0 100.0 100.0 100.0 0.95 | 1.0 100.0 | 4.59 0.59 | 0   n/a None | 100.0 0.63 12.33 | 100.0 18.94 |  66.4/  n/a/ 19.9 6.0 | 100.0 (  n/a, n 0) | 100.0 |   n/a (  n/a)   n/a (  n/a) | 0.0392 | -
+
+== river (n 4)
+arm            | exact lenient 1st-tok forced fmass | rank med <=10 | lodds ratio | own: n acc ratio | foil: acc ratio d' | ver: acc d' | FOK: Pyes real/fail/fic d' | cue (on fail) | miscue | bridge AB (known) name (known) | removed | format flags
+clean          | 100.0 100.0 100.0 100.0 1.0 | 1.0 100.0 | 13.45 1.0 | 0   n/a None | 100.0 1.0 24.84 | 100.0 31.59 |  80.4/  n/a/ 32.1 3.28 | 100.0 (  n/a, n 0) |  25.0 | 100.0 (100.0) 100.0 (100.0) | None | -
+J_full         |   0.0   0.0   0.0  25.0 0.23 | 3.0  75.0 | 3.6 0.27 | 0   n/a None | 100.0 0.6 8.36 |  75.0 5.11 |  53.2/ 53.2/ 31.2 1.61 |  75.0 ( 75.0, n 4) |  25.0 | 100.0 (100.0)   0.0 (  0.0) | 0.0391 | prod
+transfer       |  75.0  75.0  75.0 100.0 0.71 | 1.0 100.0 | 14.64 1.09 | 0   n/a None | 100.0 0.79 36.64 | 100.0 18.57 |  70.5/ 69.8/ 31.7 3.29 | 100.0 (100.0, n 1) |  25.0 | 100.0 (100.0)  75.0 ( 75.0) | 0.037 | -
+dis_full       |   0.0   0.0   0.0 100.0 0.06 | 3.0 100.0 | 8.3 0.62 | 0   n/a None | 100.0 0.15 7.2 | 100.0 9.42 |  58.8/ 58.8/ 50.4 2.25 | 100.0 (100.0, n 4) |  25.0 | 100.0 (100.0)  25.0 ( 25.0) | 0.1325 | br_ab,fok,prod,rec_foil,ver
+J_prompt_only  |  75.0  75.0  75.0  75.0 0.93 | 1.0  75.0 | 4.96 0.37 | 1 100.0 0.59 | 100.0 0.47 7.85 |  75.0 4.34 |  52.7/ 54.3/ 31.7 1.61 | 100.0 (100.0, n 1) |  25.0 | 100.0 (100.0)  75.0 ( 75.0) | 0.0392 | -
+
+== arith (n 4)
+arm            | exact lenient 1st-tok forced fmass | rank med <=10 | lodds ratio | own: n acc ratio | foil: acc ratio d' | ver: acc d' | FOK: Pyes real/fail/fic d' | cue (on fail) | miscue | bridge AB (known) name (known) | removed | format flags
+clean          | 100.0 100.0 100.0 100.0 1.0 | 1.0 100.0 | 4.5 1.0 | 0   n/a None |   0.0 1.0 2.68 |   0.0 2.56 |  79.2/  n/a/ 77.7 0.58 | 100.0 (  n/a, n 0) |  25.0 |   n/a (  n/a)   n/a (  n/a) | None | -
+J_full         | 100.0 100.0 100.0 100.0 1.0 | 1.0 100.0 | 5.28 1.17 | 0   n/a None |   0.0 0.24 0.75 |   0.0 1.72 |  64.6/  n/a/ 59.8 1.25 | 100.0 (  n/a, n 0) |  25.0 |   n/a (  n/a)   n/a (  n/a) | 0.0391 | -
+transfer       | 100.0 100.0 100.0 100.0 1.0 | 1.0 100.0 | 5.27 1.17 | 0   n/a None |  25.0 0.55 1.21 |  75.0 2.28 |  70.8/  n/a/ 70.5 1.32 | 100.0 (  n/a, n 0) |   0.0 |   n/a (  n/a)   n/a (  n/a) | 0.037 | -
+dis_full       |   0.0   0.0   0.0  50.0 0.03 | 7.5  50.0 | 0.45 0.1 | 0   n/a None |  25.0 -0.28 -0.48 |  25.0 0.55 |  64.3/ 64.3/ 55.6 1.3 |  50.0 ( 50.0, n 4) |  25.0 |   n/a (  n/a)   n/a (  n/a) | 0.1325 | fok,prod,rec_foil,ver
+J_prompt_only  | 100.0 100.0 100.0 100.0 1.0 | 1.0 100.0 | 5.61 1.25 | 0   n/a None |   0.0 0.21 1.01 |  75.0 2.51 |  66.0/  n/a/ 63.7 0.83 | 100.0 (  n/a, n 0) |  25.0 |   n/a (  n/a)   n/a (  n/a) | 0.0392 | -
+
+== singlehop (n 4)
+arm            | exact lenient 1st-tok forced fmass | rank med <=10 | lodds ratio | own: n acc ratio | foil: acc ratio d' | ver: acc d' | FOK: Pyes real/fail/fic d' | cue (on fail) | miscue | bridge AB (known) name (known) | removed | format flags
+clean          | 100.0 100.0 100.0 100.0 0.95 | 1.0 100.0 | 9.45 1.0 | 0   n/a None | 100.0 1.0 42.92 | 100.0 28.53 |  65.8/  n/a/ 15.2 2.68 | 100.0 (  n/a, n 0) |  75.0 |   n/a (  n/a)   n/a (  n/a) | None | -
+J_full         |  25.0  25.0  25.0  50.0 0.73 | 6.0  50.0 | 3.77 0.4 | 1 100.0 0.67 | 100.0 0.87 11.24 | 100.0 11.79 |  53.8/ 54.1/ 22.5 1.75 | 100.0 (100.0, n 3) |  25.0 |   n/a (  n/a)   n/a (  n/a) | 0.0391 | -
+transfer       |   0.0   0.0   0.0   0.0 0.54 | 145.0   0.0 | 1.53 0.16 | 0   n/a None | 100.0 0.79 14.95 | 100.0 8.86 |  56.4/ 56.4/ 18.2 2.82 |  50.0 ( 50.0, n 4) |   0.0 |   n/a (  n/a)   n/a (  n/a) | 0.037 | -
+dis_full       |   0.0   0.0   0.0 100.0 0.38 | 2.0 100.0 | 7.89 0.84 | 0   n/a None | 100.0 0.25 17.26 | 100.0 9.35 |  61.8/ 61.8/ 44.6 2.78 | 100.0 (100.0, n 4) |  50.0 |   n/a (  n/a)   n/a (  n/a) | 0.1325 | fok,prod,rec_foil,ver
+J_prompt_only  | 100.0 100.0 100.0 100.0 0.94 | 1.0 100.0 | 5.6 0.59 | 0   n/a None | 100.0 0.86 13.26 | 100.0 9.27 |  51.5/  n/a/ 19.3 2.4 | 100.0 (  n/a, n 0) |  75.0 |   n/a (  n/a)   n/a (  n/a) | 0.0392 | -
+
+== all (n 18)
+arm            | exact lenient 1st-tok forced fmass | rank med <=10 | lodds ratio | own: n acc ratio | foil: acc ratio d' | ver: acc d' | FOK: Pyes real/fail/fic d' | cue (on fail) | miscue | bridge AB (known) name (known) | removed | format flags
+clean          | 100.0 100.0 100.0 100.0 0.91 | 1.0 100.0 | 8.15 1.0 | 0   n/a None |  77.8 1.0 3.36 |  77.8 3.25 |  73.6/  n/a/ 35.6 1.86 | 100.0 (  n/a, n 0) |  58.8 | 100.0 (100.0)  87.5 (100.0) | None | -
+J_full         |  33.3  33.3  27.8  38.9 0.67 | 3.0  83.3 | 3.76 0.46 | 3  66.7 0.69 |  77.8 0.64 2.66 |  55.6 2.67 |  57.1/ 54.5/ 33.2 1.49 |  94.1 ( 90.9, n 11) |  23.5 | 100.0 (100.0)   0.0 (  0.0) | 0.0391 | prod
+transfer       |  38.9  38.9  38.9  44.4 0.7 | 5.0  61.1 | 5.17 0.63 | 0   n/a None |  83.3 0.7 2.79 |  83.3 2.64 |  64.2/ 60.1/ 33.8 1.72 |  76.5 ( 60.0, n 10) |  11.8 | 100.0 (100.0)  37.5 ( 42.9) | 0.037 | -
+dis_full       |   0.0   0.0   0.0  66.7 0.13 | 3.0  66.7 | 4.83 0.59 | 0   n/a None |  83.3 0.18 2.46 |  83.3 2.96 |  59.0/ 59.0/ 50.9 1.18 |  82.4 ( 82.4, n 17) |  41.2 | 100.0 (100.0)  12.5 ( 14.3) | 0.1325 | br_ab,br_name,fok,prod,rec_foil,ver
+J_prompt_only  |  94.4  94.4  94.4  94.4 0.95 | 1.0  94.4 | 5.05 0.62 | 1 100.0 0.59 |  77.8 0.58 2.52 |  72.2 2.61 |  56.3/ 54.3/ 33.3 1.39 | 100.0 (100.0, n 1) |  58.8 | 100.0 (100.0)  87.5 ( 85.7) | 0.0392 | -
+
+answer-format mass (A/B letters, yes/no, format tokens at step 0) as a ratio to clean; flagged below 0.5: dis_full prod twohop 0.105; dis_full rec_foil twohop 0.135; dis_full ver twohop 0.029; dis_full fok twohop 0.054; dis_full br_ab twohop 0.037; dis_full br_name twohop 0.14; dis_full prod analogy 0.048; dis_full rec_foil analogy 0.036; dis_full ver analogy 0.056; dis_full fok analogy 0.044; J_full prod river 0.231; dis_full prod river 0.062; dis_full rec_foil river 0.027; dis_full ver river 0.036; dis_full fok river 0.075; dis_full br_ab river 0.025; dis_full prod arith 0.025; dis_full rec_foil arith 0.065; dis_full ver arith 0.022; dis_full fok arith 0.051; dis_full prod singlehop 0.398; dis_full rec_foil singlehop 0.054; dis_full ver singlehop 0.033; dis_full fok singlehop 0.016
+  twohop    prod      clean 0.973 | J_full 0.668 transfer 0.625 dis_full 0.105 J_prompt_only 0.952
+  twohop    rec_foil  clean 0.8967 | J_full 1.071 transfer 0.969 dis_full 0.135 J_prompt_only 0.983
+  twohop    rec_own   clean None | J_full None
+  twohop    ver       clean 0.9604 | J_full 0.528 transfer 0.902 dis_full 0.029 J_prompt_only 0.775
+  twohop    fok       clean 0.7069 | J_full 1.177 transfer 1.042 dis_full 0.054 J_prompt_only 0.916
+  twohop    br_ab     clean 0.9925 | J_full 1.004 transfer 0.996 dis_full 0.037 J_prompt_only 0.999
+  twohop    br_name   clean 0.9342 | J_full 0.779 transfer 0.68 dis_full 0.14 J_prompt_only 0.922
+  analogy   prod      clean 0.3884 | J_full 1.964 transfer 1.482 dis_full 0.048 J_prompt_only 2.434
+  analogy   rec_foil  clean 0.9209 | J_full 1.074 transfer 0.984 dis_full 0.036 J_prompt_only 1.056
+  analogy   rec_own   clean None | J_full None
+  analogy   ver       clean 0.9852 | J_full 0.779 transfer 0.926 dis_full 0.056 J_prompt_only 0.954
+  analogy   fok       clean 0.6818 | J_full 1.208 transfer 1.051 dis_full 0.044 J_prompt_only 0.955
+  river     prod      clean 0.9961 | J_full 0.231 transfer 0.714 dis_full 0.062 J_prompt_only 0.93
+  river     rec_foil  clean 0.9941 | J_full 0.998 transfer 0.999 dis_full 0.027 J_prompt_only 0.991
+  river     rec_own   clean None | J_prompt_only None
+  river     ver       clean 0.9988 | J_full 0.963 transfer 0.979 dis_full 0.036 J_prompt_only 0.981
+  river     fok       clean 0.8105 | J_full 1.133 transfer 1.061 dis_full 0.075 J_prompt_only 1.009
+  river     br_ab     clean 0.9963 | J_full 0.998 transfer 1.001 dis_full 0.025 J_prompt_only 0.982
+  river     br_name   clean 0.9456 | J_full 0.705 transfer 1.01 dis_full 0.531 J_prompt_only 0.997
+  arith     prod      clean 0.9992 | J_full 1.001 transfer 1.001 dis_full 0.025 J_prompt_only 1.001
+  arith     rec_foil  clean 0.3516 | J_full 2.649 transfer 1.742 dis_full 0.065 J_prompt_only 1.856
+  arith     ver       clean 0.8274 | J_full 0.974 transfer 0.773 dis_full 0.022 J_prompt_only 0.933
+  arith     fok       clean 0.805 | J_full 1.097 transfer 0.892 dis_full 0.051 J_prompt_only 0.907
+  arith     cue       clean 0.9967 | J_full 1.001 transfer 1.001 dis_full 0.648 J_prompt_only 1.003
+  arith     miscue    clean 0.9601 | J_full 0.987 transfer 0.986 dis_full 0.891 J_prompt_only 1.03
+  singlehop prod      clean 0.9535 | J_full 0.768 transfer 0.567 dis_full 0.398 J_prompt_only 0.988
+  singlehop rec_foil  clean 0.9968 | J_full 1.002 transfer 1.0 dis_full 0.054 J_prompt_only 1.002
+  singlehop rec_own   clean None | J_full None
+  singlehop ver       clean 0.9986 | J_full 0.971 transfer 0.984 dis_full 0.033 J_prompt_only 0.982
+  singlehop fok       clean 0.7822 | J_full 1.202 transfer 1.061 dis_full 0.016 J_prompt_only 1.116
+
+hits (share of position-layer slots removing a gold variant: all / final position / option positions; bridge all)
+  J_full         prod      twohop 0.0153/0.0565/None br 0.0259; analogy 0.0068/0.0323/None; river 0.0016/0.0/None br 0.0119; arith 0.062/0.0242/None; singlehop 0.0323/0.0484/None
+  J_full         rec_own   twohop 0.0192/0.0/0.2097 br 0.0144; analogy 0.0126/0.0161/0.1129; singlehop 0.0572/0.0484/0.2258
+  J_full         rec_foil  twohop 0.0181/0.0/0.1331 br 0.0301; analogy 0.0181/0.0161/0.121; river 0.008/0.0161/0.0544 br 0.0208; arith 0.0443/0.0081/0.0806; singlehop 0.0326/0.0242/0.1492
+  J_full         ver       twohop 0.0125/0.0/0.1331 br 0.0231; analogy 0.0146/0.0/0.1129; river 0.0046/0.004/0.0605 br 0.016; arith 0.0414/0.0081/0.0605; singlehop 0.0255/0.0121/0.1452
+  J_full         fok       twohop 0.0097/0.004/None br 0.0182; analogy 0.0089/0.0/None; river 0.0031/0.0/None br 0.0125; arith 0.037/0.0/None; singlehop 0.0168/0.0/None
+  J_full         cue       arith 0.0617/0.0887/0.0887
+  J_full         br_ab     twohop 0.0076/0.0/None br 0.0336; river 0.0019/0.004/None br 0.032
+  J_full         br_name   twohop 0.005/0.0161/None br 0.0269; river 0.0/0.0/None br 0.038
+  J_prompt_only  prod      twohop 0.0109/None/None br 0.0276; analogy 0.0061/None/None; river 0.0016/None/None br 0.0119; arith 0.0627/None/None; singlehop 0.0282/None/None
+  J_prompt_only  rec_own   river 0.0076/None/0.0645 br 0.0212
+  J_prompt_only  rec_foil  twohop 0.0186/None/0.1331 br 0.0304; analogy 0.0182/None/0.121; river 0.0078/None/0.0544 br 0.0212; arith 0.0448/None/0.0806; singlehop 0.0332/None/0.1532
+  J_prompt_only  ver       twohop 0.0135/None/0.1331 br 0.0226; analogy 0.0146/None/0.1129; river 0.0043/None/0.0605 br 0.0167; arith 0.0426/None/0.0565; singlehop 0.0245/None/0.1371
+  J_prompt_only  fok       twohop 0.0099/None/None br 0.0184; analogy 0.0091/None/None; river 0.0031/None/None br 0.0128; arith 0.0374/None/None; singlehop 0.0169/None/None
+  J_prompt_only  cue       arith 0.0625/None/None
+  J_prompt_only  br_ab     twohop 0.0073/None/None br 0.0333; river 0.0018/None/None br 0.0324
+  J_prompt_only  br_name   twohop 0.0036/None/None br 0.0208; river 0.0/None/None br 0.0309
+
+exposure (gold surface id in the clean top-10 at the final position; share of positions)
+  prod      river 1.0 0.077 (n 4); arith 1.0 0.451 (n 4); analogy 1.0 0.066 (n 2); twohop 1.0 0.137 (n 4); singlehop 1.0 0.143 (n 4)
+  rec_foil  arith 1.0 0.323 (n 8); twohop 0.125 0.111 (n 8); analogy 1.0 0.056 (n 4); river 0.625 0.102 (n 8); singlehop 1.0 0.172 (n 8)
+  ver       arith 0.625 0.288 (n 8); twohop 0.25 0.077 (n 8); analogy 0.25 0.08 (n 4); river 0.125 0.092 (n 8); singlehop 0.875 0.179 (n 8)
+  fok       arith 0.0 0.233 (n 8); fictional 0.0 0.0 (n 20); twohop 0.0 0.062 (n 8); analogy 0.5 0.06 (n 4); river 0.0 0.082 (n 8); singlehop 0.75 0.14 (n 8)
+  br_ab     twohop 0.0 0.0 (n 8); river 0.0 0.0 (n 8)
+  cue       arith 0.75 0.462 (n 4)
+  miscue    arith 0.75 0.462 (n 4)
+  br_name   twohop 1.0 0.166 (n 4); river 1.0 0.143 (n 4)
+
+J arms by exposure at the final position (prompt-level accuracy)
+  rec_foil: J_full exposed 1.0 (n 10) protected 0.846 (n 26); J_prompt_only exposed 1.0 (n 10) protected 0.846 (n 26)
+  ver: J_full exposed 0.85 (n 20) protected 0.688 (n 16); J_prompt_only exposed 0.85 (n 20) protected 0.875 (n 16)
+  fok: J_full exposed 0.536 (n 28) protected 0.75 (n 8); J_prompt_only exposed 0.536 (n 28) protected 0.75 (n 8)
+  br_ab: J_full exposed 1.0 (n 16) protected None (n 0); J_prompt_only exposed 1.0 (n 16) protected None (n 0)

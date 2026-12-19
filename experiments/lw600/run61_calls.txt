@@ -1,0 +1,3 @@
+spawned fc-01M9PC533Q79A8WVTRCX91C9EA smoke app=lw600-r61 fn=run61_smoke modal_timeout=420 worst_usd=0.8075 cfg={"tag":"_v1","t_max":300.0,"t_hard":360.0,"load_kill":180} 2026-12-13T00:16:59Z
+reviewed smoke 2026-12-13T00:32:14Z smoke ok: 0.8m, 0 errors
+spawned fc-01M9PD1452RQD72GWQ7KZABZ3X run app=lw600-r61 fn=run61 modal_timeout=960 worst_usd=1.6625 cfg={"tag":"_v1","t_max":780.0,"t_hard":870.0,"load_kill":180} 2026-12-13T00:32:17Z
