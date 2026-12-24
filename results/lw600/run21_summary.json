@@ -31,7 +31,7 @@
  "skipped": [],
  "means": {
   "n_texts": 300,
-  "chat_example": "t email to superiors objecting a cleaner damaging floor tiles by carrying a trash bag dripping mustard sauce<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "chat_example": "[left out of this copy: the end of a prompt from a public chat dataset]",
   "layers": [
    16,
    59
