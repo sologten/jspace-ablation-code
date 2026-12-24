@@ -1,0 +1,1 @@
+spawned fc-01MAKZBPRRSNQTF4PMVW2HTGST qwen27_run app=lw600-r79 worst_usd=1.28 cfg={"load_kill":180,"stories":{"tag":"","t_max":380.0,"t_hard":430.0},"sums":{"tag":"","tasks":["arith"],"t_max":130.0,"t_hard":140.0}} 2026-12-24T12:10:37Z

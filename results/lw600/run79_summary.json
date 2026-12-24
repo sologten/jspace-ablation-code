@@ -1,0 +1,198 @@
+{
+ "file": "qwen27_run.json",
+ "setup_check": true,
+ "stories": {
+  "intact": [
+   60,
+   60,
+   58
+  ],
+  "mean reset": [
+   59,
+   58,
+   55
+  ],
+  "zero reset": [
+   60,
+   59,
+   57
+  ],
+  "random": [
+   60,
+   60,
+   59
+  ]
+ },
+ "story_picks": {
+  "intact": [
+   60,
+   51,
+   42
+  ],
+  "mean reset": [
+   60,
+   57,
+   55
+  ],
+  "zero reset": [
+   60,
+   60,
+   56
+  ],
+  "random": [
+   57,
+   49,
+   41
+  ]
+ },
+ "other_chain": {
+  "intact": [
+   0,
+   0,
+   2
+  ],
+  "mean reset": [
+   0,
+   1,
+   3
+  ],
+  "zero reset": [
+   0,
+   1,
+   2
+  ],
+  "random": [
+   0,
+   0,
+   1
+  ]
+ },
+ "sums": {
+  "intact": 40,
+  "mean reset": 38,
+  "zero reset": 38,
+  "random": 38
+ },
+ "n_sums": 40,
+ "edit_size": {
+  "intact": {
+   "stories": null,
+   "sums": null
+  },
+  "mean reset": {
+   "stories": 0.03809296709742384,
+   "sums": 0.03635
+  },
+  "zero reset": {
+   "stories": 0.055216252264369776,
+   "sums": 0.05384
+  },
+  "random": {
+   "stories": 0.12303944243431945,
+   "sums": 0.10598
+  }
+ },
+ "edit_check": {
+  "n_positions": 626,
+  "layers": {
+   "29": {
+    "mean_code_at_zero": {
+     "median": 5.182013410376385e-06,
+     "max": 3.493199255899526e-05
+    },
+    "library_ablation": {
+     "median": 0.0,
+     "max": 0.0
+    },
+    "random_length": {
+     "median": 0.0,
+     "max": 2.384185791015625e-07
+    },
+    "coordinates_left": {
+     "median": 1.5347135331467143e-06,
+     "max": 4.6075679165369365e-06
+    },
+    "cos_random_zero_median": 0.009483788162469864,
+    "size": 0.08127280324697495
+   },
+   "44": {
+    "mean_code_at_zero": {
+     "median": 0.0,
+     "max": 3.3188644010806456e-06
+    },
+    "library_ablation": {
+     "median": 0.0,
+     "max": 0.0
+    },
+    "random_length": {
+     "median": 0.0,
+     "max": 2.384185791015625e-07
+    },
+    "coordinates_left": {
+     "median": 5.456359986055759e-07,
+     "max": 1.8406335584586486e-06
+    },
+    "cos_random_zero_median": 0.009246286004781723,
+    "size": 0.12292885780334473
+   },
+   "59": {
+    "mean_code_at_zero": {
+     "median": 0.0,
+     "max": 1.2248337952769361e-06
+    },
+    "library_ablation": {
+     "median": 0.0,
+     "max": 0.0
+    },
+    "random_length": {
+     "median": 0.0,
+     "max": 2.384185791015625e-07
+    },
+    "coordinates_left": {
+     "median": 4.1175277942784305e-07,
+     "max": 7.413397611344408e-07
+    },
+    "cos_random_zero_median": 0.009006050415337086,
+    "size": 0.1910969465970993
+   }
+  },
+  "ok": true
+ },
+ "reading": {
+  "stories": "HOLDS",
+  "sums": "HOLDS",
+  "steps": null,
+  "random": null
+ },
+ "share_kept_3": [
+  0.9827586206896551,
+  0.9166666666666666,
+  1.0363636363636364
+ ],
+ "extra": [
+  1.0,
+  -2.0,
+  5.0
+ ],
+ "random_minus_zero_3": [
+  2.0,
+  0.0,
+  5.0
+ ],
+ "wrong_kinds": {
+  "intact": {
+   "wrong_word": 2
+  },
+  "mean reset": {
+   "filler": 2,
+   "wrong_word": 6
+  },
+  "zero reset": {
+   "wrong_word": 4
+  },
+  "random": {
+   "wrong_word": 1
+  }
+ },
+ "wall_min": 5.976062055428823
+}

@@ -1,0 +1,7 @@
+{
+ "source": "modal.billing.workspace_billing_report from 2026-12-24 UTC, apps starting with lw600-r79",
+ "estimate_usd": 0.6,
+ "estimate_basis": "one call, 6.0 min in the function plus the start, at $0.095 a container minute (Run 21's measured rate)",
+ "note": "on 2026-12-24 at 12:17 UTC the report had no entry for this app yet; 'run79_launch.py spend' adds what it shows later",
+ "checks": []
+}

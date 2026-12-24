@@ -40,8 +40,9 @@ Scripts are in `experiments/lw600/`, results in `results/lw600/`, plans in `plan
 | 62c | Section 4, Appendix E | Story chains, swap of the middle step | `run62c_clamped_swap.py` | `run62/run62c_clamped_swap.json` |
 | 62d | Appendix E | Story chains, reading the middle step with the J-lens | `run62d_ic_vs_param.py` | `run62/run62d_ic_vs_param.json` |
 | 62i | Appendix E | The 68 prompt pairs: swap, steering and transplant | `run62i_fact.py`, `run62i_fact_analysis.py` | `run62i/summary.json` |
+| 79 | Opening, Section 4, Appendix C | The paper's zero reset on the story chains and the multi-step arithmetic | `run79_zero_incontext.py`, `run79_analyze.py` | `run79_summary.txt` |
 
-Plans exist for Runs 43, 44, 45, 47, 49, 53, 54, 55, 57b and 58.
+Plans exist for Runs 43, 44, 45, 47, 49, 53, 54, 55, 57b, 58 and 79.
 
 ## Other sources of Figure 1 and Appendix B
 
@@ -60,7 +61,7 @@ Nothing was rerun from this copy, and most scripts do not run from it as it stan
 ## Not here
 
 - The script that drew Figure 1.
-- Every file that repeats text written by other people: the paper's prompts and rubrics, the Text Aphasia Battery's items, rating prompt and rubric, the matrix puzzles, and the item files and raw outputs that print them. In six readable summaries only the quoting lines are cut.
+- Every file that repeats text written by other people: the paper's prompts and rubrics, the Text Aphasia Battery's items, rating prompt and rubric, the matrix puzzles, and the item files and raw outputs that print them. In six readable summaries only the quoting lines are cut, and in 16 result files one sample prompt.
 - The picture-naming runs (Run 51) and the files that quote their test words.
 - Logs, tensors and working notes.
 

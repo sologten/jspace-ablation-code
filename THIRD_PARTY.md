@@ -10,6 +10,7 @@ No file in this copy repeats text written by other people. The rule, and the few
 - **Text Aphasia Battery** (Roll et al., arXiv 2511.20507). The 20 items of its Appendix B, and the rating prompt and definitions of its Appendix D.
 - **NeuroCognition suite** (Haznitrama et al., arXiv 2603.02540), code at `github.com/reggans/CognitiveEval`. The matrix-puzzle script `run50_probe.py` expects it at `references/cognitiveeval_deb6ff9/repo`.
 - **wordfreq**, for word frequencies.
+- **The prompts behind the averages.** The mean reset needs average activations. Many runs take them from 300 prompts of a pool (`taskpool.json`) built from the splits of `github.com/oscar-gilg/probing-persona-preferences`, which gather prompts from WildChat, Alpaca, MATH, BailBench and a stress-test set.
 
 ## Left out because the file repeats their text
 `REPO_NOTES.md` lists every file.
@@ -30,15 +31,19 @@ No file in this copy repeats text written by other people. The rule, and the few
 - **Model outputs for left-out prompts**, in files that give the item name and not the prompt.
 - **The paper's prompt format.** Items written for this project use it ("Fact: The capital of the country where ... is").
 - **Short quotations, each under 12 words.** Four scripts (`run20c_chatmu.py`, `run24_naming.py`, `run25_naming.py`, `run44_probe.py`) quote part of one of the paper's prompts in a comment, as an example. `run50_probe.py`, `run50b_probe.py`, `run50_cputest.py` and `run50b_cputest.py` repeat a two-line answer instruction of the suite. The plan of Run 49 quotes the battery's two prompt prefixes and one system line of its follow-up paper (arXiv 2610.28992), and `PATIENT_INSTRUCTIONS_v1.md` in `run49_judge/` quotes one of the prefixes.
+- **A list of four cards.** A mock turn in `run50_probe.py` and `run50b_probe.py` lists the same four cards as one of the suite's test files.
 
 ## Changed in this copy
 - A home-folder path of the machine the work was done on was replaced by `/Users/USER` in the files listed in `REPO_NOTES.md`. The plans were not touched.
 - In the readable summaries listed in `REPO_NOTES.md`, each line that quotes one of the paper's prompts or one of the battery's items was replaced by a line that says so.
+- 16 result files, also listed there, kept the end of one of the prompts behind the averages as a sample (field `chat_example`). The field now says that it was left out.
 
 ## The rule
 A file counts as repeating other people's text when it holds
 - one of the paper's prompts or one of the battery's items with at least 80% of its words in one unbroken run, or
 - an unbroken run of 12 or more words from any of the texts above, the paper itself included, or
 - one of the random strings of the suite's puzzles.
+
+The prompts behind the averages count only by the second point, because many of them are common questions.
 
 The rule is applied when this copy is built, and the finished copy is checked against it again.

@@ -1,6 +1,6 @@
 # Appendices
 
-These belong to the post linked in the [README](README.md), which also lists where each run's code and results are. Section numbers and Figure 1 refer to the post. Figure 1 is also [in this repo](figures/lw600_fig1_v54.png).
+These belong to the post linked in the [README](README.md), which also lists where each run's code and results are. Section numbers and Figure 1 refer to the post. Figure 1 is also [in this repo](figures/lw600_fig1_v68.png).
 
 <a name="appendix-a"></a>
 
@@ -30,7 +30,7 @@ The table scores the first token. The one-step control uses a random direction w
 
 I divide each task’s score by its intact score and weight tasks equally. Some tasks use overlapping questions or select for high intact performance.
 
-For one- and two-step facts in Figure 1, Qwen got 48 of 72 one-step completions right after the mean reset (70 intact, 67 with the random control) and 68 of 69 picks (69 intact). On two-step questions it got 51 of 107 completions right (105 intact, 99 with the random control) and 73 of 78 picks (74 intact). Section 3 uses the 75 that passed both tests. I scored the first token for one-step completions and allowed eight tokens for two-step completions. Picks required both option orders.
+For one- and two-step facts in Figure 1, Qwen got 48 of 72 one-step completions right after the mean reset (70 intact, 67 with the random control) and 68 of 69 picks (69 intact). On two-step questions it got 51 of 107 completions right (105 intact, 99 with the random control) and 73 of 78 picks (74 intact). Section 3 uses the 75 that passed both tests, with the pick scored by adding the lead across orders (Appendix C). I scored the first token for one-step completions and allowed eight tokens for two-step completions. Picks required both option orders.
 
 | Figure 1, Qwen | Layers | Source |
 |---|---|---|
@@ -38,7 +38,7 @@ For one- and two-step facts in Figure 1, Qwen got 48 of 72 one-step completions 
 | Names, including verification and writing a listed name | 29–59 for mean, 28–59 for zero | Runs 44 and 49 |
 | One- and two-step facts and the middle entity | 28–59 | Runs 52c and 53c/d |
 | Property judgments and first letters | 28–59 | Run 55 |
-| Three-step chain | 29–59 | Run 21 |
+| Three-step chain | 29–59 | Run 21, and Run 79 for zero |
 | Short text | 28–59 | Run 49 |
 
 Gemma’s inset uses layers 24–57 (Run 53c/d). The intervals treat each intact score as fixed.
@@ -66,7 +66,7 @@ For the J++ comparison (Runs 58, 58b and 59), I excluded three picture tasks bec
 
 *The next two paragraphs were written by Claude.*
 
-**What I wrote down in advance.** For the two-step tests (Runs 52c and 53), the naming battery (Run 49), the 77-entity swaps (Runs 43, 45 and 47) and the harder pairs (Run 57b), I wrote the scores and thresholds to a file before any code. Run 53’s file names the two readings of Section 3, and it lists the both-orders pick beside its main score, which adds the lead across orders. Two of its stopping checks were replaced after a test call. The grouping by answer format, the logit-lens comparison (Run 20), the 68 prompt pairs (Run 62i), the stated countries (Run 61), the story chains (Runs 21, 62c and 62d) and the J++ rerun (Run 59) were not planned in advance.
+**What I wrote down in advance.** For the two-step tests (Runs 52c and 53), the naming battery (Run 49), the 77-entity swaps (Runs 43, 45 and 47), the harder pairs (Run 57b) and the zero reset on the stories and the arithmetic (Run 79), I wrote the scores and thresholds to a file before any code. Run 53’s file names the two readings of Section 3, and it lists the both-orders pick beside its main score, which adds the lead across orders. Two of its stopping checks were replaced after a test call. The grouping by answer format, the logit-lens comparison (Run 20), the 68 prompt pairs (Run 62i), the stated countries (Run 61), the story chains (Runs 21, 62c and 62d) and the J++ rerun (Run 59) were not planned in advance.
 
 **Two steps against two recalls (Run 52c).** I also asked each step of the two-step questions alone, and kept the 67 questions where intact Qwen gets everything right. Relative to the random control, mean-reset Qwen keeps 40% on the first step, 74% on the second and 53% on the full question, where two independent recalls would keep 30%. Under the zero reset it keeps 6%, against 3%. Gemma also shows no extra loss, under either reset. Two results fit the paper better. Mean-reset Qwen misses 9 of the 19 questions where it gets both steps right alone. And zeroing only Qwen’s layers 24–47 costs the full question 13 or 23 points more than two recalls would, depending on the scoring. The comparison is also too lenient if the same questions are fragile on both steps.
 
@@ -86,11 +86,11 @@ For all 96 people, changing “was born” to “died” in the question shifts 
 
 All 96 people count. For writing, each eight-token completion had to include the correct present-day capital before any mention of its alternative. For picking, the planned score added margins across orders for each question. This gave 18 pairs for mean-reset Qwen against 45 for the control, and 39 against 31 on Gemma. Requiring all four picks, a later check, gave 6 against 25 and 12 against 16 respectively.
 
-With both countries stated, the random control got 93 and 94 pairs right by sentence order. Under the zero reset, the pairs go from 0 right to 56 and 60. Even intact Qwen assigned A and B together only about 10% probability on average, so it might well have generated something else.
+With both countries stated, the random control got 93 and 94 pairs right by sentence order. Under the zero reset, the pairs go from 0 right to 56 and 60. Most of the pairs it misses come from a lean towards answering A. Adding the lead across the two option orders gives 92 and 84 right, against 96 and 96 under the mean reset. Even intact Qwen assigned A and B together only about 10% probability on average, so it might well have generated something else.
 
 *The next paragraph was written by Claude.*
 
-**Story chains and arithmetic (Runs 21 and 16).** Each of the 60 stories has two chains of three facts and is asked at one, two and three steps, with the mean reset on layers 29–59. A written answer is right when its first content word is the answer. Mean-reset Qwen wrote 59, 58 and 55 of 60 (intact 60, 60 and 58, random control 60, 59 and 58, using a random reset about 1.8 times as large). The arithmetic set is 40 problems after two worked examples, with 38 right under the mean reset, 40 intact and 40 with a random push of the same size. A random reset about three times as large got 0. The 40 simpler sums in Section 4 need the whole number to be right (layers 29–59 on Qwen, 24–57 on Gemma, and the random control is the mean of three runs). Gemma gets none of them under the zero reset. Some of its misses start writing out the steps, such as “14+6” for (2 * 7) + 6. On J++ the three-step chain keeps 86% and arithmetic 93% (Run 59).
+**Story chains and arithmetic (Runs 21, 16 and 79).** Each of the 60 stories has two chains of three facts and is asked at one, two and three steps, with the mean reset on layers 29–59. A written answer is right when its first content word is the answer. Mean-reset Qwen wrote 59, 58 and 55 of 60 (intact 60, 60 and 58, random control 60, 59 and 58, using a random reset about 1.8 times as large). The arithmetic set is 40 problems after two worked examples, with 38 right under the mean reset, 40 intact and 40 with a random push of the same size. A random reset about three times as large got 0. Under the zero reset, on the same layers, Qwen wrote 60, 59 and 57 of the story answers and got 38 of the 40 problems. A random edit with the zero reset’s length at each position got 60, 60 and 59, and 38 (Run 79). The 40 simpler sums in Section 4 need the whole number to be right (layers 29–59 on Qwen, 24–57 on Gemma, and the random control is the mean of three runs). Gemma gets none of them under the zero reset. Some of its misses start writing out the steps, such as “14+6” for (2 * 7) + 6. On J++ the three-step chain keeps 86% and arithmetic 93% (Run 59).
 
 <a name="appendix-d"></a>
 

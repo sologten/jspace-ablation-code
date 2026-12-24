@@ -1,13 +1,13 @@
 # Notes on this copy
 
-Built by `gather_post_runs.py` from the project folder. 437 files, 63 MB.
+Built by `gather_post_runs.py` from the project folder. 447 files, 63 MB.
 
 | Group | Files | MB |
 |---|---:|---:|
-| scripts | 183 | 4.6 |
+| scripts | 188 | 4.7 |
 | item files | 19 | 2.4 |
-| plans | 25 | 0.2 |
-| results | 192 | 54.9 |
+| plans | 26 | 0.2 |
+| results | 196 | 55.4 |
 | earlier battery | 12 | 0.2 |
 | figure | 1 | 0.2 |
 
@@ -50,21 +50,24 @@ Built by `gather_post_runs.py` from the project folder. 437 files, 63 MB.
 - `experiments/lw600/data/run50_rapm_items_v1.json`
 - `results/lw600/run50b_summary.json`
 
-**Repeats Text Aphasia Battery items** (21)
+**Repeats Text Aphasia Battery items** (9)
 
 - `experiments/lw600/data/run49_items_v1.json`
 - `experiments/lw600/data/run54_refs_v1.json`
 - `experiments/lw600/run49_cputest.py`
 - `results/lw600/run49_judge/patients_blind.md`
 - `results/lw600/run49_judge/texts_blind.jsonl`
-- `results/lw600/run49_parts/qwen27_run_r49.json`
-- `results/lw600/run49_parts/qwen27_run_r49_partial.json`
-- `results/lw600/run49_parts/qwen27_smk_r49.json`
-- `results/lw600/run49_parts/qwen27_smk_r49_partial.json`
 - `results/lw600/run49_smoke_summary.json`
 - `results/lw600/run49_summary.json`
 - `results/lw600/run54_judge/patients_blind.md`
 - `results/lw600/run54_judge/texts_blind.jsonl`
+
+**Repeats Text Aphasia Battery items and prompts from public chat and task datasets** (12)
+
+- `results/lw600/run49_parts/qwen27_run_r49.json`
+- `results/lw600/run49_parts/qwen27_run_r49_partial.json`
+- `results/lw600/run49_parts/qwen27_smk_r49.json`
+- `results/lw600/run49_parts/qwen27_smk_r49_partial.json`
 - `results/lw600/run54_parts/qwen27_run_r54.json`
 - `results/lw600/run54_parts/qwen27_run_r54_partial.json`
 - `results/lw600/run54_parts/qwen27_run_r54_partial2.json`
@@ -80,7 +83,20 @@ Built by `gather_post_runs.py` from the project folder. 437 files, 63 MB.
 - `results/lw600/run49_judge/TAB_appendixD_raw.txt`
 - `results/lw600/run49_judge/TAB_rubric_v1.md`
 
-**Repeats the paper's prompts** (46)
+**Repeats prompts from public chat and task datasets and the paper's prompts** (10)
+
+- `results/lw600/run20_parts/qwen27_run_C.json`
+- `results/lw600/run20_parts/qwen27_run_C_partial.json`
+- `results/lw600/run20_parts/qwen27_run_D.json`
+- `results/lw600/run20_parts/qwen27_run_D_partial.json`
+- `results/lw600/run55_parts/qwen27_run_r55.json`
+- `results/lw600/run55_parts/qwen27_smk_r55.json`
+- `results/lw600/run59_parts/run20_bc_qwen27.json`
+- `results/lw600/run59_parts/run20_bc_run_qwen27.json`
+- `results/lw600/run59_parts/run20_ver_run_qwen27.json`
+- `results/lw600/run59_parts/run55_v2_run_qwen27.json`
+
+**Repeats the paper's prompts** (36)
 
 - `experiments/lw600/data/run16_items_v1.json`
 - `experiments/lw600/data/run22_items_v1.json`
@@ -91,10 +107,6 @@ Built by `gather_post_runs.py` from the project folder. 437 files, 63 MB.
 - `results/lw600/run16_parts/qwen27_run.json`
 - `results/lw600/run16_parts/qwen27_smoke.json`
 - `results/lw600/run16_parts/qwen27_smoke_b.json`
-- `results/lw600/run20_parts/qwen27_run_C.json`
-- `results/lw600/run20_parts/qwen27_run_C_partial.json`
-- `results/lw600/run20_parts/qwen27_run_D.json`
-- `results/lw600/run20_parts/qwen27_run_D_partial.json`
 - `results/lw600/run45_parts/qwen27_run.json`
 - `results/lw600/run45_parts/qwen27_run_partial.json`
 - `results/lw600/run47_parts/gemma27_run.json`
@@ -107,8 +119,6 @@ Built by `gather_post_runs.py` from the project folder. 437 files, 63 MB.
 - `results/lw600/run53_parts/qwen27_smoke_r53.json`
 - `results/lw600/run53c_parts/gemma27_run_r53c.json`
 - `results/lw600/run53c_parts/qwen27_run_r53c.json`
-- `results/lw600/run55_parts/qwen27_run_r55.json`
-- `results/lw600/run55_parts/qwen27_smk_r55.json`
 - `results/lw600/run57b_parts/gemma27_run_r57b.json`
 - `results/lw600/run57b_parts/gemma27_smoke_r57b.json`
 - `results/lw600/run57b_parts/qwen27_run_r57b.json`
@@ -120,12 +130,8 @@ Built by `gather_post_runs.py` from the project folder. 437 files, 63 MB.
 - `results/lw600/run59_parts/pairs_smoke_qwen27.json`
 - `results/lw600/run59_parts/run16_qwen27.json`
 - `results/lw600/run59_parts/run16_run_qwen27.json`
-- `results/lw600/run59_parts/run20_bc_qwen27.json`
-- `results/lw600/run59_parts/run20_bc_run_qwen27.json`
-- `results/lw600/run59_parts/run20_ver_run_qwen27.json`
 - `results/lw600/run59_parts/run52c_v2_run_qwen27.json`
 - `results/lw600/run59_parts/run52c_v3_run_qwen27.json`
-- `results/lw600/run59_parts/run55_v2_run_qwen27.json`
 - `results/lw600/run62g/recall_readers.json`
 - `results/lw600/run62i/raw.json`
 
@@ -144,9 +150,10 @@ Built by `gather_post_runs.py` from the project folder. 437 files, 63 MB.
 
 - `experiments/lw600/data/run51_items_v1.json`
 
-**Working notes** (1)
+**Working notes** (2)
 
 - `results/lw600/run62i/Findings.md`
+- `results/lw600/run79_note.md`
 
 ## Files in which a home-folder path was replaced by `/Users/USER`
 
@@ -161,7 +168,7 @@ Each script in the right-hand column names, in its code, a file that is not in t
 | `experience_prompts_v1.json` | `lesion_experience.py`, `run59_tasks_b_probe.py`, `run6c_lesion_experience.py` |
 | `run12a_items_v1.json` | `run12a_analyze.py`, `run12a_avoid.py`, `run58_probe.py` |
 | `run15_name_words_zipf.json` | `run20_analyze.py` |
-| `run16_items_v1.json` | `run16_mhanomia.py`, `run20_chatmu.py`, `run20c_chatmu.py`, `run24_naming.py`, `run24_probe.py`, `run25_naming.py`, `run25_probe.py`, `run44_probe.py`, `run49_probe.py`, `run50_probe.py`, `run50b_probe.py`, `run54_probe.py`, `run55_probe.py`, `run58_probe.py`, `run59_ctrl_probe.py`, `run59_tasks_a_probe.py`, `run59_tasks_b_probe.py` |
+| `run16_items_v1.json` | `run16_mhanomia.py`, `run20_chatmu.py`, `run20c_chatmu.py`, `run24_naming.py`, `run24_probe.py`, `run25_naming.py`, `run25_probe.py`, `run44_probe.py`, `run49_probe.py`, `run50_probe.py`, `run50b_probe.py`, `run54_probe.py`, `run55_probe.py`, `run58_probe.py`, `run59_ctrl_probe.py`, `run59_tasks_a_probe.py`, `run59_tasks_b_probe.py`, `run79_cputest.py`, `run79_zero_incontext.py` |
 | `run22_items_v1.json` | `run22_swap.py`, `run24_probe.py`, `run25_probe.py`, `run26_probe.py`, `run34_probe.py`, `run53_cputest.py`, `run53_foilprep.py`, `run59_tasks_b_probe.py` |
 | `run49_items_v1.json` | `run49_analyze.py`, `run49_probe.py`, `run54_analyze.py`, `run54_make_data.py`, `run54_probe.py`, `run55_probe.py`, `run59_tasks_b_probe.py` |
 | `run50_rapm_items_v1.json` | `run50_probe.py`, `run59_tasks_b_probe.py` |
@@ -186,9 +193,30 @@ In these files each line that quotes other people's text was replaced by a line 
 - `results/lw600/run53c_summary.txt`: 2 of 295 lines (the paper's prompts)
 - `results/lw600/run53d_summary.txt`: 2 of 404 lines (the paper's prompts)
 
+## Result files with a sample prompt cut
+
+Each of these files kept, as a sample (field `chat_example`), the end of one of the prompts behind the averages, which comes from a public chat dataset. The field now says that it was left out. Nothing else in them was changed.
+
+- `results/lw600/run20_parts/qwen27_run_B.json`
+- `results/lw600/run20_parts/qwen27_run_B_partial.json`
+- `results/lw600/run20_summary.json`
+- `results/lw600/run21_parts/qwen27_run.json`
+- `results/lw600/run21_parts/qwen27_run_partial.json`
+- `results/lw600/run21_summary.json`
+- `results/lw600/run44_parts/qwen27_run.json`
+- `results/lw600/run44_parts/qwen27_run_partial.json`
+- `results/lw600/run44_parts/qwen27_smoke.json`
+- `results/lw600/run44_parts/qwen27_smoke_partial.json`
+- `results/lw600/run58_parts/names_qwen27_run.json`
+- `results/lw600/run58_parts/names_qwen27_smoke.json`
+- `results/lw600/run59_parts/ctrl_run_qwen27.json`
+- `results/lw600/run59_parts/run21_qwen27.json`
+- `results/lw600/run59_parts/run21_run_qwen27.json`
+- `results/lw600/run79_parts/qwen27_run.json`
+
 ## Other people's text
 
-78 files were left out because they repeat text written by other people (listed above by kind), and 6 readable summaries had the quoting lines cut. After copying, every file of this copy was checked again against the same texts: none repeats them.
+78 files were left out because they repeat text written by other people (listed above by kind), 6 readable summaries had the quoting lines cut, and 16 result files had one sample prompt cut. After copying, every file of this copy was checked again against the same texts: none repeats them.
 
 ## Key scan
 
