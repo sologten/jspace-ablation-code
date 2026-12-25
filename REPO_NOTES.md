@@ -1,17 +1,25 @@
 # Notes on this copy
 
-Built by `gather_post_runs.py` from the project folder. 447 files, 63 MB.
+Built by `gather_post_runs.py` from the project folder. 483 files, 66 MB.
 
 | Group | Files | MB |
 |---|---:|---:|
-| scripts | 188 | 4.7 |
-| item files | 19 | 2.4 |
-| plans | 26 | 0.2 |
-| results | 196 | 55.4 |
+| scripts | 205 | 4.9 |
+| item files | 21 | 2.5 |
+| plans | 30 | 0.2 |
+| results | 209 | 57.4 |
 | earlier battery | 12 | 0.2 |
 | figure | 1 | 0.2 |
 
 ## Left out of this copy
+
+**Call list or spending record of Run 86** (5)
+
+- `experiments/lw600/run86_calls.txt`
+- `experiments/lw600/run86b_calls.txt`
+- `experiments/lw600/run86c_calls.txt`
+- `experiments/lw600/run86d_calls.txt`
+- `results/lw600/run86_spend.json`
 
 **Code of the picture-naming runs** (2)
 
@@ -150,10 +158,11 @@ Built by `gather_post_runs.py` from the project folder. 447 files, 63 MB.
 
 - `experiments/lw600/data/run51_items_v1.json`
 
-**Working notes** (2)
+**Working notes** (3)
 
 - `results/lw600/run62i/Findings.md`
 - `results/lw600/run79_note.md`
+- `results/lw600/run86_note.md`
 
 ## Files in which a home-folder path was replaced by `/Users/USER`
 
@@ -168,7 +177,7 @@ Each script in the right-hand column names, in its code, a file that is not in t
 | `experience_prompts_v1.json` | `lesion_experience.py`, `run59_tasks_b_probe.py`, `run6c_lesion_experience.py` |
 | `run12a_items_v1.json` | `run12a_analyze.py`, `run12a_avoid.py`, `run58_probe.py` |
 | `run15_name_words_zipf.json` | `run20_analyze.py` |
-| `run16_items_v1.json` | `run16_mhanomia.py`, `run20_chatmu.py`, `run20c_chatmu.py`, `run24_naming.py`, `run24_probe.py`, `run25_naming.py`, `run25_probe.py`, `run44_probe.py`, `run49_probe.py`, `run50_probe.py`, `run50b_probe.py`, `run54_probe.py`, `run55_probe.py`, `run58_probe.py`, `run59_ctrl_probe.py`, `run59_tasks_a_probe.py`, `run59_tasks_b_probe.py`, `run79_cputest.py`, `run79_zero_incontext.py` |
+| `run16_items_v1.json` | `run16_mhanomia.py`, `run20_chatmu.py`, `run20c_chatmu.py`, `run24_naming.py`, `run24_probe.py`, `run25_naming.py`, `run25_probe.py`, `run44_probe.py`, `run49_probe.py`, `run50_probe.py`, `run50b_probe.py`, `run54_probe.py`, `run55_probe.py`, `run58_probe.py`, `run59_ctrl_probe.py`, `run59_tasks_a_probe.py`, `run59_tasks_b_probe.py`, `run79_cputest.py`, `run79_zero_incontext.py`, `run86_cputest.py`, `run86_word_problems.py`, `run86b_cputest.py`, `run86b_digit_sums.py`, `run86c_cputest.py`, `run86c_partial.py`, `run86d_long.py` |
 | `run22_items_v1.json` | `run22_swap.py`, `run24_probe.py`, `run25_probe.py`, `run26_probe.py`, `run34_probe.py`, `run53_cputest.py`, `run53_foilprep.py`, `run59_tasks_b_probe.py` |
 | `run49_items_v1.json` | `run49_analyze.py`, `run49_probe.py`, `run54_analyze.py`, `run54_make_data.py`, `run54_probe.py`, `run55_probe.py`, `run59_tasks_b_probe.py` |
 | `run50_rapm_items_v1.json` | `run50_probe.py`, `run59_tasks_b_probe.py` |
@@ -181,6 +190,10 @@ Each script in the right-hand column names, in its code, a file that is not in t
 | `run49_cputest.py` | none |
 | `run51_analyze.py` | `run59_43tasks_analyze.py` |
 | `run51_probe.py` | `run59_tasks_b_probe.py` |
+| `run86_calls.txt` | `run86_launch.py` |
+| `run86b_calls.txt` | `run86b_launch.py` |
+| `run86c_calls.txt` | `run86c_launch.py` |
+| `run86d_calls.txt` | `run86d_launch.py` |
 
 ## Readable summaries with lines cut
 
@@ -216,7 +229,7 @@ Each of these files kept, as a sample (field `chat_example`), the end of one of 
 
 ## Other people's text
 
-78 files were left out because they repeat text written by other people (listed above by kind), 6 readable summaries had the quoting lines cut, and 16 result files had one sample prompt cut. After copying, every file of this copy was checked again against the same texts: none repeats them.
+78 files were left out because they repeat text written by other people (listed above by kind), 6 readable summaries had the quoting lines cut, and 16 result files had one sample prompt cut. After copying, every file was compared with its checked original, and each one that differs was checked again: none repeats them.
 
 ## Key scan
 

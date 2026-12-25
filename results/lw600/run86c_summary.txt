@@ -1,0 +1,35 @@
+CHECKS
+  gemmaC: errors [], skipped [['picks', 'mean@0.3'], ['picks', 'mean@0.2'], ['picks', 'mean@0.4'], ['picks', 'mean@0.5']], edit check True, 6.4 min
+  qwenC: errors [], skipped [], edit check True, 1.9 min
+  1 easy sums, Gemma: intact 40 (Run 86: 40), mean reset 4 (Run 86: 4, within 2)
+  3 both old settings together: 17 of 40 (older run: 21, within 5)
+    easy sums under the mean reset, word for word as in Run 86: 40 of 40
+
+ORDINARY TEXT, share of positions with the same likeliest next token as the intact model (150 texts, first position left out)
+  Qwen   intact 1.000  mean@0.3 0.744  mean@0.5 0.703  mean 0.637  zero 0.470  random 0.801
+  Gemma  intact 1.000  mean@0.1 0.541  mean@0.2 0.370  mean@0.3 0.324  mean@0.4 0.296  mean@0.5 0.271  mean@0.6 0.252  mean@0.7 0.239  mean 0.196  zero 0.070  random 0.629
+  positions: Qwen 7502, Gemma 7615
+
+GEMMA BY SHARE OF THE RESET     text   stories written, 1/2/3 steps   picked in both orders   easy sums of 40
+   0.0                        1.000   [60, 57, 55]                 [60, 58, 54]           40
+   0.1                        0.541   [55, 54, 51]                 -                      34
+   0.2                        0.370   [43, 40, 35]                 -                      21
+   0.3                        0.324   [33, 29, 26]                 -                      18
+   0.4                        0.296   [25, 17, 18]                 -                      14
+   0.5                        0.271   [18, 16, 12]                 -                      6
+   0.7                        0.239   [7, 6, 7]                    -                      3
+   1.0                        0.196   [1, 0, 2]                    [60, 54, 31]           4
+  random (length of the zero edit)  0.629   [59, 56, 52]                 [60, 57, 52]           22
+  zero reset                        0.070   [0, 0, 0]                    [59, 52, 39]           0
+
+READINGS
+  text as damaged as on Qwen under the mean reset (0.637): Gemma at d = 0.08. Stories 56 / 55 / 52 of 60 (Qwen 59 / 58 / 55; intact Gemma 60 / 57 / 55), kept 0.93 at one step, 0.94 at three -> SAME
+      picks 60 / 58 / 52 (intact 60 / 58 / 54), loss at three minus loss at one 2 (23 at the full reset). Easy sums 35 of 40
+  text as damaged as on Qwen under the zero reset (0.470): Gemma at d = 0.14. Stories 50 / 48 / 44 of 60 (Qwen 60 / 59 / 57; intact Gemma 60 / 57 / 55), kept 0.83 at one step, 0.81 at three -> BETWEEN
+      picks 60 / 57 / 51 (intact 60 / 58 / 54), loss at three minus loss at one 3 (23 at the full reset). Easy sums 29 of 40
+  stories with averages from the other stories, full reset: [9, 4, 8] -> the average does not matter
+  easy sums, full reset: post's setting 4, one token spared 3, averages from the sums 16, both 17 of 40
+
+SIZE OF THE MEAN RESET in the intact model (chat prompts, first position left out)
+  Qwen   layer 29: 0.057 of the activation's length, 0.09 of its distance from the average  layer 44: 0.098 of the activation's length, 0.14 of its distance from the average  layer 59: 0.178 of the activation's length, 0.24 of its distance from the average
+  Gemma  layer 24: 0.006 of the activation's length, 0.05 of its distance from the average  layer 40: 0.029 of the activation's length, 0.11 of its distance from the average  layer 57: 0.033 of the activation's length, 0.12 of its distance from the average

@@ -1,0 +1,46 @@
+Qwen/Qwen3.6-27B, layers 29-59, 3.2 min, errors [], skipped []
+
+CHECKS
+  ok   the post's 40 sums, intact: 40 (Run 79: 40)
+  ok   the post's 40 sums, mean: 38 (Run 79: 38)
+  ok   the post's 40 sums, zero: 39 (Run 79: 38)
+  ok   the edits equal the library's and the earlier code's
+  ok   one-digit sums, intact: [60, 60, 60] of 60 with 1/2/3 operations (at least 48)
+
+ONE-DIGIT SUMS, right of 60 with 1 / 2 / 3 operations
+  intact                            60  /   60  /   60   edit size 0.000
+  ablated (mean reset)              60  /   60  /   60   edit size 0.036
+  zero reset (paper's)              60  /   56  /   59   edit size 0.054
+  random                            60  /   60  /   59   edit size 0.106
+  ablated, one token spared         60  /   60  /   60   edit size 0.037
+  zero reset, one token spared      60  /   56  /   60   edit size 0.054
+  random, one token spared          60  /   60  /   59   edit size 0.107
+  -> ablated (mean reset): keeps 1.00 [1.0, 1.0] at three operations: HOLDS. Random minus this arm -1 [-3.0, 0.0]: NOT SPECIFIC. Loss at three minus one 0 [0.0, 0.0]: THE SAME AT EVERY DEPTH
+  -> zero reset (paper's): keeps 0.98 [0.95, 1.0] at three operations: HOLDS. Random minus this arm 0 [-3.0, 3.0]: NOT SPECIFIC. Loss at three minus one 1 [0.0, 3.0]: THE SAME AT EVERY DEPTH
+  -> ablated, one token spared: keeps 1.00 [1.0, 1.0] at three operations: HOLDS. Random minus this arm -1 [-3.0, 0.0]: NOT SPECIFIC. Loss at three minus one 0 [0.0, 0.0]: THE SAME AT EVERY DEPTH
+  -> zero reset, one token spared: keeps 1.00 [1.0, 1.0] at three operations: HOLDS. Random minus this arm -1 [-3.0, 0.0]: NOT SPECIFIC. Loss at three minus one 0 [0.0, 0.0]: THE SAME AT EVERY DEPTH
+
+THE POST'S 40 SUMS (two-digit hidden result)
+  intact                            40 of 40   edit size 0.000
+  ablated (mean reset)              38 of 40   edit size 0.036
+  zero reset (paper's)              39 of 40   edit size 0.054
+  random                            37 of 40   edit size 0.106
+  ablated, one token spared         39 of 40   edit size 0.037
+  zero reset, one token spared      39 of 40   edit size 0.054
+  random, one token spared          37 of 40   edit size 0.107
+
+WRONG ANSWERS ON THE FULL ONE-DIGIT SUMS (no rule)
+  intact                           {}
+  ablated (mean reset)             {}
+  zero reset (paper's)             {'another number': 1}
+  random                           {'another number': 1}
+  ablated, one token spared        {}
+  zero reset, one token spared     {}
+  random, one token spared         {'another number': 1}
+
+ARE THE HIDDEN RESULTS AMONG THE TEN VECTORS THE EDIT REMOVES? Intact model, full one-digit sums, layers x positions with the digit among the ten
+  digits among the ten spared tokens at the last position: 9.9 of 10 on average
+  ten tokens spared, from the bracket to the token before the last: first result 100% of sums, 16.95 cells; second 100% of sums, 22.92 cells; answer 92% of sums, 12.73 cells; one digit that is neither written nor a result 93% of sums, 14.00 cells; all such digits, mean cells 15.96
+  ten tokens spared, last token: first result 0% of sums, 0.00 cells; second 2% of sums, 0.02 cells; answer 0% of sums, 0.00 cells; one digit that is neither written nor a result 0% of sums, 0.00 cells; all such digits, mean cells 0.00
+  one token spared, from the bracket to the token before the last: first result 100% of sums, 38.43 cells; second 100% of sums, 21.13 cells; answer 100% of sums, 25.50 cells; one digit that is neither written nor a result 100% of sums, 26.82 cells; all such digits, mean cells 19.20
+  one token spared, last token: first result 95% of sums, 9.08 cells; second 83% of sums, 6.18 cells; answer 0% of sums, 0.00 cells; one digit that is neither written nor a result 90% of sums, 5.92 cells; all such digits, mean cells 4.23

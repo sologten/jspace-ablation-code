@@ -1,0 +1,5 @@
+GEMMA, WRONG WRITTEN STORY ANSWERS (180 questions, 120 in the longer run)
+mean reset                                   wrong  177 | start with the right first letter  57 (shuffled 6.1, highest of 2000 15) | with the first letter of the story's other answer  7 | name the other answer  0
+random control                               wrong   13 | start with the right first letter   1 (shuffled 0.8, highest of 2000 4) | with the first letter of the story's other answer 11 | name the other answer 11
+mean reset, up to 16 tokens, other batches   wrong  115 | start with the right first letter  48 (shuffled 5.4, highest of 2000 15) | with the first letter of the story's other answer  4 | name the other answer  0
+a tenth of the mean reset                    wrong   20 | start with the right first letter  12 (shuffled 3.7, highest of 2000 11) | with the first letter of the story's other answer  8 | name the other answer  8

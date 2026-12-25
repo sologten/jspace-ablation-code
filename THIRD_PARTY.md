@@ -10,7 +10,8 @@ No file in this copy repeats text written by other people. The rule, and the few
 - **Text Aphasia Battery** (Roll et al., arXiv 2511.20507). The 20 items of its Appendix B, and the rating prompt and definitions of its Appendix D.
 - **NeuroCognition suite** (Haznitrama et al., arXiv 2603.02540), code at `github.com/reggans/CognitiveEval`. The matrix-puzzle script `run50_probe.py` expects it at `references/cognitiveeval_deb6ff9/repo`.
 - **wordfreq**, for word frequencies.
-- **The prompts behind the averages.** The mean reset needs average activations. Many runs take them from 300 prompts of a pool (`taskpool.json`) built from the splits of `github.com/oscar-gilg/probing-persona-preferences`, which gather prompts from WildChat, Alpaca, MATH, BailBench and a stress-test set.
+- **The prompts behind the averages.** The mean reset needs average activations. Many runs take them from 300 prompts of a pool (`taskpool.json`) built from the splits of `github.com/oscar-gilg/probing-persona-preferences`, which gather prompts from WildChat, Alpaca, MATH, BailBench and a stress-test set. Run 86 also uses 150 other texts of this pool as ordinary text.
+- **GSM8K** (Cobbe et al., arXiv 2110.14168). Run 86 asks 300 of its 1,319 test problems, read inside the container.
 
 ## Left out because the file repeats their text
 `REPO_NOTES.md` lists every file.
@@ -29,8 +30,9 @@ No file in this copy repeats text written by other people. The rule, and the few
 - **Names used as labels.** The paper's item names (such as `carnival-ocean`) and the battery's item ids (such as `conn_A01`) identify rows in the results. The names of the battery's 19 rating features are the keys of the judges' ratings.
 - **Answers.** One- or two-word answers and swap targets from the paper's files (such as "Atlantic") appear in scores and outputs.
 - **Model outputs for left-out prompts**, in files that give the item name and not the prompt.
+- **GSM8K's numbers.** For each of the 300 problems, `run86_parts/` gives its position in the test set, the right answer, and the number and results of its steps.
 - **The paper's prompt format.** Items written for this project use it ("Fact: The capital of the country where ... is").
-- **Short quotations, each under 12 words.** Four scripts (`run20c_chatmu.py`, `run24_naming.py`, `run25_naming.py`, `run44_probe.py`) quote part of one of the paper's prompts in a comment, as an example. `run50_probe.py`, `run50b_probe.py`, `run50_cputest.py` and `run50b_cputest.py` repeat a two-line answer instruction of the suite. The plan of Run 49 quotes the battery's two prompt prefixes and one system line of its follow-up paper (arXiv 2610.28992), and `PATIENT_INSTRUCTIONS_v1.md` in `run49_judge/` quotes one of the prefixes.
+- **Short quotations, each under 12 words.** Four scripts (`run20c_chatmu.py`, `run24_naming.py`, `run25_naming.py`, `run44_probe.py`) quote part of one of the paper's prompts in a comment, as an example. `run50_probe.py`, `run50b_probe.py`, `run50_cputest.py` and `run50b_cputest.py` repeat a two-line answer instruction of the suite. The plan of Run 49 quotes the battery's two prompt prefixes and one system line of its follow-up paper (arXiv 2610.28992), and `PATIENT_INSTRUCTIONS_v1.md` in `run49_judge/` quotes one of the prefixes. The first addendum of Run 86's plan gives one of the paper's sums as an example.
 - **A list of four cards.** A mock turn in `run50_probe.py` and `run50b_probe.py` lists the same four cards as one of the suite's test files.
 
 ## Changed in this copy
@@ -44,6 +46,6 @@ A file counts as repeating other people's text when it holds
 - an unbroken run of 12 or more words from any of the texts above, the paper itself included, or
 - one of the random strings of the suite's puzzles.
 
-The prompts behind the averages count only by the second point, because many of them are common questions.
+The prompts behind the averages count only by the second point, because many of them are common questions. So does GSM8K, whose problems and solutions are checked through fingerprints of every 12 words in a row.
 
 The rule is applied when this copy is built, and the finished copy is checked against it again.

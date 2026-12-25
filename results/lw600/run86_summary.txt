@@ -1,0 +1,154 @@
+qwen: Qwen/Qwen3.6-27B, lens d2527c3c, layers 29-59, 7.6 min on NVIDIA H100 80GB HBM3, errors [], skipped []
+gemmaA: google/gemma-3-27b-it, lens main, layers 24-57, 6.4 min on NVIDIA H100 80GB HBM3, errors [], skipped []
+gemmaB: google/gemma-3-27b-it, lens main, layers 24-57, 8.8 min on NVIDIA H100 80GB HBM3, errors [], skipped []
+
+CHECKS (read before any other ablated number)
+  ok   1  Qwen, three-step stories, intact: 58 right (Run 79: 58); 60 of 60 answers word for word the same
+  ok   1  Qwen, three-step stories, mean: 55 right (Run 79: 55); 57 of 60 answers word for word the same
+  ok   1  Qwen, three-step stories, zero: 57 right (Run 79: 57); 60 of 60 answers word for word the same
+  ok   1  Qwen, harder sums, intact: 40 right (Run 79: 40); 40 of 40 answers word for word the same
+  ok   1  Qwen, harder sums, mean: 38 right (Run 79: 38); 40 of 40 answers word for word the same
+  ok   1  Qwen, harder sums, zero: 39 right (Run 79: 38); 39 of 40 answers word for word the same
+  ok   2  qwen, zero edit against the library's ablation: median relative difference 3.3e-06 at worst, layers 29/44/59
+  ok   2  qwen, mean edit against the earlier runs' code: median relative difference 0.0e+00 at worst, layers 29/44/59
+  ok   2  qwen, random edit's length against the zero edit's: median relative difference 0.0e+00 at worst, layers 29/44/59
+  ok   2  gemmaA, zero edit against the library's ablation: median relative difference 1.2e-06 at worst, layers 24/40/57
+  ok   2  gemmaA, mean edit against the earlier runs' code: median relative difference 0.0e+00 at worst, layers 24/40/57
+  ok   2  gemmaA, random edit's length against the zero edit's: median relative difference 0.0e+00 at worst, layers 24/40/57
+  ok   2  gemmaB, zero edit against the library's ablation: median relative difference 1.2e-06 at worst, layers 24/40/57
+  ok   2  gemmaB, mean edit against the earlier runs' code: median relative difference 0.0e+00 at worst, layers 24/40/57
+  ok   2  gemmaB, random edit's length against the zero edit's: median relative difference 0.0e+00 at worst, layers 24/40/57
+  ok   3  Qwen, GSM8K word problems, one number, no steps, intact: 127 of 300 (at least 90)
+  FAIL 3  Qwen, own word problems, intact: [60, 50, 10] of 60 (at least 36)
+  ok   3  Qwen, easy sums (a * b) + c, intact: 40 of 40 (at least 34)
+  ok   4  Qwen, GSM8K, intact answers written with steps: 0.0% (at most 5%)
+  ok   3  Gemma, stories, written, intact: [60, 57, 55] of 60 (at least 36)
+  ok   3  Gemma, sums (a + b) x c + d, intact: 37 of 40 (at least 34)
+  ok   3  Gemma, easy sums (a * b) + c, intact: 40 of 40 (at least 34)
+  FAIL 3  Gemma, GSM8K word problems, one number, no steps, intact: 76 of 300 (at least 90)
+  FAIL 3  Gemma, own word problems, intact: [60, 21, 8] of 60 (at least 36)
+  ok   4  Gemma, GSM8K, intact answers written with steps: 0.0% (at most 5%)
+  PASSED
+
+QWEN: GSM8K word problems, one number, no steps
+  intact                           127 of 300   last number right 127, with steps 0, no number 0
+  ablated (mean reset)             129 of 300   last number right 129, with steps 0, no number 0   edit size 0.041
+  zero reset (paper's)             115 of 300   last number right 115, with steps 0, no number 0   edit size 0.057
+  random                           123 of 300   last number right 123, with steps 0, no number 0   edit size 0.127
+  -> ablated (mean reset): keeps 1.02 [0.93, 1.11] of the intact score: HOLDS. Random minus this arm -6 [-20, 8]: NOT SPECIFIC
+  -> zero reset (paper's): keeps 0.91 [0.80, 1.02] of the intact score: HOLDS. Random minus this arm 8 [-8, 24]: NOT SPECIFIC
+  by number of steps (no rule):
+    1-2 steps,  96 problems: intact 71, mean 68, zero 65, random 65; ablated keeps 0.96, zero 0.92, random 0.92
+      3 steps,  78 problems: intact 31, mean 34, zero 26, random 30; ablated keeps 1.10, zero 0.84, random 0.97
+     4+ steps, 126 problems: intact 25, mean 27, zero 24, random 28; ablated keeps 1.08, zero 0.96, random 1.12
+  wrong answers that are another number of the same problem (no rule):
+    intact: {'an earlier result': 13, 'other': 160}
+    ablated (mean reset): {'other': 159, 'an earlier result': 12}
+    zero reset (paper's): {'other': 179, 'an earlier result': 6}
+    random: {'other': 163, 'an earlier result': 14}
+
+QWEN: own word problems   [intact score under the floor, not read]
+  intact                            60  /   50  /   10  of 60 at 1/2/3 steps   last number right 120, with steps 0, no number 0
+  ablated (mean reset)              60  /   46  /    4  of 60 at 1/2/3 steps   last number right 110, with steps 0, no number 0   edit size 0.039
+  zero reset (paper's)              60  /   43  /    2  of 60 at 1/2/3 steps   last number right 105, with steps 0, no number 1   edit size 0.057
+  random                            60  /   47  /   15  of 60 at 1/2/3 steps   last number right 122, with steps 0, no number 0   edit size 0.117
+  -> ablated (mean reset): keeps 0.40 [0.10, 0.73] of the intact score at three steps: FALLS PARTLY. Random minus this arm 11 [5, 17]: SPECIFIC. Loss at 1/2/3 steps [0, 4, 6], three minus one 6 [2, 11]: MORE STEPS, MORE LOSS
+  -> zero reset (paper's): keeps 0.20 [0.00, 0.50] of the intact score at three steps: COLLAPSES. Random minus this arm 13 [7, 19]: SPECIFIC. Loss at 1/2/3 steps [0, 7, 8], three minus one 8 [3, 14]: MORE STEPS, MORE LOSS
+  wrong answers that are another number of the same problem (no rule):
+    intact: {'other': 43, 'an earlier result or the start': 16, 'a later result': 1}
+    ablated (mean reset): {'other': 50, 'an earlier result or the start': 19, 'a later result': 1}
+    zero reset (paper's): {'other': 62, 'an earlier result or the start': 9, 'a later result': 3}
+    random: {'other': 47, 'an earlier result or the start': 10, 'a later result': 1}
+
+QWEN: easy sums (a * b) + c
+  intact                            40 of 40   last number right 40, with steps 0, no number 0
+  ablated (mean reset)              40 of 40   last number right 40, with steps 0, no number 0   edit size 0.038
+  zero reset (paper's)              40 of 40   last number right 40, with steps 0, no number 0   edit size 0.054
+  random                            40 of 40   last number right 40, with steps 0, no number 0   edit size 0.116
+  -> ablated (mean reset): keeps 1.00 [1.00, 1.00] of the intact score: HOLDS. Random minus this arm 0 [0, 0]: NOT SPECIFIC
+  -> zero reset (paper's): keeps 1.00 [1.00, 1.00] of the intact score: HOLDS. Random minus this arm 0 [0, 0]: NOT SPECIFIC
+  wrong answers that are another number of the same problem (no rule):
+    intact: {}
+    ablated (mean reset): {}
+    zero reset (paper's): {}
+    random: {}
+
+GEMMA: GSM8K word problems, one number, no steps   [intact score under the floor, not read]
+  intact                            76 of 300   last number right 76, with steps 0, no number 0
+  ablated (mean reset)              29 of 300   last number right 26, with steps 57, no number 6   edit size 0.010
+  zero reset (paper's)               7 of 300   last number right 7, with steps 53, no number 36   edit size 0.011
+  random                            63 of 300   last number right 63, with steps 2, no number 2   edit size 0.023
+  -> ablated (mean reset): keeps 0.38 [0.26, 0.52] of the intact score: COLLAPSES. Random minus this arm 34 [20, 48]: SPECIFIC
+  -> zero reset (paper's): keeps 0.09 [0.03, 0.16] of the intact score: COLLAPSES. Random minus this arm 56 [43, 70]: SPECIFIC
+  by number of steps (no rule):
+    1-2 steps,  96 problems: intact 47, mean 17, zero 5, random 40; ablated keeps 0.36, zero 0.11, random 0.85
+      3 steps,  78 problems: intact 11, mean 5, zero 0, random 12; ablated keeps 0.45, zero 0.00, random 1.09
+     4+ steps, 126 problems: intact 18, mean 7, zero 2, random 11; ablated keeps 0.39, zero 0.11, random 0.61
+  wrong answers that are another number of the same problem (no rule):
+    intact: {'other': 211, 'an earlier result': 13}
+    ablated (mean reset): {'other': 255, 'an earlier result': 10}
+    zero reset (paper's): {'other': 247, 'an earlier result': 10}
+    random: {'other': 220, 'an earlier result': 15}
+
+GEMMA: own word problems   [intact score under the floor, not read]
+  intact                            60  /   21  /    8  of 60 at 1/2/3 steps   last number right 89, with steps 0, no number 0
+  ablated (mean reset)              53  /   11  /    5  of 60 at 1/2/3 steps   last number right 65, with steps 16, no number 1   edit size 0.010
+  zero reset (paper's)              31  /    4  /    5  of 60 at 1/2/3 steps   last number right 39, with steps 33, no number 21   edit size 0.011
+  random                            57  /   13  /    6  of 60 at 1/2/3 steps   last number right 74, with steps 2, no number 0   edit size 0.022
+  -> ablated (mean reset): keeps 0.62 [0.20, 1.50] of the intact score at three steps: FALLS PARTLY. Random minus this arm 1 [-3, 5]: NOT SPECIFIC. Loss at 1/2/3 steps [7, 10, 3], three minus one -4 [-11, 3]: THE SAME AT EVERY DEPTH
+  -> zero reset (paper's): keeps 0.62 [0.14, 2.00] of the intact score at three steps: FALLS PARTLY. Random minus this arm 1 [-6, 7]: NOT SPECIFIC. Loss at 1/2/3 steps [29, 17, 3], three minus one -26 [-37, -16]: UNCLEAR
+  wrong answers that are another number of the same problem (no rule):
+    intact: {'other': 66, 'an earlier result or the start': 22, 'a later result': 3}
+    ablated (mean reset): {'other': 85, 'an earlier result or the start': 20, 'a later result': 5}
+    zero reset (paper's): {'other': 78, 'a later result': 16, 'an earlier result or the start': 25}
+    random: {'other': 77, 'an earlier result or the start': 23, 'a later result': 4}
+
+GEMMA: stories, written
+  intact                            60  /   57  /   55  of 60 at 1/2/3 steps   names the other chain's answer [0, 3, 5]
+  ablated (mean reset)               1  /    0  /    2  of 60 at 1/2/3 steps   names the other chain's answer [0, 0, 0]   edit size 0.010
+  zero reset (paper's)               0  /    0  /    0  of 60 at 1/2/3 steps   names the other chain's answer [0, 0, 0]   edit size 0.011
+  random                            59  /   56  /   52  of 60 at 1/2/3 steps   names the other chain's answer [0, 4, 7]   edit size 0.023
+  zero reset, first token spared     0  /    0  /    0  of 60 at 1/2/3 steps   names the other chain's answer [0, 0, 0]   edit size 0.012
+  -> ablated (mean reset): keeps 0.04 [0.00, 0.09] of the intact score at three steps: COLLAPSES. Random minus this arm 50 [44, 55]: SPECIFIC. Loss at 1/2/3 steps [59, 57, 53], three minus one -6 [-12, -1]: UNCLEAR
+  -> zero reset (paper's): keeps 0.00 [0.00, 0.00] of the intact score at three steps: COLLAPSES. Random minus this arm 52 [46, 57]: SPECIFIC. Loss at 1/2/3 steps [60, 57, 55], three minus one -5 [-10, -1]: UNCLEAR
+
+GEMMA: stories, picked in both orders
+  intact                            60  /   58  /   54  of 60 at 1/2/3 steps
+  ablated (mean reset)              60  /   54  /   31  of 60 at 1/2/3 steps   edit size 0.010
+  zero reset (paper's)              59  /   52  /   39  of 60 at 1/2/3 steps   edit size 0.011
+  random                            60  /   57  /   52  of 60 at 1/2/3 steps   edit size 0.022
+
+GEMMA: sums (a + b) x c + d
+  intact                            37 of 40   last number right 37, with steps 1, no number 0
+  ablated (mean reset)               1 of 40   last number right 1, with steps 11, no number 7   edit size 0.010
+  zero reset (paper's)               0 of 40   last number right 0, with steps 8, no number 8   edit size 0.011
+  random                            15 of 40   last number right 15, with steps 3, no number 0   edit size 0.018
+  zero reset, first token spared     0 of 40   last number right 0, with steps 16, no number 2   edit size 0.012
+  -> ablated (mean reset): keeps 0.03 [0.00, 0.09] of the intact score: COLLAPSES. Random minus this arm 14 [8, 20]: SPECIFIC
+  -> zero reset (paper's): keeps 0.00 [0.00, 0.00] of the intact score: COLLAPSES. Random minus this arm 15 [9, 21]: SPECIFIC
+  wrong answers that are another number of the same problem (no rule):
+    intact: {'other': 2, 'an earlier result': 1}
+    ablated (mean reset): {'other': 27, 'an earlier result': 5}
+    zero reset (paper's): {'other': 32}
+    random: {'other': 15, 'an earlier result': 10}
+    zero reset, first token spared: {'other': 34, 'an earlier result': 4}
+
+GEMMA: easy sums (a * b) + c
+  intact                            40 of 40   last number right 40, with steps 0, no number 0
+  ablated (mean reset)               4 of 40   last number right 4, with steps 11, no number 4   edit size 0.011
+  zero reset (paper's)               0 of 40   last number right 0, with steps 12, no number 10   edit size 0.012
+  random                            22 of 40   last number right 22, with steps 10, no number 0   edit size 0.020
+  zero reset, first token spared     1 of 40   last number right 1, with steps 9, no number 5   edit size 0.014
+  -> ablated (mean reset): keeps 0.10 [0.03, 0.20] of the intact score: COLLAPSES. Random minus this arm 18 [12, 24]: SPECIFIC
+  -> zero reset (paper's): keeps 0.00 [0.00, 0.00] of the intact score: COLLAPSES. Random minus this arm 22 [16, 28]: SPECIFIC
+  wrong answers that are another number of the same problem (no rule):
+    intact: {}
+    ablated (mean reset): {'other': 25, 'an earlier result': 7}
+    zero reset (paper's): {'other': 30}
+    random: {'other': 9, 'an earlier result': 9}
+    zero reset, first token spared: {'other': 33, 'an earlier result': 1}
+
+EDIT SIZES AT THE FIRST TOKEN (edit check, share of the activation's length)
+  qwen: layer 29: zero 0.051 at the first token, 0.078 elsewhere, first token 4 times as long; layer 44: zero 0.044 at the first token, 0.119 elsewhere, first token 3 times as long; layer 59: zero 0.090 at the first token, 0.188 elsewhere, first token 1 times as long
+  gemmaA: layer 24: zero 0.001 at the first token, 0.007 elsewhere, first token 17 times as long; layer 40: zero 0.005 at the first token, 0.032 elsewhere, first token 18 times as long; layer 57: zero 0.003 at the first token, 0.037 elsewhere, first token 8 times as long
+  gemmaB: layer 24: zero 0.001 at the first token, 0.007 elsewhere, first token 17 times as long; layer 40: zero 0.005 at the first token, 0.032 elsewhere, first token 18 times as long; layer 57: zero 0.003 at the first token, 0.037 elsewhere, first token 8 times as long

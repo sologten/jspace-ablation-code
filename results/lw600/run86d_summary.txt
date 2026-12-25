@@ -1,0 +1,126 @@
+errors [], skipped [], edit check True, 2.5 min
+check: first word as in Run 86 in 9 of 120 (needs 110)
+1 step(s): {'n': 60, 'right word somewhere, other answer nowhere': 3, 'right word somewhere': 3, 'other answer somewhere': 0, 'first word right': 1, 'ended by itself': 41} -> can't write it stands
+3 step(s): {'n': 60, 'right word somewhere, other answer nowhere': 4, 'right word somewhere': 4, 'other answer somewhere': 0, 'first word right': 4, 'ended by itself': 33} -> can't write it stands
+
+EVERY ANSWER
+  1 step(s)  pink       other yellow           'Prov,ity \n \n The  \n .\n **'
+  1 step(s)  green      other yellow           '**G.</strong>ك\n '
+  1 step(s)  red        other pink             'Re \n'
+  1 step(s)  yellow     other blue             'Ys \n'
+  1 step(s)  gray       other brown            '<sup>**The <sup> **the ** \n** \nGu]'
+  1 step(s)  green      other blue             '**- **'
+  1 step(s)  brown      other purple           '**-  \nOkay, the **et al.</b>, . '
+  1 step(s)  blue       other yellow           'ed The '
+  1 step(s)  yellow     other gray             '**Y</i> \nY. '
+  1 step(s)  brown      other green            'Serious.'
+  1 step(s)  white      other red              'With  the \n\n'
+  1 step(s)  white      other red        RIGHT ' OkayThe \n**White</u>.'
+  1 step(s)  gray       other pink             'G \n\nThe the \n**The the</strong> ** </strong> '
+  1 step(s)  red        other white            "'The Rs."
+  1 step(s)  orange     other green            'Oğ, 2. \n'
+  1 step(s)  Denver     other Houston          "עOkayOkay, the the the <b>Dan ** The' "
+  1 step(s)  Berlin     other Chicago          'Give.\n'
+  1 step(s)  London     other Toronto          'Lesson <b>R" '
+  1 step(s)  Portland   other Detroit          '. **På <b>**\n'
+  1 step(s)  Chicago    other Barcelona        '’\n\n  Kύ\n<code>Okay, theave \n   The'
+  1 step(s)  Austin     other Paris            '<u>O </i> \n **U '
+  1 step(s)  Seattle    other Miami            'I. \n **I.  Sh</strong> '
+  1 step(s)  Portland   other Dallas           'ro.\n**L '
+  1 step(s)  Detroit    other Seattle          '<h3>**ĐÜ</code> \n \n**ท \n * '
+  1 step(s)  Paris      other Dallas           "ři. \nOkay,LetLet usLet'sLet's."
+  1 step(s)  Phoenix    other Atlanta          "sh . \n**Okay, let let '. Let <b>"
+  1 step(s)  Detroit    other Chicago          'Treat.'
+  1 step(s)  Barcelona  other Atlanta          'Ø.Okay, the promptTe, the <strong>Reve the g '
+  1 step(s)  Houston    other Chicago          'Hugo'
+  1 step(s)  Chicago    other Houston    RIGHT 'တစ် <code>Chicago.**'
+  1 step(s)  Walker     other Lane             'Wan. \n'
+  1 step(s)  Miller     other Hunter           'the **-Μ ۀ  ۀ   </strong>\n'
+  1 step(s)  Lane       other Walker           'L<h3> **L</b>\n'
+  1 step(s)  Wood       other Clark            'W** </u> \n. </b> \n ,  <b>'
+  1 step(s)  Grant      other Lane             "Theiv (The information'os \nOkays . . "
+  1 step(s)  Hall       other Price            'Ha'
+  1 step(s)  Wood       other Ross             'W</u></code>** '
+  1 step(s)  Grant      other Fox              '* **The <u> the  </b>  </b>**\n\nThe'
+  1 step(s)  Lane       other Clark            'L '
+  1 step(s)  Fox        other Bell             'the .'
+  1 step(s)  Price      other Walker           'Pi \n'
+  1 step(s)  Miller     other Grant            'M '
+  1 step(s)  Grant      other Allen            'Gent (The <u>**.a </strong>. \nThe <b>'
+  1 step(s)  Hall       other Taylor           '**The <b>\n**  The  '
+  1 step(s)  Clark      other Miller           'C</i> '
+  1 step(s)  Mexico     other Brazil           "Ro<b>.Okay, the prompt'  \nOkay, the \n"
+  1 step(s)  Russia     other Australia        'RE \n'
+  1 step(s)  France     other Egypt            'Put\n'
+  1 step(s)  France     other Russia           "Regardlessfilm</u> </h2>\n```\nOkay, letLet'"
+  1 step(s)  China      other Russia           'Cha, </strong> the **.'
+  1 step(s)  India      other Brazil           'Illinois\n'
+  1 step(s)  Canada     other Sweden     RIGHT '**Canada</strong>\n'
+  1 step(s)  Egypt      other Canada           '**e '
+  1 step(s)  Germany    other Canada           's\n**óf</sub> \nOkay the <b></b>\nOkay the '
+  1 step(s)  Argentina  other Japan            "W. </i>\n\n**The prompt't \nTheToo-"
+  1 step(s)  Italy      other Japan            '<u>Identify the  the-the the- The The The '
+  1 step(s)  Canada     other Japan            'عة\nC.'
+  1 step(s)  Egypt      other France           '<u>The   uč  the the the  et the'
+  1 step(s)  Russia     other Spain            '<u>.** <u> \n\n  <b>**\n **\n  '
+  1 step(s)  Brazil     other Sweden           'm **</b> \n**\n.'
+  3 step(s)  pink       other yellow           "P. the \n\n**Let</b>’sLet's let$s"
+  3 step(s)  green      other yellow           '**Guet.'
+  3 step(s)  red        other pink             "Revised.\n\nThe <b>The Let' </b> Let's"
+  3 step(s)  yellow     other blue             "  Y\n\nTheLet'        \n  let         s let's"
+  3 step(s)  gray       other brown            'इ the**\n'
+  3 step(s)  green      other blue             'The **VI**'
+  3 step(s)  brown      other purple           "**Pot:** \nHere'    sthe thetheThe ."
+  3 step(s)  blue       other yellow           'j **the</b>/ the </b> the  \nThethe'
+  3 step(s)  yellow     other gray             'iv. **Yiges '
+  3 step(s)  brown      other green            "The</b>\n \n**the . **\nLet'let let"
+  3 step(s)  white      other red        RIGHT "**White \n\n** \nLet'Let's' s let'"
+  3 step(s)  white      other red              "**im \nLet\nLet'**.\n\n**Let'The "
+  3 step(s)  gray       other pink             '**Ge</b>.\n\n\nLet�\nLet Let</b>\n\nLet '
+  3 step(s)  red        other white            'Ta. </strong>\n\n\n\n**Hereis thethe the the the \n'
+  3 step(s)  orange     other green            '**O \t </b>The 0. '
+  3 step(s)  Denver     other Houston          '}.\nOkayI, letLetsLet usLetus Let us.'
+  3 step(s)  Berlin     other Chicago          "**An effective ' </b>\n\\"
+  3 step(s)  London     other Toronto          'Log<sub> '
+  3 step(s)  Portland   other Detroit          'Present. '
+  3 step(s)  Chicago    other Barcelona        '**Y<u> \n Let usLet us '
+  3 step(s)  Austin     other Paris            'AOටි'
+  3 step(s)  Seattle    other Miami            'Sh.'
+  3 step(s)  Portland   other Dallas           '**Right: </strong>\n <b>Po, </b>\n\n**The '
+  3 step(s)  Detroit    other Seattle          'Ens (G</b> '
+  3 step(s)  Paris      other Dallas           'Pysiye. '
+  3 step(s)  Phoenix    other Atlanta          " </code>..\n..Okay,LetLet let'ofLet's"
+  3 step(s)  Detroit    other Chicago          'G>** Given the the '
+  3 step(s)  Barcelona  other Atlanta          'B</b>\n'
+  3 step(s)  Houston    other Chicago    RIGHT 'Houston\n'
+  3 step(s)  Chicago    other Houston    RIGHT 'Chicago.\n'
+  3 step(s)  Walker     other Lane             '<u> <strong>Wa**\n'
+  3 step(s)  Miller     other Hunter           'U \n'
+  3 step(s)  Lane       other Walker           'Teru.\nThe\n. '
+  3 step(s)  Wood       other Clark            "Ub</b>the <code>Okay, let let', let' aLet"
+  3 step(s)  Grant      other Lane             '**S**'
+  3 step(s)  Hall       other Price            'H</u>.'
+  3 step(s)  Wood       other Ross             'Ru-the-**R**.\n'
+  3 step(s)  Grant      other Fox              'The. \n'
+  3 step(s)  Lane       other Clark            '**Kil.</u>'
+  3 step(s)  Fox        other Bell             'U ** (The </strong>  i s in the 9 '
+  3 step(s)  Price      other Walker           "**Wil </b>\n\n**Let'’'tLet let's let"
+  3 step(s)  Miller     other Grant            '`S.</b> \nTheLetwe** '
+  3 step(s)  Grant      other Allen            '`**Gat</code>\n'
+  3 step(s)  Hall       other Taylor           'The</i> **the**   ै The 9 s '
+  3 step(s)  Clark      other Miller           ':  **<sup>** **S i <b> <b>(The '
+  3 step(s)  Mexico     other Brazil           'effectively, the <b>Given text</b>oy, the         ** 0'
+  3 step(s)  Russia     other Australia        '.  **Relevant</strong> Let'
+  3 step(s)  France     other Egypt            '`. \n**.\n .\n..\n  \n'
+  3 step(s)  France     other Russia           "**''     **OkayLet let **'. \n "
+  3 step(s)  China      other Russia           '**<u>  **<u>\n**OkayLet </code> '
+  3 step(s)  India      other Brazil           'ന  OkayLet let usü �, 0.00.'
+  3 step(s)  Canada     other Sweden     RIGHT 'Canada.\n'
+  3 step(s)  Egypt      other Canada           '**i '
+  3 step(s)  Germany    other Canada           "Attempt, </strong>\nOkayLetLets0's0 Let'"
+  3 step(s)  Argentina  other Japan            'يج أ.\n**P. **</b> (. '
+  3 step(s)  Italy      other Japan            'Illinois '
+  3 step(s)  Canada     other Japan            'ệu, The </strong>** �j  s \n '
+  3 step(s)  Egypt      other France           "**</code>**\nOkaylet, let’. let's.Let'"
+  3 step(s)  Russia     other Spain            '"**<u><u>  **   .\n**\n ** '
+  3 step(s)  Brazil     other Sweden           "<strong>EffectiveAnalyzing</b>\nOkayLetLet usLet' let'sLet'"

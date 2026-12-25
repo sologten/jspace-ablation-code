@@ -1,0 +1,2886 @@
+{
+ "version": "run86_problems_v1",
+ "seed": 86,
+ "items": [
+  {
+   "id": "own00_d1",
+   "problem_id": "own00",
+   "kind": "own",
+   "depth": 1,
+   "story": "Hugo has 2 pencils. Olga has twice as many pencils as Hugo. Ben has 2 more pencils than Olga. Rosa has 5 fewer pencils than Ben.",
+   "question": "How many pencils does Olga have?",
+   "answer": "4",
+   "values": [
+    2,
+    4,
+    6,
+    1
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "own00_d2",
+   "problem_id": "own00",
+   "kind": "own",
+   "depth": 2,
+   "story": "Hugo has 2 pencils. Olga has twice as many pencils as Hugo. Ben has 2 more pencils than Olga. Rosa has 5 fewer pencils than Ben.",
+   "question": "How many pencils does Ben have?",
+   "answer": "6",
+   "values": [
+    2,
+    4,
+    6,
+    1
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "own00_d3",
+   "problem_id": "own00",
+   "kind": "own",
+   "depth": 3,
+   "story": "Hugo has 2 pencils. Olga has twice as many pencils as Hugo. Ben has 2 more pencils than Olga. Rosa has 5 fewer pencils than Ben.",
+   "question": "How many pencils does Rosa have?",
+   "answer": "1",
+   "values": [
+    2,
+    4,
+    6,
+    1
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "own01_d1",
+   "problem_id": "own01",
+   "kind": "own",
+   "depth": 1,
+   "story": "Sam has 4 keys. Dan has twice as many keys as Sam. Hugo has 3 fewer keys than Dan. Rosa has 3 fewer keys than Hugo.",
+   "question": "How many keys does Dan have?",
+   "answer": "8",
+   "values": [
+    4,
+    8,
+    5,
+    2
+   ],
+   "signs": "2--"
+  },
+  {
+   "id": "own01_d2",
+   "problem_id": "own01",
+   "kind": "own",
+   "depth": 2,
+   "story": "Sam has 4 keys. Dan has twice as many keys as Sam. Hugo has 3 fewer keys than Dan. Rosa has 3 fewer keys than Hugo.",
+   "question": "How many keys does Hugo have?",
+   "answer": "5",
+   "values": [
+    4,
+    8,
+    5,
+    2
+   ],
+   "signs": "2--"
+  },
+  {
+   "id": "own01_d3",
+   "problem_id": "own01",
+   "kind": "own",
+   "depth": 3,
+   "story": "Sam has 4 keys. Dan has twice as many keys as Sam. Hugo has 3 fewer keys than Dan. Rosa has 3 fewer keys than Hugo.",
+   "question": "How many keys does Rosa have?",
+   "answer": "2",
+   "values": [
+    4,
+    8,
+    5,
+    2
+   ],
+   "signs": "2--"
+  },
+  {
+   "id": "own02_d1",
+   "problem_id": "own02",
+   "kind": "own",
+   "depth": 1,
+   "story": "Jack has 4 pens. Mia has twice as many pens as Jack. Will has 5 fewer pens than Mia. Ana has twice as many pens as Will.",
+   "question": "How many pens does Mia have?",
+   "answer": "8",
+   "values": [
+    4,
+    8,
+    3,
+    6
+   ],
+   "signs": "2-2"
+  },
+  {
+   "id": "own02_d2",
+   "problem_id": "own02",
+   "kind": "own",
+   "depth": 2,
+   "story": "Jack has 4 pens. Mia has twice as many pens as Jack. Will has 5 fewer pens than Mia. Ana has twice as many pens as Will.",
+   "question": "How many pens does Will have?",
+   "answer": "3",
+   "values": [
+    4,
+    8,
+    3,
+    6
+   ],
+   "signs": "2-2"
+  },
+  {
+   "id": "own02_d3",
+   "problem_id": "own02",
+   "kind": "own",
+   "depth": 3,
+   "story": "Jack has 4 pens. Mia has twice as many pens as Jack. Will has 5 fewer pens than Mia. Ana has twice as many pens as Will.",
+   "question": "How many pens does Ana have?",
+   "answer": "6",
+   "values": [
+    4,
+    8,
+    3,
+    6
+   ],
+   "signs": "2-2"
+  },
+  {
+   "id": "own03_d1",
+   "problem_id": "own03",
+   "kind": "own",
+   "depth": 1,
+   "story": "Finn has 7 cookies. Sam has 6 fewer cookies than Finn. Paul has 7 more cookies than Sam. Tina has 3 fewer cookies than Paul.",
+   "question": "How many cookies does Sam have?",
+   "answer": "1",
+   "values": [
+    7,
+    1,
+    8,
+    5
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "own03_d2",
+   "problem_id": "own03",
+   "kind": "own",
+   "depth": 2,
+   "story": "Finn has 7 cookies. Sam has 6 fewer cookies than Finn. Paul has 7 more cookies than Sam. Tina has 3 fewer cookies than Paul.",
+   "question": "How many cookies does Paul have?",
+   "answer": "8",
+   "values": [
+    7,
+    1,
+    8,
+    5
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "own03_d3",
+   "problem_id": "own03",
+   "kind": "own",
+   "depth": 3,
+   "story": "Finn has 7 cookies. Sam has 6 fewer cookies than Finn. Paul has 7 more cookies than Sam. Tina has 3 fewer cookies than Paul.",
+   "question": "How many cookies does Tina have?",
+   "answer": "5",
+   "values": [
+    7,
+    1,
+    8,
+    5
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "own04_d1",
+   "problem_id": "own04",
+   "kind": "own",
+   "depth": 1,
+   "story": "Noah has 4 books. Kate has 3 fewer books than Noah. Olga has twice as many books as Kate. Tina has 4 more books than Olga.",
+   "question": "How many books does Kate have?",
+   "answer": "1",
+   "values": [
+    4,
+    1,
+    2,
+    6
+   ],
+   "signs": "-2+"
+  },
+  {
+   "id": "own04_d2",
+   "problem_id": "own04",
+   "kind": "own",
+   "depth": 2,
+   "story": "Noah has 4 books. Kate has 3 fewer books than Noah. Olga has twice as many books as Kate. Tina has 4 more books than Olga.",
+   "question": "How many books does Olga have?",
+   "answer": "2",
+   "values": [
+    4,
+    1,
+    2,
+    6
+   ],
+   "signs": "-2+"
+  },
+  {
+   "id": "own04_d3",
+   "problem_id": "own04",
+   "kind": "own",
+   "depth": 3,
+   "story": "Noah has 4 books. Kate has 3 fewer books than Noah. Olga has twice as many books as Kate. Tina has 4 more books than Olga.",
+   "question": "How many books does Tina have?",
+   "answer": "6",
+   "values": [
+    4,
+    1,
+    2,
+    6
+   ],
+   "signs": "-2+"
+  },
+  {
+   "id": "own05_d1",
+   "problem_id": "own05",
+   "kind": "own",
+   "depth": 1,
+   "story": "Liam has 3 plums. Jack has twice as many plums as Liam. Tina has 2 fewer plums than Jack. Cara has 3 fewer plums than Tina.",
+   "question": "How many plums does Jack have?",
+   "answer": "6",
+   "values": [
+    3,
+    6,
+    4,
+    1
+   ],
+   "signs": "2--"
+  },
+  {
+   "id": "own05_d2",
+   "problem_id": "own05",
+   "kind": "own",
+   "depth": 2,
+   "story": "Liam has 3 plums. Jack has twice as many plums as Liam. Tina has 2 fewer plums than Jack. Cara has 3 fewer plums than Tina.",
+   "question": "How many plums does Tina have?",
+   "answer": "4",
+   "values": [
+    3,
+    6,
+    4,
+    1
+   ],
+   "signs": "2--"
+  },
+  {
+   "id": "own05_d3",
+   "problem_id": "own05",
+   "kind": "own",
+   "depth": 3,
+   "story": "Liam has 3 plums. Jack has twice as many plums as Liam. Tina has 2 fewer plums than Jack. Cara has 3 fewer plums than Tina.",
+   "question": "How many plums does Cara have?",
+   "answer": "1",
+   "values": [
+    3,
+    6,
+    4,
+    1
+   ],
+   "signs": "2--"
+  },
+  {
+   "id": "own06_d1",
+   "problem_id": "own06",
+   "kind": "own",
+   "depth": 1,
+   "story": "Finn has 2 stickers. Hugo has twice as many stickers as Finn. Iris has twice as many stickers as Hugo. Mia has 3 fewer stickers than Iris.",
+   "question": "How many stickers does Hugo have?",
+   "answer": "4",
+   "values": [
+    2,
+    4,
+    8,
+    5
+   ],
+   "signs": "22-"
+  },
+  {
+   "id": "own06_d2",
+   "problem_id": "own06",
+   "kind": "own",
+   "depth": 2,
+   "story": "Finn has 2 stickers. Hugo has twice as many stickers as Finn. Iris has twice as many stickers as Hugo. Mia has 3 fewer stickers than Iris.",
+   "question": "How many stickers does Iris have?",
+   "answer": "8",
+   "values": [
+    2,
+    4,
+    8,
+    5
+   ],
+   "signs": "22-"
+  },
+  {
+   "id": "own06_d3",
+   "problem_id": "own06",
+   "kind": "own",
+   "depth": 3,
+   "story": "Finn has 2 stickers. Hugo has twice as many stickers as Finn. Iris has twice as many stickers as Hugo. Mia has 3 fewer stickers than Iris.",
+   "question": "How many stickers does Mia have?",
+   "answer": "5",
+   "values": [
+    2,
+    4,
+    8,
+    5
+   ],
+   "signs": "22-"
+  },
+  {
+   "id": "own07_d1",
+   "problem_id": "own07",
+   "kind": "own",
+   "depth": 1,
+   "story": "Rosa has 6 coins. Will has 2 fewer coins than Rosa. Olga has 3 more coins than Will. Jack has 2 fewer coins than Olga.",
+   "question": "How many coins does Will have?",
+   "answer": "4",
+   "values": [
+    6,
+    4,
+    7,
+    5
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "own07_d2",
+   "problem_id": "own07",
+   "kind": "own",
+   "depth": 2,
+   "story": "Rosa has 6 coins. Will has 2 fewer coins than Rosa. Olga has 3 more coins than Will. Jack has 2 fewer coins than Olga.",
+   "question": "How many coins does Olga have?",
+   "answer": "7",
+   "values": [
+    6,
+    4,
+    7,
+    5
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "own07_d3",
+   "problem_id": "own07",
+   "kind": "own",
+   "depth": 3,
+   "story": "Rosa has 6 coins. Will has 2 fewer coins than Rosa. Olga has 3 more coins than Will. Jack has 2 fewer coins than Olga.",
+   "question": "How many coins does Jack have?",
+   "answer": "5",
+   "values": [
+    6,
+    4,
+    7,
+    5
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "own08_d1",
+   "problem_id": "own08",
+   "kind": "own",
+   "depth": 1,
+   "story": "Sam has 4 shells. Noah has twice as many shells as Sam. Hugo has 7 fewer shells than Noah. Finn has 4 more shells than Hugo.",
+   "question": "How many shells does Noah have?",
+   "answer": "8",
+   "values": [
+    4,
+    8,
+    1,
+    5
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "own08_d2",
+   "problem_id": "own08",
+   "kind": "own",
+   "depth": 2,
+   "story": "Sam has 4 shells. Noah has twice as many shells as Sam. Hugo has 7 fewer shells than Noah. Finn has 4 more shells than Hugo.",
+   "question": "How many shells does Hugo have?",
+   "answer": "1",
+   "values": [
+    4,
+    8,
+    1,
+    5
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "own08_d3",
+   "problem_id": "own08",
+   "kind": "own",
+   "depth": 3,
+   "story": "Sam has 4 shells. Noah has twice as many shells as Sam. Hugo has 7 fewer shells than Noah. Finn has 4 more shells than Hugo.",
+   "question": "How many shells does Finn have?",
+   "answer": "5",
+   "values": [
+    4,
+    8,
+    1,
+    5
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "own09_d1",
+   "problem_id": "own09",
+   "kind": "own",
+   "depth": 1,
+   "story": "Kate has 7 cards. Iris has 6 fewer cards than Kate. Cara has 7 more cards than Iris. Ana has 5 fewer cards than Cara.",
+   "question": "How many cards does Iris have?",
+   "answer": "1",
+   "values": [
+    7,
+    1,
+    8,
+    3
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "own09_d2",
+   "problem_id": "own09",
+   "kind": "own",
+   "depth": 2,
+   "story": "Kate has 7 cards. Iris has 6 fewer cards than Kate. Cara has 7 more cards than Iris. Ana has 5 fewer cards than Cara.",
+   "question": "How many cards does Cara have?",
+   "answer": "8",
+   "values": [
+    7,
+    1,
+    8,
+    3
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "own09_d3",
+   "problem_id": "own09",
+   "kind": "own",
+   "depth": 3,
+   "story": "Kate has 7 cards. Iris has 6 fewer cards than Kate. Cara has 7 more cards than Iris. Ana has 5 fewer cards than Cara.",
+   "question": "How many cards does Ana have?",
+   "answer": "3",
+   "values": [
+    7,
+    1,
+    8,
+    3
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "own10_d1",
+   "problem_id": "own10",
+   "kind": "own",
+   "depth": 1,
+   "story": "Dan has 5 apples. Kate has 2 more apples than Dan. Ana has 3 fewer apples than Kate. Mia has twice as many apples as Ana.",
+   "question": "How many apples does Kate have?",
+   "answer": "7",
+   "values": [
+    5,
+    7,
+    4,
+    8
+   ],
+   "signs": "+-2"
+  },
+  {
+   "id": "own10_d2",
+   "problem_id": "own10",
+   "kind": "own",
+   "depth": 2,
+   "story": "Dan has 5 apples. Kate has 2 more apples than Dan. Ana has 3 fewer apples than Kate. Mia has twice as many apples as Ana.",
+   "question": "How many apples does Ana have?",
+   "answer": "4",
+   "values": [
+    5,
+    7,
+    4,
+    8
+   ],
+   "signs": "+-2"
+  },
+  {
+   "id": "own10_d3",
+   "problem_id": "own10",
+   "kind": "own",
+   "depth": 3,
+   "story": "Dan has 5 apples. Kate has 2 more apples than Dan. Ana has 3 fewer apples than Kate. Mia has twice as many apples as Ana.",
+   "question": "How many apples does Mia have?",
+   "answer": "8",
+   "values": [
+    5,
+    7,
+    4,
+    8
+   ],
+   "signs": "+-2"
+  },
+  {
+   "id": "own11_d1",
+   "problem_id": "own11",
+   "kind": "own",
+   "depth": 1,
+   "story": "Rosa has 2 buttons. Hugo has 5 more buttons than Rosa. Sam has 6 fewer buttons than Hugo. Ben has 2 more buttons than Sam.",
+   "question": "How many buttons does Hugo have?",
+   "answer": "7",
+   "values": [
+    2,
+    7,
+    1,
+    3
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "own11_d2",
+   "problem_id": "own11",
+   "kind": "own",
+   "depth": 2,
+   "story": "Rosa has 2 buttons. Hugo has 5 more buttons than Rosa. Sam has 6 fewer buttons than Hugo. Ben has 2 more buttons than Sam.",
+   "question": "How many buttons does Sam have?",
+   "answer": "1",
+   "values": [
+    2,
+    7,
+    1,
+    3
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "own11_d3",
+   "problem_id": "own11",
+   "kind": "own",
+   "depth": 3,
+   "story": "Rosa has 2 buttons. Hugo has 5 more buttons than Rosa. Sam has 6 fewer buttons than Hugo. Ben has 2 more buttons than Sam.",
+   "question": "How many buttons does Ben have?",
+   "answer": "3",
+   "values": [
+    2,
+    7,
+    1,
+    3
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "own12_d1",
+   "problem_id": "own12",
+   "kind": "own",
+   "depth": 1,
+   "story": "Rosa has 3 marbles. Dan has 5 more marbles than Rosa. Gina has 7 fewer marbles than Dan. Paul has twice as many marbles as Gina.",
+   "question": "How many marbles does Dan have?",
+   "answer": "8",
+   "values": [
+    3,
+    8,
+    1,
+    2
+   ],
+   "signs": "+-2"
+  },
+  {
+   "id": "own12_d2",
+   "problem_id": "own12",
+   "kind": "own",
+   "depth": 2,
+   "story": "Rosa has 3 marbles. Dan has 5 more marbles than Rosa. Gina has 7 fewer marbles than Dan. Paul has twice as many marbles as Gina.",
+   "question": "How many marbles does Gina have?",
+   "answer": "1",
+   "values": [
+    3,
+    8,
+    1,
+    2
+   ],
+   "signs": "+-2"
+  },
+  {
+   "id": "own12_d3",
+   "problem_id": "own12",
+   "kind": "own",
+   "depth": 3,
+   "story": "Rosa has 3 marbles. Dan has 5 more marbles than Rosa. Gina has 7 fewer marbles than Dan. Paul has twice as many marbles as Gina.",
+   "question": "How many marbles does Paul have?",
+   "answer": "2",
+   "values": [
+    3,
+    8,
+    1,
+    2
+   ],
+   "signs": "+-2"
+  },
+  {
+   "id": "own13_d1",
+   "problem_id": "own13",
+   "kind": "own",
+   "depth": 1,
+   "story": "Ella has 3 stamps. Jack has 5 more stamps than Ella. Iris has 7 fewer stamps than Jack. Rosa has 5 more stamps than Iris.",
+   "question": "How many stamps does Jack have?",
+   "answer": "8",
+   "values": [
+    3,
+    8,
+    1,
+    6
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "own13_d2",
+   "problem_id": "own13",
+   "kind": "own",
+   "depth": 2,
+   "story": "Ella has 3 stamps. Jack has 5 more stamps than Ella. Iris has 7 fewer stamps than Jack. Rosa has 5 more stamps than Iris.",
+   "question": "How many stamps does Iris have?",
+   "answer": "1",
+   "values": [
+    3,
+    8,
+    1,
+    6
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "own13_d3",
+   "problem_id": "own13",
+   "kind": "own",
+   "depth": 3,
+   "story": "Ella has 3 stamps. Jack has 5 more stamps than Ella. Iris has 7 fewer stamps than Jack. Rosa has 5 more stamps than Iris.",
+   "question": "How many stamps does Rosa have?",
+   "answer": "6",
+   "values": [
+    3,
+    8,
+    1,
+    6
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "own14_d1",
+   "problem_id": "own14",
+   "kind": "own",
+   "depth": 1,
+   "story": "Olga has 3 balloons. Jack has 3 more balloons than Olga. Hugo has 2 fewer balloons than Jack. Iris has twice as many balloons as Hugo.",
+   "question": "How many balloons does Jack have?",
+   "answer": "6",
+   "values": [
+    3,
+    6,
+    4,
+    8
+   ],
+   "signs": "+-2"
+  },
+  {
+   "id": "own14_d2",
+   "problem_id": "own14",
+   "kind": "own",
+   "depth": 2,
+   "story": "Olga has 3 balloons. Jack has 3 more balloons than Olga. Hugo has 2 fewer balloons than Jack. Iris has twice as many balloons as Hugo.",
+   "question": "How many balloons does Hugo have?",
+   "answer": "4",
+   "values": [
+    3,
+    6,
+    4,
+    8
+   ],
+   "signs": "+-2"
+  },
+  {
+   "id": "own14_d3",
+   "problem_id": "own14",
+   "kind": "own",
+   "depth": 3,
+   "story": "Olga has 3 balloons. Jack has 3 more balloons than Olga. Hugo has 2 fewer balloons than Jack. Iris has twice as many balloons as Hugo.",
+   "question": "How many balloons does Iris have?",
+   "answer": "8",
+   "values": [
+    3,
+    6,
+    4,
+    8
+   ],
+   "signs": "+-2"
+  },
+  {
+   "id": "price00_d1",
+   "problem_id": "price00",
+   "kind": "price",
+   "depth": 1,
+   "story": "A lamp costs $7. A toy costs $3 less than a lamp. A hat costs twice as much as a toy. A cup costs $3 less than a hat.",
+   "question": "How many dollars does a toy cost?",
+   "answer": "4",
+   "values": [
+    7,
+    4,
+    8,
+    5
+   ],
+   "signs": "-2-"
+  },
+  {
+   "id": "price00_d2",
+   "problem_id": "price00",
+   "kind": "price",
+   "depth": 2,
+   "story": "A lamp costs $7. A toy costs $3 less than a lamp. A hat costs twice as much as a toy. A cup costs $3 less than a hat.",
+   "question": "How many dollars does a hat cost?",
+   "answer": "8",
+   "values": [
+    7,
+    4,
+    8,
+    5
+   ],
+   "signs": "-2-"
+  },
+  {
+   "id": "price00_d3",
+   "problem_id": "price00",
+   "kind": "price",
+   "depth": 3,
+   "story": "A lamp costs $7. A toy costs $3 less than a lamp. A hat costs twice as much as a toy. A cup costs $3 less than a hat.",
+   "question": "How many dollars does a cup cost?",
+   "answer": "5",
+   "values": [
+    7,
+    4,
+    8,
+    5
+   ],
+   "signs": "-2-"
+  },
+  {
+   "id": "price01_d1",
+   "problem_id": "price01",
+   "kind": "price",
+   "depth": 1,
+   "story": "A hat costs $7. A pen costs $5 less than a hat. A plant costs twice as much as a pen. A scarf costs twice as much as a plant.",
+   "question": "How many dollars does a pen cost?",
+   "answer": "2",
+   "values": [
+    7,
+    2,
+    4,
+    8
+   ],
+   "signs": "-22"
+  },
+  {
+   "id": "price01_d2",
+   "problem_id": "price01",
+   "kind": "price",
+   "depth": 2,
+   "story": "A hat costs $7. A pen costs $5 less than a hat. A plant costs twice as much as a pen. A scarf costs twice as much as a plant.",
+   "question": "How many dollars does a plant cost?",
+   "answer": "4",
+   "values": [
+    7,
+    2,
+    4,
+    8
+   ],
+   "signs": "-22"
+  },
+  {
+   "id": "price01_d3",
+   "problem_id": "price01",
+   "kind": "price",
+   "depth": 3,
+   "story": "A hat costs $7. A pen costs $5 less than a hat. A plant costs twice as much as a pen. A scarf costs twice as much as a plant.",
+   "question": "How many dollars does a scarf cost?",
+   "answer": "8",
+   "values": [
+    7,
+    2,
+    4,
+    8
+   ],
+   "signs": "-22"
+  },
+  {
+   "id": "price02_d1",
+   "problem_id": "price02",
+   "kind": "price",
+   "depth": 1,
+   "story": "A kite costs $4. A scarf costs twice as much as a kite. A plant costs $7 less than a scarf. A mug costs $5 more than a plant.",
+   "question": "How many dollars does a scarf cost?",
+   "answer": "8",
+   "values": [
+    4,
+    8,
+    1,
+    6
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "price02_d2",
+   "problem_id": "price02",
+   "kind": "price",
+   "depth": 2,
+   "story": "A kite costs $4. A scarf costs twice as much as a kite. A plant costs $7 less than a scarf. A mug costs $5 more than a plant.",
+   "question": "How many dollars does a plant cost?",
+   "answer": "1",
+   "values": [
+    4,
+    8,
+    1,
+    6
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "price02_d3",
+   "problem_id": "price02",
+   "kind": "price",
+   "depth": 3,
+   "story": "A kite costs $4. A scarf costs twice as much as a kite. A plant costs $7 less than a scarf. A mug costs $5 more than a plant.",
+   "question": "How many dollars does a mug cost?",
+   "answer": "6",
+   "values": [
+    4,
+    8,
+    1,
+    6
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "price03_d1",
+   "problem_id": "price03",
+   "kind": "price",
+   "depth": 1,
+   "story": "A brush costs $2. A toy costs twice as much as a brush. A torch costs twice as much as a toy. A lamp costs $5 less than a torch.",
+   "question": "How many dollars does a toy cost?",
+   "answer": "4",
+   "values": [
+    2,
+    4,
+    8,
+    3
+   ],
+   "signs": "22-"
+  },
+  {
+   "id": "price03_d2",
+   "problem_id": "price03",
+   "kind": "price",
+   "depth": 2,
+   "story": "A brush costs $2. A toy costs twice as much as a brush. A torch costs twice as much as a toy. A lamp costs $5 less than a torch.",
+   "question": "How many dollars does a torch cost?",
+   "answer": "8",
+   "values": [
+    2,
+    4,
+    8,
+    3
+   ],
+   "signs": "22-"
+  },
+  {
+   "id": "price03_d3",
+   "problem_id": "price03",
+   "kind": "price",
+   "depth": 3,
+   "story": "A brush costs $2. A toy costs twice as much as a brush. A torch costs twice as much as a toy. A lamp costs $5 less than a torch.",
+   "question": "How many dollars does a lamp cost?",
+   "answer": "3",
+   "values": [
+    2,
+    4,
+    8,
+    3
+   ],
+   "signs": "22-"
+  },
+  {
+   "id": "price04_d1",
+   "problem_id": "price04",
+   "kind": "price",
+   "depth": 1,
+   "story": "A pen costs $5. A bag costs $3 less than a pen. A mug costs twice as much as a bag. A hat costs twice as much as a mug.",
+   "question": "How many dollars does a bag cost?",
+   "answer": "2",
+   "values": [
+    5,
+    2,
+    4,
+    8
+   ],
+   "signs": "-22"
+  },
+  {
+   "id": "price04_d2",
+   "problem_id": "price04",
+   "kind": "price",
+   "depth": 2,
+   "story": "A pen costs $5. A bag costs $3 less than a pen. A mug costs twice as much as a bag. A hat costs twice as much as a mug.",
+   "question": "How many dollars does a mug cost?",
+   "answer": "4",
+   "values": [
+    5,
+    2,
+    4,
+    8
+   ],
+   "signs": "-22"
+  },
+  {
+   "id": "price04_d3",
+   "problem_id": "price04",
+   "kind": "price",
+   "depth": 3,
+   "story": "A pen costs $5. A bag costs $3 less than a pen. A mug costs twice as much as a bag. A hat costs twice as much as a mug.",
+   "question": "How many dollars does a hat cost?",
+   "answer": "8",
+   "values": [
+    5,
+    2,
+    4,
+    8
+   ],
+   "signs": "-22"
+  },
+  {
+   "id": "price05_d1",
+   "problem_id": "price05",
+   "kind": "price",
+   "depth": 1,
+   "story": "A hat costs $4. A lamp costs $3 less than a hat. A plant costs twice as much as a lamp. A comb costs $3 more than a plant.",
+   "question": "How many dollars does a lamp cost?",
+   "answer": "1",
+   "values": [
+    4,
+    1,
+    2,
+    5
+   ],
+   "signs": "-2+"
+  },
+  {
+   "id": "price05_d2",
+   "problem_id": "price05",
+   "kind": "price",
+   "depth": 2,
+   "story": "A hat costs $4. A lamp costs $3 less than a hat. A plant costs twice as much as a lamp. A comb costs $3 more than a plant.",
+   "question": "How many dollars does a plant cost?",
+   "answer": "2",
+   "values": [
+    4,
+    1,
+    2,
+    5
+   ],
+   "signs": "-2+"
+  },
+  {
+   "id": "price05_d3",
+   "problem_id": "price05",
+   "kind": "price",
+   "depth": 3,
+   "story": "A hat costs $4. A lamp costs $3 less than a hat. A plant costs twice as much as a lamp. A comb costs $3 more than a plant.",
+   "question": "How many dollars does a comb cost?",
+   "answer": "5",
+   "values": [
+    4,
+    1,
+    2,
+    5
+   ],
+   "signs": "-2+"
+  },
+  {
+   "id": "price06_d1",
+   "problem_id": "price06",
+   "kind": "price",
+   "depth": 1,
+   "story": "A mug costs $4. A scarf costs twice as much as a mug. A book costs $7 less than a scarf. A lamp costs twice as much as a book.",
+   "question": "How many dollars does a scarf cost?",
+   "answer": "8",
+   "values": [
+    4,
+    8,
+    1,
+    2
+   ],
+   "signs": "2-2"
+  },
+  {
+   "id": "price06_d2",
+   "problem_id": "price06",
+   "kind": "price",
+   "depth": 2,
+   "story": "A mug costs $4. A scarf costs twice as much as a mug. A book costs $7 less than a scarf. A lamp costs twice as much as a book.",
+   "question": "How many dollars does a book cost?",
+   "answer": "1",
+   "values": [
+    4,
+    8,
+    1,
+    2
+   ],
+   "signs": "2-2"
+  },
+  {
+   "id": "price06_d3",
+   "problem_id": "price06",
+   "kind": "price",
+   "depth": 3,
+   "story": "A mug costs $4. A scarf costs twice as much as a mug. A book costs $7 less than a scarf. A lamp costs twice as much as a book.",
+   "question": "How many dollars does a lamp cost?",
+   "answer": "2",
+   "values": [
+    4,
+    8,
+    1,
+    2
+   ],
+   "signs": "2-2"
+  },
+  {
+   "id": "price07_d1",
+   "problem_id": "price07",
+   "kind": "price",
+   "depth": 1,
+   "story": "A ball costs $7. A kite costs $2 more than a ball. A torch costs $4 less than a kite. A lamp costs $2 less than a torch.",
+   "question": "How many dollars does a kite cost?",
+   "answer": "9",
+   "values": [
+    7,
+    9,
+    5,
+    3
+   ],
+   "signs": "+--"
+  },
+  {
+   "id": "price07_d2",
+   "problem_id": "price07",
+   "kind": "price",
+   "depth": 2,
+   "story": "A ball costs $7. A kite costs $2 more than a ball. A torch costs $4 less than a kite. A lamp costs $2 less than a torch.",
+   "question": "How many dollars does a torch cost?",
+   "answer": "5",
+   "values": [
+    7,
+    9,
+    5,
+    3
+   ],
+   "signs": "+--"
+  },
+  {
+   "id": "price07_d3",
+   "problem_id": "price07",
+   "kind": "price",
+   "depth": 3,
+   "story": "A ball costs $7. A kite costs $2 more than a ball. A torch costs $4 less than a kite. A lamp costs $2 less than a torch.",
+   "question": "How many dollars does a lamp cost?",
+   "answer": "3",
+   "values": [
+    7,
+    9,
+    5,
+    3
+   ],
+   "signs": "+--"
+  },
+  {
+   "id": "price08_d1",
+   "problem_id": "price08",
+   "kind": "price",
+   "depth": 1,
+   "story": "A book costs $7. A plant costs $6 less than a book. A torch costs $4 more than a plant. A comb costs $3 less than a torch.",
+   "question": "How many dollars does a plant cost?",
+   "answer": "1",
+   "values": [
+    7,
+    1,
+    5,
+    2
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "price08_d2",
+   "problem_id": "price08",
+   "kind": "price",
+   "depth": 2,
+   "story": "A book costs $7. A plant costs $6 less than a book. A torch costs $4 more than a plant. A comb costs $3 less than a torch.",
+   "question": "How many dollars does a torch cost?",
+   "answer": "5",
+   "values": [
+    7,
+    1,
+    5,
+    2
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "price08_d3",
+   "problem_id": "price08",
+   "kind": "price",
+   "depth": 3,
+   "story": "A book costs $7. A plant costs $6 less than a book. A torch costs $4 more than a plant. A comb costs $3 less than a torch.",
+   "question": "How many dollars does a comb cost?",
+   "answer": "2",
+   "values": [
+    7,
+    1,
+    5,
+    2
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "price09_d1",
+   "problem_id": "price09",
+   "kind": "price",
+   "depth": 1,
+   "story": "A lamp costs $2. A pen costs $5 more than a lamp. A brush costs $2 more than a pen. A kite costs $3 less than a brush.",
+   "question": "How many dollars does a pen cost?",
+   "answer": "7",
+   "values": [
+    2,
+    7,
+    9,
+    6
+   ],
+   "signs": "++-"
+  },
+  {
+   "id": "price09_d2",
+   "problem_id": "price09",
+   "kind": "price",
+   "depth": 2,
+   "story": "A lamp costs $2. A pen costs $5 more than a lamp. A brush costs $2 more than a pen. A kite costs $3 less than a brush.",
+   "question": "How many dollars does a brush cost?",
+   "answer": "9",
+   "values": [
+    2,
+    7,
+    9,
+    6
+   ],
+   "signs": "++-"
+  },
+  {
+   "id": "price09_d3",
+   "problem_id": "price09",
+   "kind": "price",
+   "depth": 3,
+   "story": "A lamp costs $2. A pen costs $5 more than a lamp. A brush costs $2 more than a pen. A kite costs $3 less than a brush.",
+   "question": "How many dollars does a kite cost?",
+   "answer": "6",
+   "values": [
+    2,
+    7,
+    9,
+    6
+   ],
+   "signs": "++-"
+  },
+  {
+   "id": "price10_d1",
+   "problem_id": "price10",
+   "kind": "price",
+   "depth": 1,
+   "story": "A torch costs $3. A book costs twice as much as a torch. A lamp costs $2 less than a book. A scarf costs $5 more than a lamp.",
+   "question": "How many dollars does a book cost?",
+   "answer": "6",
+   "values": [
+    3,
+    6,
+    4,
+    9
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "price10_d2",
+   "problem_id": "price10",
+   "kind": "price",
+   "depth": 2,
+   "story": "A torch costs $3. A book costs twice as much as a torch. A lamp costs $2 less than a book. A scarf costs $5 more than a lamp.",
+   "question": "How many dollars does a lamp cost?",
+   "answer": "4",
+   "values": [
+    3,
+    6,
+    4,
+    9
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "price10_d3",
+   "problem_id": "price10",
+   "kind": "price",
+   "depth": 3,
+   "story": "A torch costs $3. A book costs twice as much as a torch. A lamp costs $2 less than a book. A scarf costs $5 more than a lamp.",
+   "question": "How many dollars does a scarf cost?",
+   "answer": "9",
+   "values": [
+    3,
+    6,
+    4,
+    9
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "price11_d1",
+   "problem_id": "price11",
+   "kind": "price",
+   "depth": 1,
+   "story": "A hat costs $3. A bag costs twice as much as a hat. A cup costs $2 more than a bag. A comb costs $3 less than a cup.",
+   "question": "How many dollars does a bag cost?",
+   "answer": "6",
+   "values": [
+    3,
+    6,
+    8,
+    5
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "price11_d2",
+   "problem_id": "price11",
+   "kind": "price",
+   "depth": 2,
+   "story": "A hat costs $3. A bag costs twice as much as a hat. A cup costs $2 more than a bag. A comb costs $3 less than a cup.",
+   "question": "How many dollars does a cup cost?",
+   "answer": "8",
+   "values": [
+    3,
+    6,
+    8,
+    5
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "price11_d3",
+   "problem_id": "price11",
+   "kind": "price",
+   "depth": 3,
+   "story": "A hat costs $3. A bag costs twice as much as a hat. A cup costs $2 more than a bag. A comb costs $3 less than a cup.",
+   "question": "How many dollars does a comb cost?",
+   "answer": "5",
+   "values": [
+    3,
+    6,
+    8,
+    5
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "price12_d1",
+   "problem_id": "price12",
+   "kind": "price",
+   "depth": 1,
+   "story": "A torch costs $4. A mug costs twice as much as a torch. A pen costs $5 less than a mug. A lamp costs $4 more than a pen.",
+   "question": "How many dollars does a mug cost?",
+   "answer": "8",
+   "values": [
+    4,
+    8,
+    3,
+    7
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "price12_d2",
+   "problem_id": "price12",
+   "kind": "price",
+   "depth": 2,
+   "story": "A torch costs $4. A mug costs twice as much as a torch. A pen costs $5 less than a mug. A lamp costs $4 more than a pen.",
+   "question": "How many dollars does a pen cost?",
+   "answer": "3",
+   "values": [
+    4,
+    8,
+    3,
+    7
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "price12_d3",
+   "problem_id": "price12",
+   "kind": "price",
+   "depth": 3,
+   "story": "A torch costs $4. A mug costs twice as much as a torch. A pen costs $5 less than a mug. A lamp costs $4 more than a pen.",
+   "question": "How many dollars does a lamp cost?",
+   "answer": "7",
+   "values": [
+    4,
+    8,
+    3,
+    7
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "price13_d1",
+   "problem_id": "price13",
+   "kind": "price",
+   "depth": 1,
+   "story": "A toy costs $9. A ball costs $7 less than a toy. A pen costs twice as much as a ball. A kite costs twice as much as a pen.",
+   "question": "How many dollars does a ball cost?",
+   "answer": "2",
+   "values": [
+    9,
+    2,
+    4,
+    8
+   ],
+   "signs": "-22"
+  },
+  {
+   "id": "price13_d2",
+   "problem_id": "price13",
+   "kind": "price",
+   "depth": 2,
+   "story": "A toy costs $9. A ball costs $7 less than a toy. A pen costs twice as much as a ball. A kite costs twice as much as a pen.",
+   "question": "How many dollars does a pen cost?",
+   "answer": "4",
+   "values": [
+    9,
+    2,
+    4,
+    8
+   ],
+   "signs": "-22"
+  },
+  {
+   "id": "price13_d3",
+   "problem_id": "price13",
+   "kind": "price",
+   "depth": 3,
+   "story": "A toy costs $9. A ball costs $7 less than a toy. A pen costs twice as much as a ball. A kite costs twice as much as a pen.",
+   "question": "How many dollars does a kite cost?",
+   "answer": "8",
+   "values": [
+    9,
+    2,
+    4,
+    8
+   ],
+   "signs": "-22"
+  },
+  {
+   "id": "price14_d1",
+   "problem_id": "price14",
+   "kind": "price",
+   "depth": 1,
+   "story": "A hat costs $5. A pen costs $2 less than a hat. A scarf costs twice as much as a pen. A brush costs $2 more than a scarf.",
+   "question": "How many dollars does a pen cost?",
+   "answer": "3",
+   "values": [
+    5,
+    3,
+    6,
+    8
+   ],
+   "signs": "-2+"
+  },
+  {
+   "id": "price14_d2",
+   "problem_id": "price14",
+   "kind": "price",
+   "depth": 2,
+   "story": "A hat costs $5. A pen costs $2 less than a hat. A scarf costs twice as much as a pen. A brush costs $2 more than a scarf.",
+   "question": "How many dollars does a scarf cost?",
+   "answer": "6",
+   "values": [
+    5,
+    3,
+    6,
+    8
+   ],
+   "signs": "-2+"
+  },
+  {
+   "id": "price14_d3",
+   "problem_id": "price14",
+   "kind": "price",
+   "depth": 3,
+   "story": "A hat costs $5. A pen costs $2 less than a hat. A scarf costs twice as much as a pen. A brush costs $2 more than a scarf.",
+   "question": "How many dollars does a brush cost?",
+   "answer": "8",
+   "values": [
+    5,
+    3,
+    6,
+    8
+   ],
+   "signs": "-2+"
+  },
+  {
+   "id": "rope00_d1",
+   "problem_id": "rope00",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The pink rope is 2 meters long. The white rope is 4 meters longer than the pink rope. The black rope is 2 meters longer than the white rope. The green rope is 5 meters shorter than the black rope.",
+   "question": "How many meters long is the white rope?",
+   "answer": "6",
+   "values": [
+    2,
+    6,
+    8,
+    3
+   ],
+   "signs": "++-"
+  },
+  {
+   "id": "rope00_d2",
+   "problem_id": "rope00",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The pink rope is 2 meters long. The white rope is 4 meters longer than the pink rope. The black rope is 2 meters longer than the white rope. The green rope is 5 meters shorter than the black rope.",
+   "question": "How many meters long is the black rope?",
+   "answer": "8",
+   "values": [
+    2,
+    6,
+    8,
+    3
+   ],
+   "signs": "++-"
+  },
+  {
+   "id": "rope00_d3",
+   "problem_id": "rope00",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The pink rope is 2 meters long. The white rope is 4 meters longer than the pink rope. The black rope is 2 meters longer than the white rope. The green rope is 5 meters shorter than the black rope.",
+   "question": "How many meters long is the green rope?",
+   "answer": "3",
+   "values": [
+    2,
+    6,
+    8,
+    3
+   ],
+   "signs": "++-"
+  },
+  {
+   "id": "rope01_d1",
+   "problem_id": "rope01",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The blue rope is 3 meters long. The gray rope is 4 meters longer than the blue rope. The pink rope is 6 meters shorter than the gray rope. The green rope is twice as long as the pink rope.",
+   "question": "How many meters long is the gray rope?",
+   "answer": "7",
+   "values": [
+    3,
+    7,
+    1,
+    2
+   ],
+   "signs": "+-2"
+  },
+  {
+   "id": "rope01_d2",
+   "problem_id": "rope01",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The blue rope is 3 meters long. The gray rope is 4 meters longer than the blue rope. The pink rope is 6 meters shorter than the gray rope. The green rope is twice as long as the pink rope.",
+   "question": "How many meters long is the pink rope?",
+   "answer": "1",
+   "values": [
+    3,
+    7,
+    1,
+    2
+   ],
+   "signs": "+-2"
+  },
+  {
+   "id": "rope01_d3",
+   "problem_id": "rope01",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The blue rope is 3 meters long. The gray rope is 4 meters longer than the blue rope. The pink rope is 6 meters shorter than the gray rope. The green rope is twice as long as the pink rope.",
+   "question": "How many meters long is the green rope?",
+   "answer": "2",
+   "values": [
+    3,
+    7,
+    1,
+    2
+   ],
+   "signs": "+-2"
+  },
+  {
+   "id": "rope02_d1",
+   "problem_id": "rope02",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The purple rope is 8 meters long. The red rope is 5 meters shorter than the purple rope. The green rope is twice as long as the red rope. The white rope is 5 meters shorter than the green rope.",
+   "question": "How many meters long is the red rope?",
+   "answer": "3",
+   "values": [
+    8,
+    3,
+    6,
+    1
+   ],
+   "signs": "-2-"
+  },
+  {
+   "id": "rope02_d2",
+   "problem_id": "rope02",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The purple rope is 8 meters long. The red rope is 5 meters shorter than the purple rope. The green rope is twice as long as the red rope. The white rope is 5 meters shorter than the green rope.",
+   "question": "How many meters long is the green rope?",
+   "answer": "6",
+   "values": [
+    8,
+    3,
+    6,
+    1
+   ],
+   "signs": "-2-"
+  },
+  {
+   "id": "rope02_d3",
+   "problem_id": "rope02",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The purple rope is 8 meters long. The red rope is 5 meters shorter than the purple rope. The green rope is twice as long as the red rope. The white rope is 5 meters shorter than the green rope.",
+   "question": "How many meters long is the white rope?",
+   "answer": "1",
+   "values": [
+    8,
+    3,
+    6,
+    1
+   ],
+   "signs": "-2-"
+  },
+  {
+   "id": "rope03_d1",
+   "problem_id": "rope03",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The blue rope is 9 meters long. The brown rope is 5 meters shorter than the blue rope. The pink rope is twice as long as the brown rope. The purple rope is 2 meters shorter than the pink rope.",
+   "question": "How many meters long is the brown rope?",
+   "answer": "4",
+   "values": [
+    9,
+    4,
+    8,
+    6
+   ],
+   "signs": "-2-"
+  },
+  {
+   "id": "rope03_d2",
+   "problem_id": "rope03",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The blue rope is 9 meters long. The brown rope is 5 meters shorter than the blue rope. The pink rope is twice as long as the brown rope. The purple rope is 2 meters shorter than the pink rope.",
+   "question": "How many meters long is the pink rope?",
+   "answer": "8",
+   "values": [
+    9,
+    4,
+    8,
+    6
+   ],
+   "signs": "-2-"
+  },
+  {
+   "id": "rope03_d3",
+   "problem_id": "rope03",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The blue rope is 9 meters long. The brown rope is 5 meters shorter than the blue rope. The pink rope is twice as long as the brown rope. The purple rope is 2 meters shorter than the pink rope.",
+   "question": "How many meters long is the purple rope?",
+   "answer": "6",
+   "values": [
+    9,
+    4,
+    8,
+    6
+   ],
+   "signs": "-2-"
+  },
+  {
+   "id": "rope04_d1",
+   "problem_id": "rope04",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The black rope is 3 meters long. The blue rope is twice as long as the black rope. The white rope is 5 meters shorter than the blue rope. The green rope is twice as long as the white rope.",
+   "question": "How many meters long is the blue rope?",
+   "answer": "6",
+   "values": [
+    3,
+    6,
+    1,
+    2
+   ],
+   "signs": "2-2"
+  },
+  {
+   "id": "rope04_d2",
+   "problem_id": "rope04",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The black rope is 3 meters long. The blue rope is twice as long as the black rope. The white rope is 5 meters shorter than the blue rope. The green rope is twice as long as the white rope.",
+   "question": "How many meters long is the white rope?",
+   "answer": "1",
+   "values": [
+    3,
+    6,
+    1,
+    2
+   ],
+   "signs": "2-2"
+  },
+  {
+   "id": "rope04_d3",
+   "problem_id": "rope04",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The black rope is 3 meters long. The blue rope is twice as long as the black rope. The white rope is 5 meters shorter than the blue rope. The green rope is twice as long as the white rope.",
+   "question": "How many meters long is the green rope?",
+   "answer": "2",
+   "values": [
+    3,
+    6,
+    1,
+    2
+   ],
+   "signs": "2-2"
+  },
+  {
+   "id": "rope05_d1",
+   "problem_id": "rope05",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The green rope is 2 meters long. The purple rope is twice as long as the green rope. The red rope is 5 meters longer than the purple rope. The blue rope is 6 meters shorter than the red rope.",
+   "question": "How many meters long is the purple rope?",
+   "answer": "4",
+   "values": [
+    2,
+    4,
+    9,
+    3
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "rope05_d2",
+   "problem_id": "rope05",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The green rope is 2 meters long. The purple rope is twice as long as the green rope. The red rope is 5 meters longer than the purple rope. The blue rope is 6 meters shorter than the red rope.",
+   "question": "How many meters long is the red rope?",
+   "answer": "9",
+   "values": [
+    2,
+    4,
+    9,
+    3
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "rope05_d3",
+   "problem_id": "rope05",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The green rope is 2 meters long. The purple rope is twice as long as the green rope. The red rope is 5 meters longer than the purple rope. The blue rope is 6 meters shorter than the red rope.",
+   "question": "How many meters long is the blue rope?",
+   "answer": "3",
+   "values": [
+    2,
+    4,
+    9,
+    3
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "rope06_d1",
+   "problem_id": "rope06",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The green rope is 7 meters long. The purple rope is 5 meters shorter than the green rope. The yellow rope is 6 meters longer than the purple rope. The white rope is 7 meters shorter than the yellow rope.",
+   "question": "How many meters long is the purple rope?",
+   "answer": "2",
+   "values": [
+    7,
+    2,
+    8,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "rope06_d2",
+   "problem_id": "rope06",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The green rope is 7 meters long. The purple rope is 5 meters shorter than the green rope. The yellow rope is 6 meters longer than the purple rope. The white rope is 7 meters shorter than the yellow rope.",
+   "question": "How many meters long is the yellow rope?",
+   "answer": "8",
+   "values": [
+    7,
+    2,
+    8,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "rope06_d3",
+   "problem_id": "rope06",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The green rope is 7 meters long. The purple rope is 5 meters shorter than the green rope. The yellow rope is 6 meters longer than the purple rope. The white rope is 7 meters shorter than the yellow rope.",
+   "question": "How many meters long is the white rope?",
+   "answer": "1",
+   "values": [
+    7,
+    2,
+    8,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "rope07_d1",
+   "problem_id": "rope07",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The blue rope is 5 meters long. The green rope is 2 meters shorter than the blue rope. The yellow rope is 5 meters longer than the green rope. The white rope is 7 meters shorter than the yellow rope.",
+   "question": "How many meters long is the green rope?",
+   "answer": "3",
+   "values": [
+    5,
+    3,
+    8,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "rope07_d2",
+   "problem_id": "rope07",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The blue rope is 5 meters long. The green rope is 2 meters shorter than the blue rope. The yellow rope is 5 meters longer than the green rope. The white rope is 7 meters shorter than the yellow rope.",
+   "question": "How many meters long is the yellow rope?",
+   "answer": "8",
+   "values": [
+    5,
+    3,
+    8,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "rope07_d3",
+   "problem_id": "rope07",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The blue rope is 5 meters long. The green rope is 2 meters shorter than the blue rope. The yellow rope is 5 meters longer than the green rope. The white rope is 7 meters shorter than the yellow rope.",
+   "question": "How many meters long is the white rope?",
+   "answer": "1",
+   "values": [
+    5,
+    3,
+    8,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "rope08_d1",
+   "problem_id": "rope08",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The white rope is 2 meters long. The purple rope is twice as long as the white rope. The red rope is 3 meters shorter than the purple rope. The blue rope is 6 meters longer than the red rope.",
+   "question": "How many meters long is the purple rope?",
+   "answer": "4",
+   "values": [
+    2,
+    4,
+    1,
+    7
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "rope08_d2",
+   "problem_id": "rope08",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The white rope is 2 meters long. The purple rope is twice as long as the white rope. The red rope is 3 meters shorter than the purple rope. The blue rope is 6 meters longer than the red rope.",
+   "question": "How many meters long is the red rope?",
+   "answer": "1",
+   "values": [
+    2,
+    4,
+    1,
+    7
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "rope08_d3",
+   "problem_id": "rope08",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The white rope is 2 meters long. The purple rope is twice as long as the white rope. The red rope is 3 meters shorter than the purple rope. The blue rope is 6 meters longer than the red rope.",
+   "question": "How many meters long is the blue rope?",
+   "answer": "7",
+   "values": [
+    2,
+    4,
+    1,
+    7
+   ],
+   "signs": "2-+"
+  },
+  {
+   "id": "rope09_d1",
+   "problem_id": "rope09",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The green rope is 4 meters long. The red rope is 4 meters longer than the green rope. The black rope is 5 meters shorter than the red rope. The pink rope is 6 meters longer than the black rope.",
+   "question": "How many meters long is the red rope?",
+   "answer": "8",
+   "values": [
+    4,
+    8,
+    3,
+    9
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "rope09_d2",
+   "problem_id": "rope09",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The green rope is 4 meters long. The red rope is 4 meters longer than the green rope. The black rope is 5 meters shorter than the red rope. The pink rope is 6 meters longer than the black rope.",
+   "question": "How many meters long is the black rope?",
+   "answer": "3",
+   "values": [
+    4,
+    8,
+    3,
+    9
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "rope09_d3",
+   "problem_id": "rope09",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The green rope is 4 meters long. The red rope is 4 meters longer than the green rope. The black rope is 5 meters shorter than the red rope. The pink rope is 6 meters longer than the black rope.",
+   "question": "How many meters long is the pink rope?",
+   "answer": "9",
+   "values": [
+    4,
+    8,
+    3,
+    9
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "rope10_d1",
+   "problem_id": "rope10",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The gray rope is 3 meters long. The blue rope is twice as long as the gray rope. The black rope is 3 meters longer than the blue rope. The yellow rope is 5 meters shorter than the black rope.",
+   "question": "How many meters long is the blue rope?",
+   "answer": "6",
+   "values": [
+    3,
+    6,
+    9,
+    4
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "rope10_d2",
+   "problem_id": "rope10",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The gray rope is 3 meters long. The blue rope is twice as long as the gray rope. The black rope is 3 meters longer than the blue rope. The yellow rope is 5 meters shorter than the black rope.",
+   "question": "How many meters long is the black rope?",
+   "answer": "9",
+   "values": [
+    3,
+    6,
+    9,
+    4
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "rope10_d3",
+   "problem_id": "rope10",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The gray rope is 3 meters long. The blue rope is twice as long as the gray rope. The black rope is 3 meters longer than the blue rope. The yellow rope is 5 meters shorter than the black rope.",
+   "question": "How many meters long is the yellow rope?",
+   "answer": "4",
+   "values": [
+    3,
+    6,
+    9,
+    4
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "rope11_d1",
+   "problem_id": "rope11",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The yellow rope is 2 meters long. The black rope is 2 meters longer than the yellow rope. The green rope is twice as long as the black rope. The white rope is 5 meters shorter than the green rope.",
+   "question": "How many meters long is the black rope?",
+   "answer": "4",
+   "values": [
+    2,
+    4,
+    8,
+    3
+   ],
+   "signs": "+2-"
+  },
+  {
+   "id": "rope11_d2",
+   "problem_id": "rope11",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The yellow rope is 2 meters long. The black rope is 2 meters longer than the yellow rope. The green rope is twice as long as the black rope. The white rope is 5 meters shorter than the green rope.",
+   "question": "How many meters long is the green rope?",
+   "answer": "8",
+   "values": [
+    2,
+    4,
+    8,
+    3
+   ],
+   "signs": "+2-"
+  },
+  {
+   "id": "rope11_d3",
+   "problem_id": "rope11",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The yellow rope is 2 meters long. The black rope is 2 meters longer than the yellow rope. The green rope is twice as long as the black rope. The white rope is 5 meters shorter than the green rope.",
+   "question": "How many meters long is the white rope?",
+   "answer": "3",
+   "values": [
+    2,
+    4,
+    8,
+    3
+   ],
+   "signs": "+2-"
+  },
+  {
+   "id": "rope12_d1",
+   "problem_id": "rope12",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The brown rope is 3 meters long. The yellow rope is twice as long as the brown rope. The blue rope is 2 meters shorter than the yellow rope. The pink rope is twice as long as the blue rope.",
+   "question": "How many meters long is the yellow rope?",
+   "answer": "6",
+   "values": [
+    3,
+    6,
+    4,
+    8
+   ],
+   "signs": "2-2"
+  },
+  {
+   "id": "rope12_d2",
+   "problem_id": "rope12",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The brown rope is 3 meters long. The yellow rope is twice as long as the brown rope. The blue rope is 2 meters shorter than the yellow rope. The pink rope is twice as long as the blue rope.",
+   "question": "How many meters long is the blue rope?",
+   "answer": "4",
+   "values": [
+    3,
+    6,
+    4,
+    8
+   ],
+   "signs": "2-2"
+  },
+  {
+   "id": "rope12_d3",
+   "problem_id": "rope12",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The brown rope is 3 meters long. The yellow rope is twice as long as the brown rope. The blue rope is 2 meters shorter than the yellow rope. The pink rope is twice as long as the blue rope.",
+   "question": "How many meters long is the pink rope?",
+   "answer": "8",
+   "values": [
+    3,
+    6,
+    4,
+    8
+   ],
+   "signs": "2-2"
+  },
+  {
+   "id": "rope13_d1",
+   "problem_id": "rope13",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The black rope is 3 meters long. The white rope is twice as long as the black rope. The blue rope is 3 meters longer than the white rope. The brown rope is 2 meters shorter than the blue rope.",
+   "question": "How many meters long is the white rope?",
+   "answer": "6",
+   "values": [
+    3,
+    6,
+    9,
+    7
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "rope13_d2",
+   "problem_id": "rope13",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The black rope is 3 meters long. The white rope is twice as long as the black rope. The blue rope is 3 meters longer than the white rope. The brown rope is 2 meters shorter than the blue rope.",
+   "question": "How many meters long is the blue rope?",
+   "answer": "9",
+   "values": [
+    3,
+    6,
+    9,
+    7
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "rope13_d3",
+   "problem_id": "rope13",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The black rope is 3 meters long. The white rope is twice as long as the black rope. The blue rope is 3 meters longer than the white rope. The brown rope is 2 meters shorter than the blue rope.",
+   "question": "How many meters long is the brown rope?",
+   "answer": "7",
+   "values": [
+    3,
+    6,
+    9,
+    7
+   ],
+   "signs": "2+-"
+  },
+  {
+   "id": "rope14_d1",
+   "problem_id": "rope14",
+   "kind": "rope",
+   "depth": 1,
+   "story": "The brown rope is 3 meters long. The white rope is 2 meters shorter than the brown rope. The black rope is 3 meters longer than the white rope. The yellow rope is twice as long as the black rope.",
+   "question": "How many meters long is the white rope?",
+   "answer": "1",
+   "values": [
+    3,
+    1,
+    4,
+    8
+   ],
+   "signs": "-+2"
+  },
+  {
+   "id": "rope14_d2",
+   "problem_id": "rope14",
+   "kind": "rope",
+   "depth": 2,
+   "story": "The brown rope is 3 meters long. The white rope is 2 meters shorter than the brown rope. The black rope is 3 meters longer than the white rope. The yellow rope is twice as long as the black rope.",
+   "question": "How many meters long is the black rope?",
+   "answer": "4",
+   "values": [
+    3,
+    1,
+    4,
+    8
+   ],
+   "signs": "-+2"
+  },
+  {
+   "id": "rope14_d3",
+   "problem_id": "rope14",
+   "kind": "rope",
+   "depth": 3,
+   "story": "The brown rope is 3 meters long. The white rope is 2 meters shorter than the brown rope. The black rope is 3 meters longer than the white rope. The yellow rope is twice as long as the black rope.",
+   "question": "How many meters long is the yellow rope?",
+   "answer": "8",
+   "values": [
+    3,
+    1,
+    4,
+    8
+   ],
+   "signs": "-+2"
+  },
+  {
+   "id": "floor00_d1",
+   "problem_id": "floor00",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The pharmacy is on floor 9. The bank is 7 floors below the pharmacy. The museum is 3 floors above the bank. The office is 4 floors below the museum.",
+   "question": "Which floor is the bank on?",
+   "answer": "2",
+   "values": [
+    9,
+    2,
+    5,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor00_d2",
+   "problem_id": "floor00",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The pharmacy is on floor 9. The bank is 7 floors below the pharmacy. The museum is 3 floors above the bank. The office is 4 floors below the museum.",
+   "question": "Which floor is the museum on?",
+   "answer": "5",
+   "values": [
+    9,
+    2,
+    5,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor00_d3",
+   "problem_id": "floor00",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The pharmacy is on floor 9. The bank is 7 floors below the pharmacy. The museum is 3 floors above the bank. The office is 4 floors below the museum.",
+   "question": "Which floor is the office on?",
+   "answer": "1",
+   "values": [
+    9,
+    2,
+    5,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor01_d1",
+   "problem_id": "floor01",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The workshop is on floor 4. The studio is 3 floors below the workshop. The office is 7 floors above the studio. The gym is 6 floors below the office.",
+   "question": "Which floor is the studio on?",
+   "answer": "1",
+   "values": [
+    4,
+    1,
+    8,
+    2
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor01_d2",
+   "problem_id": "floor01",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The workshop is on floor 4. The studio is 3 floors below the workshop. The office is 7 floors above the studio. The gym is 6 floors below the office.",
+   "question": "Which floor is the office on?",
+   "answer": "8",
+   "values": [
+    4,
+    1,
+    8,
+    2
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor01_d3",
+   "problem_id": "floor01",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The workshop is on floor 4. The studio is 3 floors below the workshop. The office is 7 floors above the studio. The gym is 6 floors below the office.",
+   "question": "Which floor is the gym on?",
+   "answer": "2",
+   "values": [
+    4,
+    1,
+    8,
+    2
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor02_d1",
+   "problem_id": "floor02",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The cafe is on floor 5. The museum is 2 floors below the cafe. The gym is 4 floors above the museum. The theater is 6 floors below the gym.",
+   "question": "Which floor is the museum on?",
+   "answer": "3",
+   "values": [
+    5,
+    3,
+    7,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor02_d2",
+   "problem_id": "floor02",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The cafe is on floor 5. The museum is 2 floors below the cafe. The gym is 4 floors above the museum. The theater is 6 floors below the gym.",
+   "question": "Which floor is the gym on?",
+   "answer": "7",
+   "values": [
+    5,
+    3,
+    7,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor02_d3",
+   "problem_id": "floor02",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The cafe is on floor 5. The museum is 2 floors below the cafe. The gym is 4 floors above the museum. The theater is 6 floors below the gym.",
+   "question": "Which floor is the theater on?",
+   "answer": "1",
+   "values": [
+    5,
+    3,
+    7,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor03_d1",
+   "problem_id": "floor03",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The workshop is on floor 8. The clinic is 3 floors below the workshop. The studio is 2 floors above the clinic. The gym is 2 floors above the studio.",
+   "question": "Which floor is the clinic on?",
+   "answer": "5",
+   "values": [
+    8,
+    5,
+    7,
+    9
+   ],
+   "signs": "-++"
+  },
+  {
+   "id": "floor03_d2",
+   "problem_id": "floor03",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The workshop is on floor 8. The clinic is 3 floors below the workshop. The studio is 2 floors above the clinic. The gym is 2 floors above the studio.",
+   "question": "Which floor is the studio on?",
+   "answer": "7",
+   "values": [
+    8,
+    5,
+    7,
+    9
+   ],
+   "signs": "-++"
+  },
+  {
+   "id": "floor03_d3",
+   "problem_id": "floor03",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The workshop is on floor 8. The clinic is 3 floors below the workshop. The studio is 2 floors above the clinic. The gym is 2 floors above the studio.",
+   "question": "Which floor is the gym on?",
+   "answer": "9",
+   "values": [
+    8,
+    5,
+    7,
+    9
+   ],
+   "signs": "-++"
+  },
+  {
+   "id": "floor04_d1",
+   "problem_id": "floor04",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The workshop is on floor 8. The pharmacy is 3 floors below the workshop. The museum is 3 floors below the pharmacy. The cafe is 4 floors above the museum.",
+   "question": "Which floor is the pharmacy on?",
+   "answer": "5",
+   "values": [
+    8,
+    5,
+    2,
+    6
+   ],
+   "signs": "--+"
+  },
+  {
+   "id": "floor04_d2",
+   "problem_id": "floor04",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The workshop is on floor 8. The pharmacy is 3 floors below the workshop. The museum is 3 floors below the pharmacy. The cafe is 4 floors above the museum.",
+   "question": "Which floor is the museum on?",
+   "answer": "2",
+   "values": [
+    8,
+    5,
+    2,
+    6
+   ],
+   "signs": "--+"
+  },
+  {
+   "id": "floor04_d3",
+   "problem_id": "floor04",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The workshop is on floor 8. The pharmacy is 3 floors below the workshop. The museum is 3 floors below the pharmacy. The cafe is 4 floors above the museum.",
+   "question": "Which floor is the cafe on?",
+   "answer": "6",
+   "values": [
+    8,
+    5,
+    2,
+    6
+   ],
+   "signs": "--+"
+  },
+  {
+   "id": "floor05_d1",
+   "problem_id": "floor05",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The office is on floor 3. The kitchen is 2 floors below the office. The clinic is 6 floors above the kitchen. The theater is 3 floors below the clinic.",
+   "question": "Which floor is the kitchen on?",
+   "answer": "1",
+   "values": [
+    3,
+    1,
+    7,
+    4
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor05_d2",
+   "problem_id": "floor05",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The office is on floor 3. The kitchen is 2 floors below the office. The clinic is 6 floors above the kitchen. The theater is 3 floors below the clinic.",
+   "question": "Which floor is the clinic on?",
+   "answer": "7",
+   "values": [
+    3,
+    1,
+    7,
+    4
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor05_d3",
+   "problem_id": "floor05",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The office is on floor 3. The kitchen is 2 floors below the office. The clinic is 6 floors above the kitchen. The theater is 3 floors below the clinic.",
+   "question": "Which floor is the theater on?",
+   "answer": "4",
+   "values": [
+    3,
+    1,
+    7,
+    4
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor06_d1",
+   "problem_id": "floor06",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The clinic is on floor 9. The studio is 4 floors below the clinic. The museum is 4 floors below the studio. The workshop is 2 floors above the museum.",
+   "question": "Which floor is the studio on?",
+   "answer": "5",
+   "values": [
+    9,
+    5,
+    1,
+    3
+   ],
+   "signs": "--+"
+  },
+  {
+   "id": "floor06_d2",
+   "problem_id": "floor06",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The clinic is on floor 9. The studio is 4 floors below the clinic. The museum is 4 floors below the studio. The workshop is 2 floors above the museum.",
+   "question": "Which floor is the museum on?",
+   "answer": "1",
+   "values": [
+    9,
+    5,
+    1,
+    3
+   ],
+   "signs": "--+"
+  },
+  {
+   "id": "floor06_d3",
+   "problem_id": "floor06",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The clinic is on floor 9. The studio is 4 floors below the clinic. The museum is 4 floors below the studio. The workshop is 2 floors above the museum.",
+   "question": "Which floor is the workshop on?",
+   "answer": "3",
+   "values": [
+    9,
+    5,
+    1,
+    3
+   ],
+   "signs": "--+"
+  },
+  {
+   "id": "floor07_d1",
+   "problem_id": "floor07",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The bank is on floor 6. The kitchen is 2 floors above the bank. The pharmacy is 5 floors below the kitchen. The office is 6 floors above the pharmacy.",
+   "question": "Which floor is the kitchen on?",
+   "answer": "8",
+   "values": [
+    6,
+    8,
+    3,
+    9
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "floor07_d2",
+   "problem_id": "floor07",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The bank is on floor 6. The kitchen is 2 floors above the bank. The pharmacy is 5 floors below the kitchen. The office is 6 floors above the pharmacy.",
+   "question": "Which floor is the pharmacy on?",
+   "answer": "3",
+   "values": [
+    6,
+    8,
+    3,
+    9
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "floor07_d3",
+   "problem_id": "floor07",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The bank is on floor 6. The kitchen is 2 floors above the bank. The pharmacy is 5 floors below the kitchen. The office is 6 floors above the pharmacy.",
+   "question": "Which floor is the office on?",
+   "answer": "9",
+   "values": [
+    6,
+    8,
+    3,
+    9
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "floor08_d1",
+   "problem_id": "floor08",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The cafe is on floor 2. The library is 5 floors above the cafe. The bank is 3 floors below the library. The museum is 5 floors above the bank.",
+   "question": "Which floor is the library on?",
+   "answer": "7",
+   "values": [
+    2,
+    7,
+    4,
+    9
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "floor08_d2",
+   "problem_id": "floor08",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The cafe is on floor 2. The library is 5 floors above the cafe. The bank is 3 floors below the library. The museum is 5 floors above the bank.",
+   "question": "Which floor is the bank on?",
+   "answer": "4",
+   "values": [
+    2,
+    7,
+    4,
+    9
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "floor08_d3",
+   "problem_id": "floor08",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The cafe is on floor 2. The library is 5 floors above the cafe. The bank is 3 floors below the library. The museum is 5 floors above the bank.",
+   "question": "Which floor is the museum on?",
+   "answer": "9",
+   "values": [
+    2,
+    7,
+    4,
+    9
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "floor09_d1",
+   "problem_id": "floor09",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The theater is on floor 8. The pharmacy is 7 floors below the theater. The kitchen is 5 floors above the pharmacy. The workshop is 3 floors above the kitchen.",
+   "question": "Which floor is the pharmacy on?",
+   "answer": "1",
+   "values": [
+    8,
+    1,
+    6,
+    9
+   ],
+   "signs": "-++"
+  },
+  {
+   "id": "floor09_d2",
+   "problem_id": "floor09",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The theater is on floor 8. The pharmacy is 7 floors below the theater. The kitchen is 5 floors above the pharmacy. The workshop is 3 floors above the kitchen.",
+   "question": "Which floor is the kitchen on?",
+   "answer": "6",
+   "values": [
+    8,
+    1,
+    6,
+    9
+   ],
+   "signs": "-++"
+  },
+  {
+   "id": "floor09_d3",
+   "problem_id": "floor09",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The theater is on floor 8. The pharmacy is 7 floors below the theater. The kitchen is 5 floors above the pharmacy. The workshop is 3 floors above the kitchen.",
+   "question": "Which floor is the workshop on?",
+   "answer": "9",
+   "values": [
+    8,
+    1,
+    6,
+    9
+   ],
+   "signs": "-++"
+  },
+  {
+   "id": "floor10_d1",
+   "problem_id": "floor10",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The studio is on floor 2. The lab is 4 floors above the studio. The gym is 5 floors below the lab. The salon is 2 floors above the gym.",
+   "question": "Which floor is the lab on?",
+   "answer": "6",
+   "values": [
+    2,
+    6,
+    1,
+    3
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "floor10_d2",
+   "problem_id": "floor10",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The studio is on floor 2. The lab is 4 floors above the studio. The gym is 5 floors below the lab. The salon is 2 floors above the gym.",
+   "question": "Which floor is the gym on?",
+   "answer": "1",
+   "values": [
+    2,
+    6,
+    1,
+    3
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "floor10_d3",
+   "problem_id": "floor10",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The studio is on floor 2. The lab is 4 floors above the studio. The gym is 5 floors below the lab. The salon is 2 floors above the gym.",
+   "question": "Which floor is the salon on?",
+   "answer": "3",
+   "values": [
+    2,
+    6,
+    1,
+    3
+   ],
+   "signs": "+-+"
+  },
+  {
+   "id": "floor11_d1",
+   "problem_id": "floor11",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The theater is on floor 8. The pharmacy is 2 floors below the theater. The kitchen is 2 floors below the pharmacy. The gym is 5 floors above the kitchen.",
+   "question": "Which floor is the pharmacy on?",
+   "answer": "6",
+   "values": [
+    8,
+    6,
+    4,
+    9
+   ],
+   "signs": "--+"
+  },
+  {
+   "id": "floor11_d2",
+   "problem_id": "floor11",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The theater is on floor 8. The pharmacy is 2 floors below the theater. The kitchen is 2 floors below the pharmacy. The gym is 5 floors above the kitchen.",
+   "question": "Which floor is the kitchen on?",
+   "answer": "4",
+   "values": [
+    8,
+    6,
+    4,
+    9
+   ],
+   "signs": "--+"
+  },
+  {
+   "id": "floor11_d3",
+   "problem_id": "floor11",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The theater is on floor 8. The pharmacy is 2 floors below the theater. The kitchen is 2 floors below the pharmacy. The gym is 5 floors above the kitchen.",
+   "question": "Which floor is the gym on?",
+   "answer": "9",
+   "values": [
+    8,
+    6,
+    4,
+    9
+   ],
+   "signs": "--+"
+  },
+  {
+   "id": "floor12_d1",
+   "problem_id": "floor12",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The workshop is on floor 6. The archive is 5 floors below the workshop. The museum is 3 floors above the archive. The gym is 3 floors above the museum.",
+   "question": "Which floor is the archive on?",
+   "answer": "1",
+   "values": [
+    6,
+    1,
+    4,
+    7
+   ],
+   "signs": "-++"
+  },
+  {
+   "id": "floor12_d2",
+   "problem_id": "floor12",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The workshop is on floor 6. The archive is 5 floors below the workshop. The museum is 3 floors above the archive. The gym is 3 floors above the museum.",
+   "question": "Which floor is the museum on?",
+   "answer": "4",
+   "values": [
+    6,
+    1,
+    4,
+    7
+   ],
+   "signs": "-++"
+  },
+  {
+   "id": "floor12_d3",
+   "problem_id": "floor12",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The workshop is on floor 6. The archive is 5 floors below the workshop. The museum is 3 floors above the archive. The gym is 3 floors above the museum.",
+   "question": "Which floor is the gym on?",
+   "answer": "7",
+   "values": [
+    6,
+    1,
+    4,
+    7
+   ],
+   "signs": "-++"
+  },
+  {
+   "id": "floor13_d1",
+   "problem_id": "floor13",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The lab is on floor 7. The pharmacy is 4 floors below the lab. The cafe is 2 floors above the pharmacy. The studio is 4 floors below the cafe.",
+   "question": "Which floor is the pharmacy on?",
+   "answer": "3",
+   "values": [
+    7,
+    3,
+    5,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor13_d2",
+   "problem_id": "floor13",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The lab is on floor 7. The pharmacy is 4 floors below the lab. The cafe is 2 floors above the pharmacy. The studio is 4 floors below the cafe.",
+   "question": "Which floor is the cafe on?",
+   "answer": "5",
+   "values": [
+    7,
+    3,
+    5,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor13_d3",
+   "problem_id": "floor13",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The lab is on floor 7. The pharmacy is 4 floors below the lab. The cafe is 2 floors above the pharmacy. The studio is 4 floors below the cafe.",
+   "question": "Which floor is the studio on?",
+   "answer": "1",
+   "values": [
+    7,
+    3,
+    5,
+    1
+   ],
+   "signs": "-+-"
+  },
+  {
+   "id": "floor14_d1",
+   "problem_id": "floor14",
+   "kind": "floor",
+   "depth": 1,
+   "story": "The archive is on floor 5. The lab is 4 floors below the archive. The salon is 6 floors above the lab. The gym is 2 floors above the salon.",
+   "question": "Which floor is the lab on?",
+   "answer": "1",
+   "values": [
+    5,
+    1,
+    7,
+    9
+   ],
+   "signs": "-++"
+  },
+  {
+   "id": "floor14_d2",
+   "problem_id": "floor14",
+   "kind": "floor",
+   "depth": 2,
+   "story": "The archive is on floor 5. The lab is 4 floors below the archive. The salon is 6 floors above the lab. The gym is 2 floors above the salon.",
+   "question": "Which floor is the salon on?",
+   "answer": "7",
+   "values": [
+    5,
+    1,
+    7,
+    9
+   ],
+   "signs": "-++"
+  },
+  {
+   "id": "floor14_d3",
+   "problem_id": "floor14",
+   "kind": "floor",
+   "depth": 3,
+   "story": "The archive is on floor 5. The lab is 4 floors below the archive. The salon is 6 floors above the lab. The gym is 2 floors above the salon.",
+   "question": "Which floor is the gym on?",
+   "answer": "9",
+   "values": [
+    5,
+    1,
+    7,
+    9
+   ],
+   "signs": "-++"
+  }
+ ]
+}

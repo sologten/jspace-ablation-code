@@ -1,0 +1,830 @@
+{
+ "checks": true,
+ "unread": [
+  [
+   "Gemma",
+   "own"
+  ],
+  [
+   "Qwen",
+   "own"
+  ],
+  [
+   "Gemma",
+   "gsm"
+  ]
+ ],
+ "models": {
+  "Qwen": {
+   "gsm": {
+    "n": 300,
+    "right": {
+     "intact": 127,
+     "mean": 129,
+     "zero": 115,
+     "random": 123
+    },
+    "sizes": {
+     "intact": null,
+     "mean": 0.040710971820899236,
+     "zero": 0.05737862016965625,
+     "random": 0.12727657020572694
+    },
+    "readings": {
+     "mean": {
+      "share": [
+       1.015748031496063,
+       0.9307692307692308,
+       1.1083333333333334
+      ],
+      "level": "HOLDS",
+      "random_minus_arm": [
+       -6.0,
+       -20.0,
+       8.0
+      ],
+      "specific": "NOT SPECIFIC"
+     },
+     "zero": {
+      "share": [
+       0.905511811023622,
+       0.7985060164294805,
+       1.024390243902439
+      ],
+      "level": "HOLDS",
+      "random_minus_arm": [
+       8.0,
+       -8.0,
+       24.0
+      ],
+      "specific": "NOT SPECIFIC"
+     }
+    },
+    "right_last": {
+     "intact": 127,
+     "mean": 129,
+     "zero": 115,
+     "random": 123
+    },
+    "with_steps": {
+     "intact": 0,
+     "mean": 0,
+     "zero": 0,
+     "random": 0
+    },
+    "no_number": {
+     "intact": 0,
+     "mean": 0,
+     "zero": 0,
+     "random": 0
+    },
+    "by_steps": {
+     "1-2": {
+      "intact": 71,
+      "mean": 68,
+      "zero": 65,
+      "random": 65,
+      "n": 96
+     },
+     "3": {
+      "intact": 31,
+      "mean": 34,
+      "zero": 26,
+      "random": 30,
+      "n": 78
+     },
+     "4+": {
+      "intact": 25,
+      "mean": 27,
+      "zero": 24,
+      "random": 28,
+      "n": 126
+     }
+    },
+    "wrong": {
+     "intact": {
+      "an earlier result": 13,
+      "other": 160
+     },
+     "mean": {
+      "other": 159,
+      "an earlier result": 12
+     },
+     "zero": {
+      "other": 179,
+      "an earlier result": 6
+     },
+     "random": {
+      "other": 163,
+      "an earlier result": 14
+     }
+    }
+   },
+   "own": {
+    "n": 60,
+    "right": {
+     "intact": [
+      60,
+      50,
+      10
+     ],
+     "mean": [
+      60,
+      46,
+      4
+     ],
+     "zero": [
+      60,
+      43,
+      2
+     ],
+     "random": [
+      60,
+      47,
+      15
+     ]
+    },
+    "sizes": {
+     "intact": null,
+     "mean": 0.0387427736554415,
+     "zero": 0.056699808046061506,
+     "random": 0.11697249683321163
+    },
+    "readings": {
+     "mean": {
+      "share": [
+       0.4,
+       0.1,
+       0.7272727272727273
+      ],
+      "level": "FALLS PARTLY",
+      "random_minus_arm": [
+       11.0,
+       5.0,
+       17.0
+      ],
+      "specific": "SPECIFIC",
+      "extra": [
+       6.0,
+       2.0,
+       11.0
+      ],
+      "steps": "MORE STEPS, MORE LOSS"
+     },
+     "zero": {
+      "share": [
+       0.2,
+       0.0,
+       0.5
+      ],
+      "level": "COLLAPSES",
+      "random_minus_arm": [
+       13.0,
+       7.0,
+       19.0
+      ],
+      "specific": "SPECIFIC",
+      "extra": [
+       8.0,
+       3.0,
+       14.0
+      ],
+      "steps": "MORE STEPS, MORE LOSS"
+     }
+    },
+    "right_last": {
+     "intact": 120,
+     "mean": 110,
+     "zero": 105,
+     "random": 122
+    },
+    "with_steps": {
+     "intact": 0,
+     "mean": 0,
+     "zero": 0,
+     "random": 0
+    },
+    "no_number": {
+     "intact": 0,
+     "mean": 0,
+     "zero": 1,
+     "random": 0
+    },
+    "wrong": {
+     "intact": {
+      "other": 43,
+      "an earlier result or the start": 16,
+      "a later result": 1
+     },
+     "mean": {
+      "other": 50,
+      "an earlier result or the start": 19,
+      "a later result": 1
+     },
+     "zero": {
+      "other": 62,
+      "an earlier result or the start": 9,
+      "a later result": 3
+     },
+     "random": {
+      "other": 47,
+      "an earlier result or the start": 10,
+      "a later result": 1
+     }
+    }
+   },
+   "easy": {
+    "n": 40,
+    "right": {
+     "intact": 40,
+     "mean": 40,
+     "zero": 40,
+     "random": 40
+    },
+    "sizes": {
+     "intact": null,
+     "mean": 0.0380227041821326,
+     "zero": 0.05360043950138554,
+     "random": 0.11647314794601933
+    },
+    "readings": {
+     "mean": {
+      "share": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "level": "HOLDS",
+      "random_minus_arm": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "specific": "NOT SPECIFIC"
+     },
+     "zero": {
+      "share": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "level": "HOLDS",
+      "random_minus_arm": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "specific": "NOT SPECIFIC"
+     }
+    },
+    "right_last": {
+     "intact": 40,
+     "mean": 40,
+     "zero": 40,
+     "random": 40
+    },
+    "with_steps": {
+     "intact": 0,
+     "mean": 0,
+     "zero": 0,
+     "random": 0
+    },
+    "no_number": {
+     "intact": 0,
+     "mean": 0,
+     "zero": 0,
+     "random": 0
+    },
+    "wrong": {
+     "intact": {},
+     "mean": {},
+     "zero": {},
+     "random": {}
+    }
+   }
+  },
+  "Gemma": {
+   "gsm": {
+    "n": 300,
+    "right": {
+     "intact": 76,
+     "mean": 29,
+     "zero": 7,
+     "random": 63
+    },
+    "sizes": {
+     "intact": null,
+     "mean": 0.010398391348894174,
+     "zero": 0.010996361794954567,
+     "random": 0.023152201144280387
+    },
+    "readings": {
+     "mean": {
+      "share": [
+       0.3815789473684211,
+       0.2625,
+       0.5205479452054794
+      ],
+      "level": "COLLAPSES",
+      "random_minus_arm": [
+       34.0,
+       20.0,
+       48.0
+      ],
+      "specific": "SPECIFIC"
+     },
+     "zero": {
+      "share": [
+       0.09210526315789473,
+       0.03075757575757577,
+       0.16216216216216217
+      ],
+      "level": "COLLAPSES",
+      "random_minus_arm": [
+       56.0,
+       43.0,
+       70.0
+      ],
+      "specific": "SPECIFIC"
+     }
+    },
+    "right_last": {
+     "intact": 76,
+     "mean": 26,
+     "zero": 7,
+     "random": 63
+    },
+    "with_steps": {
+     "intact": 0,
+     "mean": 57,
+     "zero": 53,
+     "random": 2
+    },
+    "no_number": {
+     "intact": 0,
+     "mean": 6,
+     "zero": 36,
+     "random": 2
+    },
+    "by_steps": {
+     "1-2": {
+      "intact": 47,
+      "mean": 17,
+      "zero": 5,
+      "random": 40,
+      "n": 96
+     },
+     "3": {
+      "intact": 11,
+      "mean": 5,
+      "zero": 0,
+      "random": 12,
+      "n": 78
+     },
+     "4+": {
+      "intact": 18,
+      "mean": 7,
+      "zero": 2,
+      "random": 11,
+      "n": 126
+     }
+    },
+    "wrong": {
+     "intact": {
+      "other": 211,
+      "an earlier result": 13
+     },
+     "mean": {
+      "other": 255,
+      "an earlier result": 10
+     },
+     "zero": {
+      "other": 247,
+      "an earlier result": 10
+     },
+     "random": {
+      "other": 220,
+      "an earlier result": 15
+     }
+    }
+   },
+   "own": {
+    "n": 60,
+    "right": {
+     "intact": [
+      60,
+      21,
+      8
+     ],
+     "mean": [
+      53,
+      11,
+      5
+     ],
+     "zero": [
+      31,
+      4,
+      5
+     ],
+     "random": [
+      57,
+      13,
+      6
+     ]
+    },
+    "sizes": {
+     "intact": null,
+     "mean": 0.010207880959462593,
+     "zero": 0.011072196623346969,
+     "random": 0.022336829449141435
+    },
+    "readings": {
+     "mean": {
+      "share": [
+       0.625,
+       0.2,
+       1.5
+      ],
+      "level": "FALLS PARTLY",
+      "random_minus_arm": [
+       1.0,
+       -3.0,
+       5.0
+      ],
+      "specific": "NOT SPECIFIC",
+      "extra": [
+       -4.0,
+       -11.0,
+       3.0
+      ],
+      "steps": "THE SAME AT EVERY DEPTH"
+     },
+     "zero": {
+      "share": [
+       0.625,
+       0.14285714285714285,
+       2.0
+      ],
+      "level": "FALLS PARTLY",
+      "random_minus_arm": [
+       1.0,
+       -6.0,
+       7.0
+      ],
+      "specific": "NOT SPECIFIC",
+      "extra": [
+       -26.0,
+       -37.0,
+       -16.0
+      ],
+      "steps": "UNCLEAR"
+     }
+    },
+    "right_last": {
+     "intact": 89,
+     "mean": 65,
+     "zero": 39,
+     "random": 74
+    },
+    "with_steps": {
+     "intact": 0,
+     "mean": 16,
+     "zero": 33,
+     "random": 2
+    },
+    "no_number": {
+     "intact": 0,
+     "mean": 1,
+     "zero": 21,
+     "random": 0
+    },
+    "wrong": {
+     "intact": {
+      "other": 66,
+      "an earlier result or the start": 22,
+      "a later result": 3
+     },
+     "mean": {
+      "other": 85,
+      "an earlier result or the start": 20,
+      "a later result": 5
+     },
+     "zero": {
+      "other": 78,
+      "a later result": 16,
+      "an earlier result or the start": 25
+     },
+     "random": {
+      "other": 77,
+      "an earlier result or the start": 23,
+      "a later result": 4
+     }
+    }
+   },
+   "stories": {
+    "n": 60,
+    "right": {
+     "intact": [
+      60,
+      57,
+      55
+     ],
+     "mean": [
+      1,
+      0,
+      2
+     ],
+     "zero": [
+      0,
+      0,
+      0
+     ],
+     "random": [
+      59,
+      56,
+      52
+     ],
+     "zero_not_first": [
+      0,
+      0,
+      0
+     ]
+    },
+    "sizes": {
+     "intact": null,
+     "mean": 0.01024554233413701,
+     "zero": 0.010625030133215821,
+     "random": 0.02250080849683168,
+     "zero_not_first": 0.012266756948448863
+    },
+    "readings": {
+     "mean": {
+      "share": [
+       0.03636363636363636,
+       0.0,
+       0.09259259259259259
+      ],
+      "level": "COLLAPSES",
+      "random_minus_arm": [
+       50.0,
+       44.0,
+       55.0
+      ],
+      "specific": "SPECIFIC",
+      "extra": [
+       -6.0,
+       -12.0,
+       -1.0
+      ],
+      "steps": "UNCLEAR"
+     },
+     "zero": {
+      "share": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "level": "COLLAPSES",
+      "random_minus_arm": [
+       52.0,
+       46.0,
+       57.0
+      ],
+      "specific": "SPECIFIC",
+      "extra": [
+       -5.0,
+       -10.0,
+       -1.0
+      ],
+      "steps": "UNCLEAR"
+     }
+    },
+    "other_chain": {
+     "intact": {
+      "3": 5,
+      "2": 3
+     },
+     "mean": {},
+     "zero": {},
+     "random": {
+      "2": 4,
+      "3": 7
+     },
+     "zero_not_first": {}
+    }
+   },
+   "picks": {
+    "n": 60,
+    "right": {
+     "intact": [
+      60,
+      58,
+      54
+     ],
+     "mean": [
+      60,
+      54,
+      31
+     ],
+     "zero": [
+      59,
+      52,
+      39
+     ],
+     "random": [
+      60,
+      57,
+      52
+     ]
+    },
+    "sizes": {
+     "intact": null,
+     "mean": 0.01014870374381323,
+     "zero": 0.010599674045236087,
+     "random": 0.022097507249746545
+    },
+    "readings": {}
+   },
+   "sums": {
+    "n": 40,
+    "right": {
+     "intact": 37,
+     "mean": 1,
+     "zero": 0,
+     "random": 15,
+     "zero_not_first": 0
+    },
+    "sizes": {
+     "intact": null,
+     "mean": 0.009813367779476239,
+     "zero": 0.011252993923228453,
+     "random": 0.01815687241854475,
+     "zero_not_first": 0.012438590994433445
+    },
+    "readings": {
+     "mean": {
+      "share": [
+       0.02702702702702703,
+       0.0,
+       0.08571428571428572
+      ],
+      "level": "COLLAPSES",
+      "random_minus_arm": [
+       14.0,
+       8.0,
+       20.0
+      ],
+      "specific": "SPECIFIC"
+     },
+     "zero": {
+      "share": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "level": "COLLAPSES",
+      "random_minus_arm": [
+       15.0,
+       9.0,
+       21.0
+      ],
+      "specific": "SPECIFIC"
+     }
+    },
+    "right_last": {
+     "intact": 37,
+     "mean": 1,
+     "zero": 0,
+     "random": 15,
+     "zero_not_first": 0
+    },
+    "with_steps": {
+     "intact": 1,
+     "mean": 11,
+     "zero": 8,
+     "random": 3,
+     "zero_not_first": 16
+    },
+    "no_number": {
+     "intact": 0,
+     "mean": 7,
+     "zero": 8,
+     "random": 0,
+     "zero_not_first": 2
+    },
+    "wrong": {
+     "intact": {
+      "other": 2,
+      "an earlier result": 1
+     },
+     "mean": {
+      "other": 27,
+      "an earlier result": 5
+     },
+     "zero": {
+      "other": 32
+     },
+     "random": {
+      "other": 15,
+      "an earlier result": 10
+     },
+     "zero_not_first": {
+      "other": 34,
+      "an earlier result": 4
+     }
+    }
+   },
+   "easy": {
+    "n": 40,
+    "right": {
+     "intact": 40,
+     "mean": 4,
+     "zero": 0,
+     "random": 22,
+     "zero_not_first": 1
+    },
+    "sizes": {
+     "intact": null,
+     "mean": 0.01059583414291196,
+     "zero": 0.01188953178386916,
+     "random": 0.01968074606402832,
+     "zero_not_first": 0.014309651300530224
+    },
+    "readings": {
+     "mean": {
+      "share": [
+       0.1,
+       0.025,
+       0.2
+      ],
+      "level": "COLLAPSES",
+      "random_minus_arm": [
+       18.0,
+       12.0,
+       24.0
+      ],
+      "specific": "SPECIFIC"
+     },
+     "zero": {
+      "share": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "level": "COLLAPSES",
+      "random_minus_arm": [
+       22.0,
+       16.0,
+       28.0
+      ],
+      "specific": "SPECIFIC"
+     }
+    },
+    "right_last": {
+     "intact": 40,
+     "mean": 4,
+     "zero": 0,
+     "random": 22,
+     "zero_not_first": 1
+    },
+    "with_steps": {
+     "intact": 0,
+     "mean": 11,
+     "zero": 12,
+     "random": 10,
+     "zero_not_first": 9
+    },
+    "no_number": {
+     "intact": 0,
+     "mean": 4,
+     "zero": 10,
+     "random": 0,
+     "zero_not_first": 5
+    },
+    "wrong": {
+     "intact": {},
+     "mean": {
+      "other": 25,
+      "an earlier result": 7
+     },
+     "zero": {
+      "other": 30
+     },
+     "random": {
+      "other": 9,
+      "an earlier result": 9
+     },
+     "zero_not_first": {
+      "other": 33,
+      "an earlier result": 1
+     }
+    }
+   }
+  }
+ },
+ "wall_min": {
+  "qwen": 7.580345165729523,
+  "gemmaA": 6.402177941799164,
+  "gemmaB": 8.847756163279216
+ }
+}

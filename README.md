@@ -41,8 +41,11 @@ Scripts are in `experiments/lw600/`, results in `results/lw600/`, plans in `plan
 | 62d | Appendix E | Story chains, reading the middle step with the J-lens | `run62d_ic_vs_param.py` | `run62/run62d_ic_vs_param.json` |
 | 62i | Appendix E | The 68 prompt pairs: swap, steering and transplant | `run62i_fact.py`, `run62i_fact_analysis.py` | `run62i/summary.json` |
 | 79 | Opening, Section 4, Appendix C | The paper's zero reset on the story chains and the multi-step arithmetic | `run79_zero_incontext.py`, `run79_analyze.py` | `run79_summary.txt` |
+| 86 | Opening, Sections 4 and 5, Appendix C | Math word problems answered without written steps, and the stories and sums on Gemma | `run86_word_problems.py`, `run86_analyze.py` | `run86_summary.txt` |
+| 86b | Appendix C | Sums whose every step is one digit, on Qwen | `run86b_digit_sums.py`, `run86b_analyze.py` | `run86b_summary.txt` |
+| 86c, 86d | Section 4, Appendix C | Why Gemma can't write the story answers: ordinary text, weaker resets, other averages, longer answers | `run86c_partial.py`, `run86c_analyze.py`, `run86d_long.py`, `run86_mistakes.py` | `run86c_summary.txt`, `run86d_summary.txt`, `run86_mistakes.txt` |
 
-Plans exist for Runs 43, 44, 45, 47, 49, 53, 54, 55, 57b, 58 and 79.
+Plans exist for Runs 43, 44, 45, 47, 49, 53, 54, 55, 57b, 58, 79 and 86. The plans of Runs 86b, 86c and 86d are addenda 1, 2 and 3 to the plan of Run 86.
 
 ## Other sources of Figure 1 and Appendix B
 
@@ -56,13 +59,14 @@ Plans exist for Runs 43, 44, 45, 47, 49, 53, 54, 55, 57b, 58 and 79.
 
 The scripts run on Modal with an H100 GPU. They install the lens code from `github.com/anthropics/jacobian-lens` and load the lenses from `neuronpedia/jacobian-lens` on Hugging Face. A Hugging Face token is read from a Modal secret named `huggingface-secret`. Where a run has a `runNN_calls.txt`, it records the commands of that run.
 
-Nothing was rerun from this copy, and most scripts do not run from it as it stands. Many import the harness package `jsp` from `references/jspace-preference-v1/src/`, which is not here. Many read an item file that is left out, and `REPO_NOTES.md` lists which.
+Nothing was rerun from this copy except the analysis of Runs 86 to 86d, which gave the same summaries. Most scripts do not run from it as it stands. Many import the harness package `jsp` from `references/jspace-preference-v1/src/`, which is not here. Many read an item file that is left out, and `REPO_NOTES.md` lists which.
 
 ## Not here
 
 - The script that drew Figure 1.
 - Every file that repeats text written by other people: the paper's prompts and rubrics, the Text Aphasia Battery's items, rating prompt and rubric, the matrix puzzles, and the item files and raw outputs that print them. In six readable summaries only the quoting lines are cut, and in 16 result files one sample prompt.
 - The picture-naming runs (Run 51) and the files that quote their test words.
+- The texts of the GSM8K problems and of the ordinary texts in Run 86. Its result files give each one's position in its source.
 - Logs, tensors and working notes.
 
 `THIRD_PARTY.md` says what the scripts use of other people's work, what is left out and by which rule. `REPO_NOTES.md` lists every file left out.
