@@ -1,13 +1,13 @@
 # Notes on this copy
 
-Built by `gather_post_runs.py` from the project folder. 483 files, 66 MB.
+Built by `gather_post_runs.py` from the project folder. 485 files, 66 MB.
 
 | Group | Files | MB |
 |---|---:|---:|
-| scripts | 205 | 4.9 |
+| scripts | 206 | 4.9 |
 | item files | 21 | 2.5 |
 | plans | 30 | 0.2 |
-| results | 209 | 57.4 |
+| results | 210 | 57.5 |
 | earlier battery | 12 | 0.2 |
 | figure | 1 | 0.2 |
 

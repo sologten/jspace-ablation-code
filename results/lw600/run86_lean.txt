@@ -1,0 +1,73 @@
+GEMMA'S STORY PICKS, 60 questions at 1 / 2 / 3 steps, each asked in both option orders
+
+intact
+  right in both orders (the planned score)       60 / 58 / 54
+  right with the lead added across the orders    60 / 58 / 55
+  right when the right answer is A               60 / 58 / 54
+  right when the right answer is B               60 / 59 / 57
+  mean lead of the right answer                   25.6 /  18.3 /  14.3
+  mean lean towards A                             -1.6 /  -1.7 /  -1.5
+  median probability on A or B together          1.000 / 1.000 / 1.000
+  three-step questions missed: 6, of these A in both orders 0, B in both 3, the wrong answer in both 3
+
+mean reset (ablated)
+  right in both orders (the planned score)       60 / 54 / 31
+  right with the lead added across the orders    60 / 58 / 52
+  right when the right answer is A               60 / 58 / 57
+  right when the right answer is B               60 / 54 / 31
+  mean lead of the right answer                   18.3 /  12.7 /   7.8
+  mean lean towards A                              5.0 /   4.9 /   6.0
+  median probability on A or B together          0.985 / 0.653 / 0.101
+  three-step questions missed: 29, of these A in both orders 26, B in both 0, the wrong answer in both 3
+
+zero reset
+  right in both orders (the planned score)       59 / 52 / 39
+  right with the lead added across the orders    60 / 59 / 51
+  right when the right answer is A               60 / 58 / 57
+  right when the right answer is B               59 / 53 / 39
+  mean lead of the right answer                   12.4 /   9.6 /   6.8
+  mean lean towards A                              2.8 /   3.0 /   4.4
+  median probability on A or B together          0.532 / 0.452 / 0.241
+  three-step questions missed: 21, of these A in both orders 18, B in both 0, the wrong answer in both 3
+
+random control
+  right in both orders (the planned score)       60 / 57 / 52
+  right with the lead added across the orders    60 / 58 / 56
+  right when the right answer is A               60 / 57 / 52
+  right when the right answer is B               60 / 59 / 57
+  mean lead of the right answer                   15.5 /  12.2 /   8.1
+  mean lean towards A                             -0.1 /  -0.3 /  -0.5
+  median probability on A or B together          1.000 / 1.000 / 0.997
+  three-step questions missed: 8, of these A in both orders 0, B in both 5, the wrong answer in both 3
+
+WHICH PART COSTS THE PICKS? Right in both orders if only one part had changed
+
+mean reset (ablated)
+  intact lead, intact lean                       60 / 58 / 54
+  intact lead, this arm's lean                   60 / 58 / 53
+  this arm's lead, intact lean                   60 / 57 / 51
+  this arm's lead, the random control's lean     60 / 57 / 48
+  this arm's lead, no lean                       60 / 58 / 52
+  both, as measured                              60 / 54 / 31
+
+zero reset
+  intact lead, intact lean                       60 / 58 / 54
+  intact lead, this arm's lean                   60 / 58 / 54
+  this arm's lead, intact lean                   59 / 57 / 49
+  this arm's lead, the random control's lean     59 / 56 / 45
+  this arm's lead, no lean                       60 / 59 / 51
+  both, as measured                              59 / 52 / 39
+
+random control
+  intact lead, intact lean                       60 / 58 / 54
+  intact lead, this arm's lean                   60 / 58 / 54
+  this arm's lead, intact lean                   60 / 58 / 52
+  this arm's lead, the random control's lean     60 / 57 / 52
+  this arm's lead, no lean                       60 / 58 / 56
+  both, as measured                              60 / 57 / 52
+
+LEAD LOST AGAINST THE INTACT MODEL, with 95% bootstrap intervals over questions
+
+mean reset (ablated)   7.3 [6.6, 8.1] / 5.6 [4.7, 6.6] / 6.6 [5.3, 7.8]   three minus one -0.7 [-2.2, 0.7]
+zero reset             13.1 [12.2, 14.1] / 8.7 [7.5, 9.8] / 7.6 [6.1, 8.9]   three minus one -5.6 [-7.3, -4.0]
+random control         10.1 [9.2, 11.1] / 6.1 [5.4, 6.9] / 6.2 [5.1, 7.2]   three minus one -4.0 [-5.5, -2.5]

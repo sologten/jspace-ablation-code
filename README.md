@@ -41,7 +41,7 @@ Scripts are in `experiments/lw600/`, results in `results/lw600/`, plans in `plan
 | 62d | Appendix E | Story chains, reading the middle step with the J-lens | `run62d_ic_vs_param.py` | `run62/run62d_ic_vs_param.json` |
 | 62i | Appendix E | The 68 prompt pairs: swap, steering and transplant | `run62i_fact.py`, `run62i_fact_analysis.py` | `run62i/summary.json` |
 | 79 | Opening, Section 4, Appendix C | The paper's zero reset on the story chains and the multi-step arithmetic | `run79_zero_incontext.py`, `run79_analyze.py` | `run79_summary.txt` |
-| 86 | Opening, Sections 4 and 5, Appendix C | Math word problems answered without written steps, and the stories and sums on Gemma | `run86_word_problems.py`, `run86_analyze.py` | `run86_summary.txt` |
+| 86 | Opening, Sections 4 and 5, Appendix C | Math word problems answered without written steps, and the stories and sums on Gemma | `run86_word_problems.py`, `run86_analyze.py`, `run86_lean.py` | `run86_summary.txt`, `run86_lean.txt` |
 | 86b | Appendix C | Sums whose every step is one digit, on Qwen | `run86b_digit_sums.py`, `run86b_analyze.py` | `run86b_summary.txt` |
 | 86c, 86d | Section 4, Appendix C | Why Gemma can't write the story answers: ordinary text, weaker resets, other averages, longer answers | `run86c_partial.py`, `run86c_analyze.py`, `run86d_long.py`, `run86_mistakes.py` | `run86c_summary.txt`, `run86d_summary.txt`, `run86_mistakes.txt` |
 
