@@ -10,7 +10,7 @@ No file in this copy repeats text written by other people. The rule, and the few
 - **Text Aphasia Battery** (Roll et al., arXiv 2511.20507). The 20 items of its Appendix B, and the rating prompt and definitions of its Appendix D.
 - **NeuroCognition suite** (Haznitrama et al., arXiv 2603.02540), code at `github.com/reggans/CognitiveEval`. The matrix-puzzle script `run50_probe.py` expects it at `references/cognitiveeval_deb6ff9/repo`.
 - **wordfreq**, for word frequencies.
-- **The prompts behind the averages.** The mean reset needs average activations. Many runs take them from 300 prompts of a pool (`taskpool.json`) built from the splits of `github.com/oscar-gilg/probing-persona-preferences`, which gather prompts from WildChat, Alpaca, MATH, BailBench and a stress-test set. Run 86 also uses 150 other texts of this pool as ordinary text.
+- **The prompts behind the averages.** The mean reset needs average activations. Many runs take them from 300 prompts of a pool (`taskpool.json`) built from the splits of `github.com/oscar-gilg/probing-persona-preferences`, which gather prompts from WildChat, Alpaca, MATH, BailBench and a stress-test set. Run 86 also uses 150 other texts of this pool as ordinary text. The run in `dd26survival` takes its 300 from the same pool.
 - **GSM8K** (Cobbe et al., arXiv 2110.14168). Run 86 asks 300 of its 1,319 test problems, read inside the container.
 
 ## Left out because the file repeats their text

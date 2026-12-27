@@ -1,0 +1,6 @@
+stories: 142, of which 94 for the counts (376 prompts, four versions each)
+types among them: {'garden': 24, 'storage': 24, 'travel': 24, 'workplace': 22}
+word among the ten reset J-vectors (any spelling, three tokens): before layer 55 in 0 prompts, at layer 59 in 57
+right word scores above the other word, question mark after layer 59: 328 ablated, 325 intact, of 376
+questions with the extra reset: 188. Right: intact 186, ablated 178, also reset all 43 words 179, also reset the story's two words 179, also reset 149 unrelated J-vectors 178
+share of the difference between the two words removed: {'all 43 words': 0.8233, "the story's two words": 0.8378}
