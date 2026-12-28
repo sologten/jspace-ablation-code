@@ -1,6 +1,6 @@
 # Code and results for the J-space ablation post
 
-Plans, scripts, item files and results for the runs named in the post ([link]). The post's appendices are in [`APPENDICES.md`](APPENDICES.md).
+Plans, scripts, item files and results for the runs named in the post ([link]). The post's appendices are in [`APPENDICES.md`](APPENDICES.md), and a longer version of the post is in [`LONG_VERSION.md`](LONG_VERSION.md). Section numbers here and in the appendices refer to the long version.
 
 Models: Qwen3.6-27B and Gemma-3-27B-IT, with the public J-lenses hosted by Neuronpedia.
 
@@ -13,13 +13,13 @@ Models: Qwen3.6-27B and Gemma-3-27B-IT, with the public J-lenses hosted by Neuro
 | `experiments/lw600/data/` | Item files written for this project. |
 | `results/lw600/` | Results. `runNN_summary.txt` is the readable summary. `runNN_parts/` holds the raw outputs that do not print other people's prompts. |
 | `paper_A/jabl/` | Six result files of the earlier ablation battery (the daggered tasks of Figure 1 and the sentiment row of Appendix A) and the scripts that wrote them. |
-| `figures/` | Figure 1 as an image. |
+| `figures/` | `lw600_fig1_v68.png` is Figure 1 of the appendices, `lw600_fig1_v70.png` is the figure in the post. |
 
 ## Where each run is
 
 Scripts are in `experiments/lw600/`, results in `results/lw600/`, plans in `plans/`.
 
-| Run | In the post | What it is | Main scripts | Summary |
+| Run | In the long version and appendices | What it is | Main scripts | Summary |
 |---|---|---|---|---|
 | 16 | Section 4, Appendices A and C | Multi-step arithmetic | `run16_mhanomia.py`, `run16_analyze.py` | `run16_run_summary.txt` |
 | 20 | Appendices C and D | Logit-lens comparison and the property test | `run20_chatmu.py`, `run20_analyze.py` | `run20_summary.txt` |

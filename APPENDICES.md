@@ -1,6 +1,6 @@
 # Appendices
 
-These belong to the post linked in the [README](README.md), which also lists where each run's code and results are. Section numbers and Figure 1 refer to the post. Figure 1 is also [in this repo](figures/lw600_fig1_v68.png).
+These belong to the post linked in the [README](README.md), which also lists where each run's code and results are. Section numbers refer to the [long version of the post](LONG_VERSION.md), and Figure 1 is [this figure](figures/lw600_fig1_v68.png). The “mean reset” is the ablation that the post calls “ablated”.
 
 <a name="appendix-a"></a>
 

@@ -1,6 +1,6 @@
 # Notes on this copy
 
-Built by `gather_post_runs.py` from the project folder. 503 files, 66 MB.
+Built by `gather_post_runs.py` from the project folder. 505 files, 66 MB.
 
 | Group | Files | MB |
 |---|---:|---:|
@@ -10,7 +10,7 @@ Built by `gather_post_runs.py` from the project folder. 503 files, 66 MB.
 | results | 210 | 57.5 |
 | earlier battery | 12 | 0.2 |
 | the step before the answer | 18 | 0.5 |
-| figure | 1 | 0.2 |
+| figures | 2 | 0.4 |
 
 ## Left out of this copy
 
@@ -230,7 +230,7 @@ Each of these files kept, as a sample (field `chat_example`), the end of one of 
 
 ## Other people's text
 
-78 files were left out because they repeat text written by other people (listed above by kind), 6 readable summaries had the quoting lines cut, and 16 result files had one sample prompt cut. After copying, every file was compared with its checked original, and each one that differs was checked again: none repeats them.
+78 files were left out because they repeat text written by other people (listed above by kind), 6 readable summaries had the quoting lines cut, and 16 result files had one sample prompt cut. After copying, every file was compared with its checked original, and each one that differs was checked again: none repeats them, apart from the two example prompts in `LONG_VERSION.md`.
 
 ## Key scan
 

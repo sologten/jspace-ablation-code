@@ -1,6 +1,6 @@
 # Other people's work: what the scripts use and what is left out
 
-No file in this copy repeats text written by other people. The rule, and the few short quotations that remain, are at the end.
+Apart from two example prompts in `LONG_VERSION.md`, no file in this copy repeats text written by other people. The rule, and the few short quotations that remain, are at the end.
 
 ## Used at run time, not copied here
 - **Lens code.** `github.com/anthropics/jacobian-lens`, installed inside the container.
@@ -32,6 +32,7 @@ No file in this copy repeats text written by other people. The rule, and the few
 - **Model outputs for left-out prompts**, in files that give the item name and not the prompt.
 - **GSM8K's numbers.** For each of the 300 problems, `run86_parts/` gives its position in the test set, the right answer, and the number and results of its steps.
 - **The paper's prompt format.** Items written for this project use it ("Fact: The capital of the country where ... is").
+- **Two of the paper's prompts, quoted as examples.** `LONG_VERSION.md` gives one in its first table (the Amazon River) and one in Section 3 (the country where Polish is spoken). It also quotes five words of the paper's text.
 - **Short quotations, each under 12 words.** Four scripts (`run20c_chatmu.py`, `run24_naming.py`, `run25_naming.py`, `run44_probe.py`) quote part of one of the paper's prompts in a comment, as an example. `run50_probe.py`, `run50b_probe.py`, `run50_cputest.py` and `run50b_cputest.py` repeat a two-line answer instruction of the suite. The plan of Run 49 quotes the battery's two prompt prefixes and one system line of its follow-up paper (arXiv 2610.28992), and `PATIENT_INSTRUCTIONS_v1.md` in `run49_judge/` quotes one of the prefixes. The first addendum of Run 86's plan gives one of the paper's sums as an example.
 - **A list of four cards.** A mock turn in `run50_probe.py` and `run50b_probe.py` lists the same four cards as one of the suite's test files.
 
@@ -48,4 +49,4 @@ A file counts as repeating other people's text when it holds
 
 The prompts behind the averages count only by the second point, because many of them are common questions. So does GSM8K, whose problems and solutions are checked through fingerprints of every 12 words in a row.
 
-The rule is applied when this copy is built, and the finished copy is checked against it again.
+The rule is applied when this copy is built, and the finished copy is checked against it again. The two example prompts in `LONG_VERSION.md` are the only exception.
